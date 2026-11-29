@@ -15,18 +15,18 @@ label ch5_4:
     # JA 1409 / events_full 5075-5077: f.like_riz-=10 (clamp 0)
     $ update_sympathy(-10, char_key="louise")
     # JA 1410 / events_full 5079: ツンデレパラメータ -80 — tundere scale added ($ tndl)
-    $ show_sprites(("l ポーズＡ 呆れ",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ",))
     $ tndl(-80)
     voice "ch5.l_178"
     l "Hey, are you planning to run out on me!?{#ch5_4_n002}"
     voice "ch5.s_165"
     s "I'm not running. I'm a dog, so there's not much I can do, right?{#ch5_4_n003}"
-    $ show_sprites(("l 怒り",))
+    $ show_sprites(("ルイズ 怒り",))
     voice "ch5.l_179"
     l "Don't talk nonsense and get to work.{#ch5_4_n004}"
     voice "ch5.s_166"
     s "Ow! Stop pulling my ear!{#ch5_4_n005}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5.l_180"
     l "Just think of something and help, would you?{#ch5_4_n006}"
     voice "ch5.s_167"
@@ -38,63 +38,63 @@ label ch5_4:
 # events_full 5144: label *sel_join (JA 1425)
 label ch5_4_54_join:
 
-    $ show_sprites(("h 平常 ポーズＡ",))
+    $ show_sprites(("アンリエッタ 平常 ポーズＡ",))
     voice "ch5.h_008"
     h "Thank you, Louise — and you too, familiar.{#ch5_4_n008}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5.l_181"
     l "Henrietta, there's no need to thank someone like him.{#ch5_4_n009}"
     voice "ch5.l_182"
     l "Saito is my familiar, so of course he obeys his master.{#ch5_4_n010}"
-    $ show_sprites(("h 平常 ポーズＢ",))
+    $ show_sprites(("アンリエッタ 平常 ポーズＢ",))
     voice "ch5.h_009"
     h "Shall we get started, then?{#ch5_4_n011}"
     th "　・　・　・{#ch5_4_n012}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 平常 ポーズＢ 魔法少女",))
-    $ show_sprites(("h 学生服 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ 魔法少女",))
+    $ show_sprites(("アンリエッタ 学生服 平常 ポーズＡ",))
     voice "ch5.l_183"
     l "Whew. Finally done.{#ch5_4_n013}"
-    $ show_sprites(("h 学生服 ポーズＢ 笑い",))
+    $ show_sprites(("アンリエッタ 学生服 ポーズＢ 笑い",))
     voice "ch5.h_010"
     h "Thanks, Louise. You saved me.{#ch5_4_n014}"
-    $ show_sprites(("l 照れ",))
+    $ show_sprites(("ルイズ 照れ",))
     voice "ch5.l_184"
     l "Not at all! I'm just glad I could be of help to you, Henrietta.{#ch5_4_n015}"
     voice "ch5.s_168"
     s "Even though you're only doing it because you'd be cursed if you didn't.{#ch5_4_n016}"
-    $ show_sprites(("l ポーズＡ 怒り",))
+    $ show_sprites(("ルイズ ポーズＡ 怒り",))
     voice "ch5.l_185"
     l "Shut up. Say that again and I'll knock you flying.{#ch5_4_n017}"
     voice "ch5.s_169"
     s "Yeah, yeah.{#ch5_4_n018}"
     voice "ch5.s_170"
     s "Still, it looks like I was just helping with the paperwork, doesn't it?{#ch5_4_n019}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5.l_186"
     l "What else would you do with a financial report? You just write it and help.{#ch5_4_n020}"
     voice "ch5.s_171"
     s "N-No, I mean… like, using magic or something.{#ch5_4_n021}"
-    $ show_sprites(("l 怒り ポーズＢ",))
+    $ show_sprites(("ルイズ 怒り ポーズＢ",))
     voice "ch5.l_187"
     l "Excuse me?{#ch5_4_n022}"
     voice "ch5.s_172"
     s "Ah, never mind! Look, there must still be lots of people in trouble in the city.{#ch5_4_n023}"
-    $ show_sprites(("l ポーズＡ",))
+    $ show_sprites(("ルイズ ポーズＡ",))
     voice "ch5.l_188"
     l "Before that, I've got a punishment for you.{#ch5_4_n024}"
     voice "ch5.s_173"
     s "Eeeek!{#ch5_4_n025}"
-    $ show_sprites(("h ポーズＢ 笑い",))
+    $ show_sprites(("アンリエッタ ポーズＢ 笑い",))
     voice "ch5.h_011"
     h "Heh, you two are as close as ever.{#ch5_4_n026}"
-    $ show_sprites(("l ポーズＢ 悲しみ",))
+    $ show_sprites(("ルイズ ポーズＢ 悲しみ",))
     voice "ch5.l_189"
     l "Ah, I'm sorry you had to see that. Well then, goodbye.{#ch5_4_n027}"
-    $ show_sprites(("h ポーズＡ 笑い",))
+    $ show_sprites(("アンリエッタ ポーズＡ 笑い",))
     voice "ch5.h_012"
     h "Yes. Keep up the good work.{#ch5_4_n028}"
-    $ show_sprites(("l ポーズＢ 笑い",))
+    $ show_sprites(("ルイズ ポーズＢ 笑い",))
     voice "ch5.l_190"
     l "Yes, thank you! H-Hey, Saito, wait up!{#ch5_4_n029}"
 
@@ -113,7 +113,7 @@ label ch5_4_s55:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgmb12")
-    $ show_sprites(("tf 学生服 ポーズＢ 悲しみ",))
+    $ show_sprites(("ティファニア 学生服 ポーズＢ 悲しみ",))
     voice "ch5.tf_001"
     tf "Oh dear. What should I do?{#ch5_4_n030}"
     th "Hm? What I saw over there was… a chest!? No — it's Tiffania, isn't it!{#ch5_4_n031}"
@@ -124,35 +124,35 @@ label ch5_4_s55:
     voice "ch5.s_174"
     s "Ow!{#ch5_4_n032}"
     $ show_sprites(None)
-    $ show_sprites(("l ポーズＡ 魔法少女 疑念",))
+    $ show_sprites(("ルイズ ポーズＡ 魔法少女 疑念",))
     voice "ch5.l_191"
     l "You just thought something incredibly rude, didn't you?{#ch5_4_n033}"
     voice "ch5.s_175"
     s "No, I didn't! I saw a big chest— no, I just spotted someone in trouble!{#ch5_4_n034}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5.l_192"
     l "Hmm. I'll let you get away with that.{#ch5_4_n035}"
     # JA 1537 / events_full 5526-5528: f.like_tef+=20 (clamp 255)
     $ update_sympathy(20, char_key="tiffania")
     $ show_sprites(None)
     $ show_sprites(("ルイズ",))
-    $ show_sprites(("tf 学生服 平常 ポーズＡ",))
+    $ show_sprites(("ティファニア 学生服 平常 ポーズＡ",))
     voice "ch5.tf_002"
     tf "Oh? Louise and Saito. Hello.{#ch5_4_n036}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5.l_193"
     l "Hello, Tiffania. You look like you're in trouble.{#ch5_4_n037}"
-    $ show_sprites(("tf 悲しみ",))
+    $ show_sprites(("ティファニア 悲しみ",))
     voice "ch5.tf_003"
     tf "Yes. I went shopping, and I ended up buying far too much….{#ch5_4_n038}"
     voice "ch5.s_176"
     s "Shopping? You mean those boxes at your feet? One, two, three, four… there are twenty of them!?{#ch5_4_n039}"
-    $ show_sprites(("tf ポーズＢ 悲しみ",))
+    $ show_sprites(("ティファニア ポーズＢ 悲しみ",))
     voice "ch5.tf_004"
     tf "That's right. I don't go into town very often, so I thought I'd buy everything at once….{#ch5_4_n040}"
     voice "ch5.s_177"
     s "I know that feeling. It's so easy to buy too much.{#ch5_4_n041}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5.l_194"
     l "But carrying this many is going to be hard. We have to help.{#ch5_4_n042}"
 
@@ -181,18 +181,18 @@ label ch5_4_55_help:
     # JA 1567 / events_full 5628-5630: f.like_tef+=10 (clamp 255)
     $ update_sympathy(10, char_key="tiffania")
     # JA 1568 / events_full 5632: ツンデレパラメータ -80 — tundere scale added ($ tndl)
-    $ show_sprites(("tf 笑い",))
+    $ show_sprites(("ティファニア 笑い",))
     $ tndl(-80)
     voice "ch5.tf_005"
     tf "Thank you, Saito! You're so kind.{#ch5_4_n044}"
     voice "ch5.s_179"
     s "Nah, it's nothing.{#ch5_4_n045}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5.l_195"
     l "Hey, you're a dog, aren't you? There's no way you could carry that much.{#ch5_4_n046}"
     voice "ch5.s_180"
     s "…Ah. That's right.{#ch5_4_n047}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5.l_196"
     l "Fine. I'll carry some too.{#ch5_4_n048}"
     # events_full 5683: goto *sel_join
@@ -206,7 +206,7 @@ label ch5_4_55_louise:
     # JA 1583 / events_full 5696-5698: f.like_riz+=10 (clamp 255)
     $ update_sympathy(10, char_key="louise")
     # JA 1584 / events_full 5700: ツンデレパラメータ 80 — tundere scale added ($ tndl)
-    $ show_sprites(("l ポーズＢ 笑い",))
+    $ show_sprites(("ルイズ ポーズＢ 笑い",))
     $ tndl(80)
     voice "ch5.l_197"
     l "Thanks, Saito. In that case, I'll help carry the bags.{#ch5_4_n050}"
@@ -220,55 +220,55 @@ label ch5_4_55_consequence:
     s "But it's Tiffania's own fault for buying more than she can carry.{#ch5_4_n051}"
     # JA 1592 / events_full 5728-5730: f.like_tef-=10 (clamp 0)
     $ update_sympathy(-10, char_key="tiffania")
-    $ show_sprites(("tf ポーズＡ 悲しみ",))
+    $ show_sprites(("ティファニア ポーズＡ 悲しみ",))
     voice "ch5.tf_006"
     tf "You're right. I'm sorry….{#ch5_4_n052}"
     # JA 1596 / events_full 5743-5745: f.like_riz-=10 (clamp 0)
     $ update_sympathy(-10, char_key="louise")
     # JA 1597 / events_full 5747: ツンデレパラメータ -80 — tundere scale added ($ tndl)
-    $ show_sprites(("l 怒り ポーズＢ",))
+    $ show_sprites(("ルイズ 怒り ポーズＢ",))
     $ tndl(-80)
     voice "ch5.l_198"
     l "Hey, Saito! What do you mean, making a girl cry?{#ch5_4_n053}"
     voice "ch5.s_183"
     s "Ah, no, I didn't mean it that way….{#ch5_4_n054}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5.l_199"
     l "Honestly… Come on, don't cry. I'll help you.{#ch5_4_n055}"
 
 # events_full 5783: label *sel_join
 label ch5_4_55_join:
 
-    $ show_sprites(("tf ポーズＡ 笑い",))
+    $ show_sprites(("ティファニア ポーズＡ 笑い",))
     voice "ch5.tf_007"
     tf "Thank you, Louise!{#ch5_4_n056}"
-    $ show_sprites(("l 照れ ポーズＢ",))
+    $ show_sprites(("ルイズ 照れ ポーズＢ",))
     voice "ch5.l_200"
     l "I-It's not like I did it for thanks. Here, Saito, you take some too.{#ch5_4_n057}"
     voice "ch5.s_184"
     s "Sure. Put it on my back.{#ch5_4_n058}"
     th "　・　・　・{#ch5_4_n059}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
-    $ show_sprites(("tf 学生服 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("ティファニア 学生服 平常 ポーズＢ",))
     voice "ch5.tf_008"
     tf "Now I can carry these home. Thank you so much.{#ch5_4_n060}"
-    $ show_sprites(("tf ポーズＡ 笑い",))
+    $ show_sprites(("ティファニア ポーズＡ 笑い",))
     voice "ch5.tf_009"
     tf "If I ever stock up like this again, please help me, all right?{#ch5_4_n061}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5.l_201"
     l "Hey, you shouldn't stock up like that at all.{#ch5_4_n062}"
-    $ show_sprites(("tf 平常 ポーズＢ",))
+    $ show_sprites(("ティファニア 平常 ポーズＢ",))
     voice "ch5.tf_010"
     tf "Would it be better if I didn't?{#ch5_4_n063}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5.l_202"
     l "Ugh, whatever. Do as you like.{#ch5_4_n064}"
     th "But Louise, all you did was hold it in your hand. It looked like you were only pretending to help….{#ch5_4_n065}"
     $ show_sprites(None)
-    $ show_sprites(("l 平常 ポーズＢ",))
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5.l_203"
     l "Saito, what are you doing? I'm leaving without you, you know.{#ch5_4_n066}"
     voice "ch5.s_185"
@@ -285,48 +285,48 @@ label ch5_4_map_02:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgmb13")
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_204"
     l "We came here on a whim, but it looks like nobody's around after all.{#ch5_4_n068}"
     voice "ch5.s_186"
     s "Well, it's Sunday. Of course nobody's here.{#ch5_4_n069}"
     voice "ch5.il_016"
     il "…Squeak, squeak.{#ch5_4_n070}"
-    $ show_sprites(("l ポーズＢ",))
+    $ show_sprites(("ルイズ ポーズＢ",))
     voice "ch5.l_205"
     l "Hm? Did I just hear something?{#ch5_4_n071}"
     voice "ch5.s_187"
     s "I heard it too. It's over there — let's go check.{#ch5_4_n072}"
     $ fade_fx("flblack")
-    $ show_sprites(("il 学生服 ポーズＡ 悲しみ",))
+    $ show_sprites(("シルフィード 学生服 ポーズＡ 悲しみ",))
     voice "ch5.il_017"
     il "Oh no. This is hopeless. It just won't finish.{#ch5_4_n073}"
     $ show_sprites(None)
     $ show_sprites(("シルフィード",))
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_206"
     l "There's someone in trouble!{#ch5_4_n074}"
     # JA 1702 / events_full 6079-6081: f.like_syl+=20 (clamp 255)
     $ update_sympathy(20, char_key="sylphid")
-    $ show_sprites(("il 平常 ポーズＢ",))
+    $ show_sprites(("シルフィード 平常 ポーズＢ",))
     voice "ch5.il_018"
     il "Ah, Louise and Saito! What are you doing here?{#ch5_4_n075}"
     voice "ch5.s_188"
     s "Irukukuu!? What are you doing here yourself?{#ch5_4_n076}"
-    $ show_sprites(("il 悲しみ",))
+    $ show_sprites(("シルフィード 悲しみ",))
     voice "ch5.il_019"
     il "I need someone to listen! Squeak.{#ch5_4_n077}"
-    $ show_sprites(("il ポーズＡ",))
+    $ show_sprites(("シルフィード ポーズＡ",))
     voice "ch5.il_020"
     il "My grades are terrible, so my big sister called me in for extra lessons on Sunday.{#ch5_4_n078}"
     voice "ch5.il_021"
     il "She said I can't go home until I finish this homework…. But I don't understand any of it, so I can't leave.{#ch5_4_n079}"
-    $ show_sprites(("il 怒り ポーズＢ",))
+    $ show_sprites(("シルフィード 怒り ポーズＢ",))
     voice "ch5.il_022"
     il "It's not like I need to study anyway…. And I'm starving!!{#ch5_4_n080}"
     voice "ch5.s_189"
     s "I see. So that's why you're in trouble.{#ch5_4_n081}"
-    $ show_sprites(("l ポーズＢ 魔法少女",))
+    $ show_sprites(("ルイズ ポーズＢ 魔法少女",))
     voice "ch5.l_207"
     l "Studying, is it? Well, I suppose I can help.{#ch5_4_n082}"
 
@@ -355,7 +355,7 @@ label ch5_4_56_help:
     # JA 1732 / events_full 6187-6189: f.like_syl+=10 (clamp 255)
     $ update_sympathy(10, char_key="sylphid")
     # JA 1733 / events_full 6191: ツンデレパラメータ -80 — tundere scale added ($ tndl)
-    $ show_sprites(("l ポーズＡ 魔法少女",))
+    $ show_sprites(("ルイズ ポーズＡ 魔法少女",))
     $ tndl(-80)
     voice "ch5.l_208"
     l "Fine by me. I can handle homework this easy on my own.{#ch5_4_n084}"
@@ -372,23 +372,23 @@ label ch5_4_56_doubt:
     # JA 1742 / events_full 6227-6229: f.like_riz-=10 (clamp 0)
     $ update_sympathy(-10, char_key="louise")
     # JA 1743 / events_full 6231: ツンデレパラメータ -80 — tundere scale added ($ tndl)
-    $ show_sprites(("l 呆れ ポーズＢ 魔法少女",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ 魔法少女",))
     $ tndl(-80)
     voice "ch5.l_210"
     l "How rude. This much is no problem at all.{#ch5_4_n087}"
-    $ show_sprites(("il 平常",))
+    $ show_sprites(("シルフィード 平常",))
     voice "ch5.il_023"
     il "Hey, Louise. I don't get this part.{#ch5_4_n088}"
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_211"
     l "Hmph, this is nothing. Just move the X over to the left… See? Like this.{#ch5_4_n089}"
-    $ show_sprites(("il 笑い",))
+    $ show_sprites(("シルフィード 笑い",))
     voice "ch5.il_024"
     il "Oh! That's so easy to understand!{#ch5_4_n090}"
-    $ show_sprites(("l ポーズＡ 呆れ 魔法少女",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ 魔法少女",))
     voice "ch5.l_212"
     l "Honestly, you should pay attention in class. I'll teach you the rest too.{#ch5_4_n091}"
-    $ show_sprites(("il 平常",))
+    $ show_sprites(("シルフィード 平常",))
     voice "ch5.il_025"
     il "Okay, I will.{#ch5_4_n092}"
     # events_full 6299: goto *sel_join
@@ -402,17 +402,17 @@ label ch5_4_56_nohelp:
     # JA 1765 / events_full 6312-6314: f.like_syl-=10 (clamp 0)
     $ update_sympathy(-10, char_key="sylphid")
     # JA 1766 / events_full 6316: ツンデレパラメータ 80 — tundere scale added ($ tndl)
-    $ show_sprites(("il 悲しみ",))
+    $ show_sprites(("シルフィード 悲しみ",))
     $ tndl(80)
     voice "ch5.il_026"
     il "Ehh, no way! At this rate I'll never get to go home!{#ch5_4_n094}"
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_213"
     l "True. But if nobody teaches her, that's a problem too.{#ch5_4_n095}"
-    $ show_sprites(("l 平常 ポーズＢ 魔法少女",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ 魔法少女",))
     voice "ch5.l_214"
     l "I'll teach you, so work it out yourself. That's fair, isn't it?{#ch5_4_n096}"
-    $ show_sprites(("il 平常",))
+    $ show_sprites(("シルフィード 平常",))
     voice "ch5.il_027"
     il "Got it. Squeak.{#ch5_4_n097}"
 
@@ -421,34 +421,34 @@ label ch5_4_56_join:
 
     th "　・　・　・{#ch5_4_n098}"
     $ fade_fx("flblack")
-    $ show_sprites(("il 学生服 平常 ポーズＡ",))
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("シルフィード 学生服 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_215"
     l "There. That's the last of it.{#ch5_4_n099}"
-    $ show_sprites(("il 照れ ポーズＢ",))
+    $ show_sprites(("シルフィード 照れ ポーズＢ",))
     voice "ch5.il_028"
     il "Phew, thank goodness. But I studied so much my head is spinning….{#ch5_4_n100}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5.l_216"
     l "Whew… I'm worn out from teaching too. Well, see you.{#ch5_4_n101}"
-    $ show_sprites(("il ポーズＡ 笑い",))
+    $ show_sprites(("シルフィード ポーズＡ 笑い",))
     voice "ch5.il_029"
     il "Okay. Bye-bye.{#ch5_4_n102}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
     voice "ch5.s_193"
     s "Amazing. How did you manage to teach every subject?{#ch5_4_n103}"
-    $ show_sprites(("l ポーズＢ",))
+    $ show_sprites(("ルイズ ポーズＢ",))
     voice "ch5.l_217"
     l "Well… I do pay attention in class, you know.{#ch5_4_n104}"
     voice "ch5.s_194"
     s "But you didn't use magic or anything, did you?{#ch5_4_n105}"
-    $ show_sprites(("l 怒り",))
+    $ show_sprites(("ルイズ 怒り",))
     voice "ch5.l_218"
     l "What? Did you say something?{#ch5_4_n106}"
     voice "ch5.s_195"
     s "Ah, no. I said nothing.{#ch5_4_n107}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5.l_219"
     l "Well, Irukukuu's gone home. Let's move on!{#ch5_4_n108}"
 
@@ -468,12 +468,12 @@ label ch5_4_map_03:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgm04")
-    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_220"
     l "There doesn't seem to be anyone in trouble here.{#ch5_4_n109}"
     voice "ch5.s_196"
     s "I'm the one in trouble, being a dog.{#ch5_4_n110}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5.l_221"
     l "What exactly is troubling you?{#ch5_4_n111}"
 
@@ -499,7 +499,7 @@ label ch5_4_57_walk:
 
     voice "ch5.s_197"
     s "Walking on four legs takes some getting used to, you know….{#ch5_4_n112}"
-    $ show_sprites(("l ポーズＡ 悲しみ",))
+    $ show_sprites(("ルイズ ポーズＡ 悲しみ",))
     voice "ch5.l_222"
     l "You're a dog, so that hardly applies to you.{#ch5_4_n113}"
     # events_full 6621: goto *sel_join
@@ -513,7 +513,7 @@ label ch5_4_57_sight:
     # JA 1871 / events_full 6636-6638: f.like_riz-=10 (clamp 0)
     $ update_sympathy(-10, char_key="louise")
     # JA 1872 / events_full 6640: ツンデレパラメータ -80 — tundere scale added ($ tndl)
-    $ show_sprites(("l 怒り ポーズＢ",))
+    $ show_sprites(("ルイズ 怒り ポーズＢ",))
     $ tndl(-80)
     voice "ch5.l_223"
     l "What!? You stupid dog!!{#ch5_4_n115}"
@@ -523,7 +523,7 @@ label ch5_4_57_sight:
     $ shake_fx(strength=1)
     voice "ch5.s_199"
     s "N-No, I didn't see anything!{#ch5_4_n116}"
-    $ show_sprites(("l ポーズＡ",))
+    $ show_sprites(("ルイズ ポーズＡ",))
     voice "ch5.l_224"
     l "Don't talk back! Just looking at your master like that is a problem!{#ch5_4_n117}"
     # events_full 6687: goto *sel_join
@@ -534,7 +534,7 @@ label ch5_4_57_small:
 
     voice "ch5.s_200"
     s "Being small is inconvenient, you know.{#ch5_4_n118}"
-    $ show_sprites(("l ポーズＢ",))
+    $ show_sprites(("ルイズ ポーズＢ",))
     voice "ch5.l_225"
     l "So what? Small is cute.{#ch5_4_n119}"
     voice "ch5.s_201"
@@ -542,7 +542,7 @@ label ch5_4_57_small:
     # JA 1894 / events_full 6721-6723: f.like_riz+=10 (clamp 255)
     $ update_sympathy(10, char_key="louise")
     # JA 1895 / events_full 6725: ツンデレパラメータ 80 — tundere scale added ($ tndl)
-    $ show_sprites(("l 照れ ポーズＡ",))
+    $ show_sprites(("ルイズ 照れ ポーズＡ",))
     $ tndl(80)
     voice "ch5.l_226"
     l "Saito…. I-It's not as if you're useless the way you are now.{#ch5_4_n121}"
@@ -552,7 +552,7 @@ label ch5_4_57_small:
 # events_full 6750: label *sel_join; events_full 6800 MAPDEST move -> chapter end
 label ch5_4_57_join:
 
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5.l_227"
     l "If there's nobody in trouble, there's nothing to be done. Let's try elsewhere.{#ch5_4_n123}"
     voice "ch5.s_203"

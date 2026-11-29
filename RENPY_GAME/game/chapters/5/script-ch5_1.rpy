@@ -23,47 +23,47 @@ label ch5:
     $ fade_fx("flblack", new_music="bgmb06")
     stop sound
     play sound seb12
-    $ show_sprites(("l 学生服 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 学生服 平常 ポーズＡ",))
     voice "ch5_l_001"
     l "Phew, I'm tired. I'm home, Saito. Were you a good boy?{#ch5_1_001}"
     voice "ch5_s_001"
     s "Good boy? I only just woke up, if you must know.{#ch5_1_002}"
-    $ show_sprites(("l 学生服 ポーズＢ",))
+    $ show_sprites(("ルイズ 学生服 ポーズＢ",))
     voice "ch5_l_002"
     l "So you were asleep. Well, you are a dog, I suppose.{#ch5_1_003}"
     voice "ch5_s_002"
     s "Am I treated like a dog here too…?{#ch5_1_004}"
-    $ show_sprites(("l 笑い",))
+    $ show_sprites(("ルイズ 笑い",))
     voice "ch5_l_003"
     l "You're hungry, aren't you? I brought your food too.{#ch5_1_005}"
     voice "ch5_s_003"
     s "Oh, thanks. Pretty thoughtful of you.{#ch5_1_006}"
-    $ show_sprites(("l ポーズＡ 笑い",))
+    $ show_sprites(("ルイズ ポーズＡ 笑い",))
     voice "ch5_l_004"
     l "Here's your dog food. You can eat as much as you like, okay?{#ch5_1_007}"
     voice "ch5_s_004"
     s "…Huh?{#ch5_1_008}"
-    $ show_sprites(("l 怒り",))
+    $ show_sprites(("ルイズ 怒り",))
     voice "ch5_l_005"
     l "What, you don't like it? Then I'll take it away, okay?{#ch5_1_009}"
     voice "ch5_s_005"
     s "Um… Louise? Did I do something to put you in a bad mood?{#ch5_1_010}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_006"
     l "Huh? What are you talking about?{#ch5_1_011}"
     voice "ch5_s_006"
     s "You can't serve dog food for dinner. I'm not actually a dog.{#ch5_1_012}"
-    $ show_sprites(("l ポーズＢ 疑念",))
+    $ show_sprites(("ルイズ ポーズＢ 疑念",))
     voice "ch5_l_007"
     l "…You're not a dog.{#ch5_1_013}"
     voice "ch5_s_007"
     s "No, that's not what I mean.{#ch5_1_014}"
-    $ show_sprites(("l ポーズＡ 呆れ",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ",))
     voice "ch5_l_008"
     l "Good grief, I don't know what you're talking about. Here, take a good look at your own face.{#ch5_1_015}"
     voice "ch5_s_008"
     s "I don't need a mirror to tell me that…{#ch5_1_016}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_009"
     l "Just look, will you?{#ch5_1_017}"
     voice "ch5_s_009"
@@ -74,7 +74,7 @@ label ch5:
     $ shake_fx(strength=2)
     voice "ch5_s_010"
     s "Hah!? A d-d-dog!?{#ch5_1_019}"
-    $ show_sprites(("l 怒り ポーズＢ",))
+    $ show_sprites(("ルイズ 怒り ポーズＢ",))
     voice "ch5_l_010"
     l "Eek! What's that for, shouting all of a sudden?{#ch5_1_020}"
 
@@ -103,7 +103,7 @@ label ch5_1_why:
     # JA 105-106 / events_full 346-350: f.like_riz-=10 (clamp >=0);
     # ツンデレパラメータ -80 — tundere scale added ($ tndl)
     $ update_sympathy(-10, char_key="louise")
-    $ show_sprites(("l ポーズＡ 呆れ",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ",))
     $ tndl(-80)
     voice "ch5_l_011"
     l "Huh? What are you saying? Saito's been a dog from the start.{#ch5_1_022}"
@@ -119,12 +119,12 @@ label ch5_1_trick:
     s "This is… Right! It's a photograph made to look like a mirror. That's it, isn't it?!{#ch5_1_024}"
     voice "ch5_s_014"
     s "Pasting up a picture of a dog to fool me? I'd never fall for a cheap trick like that…{#ch5_1_025}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_012"
     l "What are you talking about? You're a dog by any standard.{#ch5_1_026}"
     voice "ch5_s_015"
     s "…It's true. My hands are a dog's hands.{#ch5_1_027}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_013"
     l "That's what I've been telling you.{#ch5_1_028}"
     # events_full 427: goto *sel_join
@@ -138,7 +138,7 @@ label ch5_1_sorry:
     # JA 128-129 / events_full 440-444: f.like_riz+=10 (clamp <=255);
     # ツンデレパラメータ 80 — tundere scale added ($ tndl)
     $ update_sympathy(10, char_key="louise")
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     $ tndl(80)
     voice "ch5_l_014"
     l "I don't really get it, but whatever. You're a strange Saito.{#ch5_1_030}"
@@ -148,32 +148,32 @@ label ch5_1_sorry:
 label ch5_1_join:
 
     th "Even if this is inside a book… isn't this going a bit too far?{#ch5_1_t08}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_015"
     l "Honestly, for a familiar dog, you certainly have a lot to complain about.{#ch5_1_031}"
     voice "ch5_s_017"
     s "I'm your familiar dog? Then what are you, Louise?{#ch5_1_032}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_016"
     l "What are you going on about? I'm Louise, the magical girl.{#ch5_1_033}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5_l_017"
     l "Saito is my familiar, and he's a dog. Can't you even remember that? You really are a dog.{#ch5_1_034}"
     voice "ch5_s_018"
     s "Sigh… All right. I'll go along with that.{#ch5_1_035}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_018"
     l "What's with that pitying look at your mistress? Don't you want dinner?{#ch5_1_036}"
     stop sound
     play sound seb10
     voice "ch5_s_019"
     s "Ugh… Y-yes, I'll eat.{#ch5_1_037}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_019"
     l "Then you should have just said so from the start.{#ch5_1_038}"
     voice "ch5_s_020"
     s "Oh, no. Dinner was dog food, wasn't it…{#ch5_1_039}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_020"
     l "What, you're saying you don't want it after all?{#ch5_1_040}"
     voice "ch5_s_021"
@@ -192,12 +192,12 @@ label ch5_1_s47:
     voice "ch5_s_022"
     s "Thank you for the meal.{#ch5_1_042}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 学生服 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 学生服 平常 ポーズＡ",))
     voice "ch5_l_021"
     l "You cleaned your bowl, I see.{#ch5_1_043}"
     voice "ch5_s_023"
     th "So this is what they call an animal's instinct… Pathetic, even to myself.{#ch5_1_t11}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_022"
     l "What are you muttering about over there?{#ch5_1_044}"
     voice "ch5_s_024"
@@ -210,25 +210,25 @@ label ch5_1_s47:
     l "Honestly, you can't even remember that? What a hopeless familiar.{#ch5_1_048}"
     voice "ch5_s_027"
     s "Sorry. Do me a favor and tell me.{#ch5_1_049}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5_l_024"
     l "Oh, fine. I'm the magical girl of love and justice, going around helping people in trouble!{#ch5_1_050}"
-    $ show_sprites(("l ポーズＢ 笑い",))
+    $ show_sprites(("ルイズ ポーズＢ 笑い",))
     voice "ch5_l_025"
     l "When I find someone in trouble, I use magic to help them out!{#ch5_1_051}"
     voice "ch5_s_028"
     s "…Say, Louise. Can I ask one more thing?{#ch5_1_052}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_026"
     l "Sure, ask away.{#ch5_1_053}"
     voice "ch5_s_029"
     s "…Can you actually use magic?{#ch5_1_054}"
-    $ show_sprites(("l ポーズＡ 呆れ",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ",))
     voice "ch5_l_027"
     l "Of course I can! I'm a magical girl!{#ch5_1_055}"
     voice "ch5_s_030"
     s "Well, just because someone's a magical girl doesn't mean they can use magic.{#ch5_1_056}"
-    $ show_sprites(("l 怒り ポーズＢ",))
+    $ show_sprites(("ルイズ 怒り ポーズＢ",))
     voice "ch5_l_028"
     l "Y-you're mocking me! I'll make you regret it — you'll see my magic's power!{#ch5_1_057}"
     voice "ch5_s_031"
@@ -243,84 +243,84 @@ label ch5_1_s47:
     voice "ch5_l_029"
     l "Hmph. Do you know better now?{#ch5_1_060}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 学生服 ポーズＡ 怒り",))
+    $ show_sprites(("ルイズ 学生服 ポーズＡ 怒り",))
     voice "ch5_s_033"
     s "Cough, cough… Isn't this just her usual magic going wrong?{#ch5_1_061}"
     voice "ch5_l_030"
     l "D-o y-o-u k-n-o-w n-o-w?{#ch5_1_062}"
     voice "ch5_s_034"
     s "Yes, I'm overwhelmed by Lady Louise's overflowing magical talent… guh!{#ch5_1_063}"
-    $ show_sprites(("l ポーズＢ 笑い",))
+    $ show_sprites(("ルイズ ポーズＢ 笑い",))
     voice "ch5_l_031"
     l "If you understand, that's all that matters.{#ch5_1_064}"
     th "But this really does make her look like an ordinary magical girl.{#ch5_1_t12}"
     th "If all I have to do is help people in trouble, clearing this story should be easy.{#ch5_1_t13}"
-    $ show_sprites(("l ポーズＡ 呆れ",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ",))
     voice "ch5_l_032"
     l "Hah. Truth is, it's a pain, so I don't really want to do it.{#ch5_1_065}"
     voice "ch5_s_035"
     s "…Huh?{#ch5_1_066}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5_l_033"
     l "Because helping people is just exhausting. And magic takes energy too.{#ch5_1_067}"
     voice "ch5_s_036"
     s "Um… Louise? You are a magical girl, aren't you?{#ch5_1_068}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_034"
     l "Yes, I am. What? If you have something to say, say it plainly.{#ch5_1_069}"
     voice "ch5_s_037"
     s "Isn't a magical girl's job to help everyone?{#ch5_1_070}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5_l_035"
     l "That's why I do it — because it's my duty, so I have no choice. And besides…{#ch5_1_071}"
     voice "ch5_s_038"
     s "And besides?{#ch5_1_072}"
-    $ show_sprites(("l ポーズＡ 呆れ",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ",))
     voice "ch5_l_036"
     l "If I leave people in trouble without helping them, I get cursed.{#ch5_1_073}"
     voice "ch5_s_039"
     s "Cursed? That's another troublesome bit of worldbuilding…{#ch5_1_074}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_037"
     l "Setting? What do you mean?{#ch5_1_075}"
     voice "ch5_s_040"
     s "N-no, it's nothing. So tomorrow I have to go out and help people again, do I?{#ch5_1_076}"
-    $ show_sprites(("l ポーズＡ 悲しみ",))
+    $ show_sprites(("ルイズ ポーズＡ 悲しみ",))
     voice "ch5_l_038"
     l "Yes. Ugh, I wish there were no people in trouble at all.{#ch5_1_077}"
-    $ show_sprites(("l ポーズＢ 悲しみ",))
+    $ show_sprites(("ルイズ ポーズＢ 悲しみ",))
     voice "ch5_l_039"
     l "Ah, but if nobody were in trouble, I couldn't help anyone, and then I'd be cursed again… Right?{#ch5_1_078}"
     voice "ch5_s_041"
     s "That sounds cursed in a different sense, if you ask me.{#ch5_1_079}"
-    $ show_sprites(("l ポーズＡ 悲しみ",))
+    $ show_sprites(("ルイズ ポーズＡ 悲しみ",))
     voice "ch5_l_040"
     l "Phew… I helped so many people today, I'm tired. Let's go to bed.{#ch5_1_080}"
     voice "ch5_s_042"
     s "Yeah, let's.{#ch5_1_081}"
     th "Hm? I'm a dog right now, aren't I? Which means I have to go out to the doghouse…{#ch5_1_t14}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_041"
     l "Come on, what are you doing? We're going to bed.{#ch5_1_082}"
     voice "ch5_s_043"
     s "Right. Louise, could you open the door for me? I can't reach it.{#ch5_1_083}"
-    $ show_sprites(("l ポーズＡ 呆れ",))
+    $ show_sprites(("ルイズ ポーズＡ 呆れ",))
     voice "ch5_l_042"
     l "All right, but where are you going?{#ch5_1_084}"
     voice "ch5_s_044"
     s "The doghouse, obviously. Where else would you tell me to sleep?{#ch5_1_085}"
-    $ show_sprites(("l 平常 ポーズＡ",))
+    $ show_sprites(("ルイズ 平常 ポーズＡ",))
     voice "ch5_l_043"
     l "What are you talking about? There's no doghouse in this house.{#ch5_1_086}"
     voice "ch5_s_045"
     s "Huh? Are you telling me to sleep outside in the cold?{#ch5_1_087}"
-    $ show_sprites(("l 呆れ ポーズＢ",))
+    $ show_sprites(("ルイズ 呆れ ポーズＢ",))
     voice "ch5_l_044"
     l "Honestly, can't you remember even that? We always sleep together.{#ch5_1_088}"
     voice "ch5_s_046"
     s "Ah, right. Yeah, that's right, wasn't it!{#ch5_1_089}"
     th "So we sleep in the same bed. That's… kind of nice, actually.{#ch5_1_t15}"
-    $ show_sprites(("l 平常 ポーズＢ",))
+    $ show_sprites(("ルイズ 平常 ポーズＢ",))
     voice "ch5_l_045"
     l "I'll change clothes, so get into bed first.{#ch5_1_090}"
     voice "ch5_s_047"
