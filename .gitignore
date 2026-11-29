@@ -1,0 +1,90 @@
+# ============================================================
+# .gitignore — шаблон проекта порта PS2 → Ren'Py
+#
+# Принцип: в git попадают только текстовые файлы (скрипты, tl, справочники,
+# отчёты) и каркас папок (README.md, .gitkeep). Бинарные медиа,
+# видео, скомпилированные и генерируемые файлы — не коммитятся
+# независимо от каталога.
+# ============================================================
+
+# --- Внешние медиа и артефакты окружения ---
+# внешний каталог медиа (ссылка на хранилище)
+/*_MEDIA/
+__pycache__/
+*.pyc
+# декодер собирается из исходников
+/TOOLS/media/psx_adpcm.exe
+/TOOLS/project_specific/psx_adpcm.exe
+/TOOLS/manual/json/
+/TOOLS/manual/reversed/
+
+# --- Генерируемые Ren'Py-файлы ---
+*.rpyc
+*.rpymc
+*.bak
+*.new
+*.old
+/RENPY_GAME/game/saves/
+/RENPY_GAME/game/cache/
+
+# --- Логи и служебные файлы движка / лаунчера ---
+errors.txt
+log.txt
+traceback.txt
+files.txt
+image_cache.txt
+save_dump.txt
+dialogue.tab
+dialogue.txt
+strings.json
+/RENPY_GAME/game/combined_rpy.md
+/agent_prompt.md
+
+# --- Генерируемые промпты субагентов (состояние — в task_board.json) ---
+/WORKFLOW/reports/tasks/prompts/
+
+# --- Бинарные медиа и видео: глобально, без привязки к папке ---
+*.png
+*.ogg
+*.wav
+*.webp
+*.zip
+*.rar
+*.psd
+*.xcf
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
+*.m4v
+*.flv
+*.wmv
+*.mpg
+*.mpeg
+*.3gp
+*.ogv
+*.vob
+*.m2ts
+*.mts
+*.divx
+*.asf
+*.clip
+*.m2v
+
+# --- SOURCE: канон и исходные ресурсы ---
+# Игнорируется всё содержимое; в git остаётся только каркас
+# README.md / .gitkeep в любом подкаталоге.
+/SOURCE/**/*
+!/SOURCE/**/
+!/SOURCE/**/README.md
+!/SOURCE/**/.gitkeep
+
+# --- Временные файлы — только в корневом .tmp/ ---
+/.tmp/
+/.tmp_*
+
+# --- Окружение devcontainer входит в шаблон ---
+# (явные исключения на случай внешних ignore-правил)
+!/.devcontainer/
+!/.devcontainer/*
