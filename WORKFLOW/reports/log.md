@@ -1582,3 +1582,156 @@ BGM `play` не портирован в главах 1 (15) и 2 (13); в гла
 служебных токенов 0, 481/481 голосов, `check_project` OK, compile rc=0.
 **RECORD.** Отчёт `WORKFLOW/reports/ch5/tag_first_token_fix.md`, маркер
 `T20261130-004611-e866/S1`.
+
+## 2026-11-30 — глава 6: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Эталона для главы 6 нет; в `chapters/6/` пока только заглушка
+`label ch6:`, перенесённая из главы 5. **CLASSIFY.** `CANDIDATE`.
+**INVESTIGATE.** `chapter_06_scenes0058-0069.txt`: 12 сцен (0058..0069),
+1744 физические строки, 426 `[voice N]`, уникальный `title()`.
+**DECIDE.** `PROVISIONAL` глава `6` ↔ `chapter_06`; резка по сильным границам:
+`6_1` — строки 1–530 (96 голосов, `→ next scene 63`), `6_2` — 531–992
+(127, `→ next scene 65`), `6_3` — 993–1373 (102, `→ next scene 67`),
+`6_4` — 1374–1744 (101, до конца главы). **DISPOSITION.**
+`ACCEPTABLE ADAPTATION` (PROVISIONAL). **EDIT/RECHECK.** Профиль и план
+обновлены; задача `T20261129-193914-20d7` с 10 подзадачами уже создана,
+заглушка `script-ch6_1.rpy` подлежит полной замене. **RECORD.** Порт вести
+сразу по эталону `renpy-examples` + правилу `AGENTS.md` §6: PROVISIONAL JA-теги
+спрайтов из `SET`, символические имена BGM без выдуманных `tK`, `tndl`,
+`sprite_choice`/`menu` с достижимыми `return`, `jump ch6_<M+1>`.
+
+## 2026-11-30 — глава 6, часть 6_1: порт по эталону
+
+**DETECT.** Заглушка `script-ch6_1.rpy` (только `label ch6: return`) не содержала канона;
+эталонные части 1–5 уже переведены на `*_fx`/`show_sprites`/`*_choice`/`tndl`.
+**CLASSIFY.** `ERROR` (пропуск порта), границы — строки 1–530 канонического JA-источника,
+96 голосов, сцены 0058–0062.
+**INVESTIGATE.** JA прочитан целиком; точные аргументы — `events_full` (events 1–1783):
+`f.like_tef/tav/syl+=10`, `f.like_tav-=10`/`+=10`, `f.like_riz+=10`/`-=10`,
+`ツンデレパラメータ ±80`, два `select` с `*sel_join`, `MAPDEST moveadd` `BK3A_M00..M03`,
+BGM-символы `bgma12/bgmb06/bgma17`, SE `seb39/seb11`, CG `ev35`, 5 `title()`.
+**DECIDE/EDIT.** Порт сразу по эталону: 14 `fade_fx` (1 `type="cg"`), 100 `show_sprites`
+с PROVISIONAL-тегами из `SET` (CJK `tagname` + true-флаги без 出/消去/左/右/中/中央),
+96 голосов, 7 `update_sympathy` + 5 `tndl`, 2 `menu`, 1 `sprite_choice` с 4 лейблами
+`return`, 5 `overlay_screen` K=59..63, `jump ch6_2`. Новая speaking role `校内放送`
+зарегистрирована кодом `pa` (PROVISIONAL), имя добавлено в оба `tl/characters`.
+Манифест голосов дополнен 96 парами (2687 → 2783); `.STV→.wav→.ogg` — 96/96.
+Создана заглушка `script-ch6_2.rpy` (подлежит замене частью 6_2). **USER DECISION** по
+`$ tndl(None)`/`tndl(±80)` не требовалось: знак цундэрэ взят из `ツンデレパラメータ`.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL для ассетов/кода `pa`).
+**RECHECK.** `check_project` OK (0/3/5), `check_renpy_syntax --chapter 6` OK,
+типографика ru/en/ja OK, `audio_converter check` 2783/2783 OK, SDK compile rc=0;
+JA `new` 151/151 дословно; 152 тега спрайтов — 0 латинских первых токенов,
+0 служебных токенов. Precheck пропусков дал 96 `FULL` — `FALSE POSITIVE` (утилита
+читает два JA-файла и удваивает счёт; канон и манифест дают 96/96).
+**RECORD.** `WORKFLOW/reports/ch6/1.md`, отчёты голосов, план перевода, маркер S1.
+
+## 2026-11-30 — глава 6, часть 6_2: порт по эталону
+
+**DETECT.** Заглушка `script-ch6_2.rpy` (`label ch6_2: return`) не содержала канона;
+канонический JA-источник даёт ровно 127 `[voice N]` в строках 531–992.
+**CLASSIFY.** `ERROR` (пропуск порта); границы — строки 531–992 включительно, сцены
+0063–0064, `→ next scene 65` — конец части.
+**INVESTIGATE.** JA прочитан целиком; точные аргументы — `events_full` 1784–3367:
+`f.like_riz+=10` + `ツンデレパラメータ 80` в ветке 1, `f.like_riz-=10` +
+`ツンデレパラメータ -80` в ветке 3, ветка 2 без изменений; BGM-символы
+`bgma15`/`bgmb06`; `[SE stop=true]` ×2; 3 `allchar hide`; 1 реплика с `talk(..., null)`
+(строка 808, без `[voice N]`); титры K=64/65; цели `sprite_choice` из 6_1
+(`BK3A_M00..M03`) относятся к сценам 66/67 и в границы 6_2 не входят.
+**DECIDE/EDIT.** Порт сразу по эталону: 8 `fade_fx("flblack")`, 158 `show_sprites`
+с PROVISIONAL-тегами из `[SPRITE]` (CJK `tagname` + true-флаги без 出/消去/左/右/中/中央),
+127 голосов `ch6.2_<spk>_<NNN>`, `menu:` + `if/elif` на трёх ветках, 2 `tndl(±80)`
++ 2 `update_sympathy(±10, char_key="louise")`, 2 `overlay_screen` K=64/65,
+`jump ch6_3`. Создана явная заглушка `script-ch6_3.rpy` (аналог 6_1 → 6_2).
+Уменьшительные `テファ`/`モンモン` и идиома `三人寄れば文殊の知恵` переведены как
+`ACCEPTABLE ADAPTATION`, канонические имена по `dictionary.md` не изменены.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` / `PROVISIONAL` (ассеты, теги спрайтов,
+уменьшительные, заглушка `ch6_3`, цели `【移動】` из 6_1 вне границ).
+**RECHECK.** `check_project` OK (0/3/5, labels=207, overlayK=65, voices=2910),
+`check_renpy_syntax --chapter 6` OK, типографика ru/en/ja OK, `check_placeholders`/
+`check_assets` OK, `audio_converter check` 2910/2910 OK, SDK compile rc=0
+(parse_errors=0); JA `new` 133/133 дословно + 2 титра + 3 пункта меню; 277 тегов
+спрайтов — 0 латинских первых токенов и 0 служебных; 127/127 voice-id по порядку.
+Две ошибки собственной генерации (слияние двух тегов в одну строку `show_sprites`,
+неверные отступы `if/elif` и пар симпатий) найдены при чтении файла, исправлены
+до записи отчёта, `FIXED` с повторным RECHECK. Precheck пропусков дал 127 `FULL`
+— `FALSE POSITIVE` (утилита читает два JA-файла и удваивает счёт: 254 = 127×2).
+**RECORD.** `WORKFLOW/reports/ch6/2.md`, отчёты голосов, план перевода, маркер S2.
+
+## 2026-11-30 — глава 6, часть 6_3: порт по эталону
+
+**DETECT.** Заглушка `script-ch6_3.rpy` (`label ch6_3: return`) не содержала канона;
+канонический JA-источник даёт ровно 102 `[voice N]` в строках 993–1373.
+**CLASSIFY.** `ERROR` (пропуск порта); границы — строки 993–1373 включительно, сцены
+0065–0067 (0067 — частично), `→ next scene 67` — конец части.
+**INVESTIGATE.** JA прочитан целиком; точные аргументы — `events_full` 3368–4700:
+`【好感度】tundere 60/-60` в сцене 0066 и `80/-80` в сцене 0067,
+`f.like_tef+=10` (1290, 4650 и 4650/4652 в ветке 2), `talk(..., null)` для строки 1258,
+BGM-символы `bgma15`/`bgm09`/`bgmb12`, `[SE stop=true]` ×2, 8 `allchar hide`,
+титры K=66..68. `*sel1_3` (4701) и `*sel_join` (4752) за границей части.
+**DECIDE/EDIT.** Порт сразу по эталону: 9 `fade_fx("flblack")`, 115 `show_sprites`
+с PROVISIONAL-тегами из `[SPRITE]` (CJK `tagname` + true-флаги без 出/消去/左/右/中/中央),
+102 голоса `ch6.3_<spk>_<NNN>`, 2 `menu:` + `if/elif` на ветках, 2 `tndl(±60)` в 0066,
+`tndl(80)` в ветке 1 и `update_sympathy(10, "tiffania")`/`tndl(-80)` в ветке 2 сцены 0067,
+3 `overlay_screen` K=66..68, выходы `jump ch6_4`. Создана явная заглушка
+`script-ch6_4.rpy`. Reduce-форма `テファ` → «Tiffa»/«Тиффа» сохранена как
+`ACCEPTABLE ADAPTATION` (прецедент 6_2), JA-форма `サイトさん` — «Saito-san»/«Сайто-сан».
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` / `PROVISIONAL` (ассеты, теги спрайтов,
+reduce-форма, заглушка `ch6_4`, ветка 3 вне границ).
+**RECHECK.** `check_project` OK (0/3/5, labels=208, overlayK=68, voices=3012),
+`check_renpy_syntax --chapter 6` OK, типографика ru/en/ja OK, `check_placeholders`/
+`check_assets` OK, `audio_converter check` 3012/3012 OK, SDK compile rc=0
+(parse_errors=0); JA `new` 102/102 диалогов + 6/6 мыслей + 6/6 пунктов меню + 3 титра;
+193 тега спрайтов — 0 служебных/латинских первых токенов; 102/102 voice-id по порядку.
+Ошибка генерации (`elif "me"` на первом переходе сцены 0067) найдена при чтении файла,
+исправлена до отчёта, `FIXED` с повторным RECHECK. Precheck пропусков дал 128 `FULL`
+— `FALSE POSITIVE` (утилита читает два JA-файла и удваивает счёт: 230 = 115×2;
+все 128 кандидатов вне границ 993–1373).
+**RECORD.** `WORKFLOW/reports/ch6/3.md`, отчёты голосов, план перевода, маркер S3.
+
+## 2026-11-30 — глава 6, часть 6_4 (финальная): порт по эталону
+
+**DETECT.** Заглушка `script-ch6_4.rpy` (`label ch6_4: return`) не содержала канона;
+канонический JA-источник даёт ровно 101 `[voice N]` в строках 1374–1744.
+**CLASSIFY.** `ERROR` (пропуск порта финальной части); границы — строки 1374–1744
+включительно: ветка 3 (`*sel1_3`) сцены 0067, `*sel_join` (4752), сцены 0068/0069
+до конца файла, 101 голос.
+**INVESTIGATE.** JA прочитан целиком; точные аргументы — `events_full` 4701–6090.
+Уточнено по коду: `【好感度】tef -?` (1383) = `f.like_tef-=10` (4735),
+`syl +` (1451/1507) = `+10` (4965/5187), `syl -?` (1519) = `-10` (5229),
+`tav +` (1601) = `+10` (5523), `tav -?` (1621) = `-10` (5605),
+но `tav -?` (1642) = **`-20`** (5686) — знак/величина из events, а не из JA-строки;
+`tundere -80/+80` (4739/5191/5233/5609/5690). `*sel_join` сцены 0067 — событие
+4752 (физическая строка 1387), сцены 0068 — 5363 (строка 1554), сцены 0069 —
+5789 (строка 1666): точки слияния определены по events_full, а не по
+наличию `→ next`. Мысль 1593–1595 в JA/events не имеет закрывающей `）` —
+`PRESERVED — JA`, JA `new` склеен дословно, добавление скобки не изобреталось.
+**DECIDE/EDIT.** Порт сразу по эталону: 103 `show_sprites` (193 PROVISIONAL-тега
+из `SET`, 0 служебных/латинских первых токенов), 8 `fade_fx("flblack")`,
+1 `shake_fx(strength=2)` (`[VIBRATE vibrate(2)]`), `play music bgmb13/bgm07`,
+`stop music`/`stop music fadeout 2.0`, `stop sound`/`play sound seb33`;
+101 голос `ch6.4_<spk>_<NNN>`; 2 `menu:` (0068 speed/goal/team, 0069
+power/charm/eloquence) с `if/elif`-условиями на нужных ветках; три точки слияния
+закрыты dedent-ом; ветка 3 сцены 0067 закрыта `if choice_result == "me"`
+(ветки 1/2 приходят из 6_3 с `choice_result == "normal"/"great"` и минуют её);
+2 титра `overlay_screen` K=69/70; конец главы → `jump ch7` (заглушка `ch7`
+создана заранее, дубля нет). 5 реплик `‥‥‥‥。` без `[voice N]` — без строки `voice`.
+EN-флаг `''…''` для внутренних кавычек; `Saito-san`/«Сайто-сан» сохранён по
+`addresses.md`; `Tiffa`/«Тиффа» и `Kyuikyu!`/«Кьюи-кьюй!» — по прецеденту 6_2/6_3.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` / `PROVISIONAL` (символические BGM/SE/CG,
+теги спрайтов, титры, `Toyotomi Hideyoshi`/«Тоётоми Хидэёси» как имя исторической
+личности без записи в словаре), `PRESERVED — JA` (мысль без `）`, модальность
+вопросов/сомнений не усилена), `FIXED` (две ошибки собственного генератора:
+пропуск dedent-а на строке 1666 отдал голос 15469 ветке, и случайное польское
+слово `przez` в плане перевода — исправлено до отчёта).
+**RECHECK.** `check_project` OK (errors=0, warnings=3, info=5; labels=209,
+overlayK=70, voices=3113); `check_renpy_syntax --chapter 6` OK; типографика
+ru/en/ja OK; `check_placeholders`/`check_assets` OK (426 голосов главы);
+`audio_converter check` 3113/3113 OK, `convert --only ch6.4_ --apply` 101/101,
+errors 0; SDK compile rc=0, parse_errors=0; `verify_64.py`: JA 101/101 диалогов,
+13/13 мыслей, 6/6 пунктов меню, 5/5 безголосых, 2/2 титра, voice-id/порядок
+101/101, 0 служебных/латинских тегов, 0 дублей `old` в 127 парах каждого `tl`;
+static reachability — 426/426 голосов в достижимых лейблах (`ch6 → … → ch6_4 → ch7`).
+**RECORD.** `WORKFLOW/reports/ch6/4.md` (с итоговой сводкой по главе 6), план
+перевода, отчёты голосов, маркер S4. Аудиторы A/B/C+Analyzer по главе 6 —
+по решению оркестратора; коммит/удаления/JA-правки/интернет не использовались.

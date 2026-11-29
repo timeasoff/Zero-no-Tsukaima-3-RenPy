@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-11-29 19:59`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch5. --apply`
+Запуск: `2026-11-30 02:26`
+Команда: `python TOOLS/media/audio_converter.py convert --only ch6.4_ --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,68 +9,68 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 381 |
-| уже есть .ogg | 262 |
-| к конвертации | 119 |
-| сконвертировано сейчас | 119 |
+| проверено имён | 101 |
+| уже есть .ogg | 0 |
+| к конвертации | 101 |
+| сконвертировано сейчас | 101 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 2687 |
+| wav в wav_source | 3113 |
 
 ## Сконвертировано
 
-- `ch5.h_008.ogg`
-- `ch5.h_009.ogg`
-- `ch5.h_010.ogg`
-- `ch5.h_011.ogg`
-- `ch5.h_012.ogg`
-- `ch5.il_016.ogg`
-- `ch5.il_017.ogg`
-- `ch5.il_018.ogg`
-- `ch5.il_019.ogg`
-- `ch5.il_020.ogg`
-- `ch5.il_021.ogg`
-- `ch5.il_022.ogg`
-- `ch5.il_023.ogg`
-- `ch5.il_024.ogg`
-- `ch5.il_025.ogg`
-- `ch5.il_026.ogg`
-- `ch5.il_027.ogg`
-- `ch5.il_028.ogg`
-- `ch5.il_029.ogg`
-- `ch5.l_178.ogg`
-- `ch5.l_179.ogg`
-- `ch5.l_180.ogg`
-- `ch5.l_181.ogg`
-- `ch5.l_182.ogg`
-- `ch5.l_183.ogg`
-- `ch5.l_184.ogg`
-- `ch5.l_185.ogg`
-- `ch5.l_186.ogg`
-- `ch5.l_187.ogg`
-- `ch5.l_188.ogg`
-- `ch5.l_189.ogg`
-- `ch5.l_190.ogg`
-- `ch5.l_191.ogg`
-- `ch5.l_192.ogg`
-- `ch5.l_193.ogg`
-- `ch5.l_194.ogg`
-- `ch5.l_195.ogg`
-- `ch5.l_196.ogg`
-- `ch5.l_197.ogg`
-- `ch5.l_198.ogg`
-- `ch5.l_199.ogg`
-- `ch5.l_200.ogg`
-- `ch5.l_201.ogg`
-- `ch5.l_202.ogg`
-- `ch5.l_203.ogg`
-- `ch5.l_204.ogg`
-- `ch5.l_205.ogg`
-- `ch5.l_206.ogg`
-- `ch5.l_207.ogg`
-- `ch5.l_208.ogg`
-- … и ещё 69 (итого 119)
+- `ch6.4_il_001.ogg`
+- `ch6.4_il_002.ogg`
+- `ch6.4_il_003.ogg`
+- `ch6.4_il_004.ogg`
+- `ch6.4_il_005.ogg`
+- `ch6.4_il_006.ogg`
+- `ch6.4_il_007.ogg`
+- `ch6.4_il_008.ogg`
+- `ch6.4_il_009.ogg`
+- `ch6.4_il_010.ogg`
+- `ch6.4_il_011.ogg`
+- `ch6.4_il_012.ogg`
+- `ch6.4_il_013.ogg`
+- `ch6.4_il_014.ogg`
+- `ch6.4_il_015.ogg`
+- `ch6.4_il_016.ogg`
+- `ch6.4_il_017.ogg`
+- `ch6.4_il_018.ogg`
+- `ch6.4_il_019.ogg`
+- `ch6.4_il_020.ogg`
+- `ch6.4_l_001.ogg`
+- `ch6.4_s_001.ogg`
+- `ch6.4_s_002.ogg`
+- `ch6.4_s_003.ogg`
+- `ch6.4_s_004.ogg`
+- `ch6.4_s_005.ogg`
+- `ch6.4_s_006.ogg`
+- `ch6.4_s_007.ogg`
+- `ch6.4_s_008.ogg`
+- `ch6.4_s_009.ogg`
+- `ch6.4_s_010.ogg`
+- `ch6.4_s_011.ogg`
+- `ch6.4_s_012.ogg`
+- `ch6.4_s_013.ogg`
+- `ch6.4_s_014.ogg`
+- `ch6.4_s_015.ogg`
+- `ch6.4_s_016.ogg`
+- `ch6.4_s_017.ogg`
+- `ch6.4_s_018.ogg`
+- `ch6.4_s_019.ogg`
+- `ch6.4_s_020.ogg`
+- `ch6.4_s_021.ogg`
+- `ch6.4_s_022.ogg`
+- `ch6.4_s_023.ogg`
+- `ch6.4_s_024.ogg`
+- `ch6.4_s_025.ogg`
+- `ch6.4_s_026.ogg`
+- `ch6.4_s_027.ogg`
+- `ch6.4_s_028.ogg`
+- `ch6.4_s_029.ogg`
+- … и ещё 51 (итого 101)
 
 ## Неразобранные файлы wav_source
 
