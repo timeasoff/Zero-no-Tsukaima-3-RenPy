@@ -766,7 +766,7 @@
       "created": "2026-11-29 18:32:27",
       "request": "Портировать главу 5: 4 части с EN/RU, голосами и аудитами",
       "target": "5",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -903,10 +903,10 @@
           "target": "5",
           "scope": "chapter",
           "title": "Аудит: analyzer-phase2",
-          "status": "running",
+          "status": "done",
           "created": "2026-11-29 18:32:28",
           "started": "2026-11-29 20:26:39",
-          "finished": null,
+          "finished": "2026-11-29 22:28:47",
           "session": null,
           "note": "",
           "evidence": [],
@@ -919,16 +919,17 @@
           "target": "5",
           "scope": "chapter",
           "title": "Аудит: full-audit",
-          "status": "pending",
+          "status": "skipped",
           "created": "2026-11-29 18:32:28",
           "started": null,
-          "finished": null,
+          "finished": "2026-11-29 22:28:47",
           "session": null,
-          "note": "",
+          "note": "skipped",
           "evidence": [],
           "manual": ""
         }
-      ]
+      ],
+      "closed": "2026-11-29 22:28:47"
     },
     {
       "id": "T20261129-193914-20d7",
