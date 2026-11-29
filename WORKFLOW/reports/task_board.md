@@ -66,3 +66,42 @@
 | S10 | [x] done | `analyzer-phase2` | `3` | Аудит: analyzer-phase2 |
 | S11 | [x] done | `full-audit` | `3` | Аудит: full-audit |
 
+## T20261129-164324-cdcd — [closed] (закрыто 10 из 10)
+
+* Запрос: Портировать главу 4: 4 части с EN/RU, голосами и аудитами
+* Цель: `4`
+* Создана: 2026-11-29 16:43:24
+* Закрыта: 2026-11-29 18:47:08
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `port-part` | `4_1` | Порт части 4_1 |
+| S2 | [x] done | `port-part` | `4_2` | Порт части 4_2 |
+| S3 | [x] done | `port-part` | `4_3` | Порт части 4_3 |
+| S4 | [x] done | `port-part` | `4_4` | Порт части 4_4 |
+| S5 | [x] done | `semantic-audit-a` | `4` | Аудит: semantic-audit-a |
+| S6 | [x] done | `semantic-audit-b` | `4` | Аудит: semantic-audit-b |
+| S7 | [x] done | `pragmatic-c` | `4` | Аудит: pragmatic-c |
+| S8 | [x] done | `analyzer-phase1` | `4` | Аудит: analyzer-phase1 |
+| S9 | [x] done | `analyzer-phase2` | `4` | Аудит: analyzer-phase2 |
+| S10 | [x] done | `full-audit` | `4` | Аудит: full-audit |
+
+## T20261129-183227-c721 — [open] (закрыто 0 из 10)
+
+* Запрос: Портировать главу 5: 4 части с EN/RU, голосами и аудитами
+* Цель: `5`
+* Создана: 2026-11-29 18:32:27
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [ ] pending | `port-part` | `5_1` | Порт части 5_1 |
+| S2 | [ ] pending | `port-part` | `5_2` | Порт части 5_2 |
+| S3 | [ ] pending | `port-part` | `5_3` | Порт части 5_3 |
+| S4 | [ ] pending | `port-part` | `5_4` | Порт части 5_4 |
+| S5 | [ ] pending | `semantic-audit-a` | `5` | Аудит: semantic-audit-a |
+| S6 | [ ] pending | `semantic-audit-b` | `5` | Аудит: semantic-audit-b |
+| S7 | [ ] pending | `pragmatic-c` | `5` | Аудит: pragmatic-c |
+| S8 | [ ] pending | `analyzer-phase1` | `5` | Аудит: analyzer-phase1 |
+| S9 | [ ] pending | `analyzer-phase2` | `5` | Аудит: analyzer-phase2 |
+| S10 | [ ] pending | `full-audit` | `5` | Аудит: full-audit |
+

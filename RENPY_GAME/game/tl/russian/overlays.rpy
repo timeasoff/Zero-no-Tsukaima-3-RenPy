@@ -94,3 +94,46 @@ translate russian strings:
     new "Одинокий остров в Южных морях"
     old "The Solitary Island in the South Seas{#ch3_5_s33}"
     new "Одинокий остров в Южных морях"
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "Tale of the Three Sisters{#ch4_1_s35}"
+    new "Сказка о трёх сёстрах"
+    old "Tale of the Three Sisters{#ch4_1_s36}"
+    new "Сказка о трёх сёстрах"
+    old "Tale of the Three Sisters{#ch4_1_s37}"
+    new "Сказка о трёх сёстрах"
+    old "Tale of the Three Sisters{#ch4_1_s38}"
+    new "Сказка о трёх сёстрах"
+
+
+
+
+
+# part 4_2: title cards at JA lines 714/846 (overlay K=39/40)
+    old "Tale of the Three Sisters{#ch4_2_s38}"
+    new "Сказка о трёх сёстрах"
+
+    old "Tale of the Three Sisters{#ch4_2_s39}"
+    new "Сказка о трёх сёстрах"
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "Tale of the Three Sisters{#ch4_3_s40}"
+    new "Сказка о трёх сёстрах"
+
+    old "Tale of the Three Sisters{#ch4_3_s41}"
+    new "Сказка о трёх сёстрах"
+
+# part 4_4: four title cards (scenes 0042-0045, overlay K=43..46)
+
+    old "Tale of the Three Sisters{#ch4_4_s42}"
+    new "Сказка о трёх сёстрах"
+
+    old "Tale of the Three Sisters{#ch4_4_s43}"
+    new "Сказка о трёх сёстрах"
+
+    old "Tale of the Three Sisters{#ch4_4_s44}"
+    new "Сказка о трёх сёстрах"
+
+    old "Tale of the Three Sisters{#ch4_4_s45}"
+    new "Сказка о трёх сёстрах"

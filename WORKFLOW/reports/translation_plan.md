@@ -90,6 +90,44 @@ PROVISIONAL); check_project / syntax / typography ru|en|ja / compile зелён�
 Аудиты A/B/C + Analyzer: 31 `CONFIRMED_ERROR`→FIXED, 5 REPORT_ONLY, 4 группы
 пречека FALSE_POSITIVE; полный аудит — 1 RU-правка; сводка — `ch3/chapter.md`.
 
+### Глава 4 (`PROVISIONAL` ↔ источник `chapter_04`, сцены 34..45)
+
+- [x] `4_1` ✅ EN/JA/RU · 134 голоса + 134 ogg (1868 всего) · 158 пар `old/new` на язык ·
+      отчёт `ch4/1.md` · check_project / syntax / typography ru|en|ja / compile зелёные;
+      PROVISIONAL: заголовок, ассеты (BG/CG/спрайты/BGM/SE/LAYER), `*sel_join`/ветки 2 и 3
+      → `ch4_2`, цундэрэ -80 (не реализована), чайные термины; заглушка `4_2` для E7 под замену
+- [x] `4_2` ✅ EN/JA/RU · 101 голос + 101 ogg (1969 всего) · 117 пар `old/new` на язык ·
+      отчёт `ch4/2.md` · check_project / syntax / typography ru|en|ja / compile зелёные;
+      PROVISIONAL: заголовок (overlay K=39/40), ассеты, `if`-ветки 664–666 только на
+      спрайты, `jump ch4_3` (ветка `*sel1_3` 1011+ и `【移動】` сцен 42–45 → 4_3/4_4),
+      локальные термины; OPEN: цундэрэ +80; заглушка `4_3` явно помечена под замену S3
+- [x] `4_3` ✅ EN/JA/RU · 130 голосов + 130 ogg (2099 всего) · 153 пары `old/new`
+      на язык · отчёт `ch4/3.md` · check_project / syntax / typography ru|en|ja /
+      compile зелёные; PROVISIONAL: заголовок (overlay K=41/42), ассеты, `*sel1_3`
+      закрыт, `【移動】`-цели сцен 42–45 → локальные лейблы + `jump ch4_4`,
+      локальные термины; OPEN: цундэрэ ±80; заглушка `4_4` явно помечена под S4
+- [x] `4_4` ✅ EN/JA/RU · 107 голосов + 107 ogg (2206 всего) · 127 пар `old/new`
+      на язык · отчёт `ch4/4.md` · check_project / syntax / typography ru|en|ja /
+      compile зелёные; PROVISIONAL: заголовок (overlay K=43..46), ассеты, четыре
+      `【選択肢】` с `*sel_join`, `【移動】`-цели M00..M03 из 4_3 закрыты реальными
+      лейблами, конец главы → `jump project_entry`; OPEN: цундэрэ ±80; заглушка
+      заменена целиком (минимальная правка 4 строк в 4_3)
+
+**Итог главы 4:** 472/472 голоса с `.ogg`, 4 отчёта, 555 пар `old/new` на язык,
+цепочка `ch4 → ch4_2 → ch4_3 → ch4_4 → project_entry` (последний переход —
+PROVISIONAL); overlay K=35..46; check_project / syntax / typography ru|en|ja /
+compile зелёные. OPEN/DEFERRED: ассеты, соглашение о следующем режиме,
+ツンデレパラメータ ±80, PROVISIONAL-соответствие `chapter_04` и `【移動】`-целей
+— в журнале и отчётах `ch4/{1,2,3,4}.md`. Аудиты A/B/C + Analyzer: 13
+`CONFIRMED_ERROR`→FIXED, полный аудит — 11 правок; сводка — `ch4/chapter.md`.
+
+### Глава 5 (`PROVISIONAL` ↔ источник `chapter_05`, сцены 46..57)
+
+- [ ] `5_1` ⚠️ не начата (строки 1–385, 100 голосов)
+- [ ] `5_2` ⚠️ не начата (строки 386–918, 140 голосов)
+- [ ] `5_3` ⚠️ не начата (строки 919–1405, 122 голоса)
+- [ ] `5_4` ⚠️ не начата (строки 1406–1915, 119 голосов)
+
 ### Остальные
 
 - [ ] глава N: EN / JA / RU / голоса / TL-пары / аудиты / отчёт

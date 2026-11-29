@@ -3763,3 +3763,1299 @@ translate russian strings:
     new "Да ладно… делай что хочешь. Но когда доешь, возьмись за ум, ладно?"
     old "Understood.{#ch3_5_095}"
     new "Понятно."
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "Thank you very much~{#ch4_1_001}"
+    new "Спасибо вам~"
+    old "Saito, you're becoming quite the gentleman, aren't you?{#ch4_1_002}"
+    new "Сайто, ты стал настоящим господином, не так ли?"
+    old "Looks like it. Hee hee.{#ch4_1_003}"
+    new "Похоже на то. Хи-хи."
+    old "Oh, is that so? Thank you, hehe…{#ch4_1_004}"
+    new "А, правда? Спасибо, хи-хи…"
+    old "Saito! What are you doing, fawning over them?{#ch4_1_005}"
+    new "Сайто! Что ты к ним прилип?"
+    old "Huh?! I wasn't fawning over anyone!{#ch4_1_006}"
+    new "Эй!? Я вовсе к ним не прилипал!"
+    old "Really? I thought I caught you giving my sisters odd looks.{#ch4_1_007}"
+    new "Правда? Мне показалось, ты смотрел на сестёр как-то странно."
+    old "You're imagining it. Now then, I'd better get to work.{#ch4_1_008}"
+    new "Тебе показалось. Ладно, пора за работу."
+    old "Wait, Saito.{#ch4_1_009}"
+    new "Постой, Сайто."
+    old "What? Is there something else?{#ch4_1_010}"
+    new "Что, ещё что-то есть?"
+    old "Today's the day, you know. I won't excuse any slacking off.{#ch4_1_011}"
+    new "Сегодня день операции, так что не вздумай расслабляться — я не прощу."
+    old "Operation day? What operation…?{#ch4_1_012}"
+    new "День операции? Какой операции…?"
+    old "……{#ch4_1_013}"
+    new "……"
+    old "……{#ch4_1_014}"
+    new "……"
+    old "Ah—right. I get it.{#ch4_1_015}"
+    new "А-а, понял."
+    old "Really? Well, fine.{#ch4_1_016}"
+    new "Правда? Ну, ладно."
+    old "Whew. I managed to bluff my way through.{#ch4_1_017}"
+    new "Фух, кое-как выкрутился."
+    old "Nice work, Saito-san.{#ch4_1_018}"
+    new "Спасибо за работу, Сайто-сан."
+    old "You're quicker-witted than I expected, for Saito.{#ch4_1_019}"
+    new "Для Сайто ты неожиданно сообразителен."
+    old "Ahaha, thank you.{#ch4_1_020}"
+    new "Ха-ха, спасибо."
+    old "Did you say something?{#ch4_1_021}"
+    new "Ты что-то сказал?"
+    old "No, nothing at all!{#ch4_1_022}"
+    new "Нет, ничего!"
+    old "By the way, is my glare really that harsh?{#ch4_1_023}"
+    new "Кстати, мой взгляд и правда такой злой?"
+    old "You heard my inner voice, didn't you?!{#ch4_1_024}"
+    new "Ты услышала мой внутренний голос!"
+    old "I'm going to punish you properly, so come over here a moment!{#ch4_1_025}"
+    new "Я тебя как следует накажу — иди сюда!"
+    old "Eh, wait! I'm sorry, I apologize!{#ch4_1_026}"
+    new "Эй, постой! Прости, я извиняюсь!"
+    old "Never mind that, come here!{#ch4_1_027}"
+    new "Да ладно, иди сюда!"
+    old "Saito-san, let's just be honest about this.{#ch4_1_028}"
+    new "Сайто-сан, давай честно."
+    old "What?! Not Sister Cattleya too?!{#ch4_1_029}"
+    new "Что?! Неужели и сестра Каттлея?!"
+    old "Ow, ouch! Please don't pull my ear!{#ch4_1_030}"
+    new "Ой, ай! Не дёргай меня за ухо!"
+    old "Hmph. Well, Louise can't hear us here, so I suppose it's all right.{#ch4_1_031}"
+    new "Хм. Здесь Луиза нас не услышит, так что ладно."
+    old "Indeed.{#ch4_1_032}"
+    new "И правда."
+    old "Huh? What do you mean…?{#ch4_1_033}"
+    new "А? Что ты имеешь в виду…?"
+    old "You're slow. I brought you here to explain how this book's world works.{#ch4_1_034}"
+    new "Ну что ты такой медлительный? Я привела тебя сюда, чтобы объяснить, как устроен мир этой книги."
+    old "I see, that's how it is… We couldn't exactly discuss it openly in front of Louise, could we?{#ch4_1_035}"
+    new "Понятно, вот в чём дело… При Луизе мы не могли говорить об этом открыто."
+    old "So, what's the situation in this world?{#ch4_1_036}"
+    new "Так, что здесь за мир?"
+    old "Apparently, the three of us sisters are supposed to be phantom thieves.{#ch4_1_037}"
+    new "Похоже, мы, три сестры, здесь — воры-невидимки."
+    old "P-phantom thieves?! And a beautiful trio of sisters at that? Wait, phantom thieves are… criminals, aren't they?!{#ch4_1_038}"
+    new "В-воры?! И при этом прекрасные три сестры? Погоди, воры — это же… преступники!"
+    old "Shh! You're too loud!{#ch4_1_039}"
+    new "Тшш! Громче не надо!"
+    old "Sorry…{#ch4_1_040}"
+    new "Простите…"
+    old "It's unbearable to think of myself as a common thief, but…{#ch4_1_041}"
+    new "Мне невыносимо думать, что я — обычная воровка, но…"
+    old "This is only a fictional story. I'll just have to put up with it.{#ch4_1_042}"
+    new "Это всего лишь выдумка. Придётся потерпеть."
+    old "And tonight, we're supposed to steal a certain treasure.{#ch4_1_043}"
+    new "И сегодня ночью нам предстоит украсть одно сокровище."
+    old "I see. So tonight's the night. And what's my role in all this?{#ch4_1_044}"
+    new "Ясно. Значит, операция сегодня ночью. А какая моя роль?"
+    old "Looks like you're supporting the three sisters. Work hard for Louise's sake.{#ch4_1_045}"
+    new "Похоже, ты помогаешь трём сёстрам. Постарайся изо всех сил ради Луизы."
+    old "Oh—yes, understood. I'll do my best.{#ch4_1_046}"
+    new "А, понял. Постараюсь."
+    old "Yes, please do your best.{#ch4_1_047}"
+    new "Да, очень прошу стараться."
+    old "Yes, I'll do my best~{#ch4_1_048}"
+    new "Да, постараюсь~"
+    old "Honestly, I hate making Louise do something so dangerous, but there's no other way to finish the book.{#ch4_1_049}"
+    new "Честно говоря, мне горько, что Луизе приходится на такое рисковать, но иначе нельзя завершить книгу."
+    old "I'm sure you understand, but if Louise were to get hurt even slightly…{#ch4_1_050}"
+    new "Я думаю, ты понимаешь: если Луиза хоть чуть-чуть пострадает…"
+    old "Y-yes! I understand perfectly!{#ch4_1_051}"
+    new "Д-да! Я всё прекрасно понимаю!"
+    old "I, Hiraga Saito, will risk my life to protect Louise!{#ch4_1_052}"
+    new "Я, Хирага Сайто, готов рискнуть жизнью ради Луизы!"
+    old "Well, risking your life for your master is only natural for a familiar.{#ch4_1_053}"
+    new "Впрочем, фамильяру естественно рисковать жизнью ради госпожи."
+    old "Saito-san, please take care of us.{#ch4_1_054}"
+    new "Сайто-сан, надеюсь на тебя."
+    old "Yes, leave it to me!{#ch4_1_055}"
+    new "Да, доверьтесь мне!"
+    old "There you are. Saito, what are you slacking off for?{#ch4_1_056}"
+    new "А вот и ты. Сайто, чего ты тут бездельничаешь?"
+    old "No, I wasn't really slacking off, was I?{#ch4_1_057}"
+    new "Я же не бездельничал, правда?"
+    old "What else would you call sneaking out back and chatting with my sisters?{#ch4_1_058}"
+    new "Как ещё назвать то, что ты ушёл назад и болтал с сёстрами?"
+    old "You didn't… h-h-hit on my sisters, did you?{#ch4_1_059}"
+    new "Ты… т-т-т-не пробовал соблазнить сестёр, нет?"
+    old "I… I mean… nobody's ever done that to me…{#ch4_1_060}"
+    new "Я… вернее… мне никогда такого не делали…"
+    old "D-don't be ridiculous! Why would I do that?{#ch4_1_061}"
+    new "Не говори глупостей! С чего бы мне такое делать?!"
+    old "What do you mean, ridiculous? You're the ridiculous one!{#ch4_1_062}"
+    new "Кто здесь глупый? Ты и есть глупый!"
+    old "Anyway, you're the apprentice, so you have to work harder than everyone else at the café, got it?{#ch4_1_063}"
+    new "В любом случае ты ученик, так что в кафе ты должен стараться больше всех, понял?"
+    old "I'm an apprentice? Of what—the phantom thieves?{#ch4_1_064}"
+    new "Я ученик? Неужели… у воров?"
+    old "What else would there be?{#ch4_1_065}"
+    new "А что ещё может быть?"
+    old "Oh. Right. I'm the apprentice…{#ch4_1_066}"
+    new "А, да. Я ученик…"
+    old "I mean, do phantom thieves even have apprentices?{#ch4_1_067}"
+    new "И вообще, бывают ли ученики у воров?"
+    old "Stop complaining and get moving, will you?!{#ch4_1_068}"
+    new "Хватит ныть — немедленно иди!"
+    old "Ye-yes!{#ch4_1_069}"
+    new "Е-е-есть!"
+    old "Sorry to keep you waiting. Welcome~{#ch4_1_070}"
+    new "Простите за ожидание. Добро пожаловать~"
+    old "My, aren't the usual beautiful three sisters going to greet me today?{#ch4_1_071}"
+    new "Ого, обычные прекрасные три сестры сегодня меня не встречают?"
+    old "Being greeted by such a scruffy guy makes me want to turn right back around.{#ch4_1_072}"
+    new "Если меня встречает такой растрёпанный тип, хочется сразу уйти обратно."
+    old "Gah! Guiche! What are you doing here?{#ch4_1_073}"
+    new "Ах! Гиш! Что ты здесь делаешь?"
+    old "I'm the assistant. I just followed my superior here.{#ch4_1_074}"
+    new "Я помощник. Просто пошёл следом за начальником."
+    old "Superior? Who's your superior?{#ch4_1_075}"
+    new "Начальник? Кто твой начальник?"
+    old "…Me.{#ch4_1_076}"
+    new "…Я."
+    old "Tabitha! So you came too, Tabitha.{#ch4_1_077}"
+    new "Табита! И ты здесь, Табита."
+    old "But what on earth is that outfit for?{#ch4_1_078}"
+    new "Но что это за наряд вообще?"
+    old "…Lend me your ear.{#ch4_1_079}"
+    new "…Одолжи мне ухо — подойди ближе."
+    old "Oh. Is it an embarrassing role you can't tell everyone about?{#ch4_1_080}"
+    new "А, это роль, о которой стыдно всем рассказать?"
+    old "No.{#ch4_1_081}"
+    new "Нет."
+    old "Then what is it?{#ch4_1_082}"
+    new "Тогда что?"
+    old "A detective.{#ch4_1_083}"
+    new "Сыщица."
+    old "Hah!? You mean you're supposed to catch Louise and the others?{#ch4_1_084}"
+    new "Ах!? То есть ты должна арестовать Луизу и остальных?"
+    old "Yes.{#ch4_1_085}"
+    new "Да."
+    old "Which means Louise and I have to outsmart you, doesn't it?{#ch4_1_086}"
+    new "Значит, мы с Луизой должны тебя перехитрить, да?"
+    old "It does.{#ch4_1_087}"
+    new "Так и есть."
+    old "Tabitha's brains plus my intellect—together, we're unbeatable. Don't think you can get through us.{#ch4_1_088}"
+    new "Разум Табиты плюс мой интеллект — и нас не пробить. Не думай, что сможешь нас обойти."
+    old "You look deep in thought. Well, I can't go easy on you, but I'm looking forward to our showdown.{#ch4_1_089}"
+    new "Ты явно задумался. Я не могу тебе поблажек, но с нетерпением жду нашей схватки."
+    old "Ah… yes.{#ch4_1_090}"
+    new "А… да."
+    old "Hey, Saito! Did you take their order?{#ch4_1_091}"
+    new "Эй, Сайто! Ты принял заказ?"
+    old "Ah… um, what would you like?{#ch4_1_092}"
+    new "А… э-э, что вы закажете?"
+    old "A cake set. Mont Blanc and a Darjeeling second flush.{#ch4_1_093}"
+    new "Набор с тортом. Монблан и дарджилинг второго сбора."
+    old "I'll have the Darjeeling first flush. That's the fancier one, isn't it?{#ch4_1_094}"
+    new "Мне дарджилинг первого сбора. Он же дороже, верно?"
+    old "Got it. Order up!{#ch4_1_095}"
+    new "Понял. Принял заказ!"
+    old "I heard you. You don't have to shout for me to know.{#ch4_1_096}"
+    new "Я слышала. Мне не нужно, чтобы ты кричал."
+    old "Oh. Really? Sorry…{#ch4_1_097}"
+    new "А, правда? Прости…"
+    old "Honestly, apprentices are such a handful. Just don't hold us back, okay?{#ch4_1_098}"
+    new "Ну вот, с этими учениками одни хлопоты. Только не тяни нас назад, ладно?"
+    old "Ugh… I'll try my best.{#ch4_1_099}"
+    new "Ух… постараюсь."
+    old "And yet… that man is hopeless, isn't he…{#ch4_1_100}"
+    new "И всё же… этот человек никуда не годится…"
+    old "Huh? What do you mean?{#ch4_1_101}"
+    new "А? Что ты имеешь в виду?"
+    old "Darjeeling's second flush is considered the finest, you know.{#ch4_1_102}"
+    new "У дарджилинга именно второй сбор считается самым лучшим."
+    old "Choosing it just because it's called 'first'—what an amateur.{#ch4_1_103}"
+    new "Выбрать его только потому, что он «первый», — настоящий дилетант."
+    old "Hah… I see… Well, that's just like him.{#ch4_1_104}"
+    new "Ха-а… Вот оно как… Ну, на него похоже."
+    old "Saito, what are you doing? Hurry up!{#ch4_1_105}"
+    new "Сайто, что ты делаешь? Живо сюда!"
+    old "Ah, Louise… Sorry, I haven't finished cleaning yet.{#ch4_1_106}"
+    new "А, Луиза… Прости, я ещё не закончил уборку."
+    old "It's time to gather! The others are already assembled. Hurry!{#ch4_1_107}"
+    new "Время сбора! Сёстры уже собрались. Живо!"
+    old "Ah, was it that time already? My bad, my bad.{#ch4_1_108}"
+    new "А, уже столько времени? Прости, прости."
+    old "Honestly… What do you think you're doing, keeping me waiting?{#ch4_1_109}"
+    new "Ну всё… Что ты задумал, заставляя меня ждать?"
+    old "I'll be right there as soon as I put away the cleaning supplies.{#ch4_1_110}"
+    new "Я сразу пойду, как только уберу инвентарь."
+    old "Then hurry up.{#ch4_1_111}"
+    new "Так поторопись."
+    old "Tch, who does she think she is? She's acting just like the usual Louise.{#ch4_1_112}"
+    new "Тьфу, подумаешь какая важная. Всё как обычная Луиза."
+    old "…Though I suppose that's all right too…{#ch4_1_113}"
+    new "…Хотя, может, это и хорошо…"
+    old "Sorry to keep you waiting…{#ch4_1_114}"
+    new "Простите за ожидание…"
+    old "You're late! For an apprentice, you sure kept us waiting!{#ch4_1_115}"
+    new "Опоздал! Ученик, а заставил ждать!"
+    old "Ah, yes, sorry. B-but… um…{#ch4_1_116}"
+    new "А, да, прости. Но… э-э…"
+    old "What's wrong?{#ch4_1_117}"
+    new "Что случилось?"
+    old "Is something the matter?{#ch4_1_118}"
+    new "Что-то не так?"
+    old "Ugh—not just Louise, but the sisters are dressed like that too?{#ch4_1_119}"
+    new "Ох, не только Луиза — и сёстры в таких нарядах?"
+    old "W-what? Don't stare at me like that.{#ch4_1_120}"
+    new "Ч-что? Не смотри на меня так."
+    old "I can't help it—wait, why are you dressed like that anyway?!{#ch4_1_121}"
+    new "Я не могу не смотреть — нет, погоди, почему вы в таких нарядах?!"
+    old "Why? Because we're phantom thieves, of course!{#ch4_1_122}"
+    new "Почему? Мы же воры, так и надо!"
+    old "Wear something more decent! You stand out too much!{#ch4_1_123}"
+    new "Наденьте что-нибудь приличное! Вы слишком бросаетесь в глаза!"
+    old "What? Are you trying to find fault with my design?{#ch4_1_124}"
+    new "Что, хочешь придраться к моему дизайну?"
+    old "Did Louise design that?{#ch4_1_125}"
+    new "Это Луиза придумала?"
+    old "That's what I've been telling you.{#ch4_1_126}"
+    new "Я же говорю."
+    old "The design isn't bad. No—it's actually good.{#ch4_1_127}"
+    new "Дизайн не плохой. Нет, он даже хороший."
+    old "But a phantom thief isn't supposed to be found, you know?{#ch4_1_128}"
+    new "Но вор не должен попадаться, понятно?"
+    old "Dressing so flashily makes you easier to spot, doesn't it?{#ch4_1_129}"
+    new "В таких ярких нарядах вас куда легче заметить."
+    old "I-it's fine. As long as we don't get found, that's all that matters.{#ch4_1_130}"
+    new "В-всё нормально. Главное — чтобы нас не нашли."
+    old "No, that's not the point…{#ch4_1_131}"
+    new "Нет, дело не в этом…"
+    old "…Saito?{#ch4_1_132}"
+    new "…Сайто?"
+    old "Eep!? It's nothing!{#ch4_1_133}"
+    new "Ай!? Ничего нет!"
+    old "As long as you understand.{#ch4_1_134}"
+    new "Лишь бы ты понял."
+
+
+
+
+
+# part 4_2: canonical JA lines 609-1010, scenes 0037-0039
+    old "It's hard to know where to look, isn't it?!{#ch4_2_001}"
+    new "Глаза не знают, куда смотреть, да?!"
+
+    old "There's no helping it—this is the phantom thief costume.{#ch4_2_002}"
+    new "Ничего не поделаешь — это же костюм вора-невидимки."
+
+    old "It really is embarrassing!{#ch4_2_003}"
+    new "И правда стыдно!"
+
+    old "Don't say it's embarrassing!{#ch4_2_004}"
+    new "Не говори, что это стыдно!"
+
+    old "Guh!{#ch4_2_005}"
+    new "Гх!"
+
+    old "My, my. Louise, Saito—shall we get back to our conversation?{#ch4_2_006}"
+    new "Ой-ой. Луиза, Сайто, можем ли мы продолжить наш разговор?"
+
+    old "Yes, Sister!{#ch4_2_007}"
+    new "Да, сестра!"
+
+    old "Ah, sorry.{#ch4_2_008}"
+    new "А, извините."
+
+    old "If we're phantom thieves, I guess it can't be helped.{#ch4_2_009}"
+    new "Раз мы воры-невидимки — значит, так надо."
+
+    old "What? Do you have some complaint?{#ch4_2_010}"
+    new "Что, ты чем-то недоволен?"
+
+    old "Hey, don't stare at me like that—it's embarrassing.{#ch4_2_011}"
+    new "Эй, не смотри на меня так — стыдно же."
+
+    old "Hey, Tiny Louise. Hurry up and move the story along.{#ch4_2_012}"
+    new "Эй, малышка Луиза. Ну же, продолжай скорее."
+
+    old "Okaaay.{#ch4_2_013}"
+    new "Уже-е."
+
+    old "So, what exactly are we stealing?{#ch4_2_014}"
+    new "Так, что же мы будем красть?"
+
+    old "The biggest sapphire in the world. I hear it's been brought to the museum.{#ch4_2_015}"
+    new "Самый большой сапфир в мире. Говорят, его привезли в музей."
+
+    old "So stealing that is our objective this time, is it?{#ch4_2_016}"
+    new "Значит, украсть его — наша цель на этот раз?"
+
+    old "I wonder if I can do it too…?{#ch4_2_017}"
+    new "А получится ли у меня тоже…?"
+
+    old "What are you saying, Sister Cattleya? There's nothing impossible for us three sisters!{#ch4_2_018}"
+    new "Что ты говоришь, сестра Каттлея? Для нас, трёх сестёр, ничего невозможного нет!"
+
+    old "We've always pulled through together, haven't we?!{#ch4_2_019}"
+    new "Мы же всегда справлялись вместе, да?!"
+
+    old "Huh? So I don't get to play any part at all?{#ch4_2_020}"
+    new "Эй? А я что, совсем не участвую?"
+
+    old "Of course. You're a rookie on your first day. You okay in the head?{#ch4_2_021}"
+    new "Конечно. Ты сегодня первый день ученик. Ты в уме?"
+
+    old "Ah… right, yeah.{#ch4_2_022}"
+    new "А… точно."
+
+    old "Depending on how you do this time, I'll promote you from apprentice to assistant. Do your best.{#ch4_2_023}"
+    new "Смотри, как проявишь себя — повышу тебя из учеников в помощники. Старайся."
+
+    old "Yeah, yeah.{#ch4_2_024}"
+    new "Да-да."
+
+    old "All right, let's go, then!{#ch4_2_025}"
+    new "Ладно, тогда пошли!"
+
+    old "Here it is. The blue sapphire is right here.{#ch4_2_026}"
+    new "Вот он. Здесь лежит синий сапфир."
+
+    old "Whoa, this museum's pretty huge.{#ch4_2_027}"
+    new "Ого, музей довольно большой."
+
+    old "I don't see any guards, do you?{#ch4_2_028}"
+    new "Нигде не видно охранников, правда?"
+
+    old "How convenient. Let's walk in openly, straight through the front.{#ch4_2_029}"
+    new "Как удобно. Пойдём прямо и открыто, через главный вход."
+
+    old "Wait a sec! That's not how a phantom thief does it!{#ch4_2_030}"
+    new "Погоди! Так ты не походишь на вора-невидимки!"
+
+    old "Besides, a phantom thief hardly suits me! Why must I sneak about like this?!{#ch4_2_031}"
+    new "И вообще, вор-невидимка — это не про меня! Почему я должна красться вот так?!"
+
+    old "And it's all your fault, Tiny Louise!{#ch4_2_032}"
+    new "И всё это из-за тебя, малышка Луиза!"
+
+    old "Eek, eek~! Stop it, Sister~!{#ch4_2_033}"
+    new "Ай-ай~! Хватит, сестра~!"
+
+    old "Sister, if you make so much noise, we'll be found, you know?{#ch4_2_034}"
+    new "Сестра, если ты будешь так шуметь, нас найдут, знаешь?"
+
+    old "Yes, yes… I lost my composure, didn't I?{#ch4_2_035}"
+    new "Д-да… Я и правда вышла из себя."
+
+    old "So, do we break in through the back door or a window? Louise, do you have any tools?{#ch4_2_036}"
+    new "Так, мы проникнем через чёрный ход или через окно? Луиза, у тебя есть инструменты?"
+
+    old "The tools are in your bag, aren't they? What did you think that backpack was for?{#ch4_2_037}"
+    new "Инструменты же у тебя в рюкзаке. Как ты думал, зачем он тебе?"
+
+    old "Ah, right. Now that you mention it, yeah.{#ch4_2_038}"
+    new "А, точно. И правда."
+
+    old "Let's see, glass cutter… and. What's this, a rope ladder? And… a rope with grappling hooks, I guess.{#ch4_2_039}"
+    new "Так, стеклорез… и это. Что это — верёвочная лестница? А ещё… верёвка с крючьями."
+
+    old "Huh? Is this all that's in here?{#ch4_2_040}"
+    new "Эй? Это здесь всё?"
+
+    old "Is something wrong?{#ch4_2_041}"
+    new "Что-то не так?"
+
+    old "How are we supposed to sneak in with just this? Don't you at least have lockpicks?{#ch4_2_042}"
+    new "Как мы здесь попадём внутрь? Неужели у тебя нет хотя бы отмычек?"
+
+    old "What's that? I've never even heard of such a thing.{#ch4_2_043}"
+    new "Что это ещё за штука? Я даже не слышала о таком."
+
+    old "What sort of tool is a lockpick?{#ch4_2_044}"
+    new "А что это за инструмент — отмычки?"
+
+    old "It's a tool for opening a lock without a key.{#ch4_2_045}"
+    new "Это инструмент, которым открывают замок без ключа."
+
+    old "Hold on—isn't that a crime?!{#ch4_2_046}"
+    new "Погоди, разве это не преступление?!"
+
+    old "Shh! Sister, you're being too loud.{#ch4_2_047}"
+    new "Тс-с! Сестра, ты слишком громко."
+
+    old "Oh, I'm sorry. But I simply cannot do anything so criminal!{#ch4_2_048}"
+    new "Ах, прости. Но я просто не могу делать ничего подобного — это же преступление!"
+
+    old "I mean, being a phantom thief is already a crime, isn't it?…{#ch4_2_049}"
+    new "Я думал, быть вором-невидимкой — это уже само по себе преступление…"
+
+    old "Oh, stop fussing. If a phantom thief breaks into a mansion, they come in through the roof, obviously.{#ch4_2_050}"
+    new "Ну что ты всё вокруг да около? Если вор-невидимка пробирается в дом, то, разумеется, через крышу."
+
+    old "Through the roof is… standard, huh?…{#ch4_2_051}"
+    new "Через крышу — это, оказывается, правило…"
+
+    old "Yes, it's standard. So hurry up.{#ch4_2_052}"
+    new "Да, это правило. Так что быстрее."
+
+    old "Huh? Do what?{#ch4_2_053}"
+    new "А? Что сделать?"
+
+    old "Make a path to the roof with that rope, of course.{#ch4_2_054}"
+    new "Проложи путь к крыше при помощи этой верёвки."
+
+    old "Me?{#ch4_2_055}"
+    new "Я?"
+
+    old "Who else is there?{#ch4_2_056}"
+    new "А кто ещё есть?"
+
+    old "Fine, fine. I got it.{#ch4_2_057}"
+    new "Ладно-ладно, понял."
+
+    old "Saito, is anyone down there?{#ch4_2_058}"
+    new "Сайто, там внизу никого нет?"
+
+    old "Yeah, looks clear. You can come down now.{#ch4_2_059}"
+    new "Ага, вроде всё чисто. Можете спускаться."
+
+    old "All right. Come on, Louise, go on down.{#ch4_2_060}"
+    new "Понятно. Ну, Луиза, иди."
+
+    old "Eh? Kyaaaa—!{#ch4_2_061}"
+    new "Эй? Кяяяя—!"
+
+    old "Whoa, you idiot! I told you not to shout—guh!{#ch4_2_062}"
+    new "Эй, дура! Я же говорил не кричать — гх!"
+
+    old "Ow, ow… Looks like we made it inside, anyway.{#ch4_2_063}"
+    new "Ай-ай… Вроде мы как-то проникли внутрь."
+
+    old "Ouch… Hmm? Something rough and familiar under my hand.{#ch4_2_064}"
+    new "Ой… Мм? Что-то шероховатое и знакомое под рукой."
+
+    old "Saaaito? What do you think you're doing?{#ch4_2_065}"
+    new "Сай-тоо? Что это ты сейчас делаешь?"
+
+    old "Eh… eep!? If I'm not mistaken, that's Louise's chest!?{#ch4_2_066}"
+    new "Эх… ай!? Если я не ошибаюсь, это грудь Луизы!?"
+
+    old "Louise's… chest?{#ch4_2_067}"
+    new "Грудь… Луизы?"
+
+    old "Y-you… you've been muttering about something rough and going 'eep' and stuff…{#ch4_2_068}"
+    new "Т-ты… всё время бормочешь про какую-то выпуклость, а потом «ай» и прочее…"
+
+    old "Nice nerve you've got there.{#ch4_2_069}"
+    new "Смелости тебе не занимать."
+
+    old "No, it's just… force majeure, okay?!{#ch4_2_070}"
+    new "Нет, это просто… форс-мажор, поняла?!"
+
+    old "E-even if touching my chest was, by some mistake, by chance, force majeure…{#ch4_2_071}"
+    new "Д-даже если прикосновение к моей груди было по ошибке, случайно и форс-мажором…"
+
+    old "But that reaction of yours was no force majeure, was it?{#ch4_2_072}"
+    new "А вот твоя реакция — это уже не форс-мажор, верно?"
+
+    old "Ah… Ha-ha. Maybe you're right.{#ch4_2_073}"
+    new "А… Ха-ха. Может, и правда."
+
+    old "Y-you…!{#ch4_2_074}"
+    new "Т-ты…!"
+
+    old "Louise, don't get too angry.{#ch4_2_075}"
+    new "Луиза, не сердись так."
+
+    old "Sister Cattleya!{#ch4_2_076}"
+    new "Сестра Каттлея!"
+
+    old "Honestly, if you shout like that, the guards might find us.{#ch4_2_077}"
+    new "Ну что вы, если будете так кричать, охранники могут нас найти, знаете ли?"
+
+    old "B-but…{#ch4_2_078}"
+    new "Н-но…"
+
+    old "Landing from a height is nothing if you use magic, is it?{#ch4_2_079}"
+    new "Приземлиться с высоты — разве это сложно, если пользоваться магией?"
+
+    old "And you still can't even do that… When we get home, I'll train you properly. Brace yourself!{#ch4_2_080}"
+    new "И ты до сих пор не можешь даже этого… Когда вернёмся, я тебя прочу. Приготовься!"
+
+    old "Yes…{#ch4_2_081}"
+    new "Да…"
+
+    old "Phew. Well, we did manage to break in.{#ch4_2_082}"
+    new "Фух. Ну, нам всё-таки удалось проникнуть."
+
+    old "Right. Let's split up and look for the sapphire.{#ch4_2_083}"
+    new "Да. Давайте разделимся и будем искать сапфир."
+
+    old "Wouldn't it be better if we stuck together?{#ch4_2_084}"
+    new "Не лучше ли нам действовать вместе?"
+
+    old "What are you talking about? We don't know where it is, so splitting up will be faster.{#ch4_2_085}"
+    new "Что ты говоришь? Мы не знаем, где он, поэтому поодиночке будет быстрее."
+
+    old "Didn't you check where it might be?{#ch4_2_086}"
+    new "Ты хоть выяснил, где он может быть?"
+
+    old "S-shut up. I'm not used to this, so of course I don't know.{#ch4_2_087}"
+    new "З-заткнись. Я же не привыкла, ничего не поделаешь."
+
+    old "The path splits four ways here. I'll search this way.{#ch4_2_088}"
+    new "Здесь дорога разветвляется на четыре стороны. Я пойду в эту сторону."
+
+    old "Then I'll take this path.{#ch4_2_089}"
+    new "Тогда я пойду по этой дороге."
+
+    old "I'll go down this one.{#ch4_2_090}"
+    new "Я пойду вот по этой."
+
+    old "Then I'll take the one that's left.{#ch4_2_091}"
+    new "Тогда я пойду по оставшейся дороге."
+
+    old "If you find it, don't panic—tell everyone, okay?{#ch4_2_092}"
+    new "Если найдёшь, не паникуй и сразу скажи всем. Понял?"
+
+    old "I know.{#ch4_2_093}"
+    new "Понял."
+
+    old "Oh, and Saito—watch out for sensors and things, okay?{#ch4_2_094}"
+    new "И ещё, Сайто — остерегайся датчиков и прочего."
+
+    old "How exactly am I supposed to watch out?{#ch4_2_095}"
+    new "А как именно остерегаться?"
+
+    old "Well, I suppose I'll just have to manage somehow.{#ch4_2_096}"
+    new "Ну, придётся как-то справляться."
+
+    old "That's right. For a rookie, you're not half bad.{#ch4_2_097}"
+    new "Вот именно. Для ученика ты не так уж плох."
+
+    old "Gee, thanks.{#ch4_2_098}"
+    new "Ну, спасибо."
+
+    old "Is there something that can detect sensors or what?{#ch4_2_099}"
+    new "Есть хоть какой-то прибор, чтобы обнаружить датчики?"
+
+    old "No, there isn't. But you'll just have to figure that much out yourself.{#ch4_2_100}"
+    new "Нет. Но хотя бы это ты должен придумать сам."
+
+    old "Yeah… I already went through the backpack, didn't I?{#ch4_2_101}"
+    new "Точно… Я же уже обыскал рюкзак."
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "There's no way I can. I don't even know where the sensors are.{#ch4_3_001}"
+    new "Невозможно же. Я даже не знаю, где эти датчики."
+
+    old "At this rate, you'll never escape being an apprentice, you know?{#ch4_3_002}"
+    new "Так как же ты выберешься из учеников?"
+
+    old "Before that, I just hope we can get out of this museum in one piece.{#ch4_3_003}"
+    new "Главное бы перед этим выбраться из музея целыми и невредимыми."
+
+    old "Good grief, giving up before you've even started! Think for yourself and do something!{#ch4_3_004}"
+    new "Ну же, сдаёшься, ещё ничего не попробовав! Подумай сам и придумай что-нибудь!"
+
+    old "Heeeey.{#ch4_3_005}"
+    new "Эээй!"
+
+    old "Well then, see you later.{#ch4_3_006}"
+    new "Тогда до встречи."
+
+    old "Yeah. Call me right away if anything happens, okay?{#ch4_3_007}"
+    new "Ага. Если что-то случится, сразу позови, ладно?"
+
+    old "Yes. Well, see you.{#ch4_3_008}"
+    new "Да. Ну, пока."
+
+    old "…She's gone. All right, I'll go too, then!{#ch4_3_009}"
+    new "…Ушла. Ладно, я тоже пойду!"
+
+    old "I found it!{#ch4_3_010}"
+    new "Я нашла!"
+
+    old "Louise, the sapphire's been found!?{#ch4_3_011}"
+    new "Луиза, сапфир нашли!?"
+
+    old "Shh! You're too loud!{#ch4_3_012}"
+    new "Тсс! Громче не надо!"
+
+    old "Ah, sorry…{#ch4_3_013}"
+    new "А, прости…"
+
+    old "Fufu. Louise, you're rather loud yourself, aren't you?{#ch4_3_014}"
+    new "Фуфу. Луиза, ты и сама громкая, не находишь?"
+
+    old "Ah, sorry! Really, it's all Saito's fault that I got scolded.{#ch4_3_015}"
+    new "Ах, прости! Ну вот, из-за Сайто меня отругали."
+
+    old "It's my fault? Well, whatever…{#ch4_3_016}"
+    new "Это моя вина? Ладно, не важно…"
+
+    old "So, where's the sapphire?{#ch4_3_017}"
+    new "Итак, где сапфир?"
+
+    old "Over there. It's in that case.{#ch4_3_018}"
+    new "Вон там. Он в той витрине."
+
+    old "I see. It's lit up, so it's easy to spot.{#ch4_3_019}"
+    new "Ясно. Он подсвечен, так что легко заметить."
+
+    old "Then let's hurry up and take it back.{#ch4_3_020}"
+    new "Тогда поскорее заберём его."
+
+    old "Yes, quite.{#ch4_3_021}"
+    new "Да, пожалуй."
+
+    old "Then I'll open the case, okay?{#ch4_3_022}"
+    new "Тогда я открою футляр, ладно?"
+
+    old "Open it slowly, okay? If the alarm goes off the moment you open it, we're in trouble.{#ch4_3_023}"
+    new "Открывай помаленьку, ладно? Если сигнализация сработает, как только ты откроешь витрину, будет плохо."
+
+    old "It's fine. I wouldn't make a mistake like that.{#ch4_3_024}"
+    new "Всё хорошо. Я такого не наделаю."
+
+    old "But isn't it the kind of thing that makes a noise when you open it?{#ch4_3_025}"
+    new "Но разве такие штуки не звонят, когда их открывают?"
+
+    old "The security system had been shut off by someone. So even if you open it normally, it shouldn't go off.{#ch4_3_026}"
+    new "Систему охраны кто-то отключил. Так что, даже если открыть как обычно, она наверняка не сработает."
+
+    old "It seems Sister's right. I opened it and the alarm didn't go off.{#ch4_3_027}"
+    new "Похоже, сестра права. Я открыла — сигнализация не сработала."
+
+    old "Sure enough, it's not going off.{#ch4_3_028}"
+    new "И правда не срабатывает."
+
+    old "Here it is. No doubt about it—it's the real sapphire.{#ch4_3_029}"
+    new "Вот он. Сомнений нет, это настоящий сапфир."
+
+    old "I see. Then let's get out of here quickly…{#ch4_3_030}"
+    new "Понятно. Тогда поскорее уберёмся отсюда…"
+
+    old "Hahahahahaha!{#ch4_3_031}"
+    new "Ха-ха-ха-ха-ха!"
+
+    old "Wh-Who's there!? Where are you!?{#ch4_3_032}"
+    new "К-Кто это!? Где ты!?"
+
+    old "Up on that pillar!{#ch4_3_033}"
+    new "На той колонне!"
+
+    old "That's far enough, you three sisters led by the phantom thief Louise! I see right through your misdeeds!{#ch4_3_034}"
+    new "Довольно, три сестры во главе с воровкой Луизой! Мне всё видно — ваши проделки!"
+
+    old "That voice… is it Guiche!?{#ch4_3_035}"
+    new "Этот голос… Гиш!?"
+
+    old "Guiche!? He always, always shows up to interfere…!{#ch4_3_036}"
+    new "Гиш!? Он опять, опять всё портит…!"
+
+    old "Hold on—I'm not counted in that number!{#ch4_3_037}"
+    new "Погоди, ведь я не вхожу в это число!"
+
+    old "Counting an apprentice among them is an insult to the phantom thief Louise, isn't it?{#ch4_3_038}"
+    new "Включить ученика в счёт — разве это не оскорбление для воровки Луизы?"
+
+    old "Hmph. At least you understand that much.{#ch4_3_039}"
+    new "Хм. Хоть это ты понимаешь."
+
+    old "As long as I, Guiche de Gramont, am here, evil will never triumph!{#ch4_3_040}"
+    new "Пока я, Гиш де Грамон, здесь, зло не будет торжествовать!"
+
+    old "You say that every time, but you've never actually caught us once.{#ch4_3_041}"
+    new "Ты это каждый раз говоришь, но ни разу нас не поймал."
+
+    old "Silence! Today I'll catch you for sure! So stay right there!{#ch4_3_042}"
+    new "Замолчи! Сегодня я их непременно поймаю! А вы стойте там!"
+
+    old "You're not going to tell me you can't jump down from there, are you?{#ch4_3_043}"
+    new "Не скажи мне только, что ты не можешь спрыгнуть оттуда?"
+
+    old "You're such an idiot. Jump down from there and you'd injure your legs, wouldn't you?{#ch4_3_044}"
+    new "Глупыш же ты. Спрыгни оттуда — и повредишь ноги."
+
+    old "He can't even climb down, yet he climbed up—what an idiot.{#ch4_3_045}"
+    new "Не может спуститься, а влезть смог — тоже дурак."
+
+    old "Come on, Louise. Let's take the sapphire and go.{#ch4_3_046}"
+    new "Ну же, Луиза. Возьмём сапфир и пойдём."
+
+    old "Yes, let's. …Eh?{#ch4_3_047}"
+    new "Да, пойдём. …А?"
+
+    old "H-Hey, wait! Can't you wait until I get down…?{#ch4_3_048}"
+    new "Э-эй, подождите! Не могли бы вы подождать, пока я спущусь…?"
+
+    old "What's wrong, Louise? Huh? Is that… handcuffs?{#ch4_3_049}"
+    new "Что с тобой, Луиза? А? Это что… наручники?"
+
+    old "Caught in the act—so I'm arresting you.{#ch4_3_050}"
+    new "Поймали с поличным — арестована."
+
+    old "Cattleya? What's come over you?{#ch4_3_051}"
+    new "Каттлея? Что с тобой?"
+
+    old "I see! Louise, get away from her! That's not your sister!{#ch4_3_052}"
+    new "Понял! Луиза, отойди от неё! Это не сестра!"
+
+    old "It's me.{#ch4_3_053}"
+    new "Это я."
+
+    old "Tabitha!? When did you switch places!?{#ch4_3_054}"
+    new "Табита!? Когда ты подменила её!?"
+
+    old "A secret.{#ch4_3_055}"
+    new "Не скажу."
+
+    old "Is the real Sister Cattleya all right!?{#ch4_3_056}"
+    new "Настоящая сестра Каттлея в безопасности!?"
+
+    old "Over there.{#ch4_3_057}"
+    new "Вон там."
+
+    old "Cattleya! Are you all right?{#ch4_3_058}"
+    new "Каттлея! Ты в порядке?"
+
+    old "N-No… Sister? What… what happened to me…?{#ch4_3_059}"
+    new "Н-Нет… Сестра? Что со мной…"
+
+    old "Phew. I'm glad you're safe.{#ch4_3_060}"
+    new "Фух. Хорошо, что ты в порядке."
+
+    old "Idiot, that's not 'good'! We can't escape with those handcuffs still on!{#ch4_3_061}"
+    new "Дурак, ничего не хорошо! В наручниках мы не сможем убежать!"
+
+    old "The key to the handcuffs is right here.{#ch4_3_062}"
+    new "Ключ от наручников вот он."
+
+    old "How about you hand over that key?!{#ch4_3_063}"
+    new "Так отдай же мне ключ!"
+
+    old "No. If I were going to hand it over when asked, I wouldn't have put the handcuffs on in the first place.{#ch4_3_064}"
+    new "Нет. Если бы я собиралась отдать его по просьбе, я бы сразу не надевала наручники."
+
+    old "Well, that's a fair point.{#ch4_3_065}"
+    new "Ну, логично."
+
+    old "Is this the time to be impressed?! Then I'll fight you for that key!{#ch4_3_066}"
+    new "Тут не до восхищения! Тогда сразимся за этот ключ!"
+
+    old "Tabitha! Fight me for that key!{#ch4_3_067}"
+    new "Табита! Сражайся со мной за ключ!"
+
+    old "Ah, there's Sylphid over there!{#ch4_3_068}"
+    new "А, вон там Сильфида!"
+
+    old "What was that? Sylphid's here too?{#ch4_3_069}"
+    new "Что? Сильфида тоже здесь?"
+
+    old "…? I don't see her anywhere.{#ch4_3_070}"
+    new "…? Я её нигде не вижу."
+
+    old "Lying won't work. Trying to create an opening won't work either.{#ch4_3_071}"
+    new "Ложь не пройдёт. И попытка найти лазейку тебе не поможет."
+
+    old "Damn it. Then fight me for that key!{#ch4_3_072}"
+    new "Чёрт. Тогда сражайся со мной за ключ!"
+
+    old "All right.{#ch4_3_073}"
+    new "Ладно."
+
+    old "Damn. Even though I can't use magic, the pressure is incredible.{#ch4_3_074}"
+    new "Чёрт. Хотя я и не могу колдовать, давление просто огромное."
+
+    old "Damn, at this rate…{#ch4_3_075}"
+    new "Чёрт, так мы…"
+
+    old "Saito, here!{#ch4_3_076}"
+    new "Сайто, держи!"
+
+    old "Oh, a baton! Thanks, Sister!{#ch4_3_077}"
+    new "О, дубинка! Спасибо, сестра!"
+
+    old "With a weapon, I can manage something. Let's go, Tabitha!{#ch4_3_078}"
+    new "С оружием я что-нибудь придумаю. Погнали, Табита!"
+
+    old "I won't let you get close that easily.{#ch4_3_079}"
+    new "Я не подпущу тебя так просто."
+
+    old "I'll show you—I'll save Louise! Whaaaah!{#ch4_3_080}"
+    new "Я спасу Луизу, вот увидишь! А-а-а-а!"
+
+    old "Naive.{#ch4_3_081}"
+    new "Наивный."
+
+    old "Gah! Damn, I can't get close like this!{#ch4_3_082}"
+    new "Га-а! Чёрт, так я к ней не подберусь!"
+
+    old "Saito, stop it! Don't worry about me—run!{#ch4_3_083}"
+    new "Сайто, хватит! Не думай обо мне — беги!"
+
+    old "Heh, don't say stupid things. I came here to save you, didn't I? You think I'd abandon you over something like this?!{#ch4_3_084}"
+    new "Хе, не говори глупостей. Я же пришёл тебя спасти. Неужели ты думаешь, что я брошу тебя из-за такой мелочи?!"
+
+    old "You're still getting up?{#ch4_3_085}"
+    new "Ты всё ещё встаёшь?"
+
+    old "Of course! I'll definitely win!{#ch4_3_086}"
+    new "Ещё бы! Я обязательно победю!"
+
+    old "Idiot! If you charge in carelessly, you'll get blown away again!{#ch4_3_087}"
+    new "Глупец! Ввяжешься опрометчиво — снова полетишь!"
+
+    old "Get blown away once more.{#ch4_3_088}"
+    new "Полетишь ещё раз."
+
+    old "Gwoooooh!{#ch4_3_089}"
+    new "Г-о-о-о-о!"
+
+    old "Saitooo!{#ch4_3_090}"
+    new "Сайтооо!"
+
+    old "He dodged that martial arts move… Don't tell me he's taking it head-on!?{#ch4_3_091}"
+    new "Он увернулся от приёма… Неужели он принял его лоб в лоб!?"
+
+    old "…No way.{#ch4_3_092}"
+    new "…Не может быть."
+
+    old "Now! Take thiiiiis!{#ch4_3_093}"
+    new "Сейчас! Держи-и-и!"
+
+    old "I give up…{#ch4_3_094}"
+    new "Сдаюсь…"
+
+    old "Pant, pant, pant… I won, didn't I?{#ch4_3_095}"
+    new "Пых-пых-пых… Я победил, так?"
+
+    old "Wh-What? Tabitha lost!? Ooh, you'll remember this!{#ch4_3_096}"
+    new "Что? Табита проиграла!? Ах, вы ещё вспомните это!"
+
+    old "He's certainly quick when it comes to running away.{#ch4_3_097}"
+    new "Зато он быстро убегает."
+
+    old "Saito, are you all right!?{#ch4_3_098}"
+    new "Сайто, ты в порядке!?"
+
+    old "Yeah, I'm perfectly fine, as you can see.{#ch4_3_099}"
+    new "Ага, как видишь, я в полном порядке."
+
+    old "Phew. Good…{#ch4_3_100}"
+    new "Фух. Хорошо…"
+
+    old "…I lost. I'll give you the key.{#ch4_3_101}"
+    new "…Я проиграла. Ключ отдам."
+
+    old "Ah, thanks. …Say, Tabitha.{#ch4_3_102}"
+    new "А, спасибо. …Слушай, Табита."
+
+    old "…?{#ch4_3_103}"
+    new "…?"
+
+    old "During that last attack, you weakened it, didn't you?{#ch4_3_104}"
+    new "В последней атаке ты ослабила силу, правда?"
+
+    old "…Well, then.{#ch4_3_105}"
+    new "…Ну, тогда…"
+
+    old "Saito, could you use that key to unlock Louise's handcuffs?{#ch4_3_106}"
+    new "Сайто, не мог бы ты этим ключом снять наручники с Луизы?"
+
+    old "Ah, sorry to keep you waiting, Louise.{#ch4_3_107}"
+    new "А, прости, Луиза, заставил ждать."
+
+    old "I-I wasn't waiting or anything.{#ch4_3_108}"
+    new "Я-я не ждала, между прочим."
+
+    old "Yeah, yeah. …There, they're off.{#ch4_3_109}"
+    new "Да-да. …Вот, сняты."
+
+    old "…Mm. …Thank you.{#ch4_3_110}"
+    new "…Мм. …Спасибо."
+
+    old "Hmm? Did you say something?{#ch4_3_111}"
+    new "Хм? Ты что-то сказала?"
+
+    old "I-I didn't say anything!{#ch4_3_112}"
+    new "Я-я ничего не говорила!"
+
+    old "There's no reason to get angry, is there? Honestly, treating apprentices this way is too much.{#ch4_3_113}"
+    new "Злиться тут не на что. Прямо жестоко так обращаться с учеником."
+
+    old "Th-That's just it…{#ch4_3_114}"
+    new "В-В том и дело…"
+
+    old "U-Until now you were a temporary companion, but from now on I'll make you a real one.{#ch4_3_115}"
+    new "Д-До сих пор ты был временным союзником, а теперь я сделаю тебя настоящим."
+
+    old "Does that mean you've accepted me?{#ch4_3_116}"
+    new "Это значит, что ты меня признала?"
+
+    old "Don't ask me every little thing. …I said yes, okay?{#ch4_3_117}"
+    new "Не спрашивай по мелочам. …Я же сказала «да», ладно?"
+
+    old "I see. Thanks, Louise.{#ch4_3_118}"
+    new "Понятно. Спасибо, Луиза."
+
+    old "…Mm-hm!{#ch4_3_119}"
+    new "…Мм!"
+
+    old "Well, that settles that, then.{#ch4_3_120}"
+    new "В общем, на этом всё закончено."
+
+    old "I'm glad it all worked out safely. And it's all thanks to Saito.{#ch4_3_121}"
+    new "Я рада, что всё закончилось благополучно. И всё это — заслуга Сайто."
+
+    old "Nah, it was nothing… Ouch!{#ch4_3_122}"
+    new "Да ладно, пустяки… Ай!"
+
+    old "Sa~i~to~? Were you flirting with Sister?{#ch4_3_123}"
+    new "Сай-то-о? Ты что, заигрывал с сестрой?"
+
+    old "Huh? No, I wasn't flirting or anything…{#ch4_3_124}"
+    new "А? Нет, я не заигрывал, просто…"
+
+    old "Heh… You're talking back to me?{#ch4_3_125}"
+    new "Хм… Ты мне перечишь?"
+
+    old "W-Wait a second. Didn't I stop being an apprentice? Then this treatment is a bit much, don't you think?{#ch4_3_126}"
+    new "П-Подожди. Я же перестал быть учеником? Тогда так со мной обращаться несправедливо."
+
+    old "You went from apprentice to rookie, didn't you? Do rookies get to talk like that?{#ch4_3_127}"
+    new "Ты стал не учеником, а новичком. Думаешь, новички могут так разговаривать?"
+
+    old "No, um, well… Let's talk about this calmly, okay?{#ch4_3_128}"
+    new "Нет, э-э, значит… Давай поговорим спокойно, ладно?"
+
+    old "You… idiooooot!{#ch4_3_129}"
+    new "Ты… дураааак!"
+
+    old "Gyeheeee!{#ch4_3_130}"
+    new "Гыхееее!"
+
+# part 4_4: JA lines 1609-2052 (dialogue; inline tags keep old keys unique)
+
+    old "Someone's here. Is that… Louise?{#ch4_4_001}"
+    new "Кто-то здесь. Это… Луиза?"
+
+    old "Who's there!? …Oh, it's just Saito.{#ch4_4_002}"
+    new "Кто тут!? …А, это просто Сайто."
+
+    old "Did you find it over here?{#ch4_4_003}"
+    new "Ты здесь нашёл?"
+
+    old "No. I haven't found it yet.{#ch4_4_004}"
+    new "Нет. Я ещё не нашла."
+
+    old "I see. We haven't found it here either.{#ch4_4_005}"
+    new "Понятно. И здесь пока нет."
+
+    old "Honestly, I wonder where they hid it.{#ch4_4_006}"
+    new "Интересно, где же его спрятали?"
+
+    old "…Say, Louise. Can I ask you something?{#ch4_4_007}"
+    new "…Слушай, Луиза. Можно кое о чём спросить?"
+
+    old "What? Why so formal all of a sudden?{#ch4_4_008}"
+    new "Что? Почему вдруг так официально?"
+
+    old "What are you going to do with the stolen sapphire?{#ch4_4_009}"
+    new "Что ты собираешься делать с украденным сапфиром?"
+
+    old "Are you going to give it back to someone?{#ch4_4_010}"
+    new "Ты собираешься кому-то его вернуть?"
+
+    old "Huh? Did I ever explain it to Saito?{#ch4_4_011}"
+    new "А? Я Сайто объясняла?"
+
+    old "Nope. You never told me, so I'm asking.{#ch4_4_012}"
+    new "Нет. Ты мне не говорила, поэтому и спрашиваю."
+
+    old "…Huh. You've actually given it some thought.{#ch4_4_013}"
+    new "…Хм. Так ты и вправду задумывался."
+
+    old "Are you starting a gem collection or something?{#ch4_4_014}"
+    new "Ты решил собрать коллекцию драгоценностей?"
+
+    old "Yeah, I'd love to collect it… but unfortunately, that's not it.{#ch4_4_015}"
+    new "Да, хотелось бы собрать коллекцию… но, к сожалению, не так."
+
+    old "Are you going to sell it off somewhere for a lot? At a black-market auction, maybe?{#ch4_4_016}"
+    new "Может, продашь его подороже? На чёрном аукционе, например?"
+
+    old "Why on earth would I have to do that? We have more money than we need.{#ch4_4_017}"
+    new "С чего бы мне так делать? У нас и так денег куча."
+
+    old "Oh. So that's not it either.{#ch4_4_018}"
+    new "А, значит, и это не то."
+
+    old "Actually, that sapphire is stolen property.{#ch4_4_019}"
+    new "На самом деле этот сапфир украденный."
+
+    old "Stolen… You mean someone stole it from someone?{#ch4_4_020}"
+    new "Украденный… То есть его у кого-то украли?"
+
+    old "Yes. We came to take it back on its owner's behalf.{#ch4_4_021}"
+    new "Да. Мы пришли вернуть его владельцу."
+
+    old "I see. So you're a noble thief, Louise.{#ch4_4_022}"
+    new "Вот оно что. Так ты благородная воровка, Луиза."
+
+    old "I know stealing is wrong. But I can't just leave someone who's grieving.{#ch4_4_023}"
+    new "Я знаю, что воровать плохо. Но я не могу бросить того, кто горюет."
+
+    old "Right. Let's give it our all, Louise.{#ch4_4_024}"
+    new "Да. Давай не сдаваться, Луиза."
+
+    old "Eep! What came over you? Of course I'll do my best.{#ch4_4_025}"
+    new "Ой! С чего вдруг? Конечно, я постараюсь."
+
+    old "Ah, right. Then I'll go check the next room.{#ch4_4_026}"
+    new "А, точно. Тогда я посмотрю в соседней комнате."
+
+    old "Yes, please. I'll keep searching this room a little longer.{#ch4_4_027}"
+    new "Да, пожалуйста. Я ещё немного поищу здесь."
+
+    old "Got it. See you later, then!{#ch4_4_028}"
+    new "Понял. Тогда до встречи!"
+
+    old "Someone's coming this way. Should I hide for now?{#ch4_4_029}"
+    new "Кто-то идёт сюда. Надо пока спрятаться?"
+
+    old "I can't make out their face in the shadows, but I can sort of tell by the clothes…{#ch4_4_030}"
+    new "В тени лица не разобрать, но по одежде вроде можно догадаться…"
+
+    old "Whoa, big breasts! And that narrow waist. Those long, slender legs are beautiful too!{#ch4_4_031}"
+    new "Ого, какая грудь! И эта тонкая талия. И длинные стройные ноги — просто красота!"
+
+    old "…Huh? Isn't she walking straight toward me?{#ch4_4_032}"
+    new "…А? Не идёт ли она прямо ко мне?"
+
+    old "Don't tell me she spotted me hiding?{#ch4_4_033}"
+    new "Неужто она заметила, что я прячусь?"
+
+    old "Oh my, Saito-san. What are you doing in a place like this?{#ch4_4_034}"
+    new "Ой, Сайто-сан. Что вы делаете в таком месте?"
+
+    old "Oh, it's you, Sister. Sorry — I couldn't help staring.{#ch4_4_035}"
+    new "А, это ты, сестра. Прости, я невольно смотрел."
+
+    old "Oh my… Could you please not stare so much?{#ch4_4_036}"
+    new "Ой… Не могли бы вы не смотреть так?"
+
+    old "That outfit — you're embarrassed by it, aren't you?{#ch4_4_037}"
+    new "Эта одежда… тебе и вправду стыдно?"
+
+    old "Yes, I usually wear a dress, so…{#ch4_4_038}"
+    new "Да, я обычно ношу платье, так что…"
+
+    old "But I can really see how good your figure is, and I like it, okay?{#ch4_4_039}"
+    new "Но я и вправду вижу, какая у тебя фигура, и мне это нравится, да."
+
+    old "Oh my, thank you.{#ch4_4_040}"
+    new "Ой, спасибо."
+
+    old "You mind being looked at that much… Don't tell me you've gained weight?{#ch4_4_041}"
+    new "Так внимательные взгляды тебя смущают… Неужто ты поправилась?"
+
+    old "D-Do I look that way?{#ch4_4_042}"
+    new "Т-Так я выгляжу?"
+
+    old "No, you have a great figure, Sister. You don't look fat at all.{#ch4_4_043}"
+    new "Нет, сестра, у тебя отличная фигура. И не видно, чтобы ты поправилась."
+
+    old "Is that so… Good.{#ch4_4_044}"
+    new "Вот как… Хорошо."
+
+    old "An opportunity like this is rare, so I want to see more.{#ch4_4_045}"
+    new "Такой случай выпадает редко, поэтому я хочу посмотреть ещё."
+
+    old "Really, Saito-san. Staring at a woman like that is against good manners, isn't it?{#ch4_4_046}"
+    new "Ну, Сайто-сан. Глядеть на женщину так пристально — нарушение вежливости, правда?"
+
+    old "Yes, I'm sorry…{#ch4_4_047}"
+    new "Да, прости…"
+
+    old "By the way, did you find the sapphire?{#ch4_4_048}"
+    new "Кстати, ты нашла сапфир?"
+
+    old "I haven't found it yet.{#ch4_4_049}"
+    new "Я пока не нашла."
+
+    old "I see…{#ch4_4_050}"
+    new "Понятно…"
+
+    old "It's Tabitha we're up against, so she wouldn't leave it somewhere easy to find.{#ch4_4_051}"
+    new "Всё-таки это Табита — вряд ли она оставила его там, где легко найти."
+
+    old "I'll keep looking around here a little longer.{#ch4_4_052}"
+    new "Я ещё немного поищу в этих краях."
+
+    old "Then I'll search over there.{#ch4_4_053}"
+    new "Тогда я поищу там."
+
+    old "Doesn't look like there's anything here…{#ch4_4_054}"
+    new "Похоже, здесь ничего нет…"
+
+    old "Is that Saito over there?{#ch4_4_055}"
+    new "Там Сайто?"
+
+    old "Eh!? Oh, it's you, Sister.{#ch4_4_056}"
+    new "А?.. А, это ты, сестра."
+
+    old "'What' indeed! Honestly, Louise was brought up terribly.{#ch4_4_057}"
+    new "«Что» — это ещё что?! Луизу и вправду плохо воспитали."
+
+    old "I'm sorry…{#ch4_4_058}"
+    new "Прости…"
+
+    old "From the look of things, the sapphire isn't here either.{#ch4_4_059}"
+    new "Судя по всему, и здесь сапфира нет."
+
+    old "Yeah, I can't find it.{#ch4_4_060}"
+    new "Да, не нахожу."
+
+    old "By the way, Saito, did you notice?{#ch4_4_061}"
+    new "Кстати, Сайто, ты заметил?"
+
+    old "Huh? Notice what?{#ch4_4_062}"
+    new "А? Что именно?"
+
+    old "She mentioned it, didn't she? The sensors.{#ch4_4_063}"
+    new "Она же говорила — про датчики."
+
+    old "Ah, right, she did. What about them?{#ch4_4_064}"
+    new "А, точно, говорила. И что с ними?"
+
+    old "Not once have we tripped a sensor. And Louise and the others don't look like they did either.{#ch4_4_065}"
+    new "Ни разу датчики нас не ловили. И Луиза с остальными, похоже, не попадались."
+
+    old "True — no alarm went off, and we haven't run into any guards.{#ch4_4_066}"
+    new "И правда — тревоги не было и охранников мы не встречали."
+
+    old "Which means, I think the security system isn't running.{#ch4_4_067}"
+    new "То есть, я думаю, система охраны просто не работает."
+
+    old "True — security this thin has to be deliberate.{#ch4_4_068}"
+    new "И правда — такая слабая охрана не может быть случайностью."
+
+    old "Is this whole thing a trap, or is there another accomplice…?{#ch4_4_069}"
+    new "Это сама ловушка или здесь есть ещё сообщник…?"
+
+    old "That's overthinking it, isn't it? Couldn't it just be a coincidence?{#ch4_4_070}"
+    new "Ну это уже слишком. Может, просто совпадение?"
+
+    old "All four of us are splitting up, aren't we? That simply quadruples the chance of tripping a sensor. That's too convenient to be coincidence.{#ch4_4_071}"
+    new "Мы же все четверо действуем порознь? Шанс попасться датчикам просто в четыре раза выше. Для совпадения слишком всё гладко."
+
+    old "Ugh, that's true too…{#ch4_4_072}"
+    new "Ох, и это тоже верно…"
+
+    old "Why do you think that?{#ch4_4_073}"
+    new "Почему ты так думаешь?"
+
+    old "We know nothing about the sensors.{#ch4_4_074}"
+    new "Мы ничего не знаем про датчики."
+
+    old "And yet we haven't tripped a single one. In that case, the natural conclusion is that someone turned the sensors off, don't you think?{#ch4_4_075}"
+    new "И при этом ни разу не срабатывали. Значит, логичнее всего предположить, что кто-то отключил датчики, не так ли?"
+
+    old "You've got a point…{#ch4_4_076}"
+    new "И правда…"
+
+    old "In any case, we won't get anywhere until we find the sapphire. Saito, go find it, quickly.{#ch4_4_077}"
+    new "В любом случае, пока не найдём сапфир, разговор бесполезен. Сайто, живо его найди."
+
+    old "Huh? Aren't you going to look too, Sister?{#ch4_4_078}"
+    new "А? А ты сама не будешь искать, сестра?"
+
+    old "You're Louise's familiar, and you dare tell me to do manual labor?{#ch4_4_079}"
+    new "Ты фамильяр Луизы — и смеешь велеть мне заниматься физическим трудом?"
+
+    old "Ah, yes. Sorry…{#ch4_4_080}"
+    new "А, да. Прости…"
+
+    old "What are you standing there dazing off for? Go, quickly.{#ch4_4_081}"
+    new "Чего ты зеваешь? Иди скорее."
+
+    old "Y-Yes, yes, I'm going!{#ch4_4_082}"
+    new "Д-да-да, иду!"
+
+    old "An empty corridor is kind of creepy, isn't it…{#ch4_4_083}"
+    new "Пустой коридор — жутковато, правда…"
+
+    old "Stare…{#ch4_4_084}"
+    new "Смотрит…"
+
+    old "Huh? I can feel someone watching me.{#ch4_4_085}"
+    new "А? Я чувствую чей-то взгляд."
+
+    old "Stare…{#ch4_4_086}"
+    new "Смотрит…"
+
+    old "Whoa, Tabitha!? What are you doing hiding behind that pillar?{#ch4_4_087}"
+    new "Ой, Табита!? Что ты делаешь за колонной?"
+
+    old "I'm not here.{#ch4_4_088}"
+    new "Меня здесь нет."
+
+    old "Even if you say that, I can still see you, Tabitha.{#ch4_4_089}"
+    new "Даже если так, я же вижу тебя, Табита."
+
+    old "You can't.{#ch4_4_090}"
+    new "Не видишь."
+
+    old "…You want me to pretend I can't see you, is that it?{#ch4_4_091}"
+    new "…Ты хочешь, чтобы я притворился, что не вижу, да?"
+
+    old "Yes.{#ch4_4_092}"
+    new "Да."
+
+    old "All right. Then I'll pretend I can't see you.{#ch4_4_093}"
+    new "Ладно. Тогда сделаю вид, что не вижу."
+
+    old "…{#ch4_4_094}"
+    new "…"
+
+    old "Even if you say that, you're answering me. If you're pretending not to be here, you shouldn't answer, should you?{#ch4_4_095}"
+    new "Даже если так, ты же отвечаешь. Если тебя нет, отвечать не положено."
+
+    old "Mm… Then I won't answer.{#ch4_4_096}"
+    new "Мм… Тогда не буду отвечать."
+
+    old "My bad. I'll pretend I didn't hear that.{#ch4_4_097}"
+    new "Я виноват. Сделаю вид, что не расслышал."
+
+    old "…That's fine.{#ch4_4_098}"
+    new "…Хорошо."
+
+    old "Let's leave it at that. It's only a story, after all.{#ch4_4_099}"
+    new "Пусть будет так. Всё-таки это просто история."
+
+    old "…Thank you.{#ch4_4_100}"
+    new "…Спасибо."
+
+    old "Then this is just me talking to myself. I wonder where the sapphire is…{#ch4_4_101}"
+    new "Значит, я просто говорю вслух. Где же этот сапфир…"
+
+    old "I can't tell you.{#ch4_4_102}"
+    new "Не могу сказать."
+
+    old "But the story won't end unless we find it…{#ch4_4_103}"
+    new "Но пока не найдём, история не закончится…"
+
+    old "…The script says she's the one who finds it.{#ch4_4_104}"
+    new "…По сценарию его найдёт она."
+
+    old "Ah, so that's how it is. Got it.{#ch4_4_105}"
+    new "А, вот в чём дело. Понял."
+
+    old "But if I slack off, Louise will catch me and yell at me, so I'll at least pretend to look.{#ch4_4_106}"
+    new "Но если я буду бездельничать, Луиза заметит и отругает — так что сделаю вид, что ищу."
+
+    old "…Do your best.{#ch4_4_107}"
+    new "…Постарайся."
+
+    old "Right. Well, then.{#ch4_4_108}"
+    new "Ага. Ну, тогда до встречи."

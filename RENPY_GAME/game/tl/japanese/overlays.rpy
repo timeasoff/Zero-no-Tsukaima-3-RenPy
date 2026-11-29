@@ -94,3 +94,46 @@ translate japanese strings:
     new "『南海の孤島』"
     old "The Solitary Island in the South Seas{#ch3_5_s33}"
     new "『南海の孤島』"
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "Tale of the Three Sisters{#ch4_1_s35}"
+    new "『三姉妹物語』"
+    old "Tale of the Three Sisters{#ch4_1_s36}"
+    new "『三姉妹物語』"
+    old "Tale of the Three Sisters{#ch4_1_s37}"
+    new "『三姉妹物語』"
+    old "Tale of the Three Sisters{#ch4_1_s38}"
+    new "『三姉妹物語』"
+
+
+
+
+
+# part 4_2: title cards at JA lines 714/846 (overlay K=39/40)
+    old "Tale of the Three Sisters{#ch4_2_s38}"
+    new "『三姉妹物語』"
+
+    old "Tale of the Three Sisters{#ch4_2_s39}"
+    new "『三姉妹物語』"
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "Tale of the Three Sisters{#ch4_3_s40}"
+    new "『三姉妹物語』"
+
+    old "Tale of the Three Sisters{#ch4_3_s41}"
+    new "『三姉妹物語』"
+
+# part 4_4: four title cards (scenes 0042-0045, overlay K=43..46)
+
+    old "Tale of the Three Sisters{#ch4_4_s42}"
+    new "『三姉妹物語』"
+
+    old "Tale of the Three Sisters{#ch4_4_s43}"
+    new "『三姉妹物語』"
+
+    old "Tale of the Three Sisters{#ch4_4_s44}"
+    new "『三姉妹物語』"
+
+    old "Tale of the Three Sisters{#ch4_4_s45}"
+    new "『三姉妹物語』"

@@ -183,3 +183,86 @@ translate japanese strings:
     new "皆で分けるからもう食うな"
     old "Give me half, too{#ch3_5_cc}"
     new "俺にも半分よこせ"
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "Say they should wear something more decent!{#ch4_1_c01}"
+    new "もう少しまともな格好しろよ！"
+    old "Say it's hard to know where to look!{#ch4_1_c02}"
+    new "目のやり場に困るだろ！"
+    old "Say there's no help for it{#ch4_1_c03}"
+    new "じゃあ仕方ないな"
+
+
+
+
+
+# part 4_2: choice at JA lines 989-991
+    old "I'll just have to manage somehow{#ch4_2_c01}"
+    new "どうにかするしかないか"
+
+    old "Got any tools?{#ch4_2_c02}"
+    new "道具があるのか？"
+
+    old "There's no way I can{#ch4_2_c03}"
+    new "出来るわけないだろ"
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "Inside the museum{#ch4_3_m00}"
+    new "美術館内部"
+
+    old "Museum corridor{#ch4_3_m01}"
+    new "美術館廊下"
+
+    old "Inside the museum{#ch4_3_m02}"
+    new "美術館内部"
+
+    old "Museum corridor{#ch4_3_m03}"
+    new "美術館廊下"
+
+    old "Ask her for the key!{#ch4_3_c01}"
+    new "そのカギを渡して貰おう！"
+
+    old "Challenge her for the key!{#ch4_3_c02}"
+    new "そのカギを賭けて勝負だ！"
+
+    old "Ah, Sylphid's over there!{#ch4_3_c03}"
+    new "あっ、シルフィードが！"
+
+# part 4_4: four 【選択肢】 menus (JA lines 1648-1650/1764-1766/1882-1884/1980-1982)
+
+    old "Return it to someone?{#ch4_4_c01}"
+    new "誰かに返すとか？"
+
+    old "Add it to a collection?{#ch4_4_c02}"
+    new "コレクションするとか？"
+
+    old "Sell it off?{#ch4_4_c03}"
+    new "売り飛ばすとか？"
+
+    old "Are you embarrassed?{#ch4_4_c04}"
+    new "恥ずかしいんですか？"
+
+    old "Did you gain weight?{#ch4_4_c05}"
+    new "太ったんですか？"
+
+    old "I want to see more.{#ch4_4_c06}"
+    new "もっと見たいです"
+
+    old "That's possible.{#ch4_4_c07}"
+    new "考えられるな"
+
+    old "No way.{#ch4_4_c08}"
+    new "そんなはずはない"
+
+    old "Why do you think that?{#ch4_4_c09}"
+    new "どうしてそう思うんだ？"
+
+    old "But I can see you.{#ch4_4_c10}"
+    new "見えてるじゃないか"
+
+    old "You shouldn't answer, should you?{#ch4_4_c11}"
+    new "答えちゃだめだろ"
+
+    old "Let's just pretend that's the case.{#ch4_4_c12}"
+    new "そういうことにしておこう"

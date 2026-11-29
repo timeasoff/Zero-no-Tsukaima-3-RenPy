@@ -452,3 +452,132 @@ translate russian strings:
     new "Ну, что мне делать…"
     old "Hearing that while she's still eating is hardly convincing.{#ch3_5_t11}"
     new "Слушать такое, когда она всё ещё жуёт, — не слишком убедительно."
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "When we entered this book, we all got separated.{#ch4_1_t01}"
+    new "Когда мы оказались внутри этой книги, мы все разбрелись кто куда."
+    old "I wandered around and ended up in a café—and there were the two sisters, working as waitresses at Louise's café.{#ch4_1_t02}"
+    new "Я бродил без цели и зашёл в кафе — и вдруг вижу: обе сестры работают официантками в кафе Луизы."
+    old "Apparently, just like in the real world, they're set up as Louise's sisters.{#ch4_1_t03}"
+    new "Похоже, как и в настоящем мире, они здесь — сёстры Луизы. Такова завязка."
+    old "Thanks to the sisters' kindness, I got to work here as a live-in part-timer.{#ch4_1_t04}"
+    new "По доброте сестёр мне разрешили жить здесь и подрабатывать."
+    old "I could feel both of them staring. They were definitely thinking…{#ch4_1_t05}"
+    new "Я чувствовал на себе их взгляды. Они, наверняка, думали…"
+    old "This idiot! He's supposed to just play along here. That's the whole point!{#ch4_1_t06}"
+    new "Ну болван! Тут надо просто подыграть, вот и всё!"
+    old "Sorry, but could you just go along with me?{#ch4_1_t07}"
+    new "Простите, но не могли бы вы просто подыграть мне?"
+    old "That's what they're saying, I know it… Why do the same words feel so different?{#ch4_1_t08}"
+    new "Вот что они говорят, я знаю… Почему одни и те же слова производят разное впечатление?"
+    old "She glared at me so ferociously I couldn't say a word. Well, I couldn't exactly say it out loud…{#ch4_1_t09}"
+    new "Она так зло на меня посмотрела, что я онемел. Ну не мог я этого сказать вслух…"
+    old "Easy for me to say… but can I really help phantom thieves?{#ch4_1_t10}"
+    new "Легко сказать… но смогу ли я помогать ворам?"
+    old "Can we really pull that off? I'm starting to worry…{#ch4_1_t11}"
+    new "Неужели у нас получится? Я начинаю волноваться…"
+    old "Guiche's the weak link. But Tabitha's probably already figured that out…{#ch4_1_t12}"
+    new "Слабое место — Гиш. Но Табита наверняка уже это сообразила…"
+    old "Damn… This is a tough one…{#ch4_1_t13}"
+    new "Чёрт… Задача не из лёгких…"
+    old "Phew, cleaning the café takes quite a while…{#ch4_1_t14}"
+    new "Фух, уборка в кафе отнимает довольно много времени…"
+    old "But why am I the only one stuck cleaning up? It'd be faster if everyone helped.{#ch4_1_t15}"
+    new "Но почему я один здесь убираю? Если бы все помогали, было бы быстрее."
+    old "Still, I don't actually mind cleaning. Guess it's because I'm used to it.{#ch4_1_t16}"
+    new "Впрочем, уборка мне не противна — видно, потому что я к ней привык."
+    old "I got glared at again…{#ch4_1_t17}"
+    new "На меня опять посмотрели зло…"
+
+
+
+
+
+# part 4_2: thoughts, canonical JA lines 617-982
+    old "Louise looks so cute in this… though part of me wants to see more…{#ch4_2_t01}"
+    new "Луиза в таком милом наряде… Хотя хочется посмотреть и побольше…"
+
+    old "In the real world that would be impossible, but this is a story inside a book.{#ch4_2_t02}"
+    new "В обычной жизни такого не бывает, но это же история в книге."
+
+    old "And besides… Louise looks kind of cute in that outfit too.{#ch4_2_t03}"
+    new "А ещё… Луиза в этом наряде тоже ничего так."
+
+    old "It's all so unreal my brain can't keep up…{#ch4_2_t04}"
+    new "Всё слишком нереально — мозг не поспевает…"
+
+    old "Phew… She's still as demanding as ever…{#ch4_2_t05}"
+    new "Фух… Она всё так же жестко использует людей…"
+
+    old "Phew. I made it down somehow.{#ch4_2_t06}"
+    new "Фух, как-то спустился."
+
+    old "Never did I think we'd really break in through the roof.{#ch4_2_t07}"
+    new "Никогда не думал, что мы и правда проникнем через крышу."
+
+    old "No, no—in this world, magic has nothing to do with it, does it?{#ch4_2_t08}"
+    new "Нет, нет — в этом мире магия здесь ни при чём, верно?"
+
+    old "Louise is nodding along on impulse, but she definitely doesn't get it.{#ch4_2_t09}"
+    new "Луиза кивает с размаху, но она точно не поняла."
+
+    old "Good grief. At this rate, I can't tell which of us is the apprentice.{#ch4_2_t10}"
+    new "Ну вот. Теперь уже не разберёшь, кто из нас ученик."
+
+    old "After all, this is Louise's story.{#ch4_2_t11}"
+    new "В конце концов, это история Луизы."
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "Come to think of it, I wonder what happened to Tabitha and Guiche.{#ch4_3_t01}"
+    new "Кстати, куда подевались Табита и Гиш?"
+
+    old "I thought they might interfere with something… Well, whatever.{#ch4_3_t02}"
+    new "Я думал, они что-нибудь помешают… Да ладно."
+
+    old "But there's no one among us who could have disabled the security system.{#ch4_3_t03}"
+    new "Но среди нас нет никого, кто мог бы отключить систему охраны."
+
+    old "Or was there no security system to begin with?{#ch4_3_t04}"
+    new "Или её изначально не было?"
+
+    old "Is this how I get treated in every world…?{#ch4_3_t05}"
+    new "Неужели в каждом мире со мной так обращаются…"
+
+    old "That's Guiche for you.{#ch4_3_t06}"
+    new "Вот это Гиш."
+
+    old "Somehow, handcuffs had been slipped onto Louise's hand as she clutched the sapphire.{#ch4_3_t07}"
+    new "На руке Луизы, сжимавшей сапфир, невесть когда появились наручники."
+
+    old "In the direction Tabitha pointed, I saw Cattleya lying on the ground.{#ch4_3_t08}"
+    new "В стороне, куда указала Табита, я увидел лежащую Каттлею."
+
+    old "Damn. Without that key, we can't escape. At this rate…{#ch4_3_t09}"
+    new "Чёрт. Без этого ключа не убежать. Что ж, теперь…"
+
+    old "Last time I tried to dodge, so I lost my balance and got blown away.{#ch4_3_t10}"
+    new "В прошлый раз я пытался увернуться, потерял равновесие и меня отбросило."
+
+    old "Then I'll just break through head-on!{#ch4_3_t11}"
+    new "Тогда просто пойду в лобовую атаку!"
+
+    old "She really did hold back. Thank you, Tabitha.{#ch4_3_t12}"
+    new "Она и правда смягчила удар. Спасибо, Табита."
+
+    old "It's the usual pattern, but I got to see Louise smile, so I'll call it a win.{#ch4_3_t13}"
+    new "Опять всё по тому же сценарию, но я видел улыбку Луизы — и ладно."
+
+    old "After that, the three beautiful sisters will stir up an incident that leaves the world gasping—but that's a story for later…{#ch4_3_t14}"
+    new "А после три прекрасные сестры сотворят такое, от чего весь свет ахнёт, — но это уже другая история…"
+
+# part 4_4: JA lines 1893, 1931, 2008 (thoughts)
+
+    old "Could Tabitha be helping me clear this book?{#ch4_4_t01}"
+    new "Может, Табита помогает мне пройти эту книгу?"
+
+    old "Yep, she's definitely Louise's sister. She certainly drives people hard…{#ch4_4_t02}"
+    new "Да, она точно сестра Луизы. Людей она гоняет без пощады…"
+
+    old "Ah, maybe I upset her…{#ch4_4_t03}"
+    new "А, кажется, я расстроил её…"

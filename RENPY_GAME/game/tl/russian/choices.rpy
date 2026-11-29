@@ -183,3 +183,86 @@ translate russian strings:
     new "Мы все разделим, так что больше не ешь"
     old "Give me half, too{#ch3_5_cc}"
     new "Дай мне половину"
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "Say they should wear something more decent!{#ch4_1_c01}"
+    new "Скажи, чтоб они оделись приличнее!{#ch4_1_c01}"
+    old "Say it's hard to know where to look!{#ch4_1_c02}"
+    new "Скажи, что некуда смотреть!{#ch4_1_c02}"
+    old "Say there's no help for it{#ch4_1_c03}"
+    new "Скажи, что делать нечего{#ch4_1_c03}"
+
+
+
+
+
+# part 4_2: choice at JA lines 989-991
+    old "I'll just have to manage somehow{#ch4_2_c01}"
+    new "Придётся как-то справиться"
+
+    old "Got any tools?{#ch4_2_c02}"
+    new "Есть инструменты?"
+
+    old "There's no way I can{#ch4_2_c03}"
+    new "Невозможно же"
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "Inside the museum{#ch4_3_m00}"
+    new "В музее"
+
+    old "Museum corridor{#ch4_3_m01}"
+    new "В коридоре музея"
+
+    old "Inside the museum{#ch4_3_m02}"
+    new "В музее"
+
+    old "Museum corridor{#ch4_3_m03}"
+    new "В коридоре музея"
+
+    old "Ask her for the key!{#ch4_3_c01}"
+    new "Попроси у неё ключ!"
+
+    old "Challenge her for the key!{#ch4_3_c02}"
+    new "Сразимся за ключ!"
+
+    old "Ah, Sylphid's over there!{#ch4_3_c03}"
+    new "А, Сильфида!"
+
+# part 4_4: four 【選択肢】 menus (JA lines 1648-1650/1764-1766/1882-1884/1980-1982)
+
+    old "Return it to someone?{#ch4_4_c01}"
+    new "Вернуть его кому-нибудь?"
+
+    old "Add it to a collection?{#ch4_4_c02}"
+    new "Оставить в коллекции?"
+
+    old "Sell it off?{#ch4_4_c03}"
+    new "Продать его?"
+
+    old "Are you embarrassed?{#ch4_4_c04}"
+    new "Тебе стыдно?"
+
+    old "Did you gain weight?{#ch4_4_c05}"
+    new "Ты поправилась?"
+
+    old "I want to see more.{#ch4_4_c06}"
+    new "Хочу посмотреть ещё."
+
+    old "That's possible.{#ch4_4_c07}"
+    new "Возможно."
+
+    old "No way.{#ch4_4_c08}"
+    new "Не может быть."
+
+    old "Why do you think that?{#ch4_4_c09}"
+    new "Почему ты так думаешь?"
+
+    old "But I can see you.{#ch4_4_c10}"
+    new "Но я тебя вижу."
+
+    old "You shouldn't answer, should you?{#ch4_4_c11}"
+    new "Не должна же ты отвечать."
+
+    old "Let's just pretend that's the case.{#ch4_4_c12}"
+    new "Давай считать, что так и есть."

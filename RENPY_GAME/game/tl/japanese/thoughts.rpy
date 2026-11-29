@@ -452,3 +452,132 @@ translate japanese strings:
     new "（さて、どうしてしまおうか……）"
     old "Hearing that while she's still eating is hardly convincing.{#ch3_5_t11}"
     new "（食べながらそんなこと言われても、　説得力ないっての）"
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "When we entered this book, we all got separated.{#ch4_1_t01}"
+    new "（俺たちがこの本の中に入ってきた時、みんなばらばらになってしまっていた）"
+    old "I wandered around and ended up in a café—and there were the two sisters, working as waitresses at Louise's café.{#ch4_1_t02}"
+    new "（さ迷い歩いて、喫茶店に入ると、なんとお姉さん二人がルイズの経営する喫茶店の店員になっていた）"
+    old "Apparently, just like in the real world, they're set up as Louise's sisters.{#ch4_1_t03}"
+    new "（どうやら、本当の世界と同じく、ルイズの姉妹……という設定らしい）"
+    old "Thanks to the sisters' kindness, I got to work here as a live-in part-timer.{#ch4_1_t04}"
+    new "（俺はお姉さん方の好意で、住み込みでアルバイトをさせてもらうことになった）"
+    old "I could feel both of them staring. They were definitely thinking…{#ch4_1_t05}"
+    new "（２人から視線を感じる。あれはきっと……）"
+    old "This idiot! He's supposed to just play along here. That's the whole point!{#ch4_1_t06}"
+    new "（このバカ！適当に話をあわせるところだろ。そこは！）"
+    old "Sorry, but could you just go along with me?{#ch4_1_t07}"
+    new "（申し訳ございませんが、適当に話を合わせていただけます？）"
+    old "That's what they're saying, I know it… Why do the same words feel so different?{#ch4_1_t08}"
+    new "（と言ってるな、あれは……。なんで、内容が同じなのに受ける印象が違うんだろう……）"
+    old "She glared at me so ferociously I couldn't say a word. Well, I couldn't exactly say it out loud…{#ch4_1_t09}"
+    new "（お姉さんにすごい剣幕でにらまれたから何も言えなかった。なんて言えないよな……）"
+    old "Easy for me to say… but can I really help phantom thieves?{#ch4_1_t10}"
+    new "（と言ったはいいものの……怪盗の手伝いって、俺が出来るものなのか？）"
+    old "Can we really pull that off? I'm starting to worry…{#ch4_1_t11}"
+    new "（そんなこと出来るのか？なんか心配になってきた……）"
+    old "Guiche's the weak link. But Tabitha's probably already figured that out…{#ch4_1_t12}"
+    new "（穴はギーシュだな。でも、タバサはそこらへんすでに、わかっているだろうし……）"
+    old "Damn… This is a tough one…{#ch4_1_t13}"
+    new "（くそ……。これは難題だな……）"
+    old "Phew, cleaning the café takes quite a while…{#ch4_1_t14}"
+    new "（ふぅ、喫茶店の掃除は結構時間がかかるな……）"
+    old "But why am I the only one stuck cleaning up? It'd be faster if everyone helped.{#ch4_1_t15}"
+    new "（でも、なんで俺だけ残って掃除をさせられてるんだ？みんなでやれば早いのに）"
+    old "Still, I don't actually mind cleaning. Guess it's because I'm used to it.{#ch4_1_t16}"
+    new "（とはいうものの、掃除自体は苦痛に感じないのは日頃の行いのたまものだよな）"
+    old "I got glared at again…{#ch4_1_t17}"
+    new "（にらまれちゃったよ……）"
+
+
+
+
+
+# part 4_2: thoughts, canonical JA lines 617-982
+    old "Louise looks so cute in this… though part of me wants to see more…{#ch4_2_t01}"
+    new "（ルイズがこんな可愛い服を　着るなんて、　もっと見たい気もするけど……）"
+
+    old "In the real world that would be impossible, but this is a story inside a book.{#ch4_2_t02}"
+    new "（普通だったらあり得ないけど、　これは本の中の話だしな）"
+
+    old "And besides… Louise looks kind of cute in that outfit too.{#ch4_2_t03}"
+    new "（それに……ルイズのこの格好も　ちょっと可愛いし）"
+
+    old "It's all so unreal my brain can't keep up…{#ch4_2_t04}"
+    new "（あまりに非現実的すぎて　頭がついていってないな……）"
+
+    old "Phew… She's still as demanding as ever…{#ch4_2_t05}"
+    new "（はぁっ、人使いが荒いところは、　やっぱり変わらないんだなぁ……）"
+
+    old "Phew. I made it down somehow.{#ch4_2_t06}"
+    new "（ふぅ、なんとか降りられたな）"
+
+    old "Never did I think we'd really break in through the roof.{#ch4_2_t07}"
+    new "（まさか、本当に屋根から潜入することに　なるなんてな）"
+
+    old "No, no—in this world, magic has nothing to do with it, does it?{#ch4_2_t08}"
+    new "（いやいや、この世界の中では、　魔法は関係ないだろ？）"
+
+    old "Louise is nodding along on impulse, but she definitely doesn't get it.{#ch4_2_t09}"
+    new "（ルイズのヤツ、勢いで　頷いているが、絶対分かってないぞ）"
+
+    old "Good grief. At this rate, I can't tell which of us is the apprentice.{#ch4_2_t10}"
+    new "（やれやれ。　これじゃあどっちが見習いか　分からないな）"
+
+    old "After all, this is Louise's story.{#ch4_2_t11}"
+    new "（あくまでルイズが主人公の　話なんだからな）"
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "Come to think of it, I wonder what happened to Tabitha and Guiche.{#ch4_3_t01}"
+    new "（そう言えば、タバサとギーシュは　どうしたんだろう？）"
+
+    old "I thought they might interfere with something… Well, whatever.{#ch4_3_t02}"
+    new "（何か妨害してくると思ったけど……　ま、いいか）"
+
+    old "But there's no one among us who could have disabled the security system.{#ch4_3_t03}"
+    new "（でも、この中に警備システムを　解除した者はいない）"
+
+    old "Or was there no security system to begin with?{#ch4_3_t04}"
+    new "（最初から警備システムなんて　なかったのか？）"
+
+    old "Is this how I get treated in every world…?{#ch4_3_t05}"
+    new "（俺はどの世界でも　こんな扱いなのか……）"
+
+    old "That's Guiche for you.{#ch4_3_t06}"
+    new "（さすがはギーシュだな）"
+
+    old "Somehow, handcuffs had been slipped onto Louise's hand as she clutched the sapphire.{#ch4_3_t07}"
+    new "（サファイヤを握り締めたルイズの手に、　いつの間にか手錠がはめられていた）"
+
+    old "In the direction Tabitha pointed, I saw Cattleya lying on the ground.{#ch4_3_t08}"
+    new "（タバサが指さした方向に、　倒れているカトレアさんの姿が見えた）"
+
+    old "Damn. Without that key, we can't escape. At this rate…{#ch4_3_t09}"
+    new "（くそっ、あのカギがないと　逃げられない。　こうなったら……）"
+
+    old "Last time I tried to dodge, so I lost my balance and got blown away.{#ch4_3_t10}"
+    new "（さっきはよけようとしてたから、　バランスを崩して吹き飛ばされたんだ）"
+
+    old "Then I'll just break through head-on!{#ch4_3_t11}"
+    new "（それなら、正面突破してやるだけさ！）"
+
+    old "She really did hold back. Thank you, Tabitha.{#ch4_3_t12}"
+    new "（やっぱり手加減してくれたんだな。　ありがとう、タバサ）"
+
+    old "It's the usual pattern, but I got to see Louise smile, so I'll call it a win.{#ch4_3_t13}"
+    new "（これじゃいつものパターンだけど、　ルイズの笑顔が見られたからよしとするか）"
+
+    old "After that, the three beautiful sisters will stir up an incident that leaves the world gasping—but that's a story for later…{#ch4_3_t14}"
+    new "（その後、美人三姉妹は世間を　あっと言わせる大事件を起こすのだけど、　それは後の物語……）"
+
+# part 4_4: JA lines 1893, 1931, 2008 (thoughts)
+
+    old "Could Tabitha be helping me clear this book?{#ch4_4_t01}"
+    new "（もしかして、タバサがこの本を　クリアするために協力してくれてる？）"
+
+    old "Yep, she's definitely Louise's sister. She certainly drives people hard…{#ch4_4_t02}"
+    new "（うん、やっぱりこの人は　ルイズのお姉さんだ。　人使いが荒い……）"
+
+    old "Ah, maybe I upset her…{#ch4_4_t03}"
+    new "（あ、なんか機嫌そこねたかも……）"

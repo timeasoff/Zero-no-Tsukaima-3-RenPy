@@ -3763,3 +3763,1299 @@ translate japanese strings:
     new "はぁ……もう好きにしてくれ、でも、食べ終わったらちゃんとしろよ。"
     old "Understood.{#ch3_5_095}"
     new "わかったのねー。"
+
+# part 4_1: canonical JA lines 1-608, scenes 0034-0037
+    old "Thank you very much~{#ch4_1_001}"
+    new "ありがとうございました～。"
+    old "Saito, you're becoming quite the gentleman, aren't you?{#ch4_1_002}"
+    new "サイト、結構さまになってきたんじゃないの。"
+    old "Looks like it. Hee hee.{#ch4_1_003}"
+    new "そうみたいですね、うふふ。"
+    old "Oh, is that so? Thank you, hehe…{#ch4_1_004}"
+    new "あ、そうスか？ありがとうございます、えへへ……。"
+    old "Saito! What are you doing, fawning over them?{#ch4_1_005}"
+    new "サイト！なにデレデレしてるのよ！"
+    old "Huh?! I wasn't fawning over anyone!{#ch4_1_006}"
+    new "ええっ！？俺は別にデレデレなんてしてないぞ？"
+    old "Really? I thought I caught you giving my sisters odd looks.{#ch4_1_007}"
+    new "そう？今お姉さま達に、変な目を向けてた気がしたんだけど？"
+    old "You're imagining it. Now then, I'd better get to work.{#ch4_1_008}"
+    new "気のせい、気のせい。さてと、仕事しないとなー。"
+    old "Wait, Saito.{#ch4_1_009}"
+    new "待って、サイト。"
+    old "What? Is there something else?{#ch4_1_010}"
+    new "なんだよ、まだなにかあるのか？"
+    old "Today's the day, you know. I won't excuse any slacking off.{#ch4_1_011}"
+    new "今日は決行日だからね。気が抜けたことしてたら承知しないんだから。"
+    old "Operation day? What operation…?{#ch4_1_012}"
+    new "決行日？決行ってなんの……。"
+    old "……{#ch4_1_013}"
+    new "…………。"
+    old "……{#ch4_1_014}"
+    new "…………。"
+    old "Ah—right. I get it.{#ch4_1_015}"
+    new "あ、ああ。分かってるよ。"
+    old "Really? Well, fine.{#ch4_1_016}"
+    new "本当に？ま、いいけどね。"
+    old "Whew. I managed to bluff my way through.{#ch4_1_017}"
+    new "ふぅ、なんとかごまかしたぞ。"
+    old "Nice work, Saito-san.{#ch4_1_018}"
+    new "ご苦労さま、サイトさん。"
+    old "You're quicker-witted than I expected, for Saito.{#ch4_1_019}"
+    new "サイトにしては思ったより機転が利くわね。"
+    old "Ahaha, thank you.{#ch4_1_020}"
+    new "あはは、ありがとうございます。"
+    old "Did you say something?{#ch4_1_021}"
+    new "何か言ったかしら？"
+    old "No, nothing at all!{#ch4_1_022}"
+    new "いいえ、なんでもありません！"
+    old "By the way, is my glare really that harsh?{#ch4_1_023}"
+    new "ちなみに、わたくしの目つきって、そんなにきついかしら？"
+    old "You heard my inner voice, didn't you?!{#ch4_1_024}"
+    new "心の声、聞こえてるし！"
+    old "I'm going to punish you properly, so come over here a moment!{#ch4_1_025}"
+    new "たっぷりお仕置きしてあげるからちょっとこっちに来なさい！"
+    old "Eh, wait! I'm sorry, I apologize!{#ch4_1_026}"
+    new "えっ、ちょっと！ごめんなさい、謝りますから！"
+    old "Never mind that, come here!{#ch4_1_027}"
+    new "いいから来なさい！"
+    old "Saito-san, let's just be honest about this.{#ch4_1_028}"
+    new "サイトさんここは素直に行きましょうね。"
+    old "What?! Not Sister Cattleya too?!{#ch4_1_029}"
+    new "ええっ、カトレアお姉さんまで！？"
+    old "Ow, ouch! Please don't pull my ear!{#ch4_1_030}"
+    new "いてっ、いててっ！耳を引っ張るのは勘弁してください！"
+    old "Hmph. Well, Louise can't hear us here, so I suppose it's all right.{#ch4_1_031}"
+    new "ふん、ここならルイズには聞こえないだろうからいいかしら。"
+    old "Indeed.{#ch4_1_032}"
+    new "そうですわね。"
+    old "Huh? What do you mean…?{#ch4_1_033}"
+    new "え？それってどういう……。"
+    old "You're slow. I brought you here to explain how this book's world works.{#ch4_1_034}"
+    new "鈍いわね。この本の世界観の説明をしようと、こっちに連れてきたのよ。"
+    old "I see, that's how it is… We couldn't exactly discuss it openly in front of Louise, could we?{#ch4_1_035}"
+    new "なるほど、そういうことですか……。さすがにルイズの前で堂々と話をするわけにはいきませんものね。"
+    old "So, what's the situation in this world?{#ch4_1_036}"
+    new "それで、この世界はどんなことになってるんですか？"
+    old "Apparently, the three of us sisters are supposed to be phantom thieves.{#ch4_1_037}"
+    new "どうやら、わたしたち三姉妹は、怪盗をしているらしいの。"
+    old "P-phantom thieves?! And a beautiful trio of sisters at that? Wait, phantom thieves are… criminals, aren't they?!{#ch4_1_038}"
+    new "か、怪盗！？しかも美人三姉妹？って、怪盗って……犯罪じゃないですか！"
+    old "Shh! You're too loud!{#ch4_1_039}"
+    new "しーっ！声が大きいわよ！"
+    old "Sorry…{#ch4_1_040}"
+    new "すいません……。"
+    old "It's unbearable to think of myself as a common thief, but…{#ch4_1_041}"
+    new "わたくしがこそ泥だなんて、耐え難い屈辱ですけれど……。"
+    old "This is only a fictional story. I'll just have to put up with it.{#ch4_1_042}"
+    new "あくまでこれは架空の話。我慢することにしますわ。"
+    old "And tonight, we're supposed to steal a certain treasure.{#ch4_1_043}"
+    new "それで、わたしたちは今夜、ある財宝を盗みに行くことになっているんです。"
+    old "I see. So tonight's the night. And what's my role in all this?{#ch4_1_044}"
+    new "なるほど。その決行日が今夜、と。で、俺は何をする役なんですか？"
+    old "Looks like you're supporting the three sisters. Work hard for Louise's sake.{#ch4_1_045}"
+    new "三姉妹をサポートする役みたいね。ルイズの為にしっかり働きなさい。"
+    old "Oh—yes, understood. I'll do my best.{#ch4_1_046}"
+    new "あ、はい、分かりました。頑張ります。"
+    old "Yes, please do your best.{#ch4_1_047}"
+    new "はい、頑張って下さいね。"
+    old "Yes, I'll do my best~{#ch4_1_048}"
+    new "はい、頑張りますぅ～。"
+    old "Honestly, I hate making Louise do something so dangerous, but there's no other way to finish the book.{#ch4_1_049}"
+    new "ルイズにこんな危ない真似をさせるのは正直心苦しいけれど、本を完結させる為には他の方法はないしね。"
+    old "I'm sure you understand, but if Louise were to get hurt even slightly…{#ch4_1_050}"
+    new "分かってるとは思うけど、ルイズに万が一にでも怪我なんてさせたら……。"
+    old "Y-yes! I understand perfectly!{#ch4_1_051}"
+    new "は、はいっ！重々承知しております！"
+    old "I, Hiraga Saito, will risk my life to protect Louise!{#ch4_1_052}"
+    new "この平賀　才人、命を賭けてルイズを守って見せます！"
+    old "Well, risking your life for your master is only natural for a familiar.{#ch4_1_053}"
+    new "ま、命を賭けて主を守るのは使い魔として当然だけれどね。"
+    old "Saito-san, please take care of us.{#ch4_1_054}"
+    new "サイトさん、よろしくお願いします。"
+    old "Yes, leave it to me!{#ch4_1_055}"
+    new "はい、任せて下さい！"
+    old "There you are. Saito, what are you slacking off for?{#ch4_1_056}"
+    new "あっ、ここにいたのね。サイト、なにサボってるのよ！"
+    old "No, I wasn't really slacking off, was I?{#ch4_1_057}"
+    new "いや、別にサボってたわけじゃないぞ？"
+    old "What else would you call sneaking out back and chatting with my sisters?{#ch4_1_058}"
+    new "裏に引っ込んでお姉さま達と話してるのがサボってる以外のなんだって言うの？"
+    old "You didn't… h-h-hit on my sisters, did you?{#ch4_1_059}"
+    new "まさか、お姉さま達をく、く、く、口説いたりなんて……してないわよね？"
+    old "I… I mean… nobody's ever done that to me…{#ch4_1_060}"
+    new "わ、わたしだって……その……されたことないのに……。"
+    old "D-don't be ridiculous! Why would I do that?{#ch4_1_061}"
+    new "ば、馬鹿なこと言うなよ！なんで俺がそんなことするんだよ！"
+    old "What do you mean, ridiculous? You're the ridiculous one!{#ch4_1_062}"
+    new "馬鹿とはなによ！馬鹿はあんたの方じゃない！"
+    old "Anyway, you're the apprentice, so you have to work harder than everyone else at the café, got it?{#ch4_1_063}"
+    new "とにかく、サイトは見習いなんだから、喫茶店の仕事だってみんなより頑張らないといけないのよ？"
+    old "I'm an apprentice? Of what—the phantom thieves?{#ch4_1_064}"
+    new "俺が見習い？もしかして……怪盗の？"
+    old "What else would there be?{#ch4_1_065}"
+    new "他に何があるって言うのよ？"
+    old "Oh. Right. I'm the apprentice…{#ch4_1_066}"
+    new "あ、そう。俺、見習いなんだ……。"
+    old "I mean, do phantom thieves even have apprentices?{#ch4_1_067}"
+    new "って言うか、怪盗に見習いなんてあるのか？"
+    old "Stop complaining and get moving, will you?!{#ch4_1_068}"
+    new "文句ばっかり言ってないで、さっさと行きなさーーーい！"
+    old "Ye-yes!{#ch4_1_069}"
+    new "はぃぃぃぃぃぃっ！"
+    old "Sorry to keep you waiting. Welcome~{#ch4_1_070}"
+    new "お待たせしました。いらっしゃいませ～。"
+    old "My, aren't the usual beautiful three sisters going to greet me today?{#ch4_1_071}"
+    new "おや、いつもの美人三姉妹は今日は出迎えてくれないのかい？"
+    old "Being greeted by such a scruffy guy makes me want to turn right back around.{#ch4_1_072}"
+    new "こんなむさ苦しい男に挨拶されるなんて、このまま帰りたくなってしまうね。"
+    old "Gah! Guiche! What are you doing here?{#ch4_1_073}"
+    new "げっ、ギーシュ！なにしに来たんだよ。"
+    old "I'm the assistant. I just followed my superior here.{#ch4_1_074}"
+    new "ぼくは助手だからね。上司の後をついて来ただけさ。"
+    old "Superior? Who's your superior?{#ch4_1_075}"
+    new "上司？上司って誰だよ。"
+    old "…Me.{#ch4_1_076}"
+    new "……わたし。"
+    old "Tabitha! So you came too, Tabitha.{#ch4_1_077}"
+    new "タバサ！タバサも来てたのか。"
+    old "But what on earth is that outfit for?{#ch4_1_078}"
+    new "でも、その格好は一体なんの役なんだ？"
+    old "…Lend me your ear.{#ch4_1_079}"
+    new "……耳、貸して。"
+    old "Oh. Is it an embarrassing role you can't tell everyone about?{#ch4_1_080}"
+    new "なんだ、みんなに聞かせられないような恥ずかしい役なのか？"
+    old "No.{#ch4_1_081}"
+    new "違う。"
+    old "Then what is it?{#ch4_1_082}"
+    new "じゃあ、なんだよ。"
+    old "A detective.{#ch4_1_083}"
+    new "刑事。"
+    old "Hah!? You mean you're supposed to catch Louise and the others?{#ch4_1_084}"
+    new "はぁっ！？それって、ルイズ達を捕まえる役ってことか？"
+    old "Yes.{#ch4_1_085}"
+    new "そう。"
+    old "Which means Louise and I have to outsmart you, doesn't it?{#ch4_1_086}"
+    new "ってことは、俺とルイズ達がタバサを出し抜かないといけないってことだよな？"
+    old "It does.{#ch4_1_087}"
+    new "そうなる。"
+    old "Tabitha's brains plus my intellect—together, we're unbeatable. Don't think you can get through us.{#ch4_1_088}"
+    new "タバサの頭脳に加え、ぼくの知性が組み合わされるんだ。君には絶対突破できないと思うな。"
+    old "You look deep in thought. Well, I can't go easy on you, but I'm looking forward to our showdown.{#ch4_1_089}"
+    new "ずいぶん、悩んでいるようだね。まぁ、手加減はできないが、対決を楽しみにしてるよ。"
+    old "Ah… yes.{#ch4_1_090}"
+    new "あ、ああ……。"
+    old "Hey, Saito! Did you take their order?{#ch4_1_091}"
+    new "ちょっとサイト！注文は取ったの？"
+    old "Ah… um, what would you like?{#ch4_1_092}"
+    new "あ……えっと、ご注文は？"
+    old "A cake set. Mont Blanc and a Darjeeling second flush.{#ch4_1_093}"
+    new "ケーキセット。モンブランとダージリンのセカンドフラッシュ。"
+    old "I'll have the Darjeeling first flush. That's the fancier one, isn't it?{#ch4_1_094}"
+    new "ぼくはダージリンのファーストフラッシュで。こちらのほうが高級なんだろ？"
+    old "Got it. Order up!{#ch4_1_095}"
+    new "了解。注文入ります！"
+    old "I heard you. You don't have to shout for me to know.{#ch4_1_096}"
+    new "聞こえたわよ。そんな大きな声出さなくても分かるわ。"
+    old "Oh. Really? Sorry…{#ch4_1_097}"
+    new "あ、そう？すまん……。"
+    old "Honestly, apprentices are such a handful. Just don't hold us back, okay?{#ch4_1_098}"
+    new "まったく、これだから見習いは困るのよね。わたしたちの足を引っ張らないでね。"
+    old "Ugh… I'll try my best.{#ch4_1_099}"
+    new "うぐ……。なるべく頑張るよ。"
+    old "And yet… that man is hopeless, isn't he…{#ch4_1_100}"
+    new "それにしても……。あの男、だめね……。"
+    old "Huh? What do you mean?{#ch4_1_101}"
+    new "は？何がですか？"
+    old "Darjeeling's second flush is considered the finest, you know.{#ch4_1_102}"
+    new "ダージリンはセカンドフラッシュが最高級とされているのよ。"
+    old "Choosing it just because it's called 'first'—what an amateur.{#ch4_1_103}"
+    new "ファーストという名前で選ぶなんてとんだ素人ね。"
+    old "Hah… I see… Well, that's just like him.{#ch4_1_104}"
+    new "はぁ……。そうなんですか……。ま、あいつらしいな。"
+    old "Saito, what are you doing? Hurry up!{#ch4_1_105}"
+    new "サイト、何してるの！早く来なさい！"
+    old "Ah, Louise… Sorry, I haven't finished cleaning yet.{#ch4_1_106}"
+    new "ああ、ルイズか……。すまん、まだ掃除が終わって無いんだ。"
+    old "It's time to gather! The others are already assembled. Hurry!{#ch4_1_107}"
+    new "集合の時間よ！すでにお姉さま達も集まってるわ。早く来なさい！"
+    old "Ah, was it that time already? My bad, my bad.{#ch4_1_108}"
+    new "あ、もうそんな時間だったのか。悪い悪い。"
+    old "Honestly… What do you think you're doing, keeping me waiting?{#ch4_1_109}"
+    new "まったく……。わたしを待たせるなんてどういうつもりなのかしら？"
+    old "I'll be right there as soon as I put away the cleaning supplies.{#ch4_1_110}"
+    new "掃除道具を片付けたらすぐに行くよ。"
+    old "Then hurry up.{#ch4_1_111}"
+    new "早くしなさいよね。"
+    old "Tch, who does she think she is? She's acting just like the usual Louise.{#ch4_1_112}"
+    new "ちぇっ、何様のつもりだよ。あれじゃあ、いつものルイズと変わらないじゃないか。"
+    old "…Though I suppose that's all right too…{#ch4_1_113}"
+    new "……それはそれでいいのか……。"
+    old "Sorry to keep you waiting…{#ch4_1_114}"
+    new "おまたせ……。"
+    old "You're late! For an apprentice, you sure kept us waiting!{#ch4_1_115}"
+    new "遅いっ！見習いのくせに待たせ過ぎよ！"
+    old "Ah, yes, sorry. B-but… um…{#ch4_1_116}"
+    new "あ、うん、すまん。し、しかし……その……。"
+    old "What's wrong?{#ch4_1_117}"
+    new "なに、どうしたの？"
+    old "Is something the matter?{#ch4_1_118}"
+    new "どうかしたんですか？"
+    old "Ugh—not just Louise, but the sisters are dressed like that too?{#ch4_1_119}"
+    new "うっ、ルイズだけじゃなくてお姉さん達までその格好なのか？"
+    old "W-what? Don't stare at me like that.{#ch4_1_120}"
+    new "な、なによ。あんまりじろじろ見ないでよ。"
+    old "I can't help it—wait, why are you dressed like that anyway?!{#ch4_1_121}"
+    new "いや、そう言われても……って、なんでそんな格好してるんだよ！"
+    old "Why? Because we're phantom thieves, of course!{#ch4_1_122}"
+    new "なんでって……怪盗なんだから仕方ないでしょ！"
+    old "Wear something more decent! You stand out too much!{#ch4_1_123}"
+    new "もう少しまともな格好しろよ！目立ちすぎだろ！"
+    old "What? Are you trying to find fault with my design?{#ch4_1_124}"
+    new "なによ、わたしのデザインにケチつけるつもり？"
+    old "Did Louise design that?{#ch4_1_125}"
+    new "それ、ルイズがデザインしたのか？"
+    old "That's what I've been telling you.{#ch4_1_126}"
+    new "だからそう言ってるじゃない。"
+    old "The design isn't bad. No—it's actually good.{#ch4_1_127}"
+    new "デザインは悪くない。いや、むしろいい。"
+    old "But a phantom thief isn't supposed to be found, you know?{#ch4_1_128}"
+    new "でもな、怪盗は見つかっちゃだめなんだぞ？"
+    old "Dressing so flashily makes you easier to spot, doesn't it?{#ch4_1_129}"
+    new "そんな派手な格好したら見つかりやすいじゃないか。"
+    old "I-it's fine. As long as we don't get found, that's all that matters.{#ch4_1_130}"
+    new "だ、大丈夫よ。見つからなければいいんだから。"
+    old "No, that's not the point…{#ch4_1_131}"
+    new "いや、そういう問題じゃ……。"
+    old "…Saito?{#ch4_1_132}"
+    new "……サイト？"
+    old "Eep!? It's nothing!{#ch4_1_133}"
+    new "はぃぃっ！？なんでもありません！"
+    old "As long as you understand.{#ch4_1_134}"
+    new "分かればよろしい。"
+
+
+
+
+
+# part 4_2: canonical JA lines 609-1010, scenes 0037-0039
+    old "It's hard to know where to look, isn't it?!{#ch4_2_001}"
+    new "目のやり場に困るだろ！"
+
+    old "There's no helping it—this is the phantom thief costume.{#ch4_2_002}"
+    new "仕方ないでしょ、これが怪盗のコスチュームなんだから。"
+
+    old "It really is embarrassing!{#ch4_2_003}"
+    new "やっぱり恥ずかしい！"
+
+    old "Don't say it's embarrassing!{#ch4_2_004}"
+    new "恥ずかしいって言うな－！"
+
+    old "Guh!{#ch4_2_005}"
+    new "げふぅっ！"
+
+    old "My, my. Louise, Saito—shall we get back to our conversation?{#ch4_2_006}"
+    new "あらあら。ルイズ、サイトさん。そろそろ話を続けてもいいかしら？"
+
+    old "Yes, Sister!{#ch4_2_007}"
+    new "はい、お姉さま！"
+
+    old "Ah, sorry.{#ch4_2_008}"
+    new "あ、すいません。"
+
+    old "If we're phantom thieves, I guess it can't be helped.{#ch4_2_009}"
+    new "怪盗なんだったら、仕方ないな。"
+
+    old "What? Do you have some complaint?{#ch4_2_010}"
+    new "なによ、なにか不満でもあるの？"
+
+    old "Hey, don't stare at me like that—it's embarrassing.{#ch4_2_011}"
+    new "なによ、そんなにじろじろ見ないでよ。恥ずかしいじゃない。"
+
+    old "Hey, Tiny Louise. Hurry up and move the story along.{#ch4_2_012}"
+    new "こら、チビルイズ。いいから早く話を進めなさい。"
+
+    old "Okaaay.{#ch4_2_013}"
+    new "はーい。"
+
+    old "So, what exactly are we stealing?{#ch4_2_014}"
+    new "それで、一体何を盗むんだ？"
+
+    old "The biggest sapphire in the world. I hear it's been brought to the museum.{#ch4_2_015}"
+    new "世界で一番大きいサファイヤよ。今、美術館に持ち込まれているらしいの。"
+
+    old "So stealing that is our objective this time, is it?{#ch4_2_016}"
+    new "それを盗むのが今回の目的ってことね。"
+
+    old "I wonder if I can do it too…?{#ch4_2_017}"
+    new "わたしにも出来るかしら……？"
+
+    old "What are you saying, Sister Cattleya? There's nothing impossible for us three sisters!{#ch4_2_018}"
+    new "なに言ってるの、カトレアお姉さま。わたしたち三姉妹に不可能はないのよ！"
+
+    old "We've always pulled through together, haven't we?!{#ch4_2_019}"
+    new "今までだって、力を合わせて乗り越えてきたじゃない！"
+
+    old "Huh? So I don't get to play any part at all?{#ch4_2_020}"
+    new "あれ？俺は全然活躍してないわけ？"
+
+    old "Of course. You're a rookie on your first day. You okay in the head?{#ch4_2_021}"
+    new "当たり前でしょ。あんた、今日初めての見習いなのよ。頭大丈夫？"
+
+    old "Ah… right, yeah.{#ch4_2_022}"
+    new "あ、そうだよな……。"
+
+    old "Depending on how you do this time, I'll promote you from apprentice to assistant. Do your best.{#ch4_2_023}"
+    new "今回の働き次第では、見習いから助手に格上げしてあげるわ。がんばりなさい。"
+
+    old "Yeah, yeah.{#ch4_2_024}"
+    new "へいへい。"
+
+    old "All right, let's go, then!{#ch4_2_025}"
+    new "よし、それじゃあ行くわよ！"
+
+    old "Here it is. The blue sapphire is right here.{#ch4_2_026}"
+    new "ここよ。ここにブルーのサファイヤがあるの。"
+
+    old "Whoa, this museum's pretty huge.{#ch4_2_027}"
+    new "へぇ、結構でかい美術館だな。"
+
+    old "I don't see any guards, do you?{#ch4_2_028}"
+    new "警備の人が見当たらないですね。"
+
+    old "How convenient. Let's walk in openly, straight through the front.{#ch4_2_029}"
+    new "都合がいいわ。正々堂々、真正面から入りましょ。"
+
+    old "Wait a sec! That's not how a phantom thief does it!{#ch4_2_030}"
+    new "ちょっと待って！それじゃ怪盗にならないだろ！"
+
+    old "Besides, a phantom thief hardly suits me! Why must I sneak about like this?!{#ch4_2_031}"
+    new "大体、怪盗なんてわたくしには似合わないの！どうしてこのわたくしがこんなこそこそしなくちゃいけないのよ！"
+
+    old "And it's all your fault, Tiny Louise!{#ch4_2_032}"
+    new "それもこれもあんたのせいよ、チビルイズ！"
+
+    old "Eek, eek~! Stop it, Sister~!{#ch4_2_033}"
+    new "いひゃい、いひゃい～！やめへぇ～お姉さふぁ～！"
+
+    old "Sister, if you make so much noise, we'll be found, you know?{#ch4_2_034}"
+    new "お姉さま、あまり騒がしくすると見つかってしまいますよ？"
+
+    old "Yes, yes… I lost my composure, didn't I?{#ch4_2_035}"
+    new "そ、そうね。ついつい取り乱してしまったわ。"
+
+    old "So, do we break in through the back door or a window? Louise, do you have any tools?{#ch4_2_036}"
+    new "それじゃあ、裏口か、窓から侵入します？ルイズ、何か道具はないのか？"
+
+    old "The tools are in your bag, aren't they? What did you think that backpack was for?{#ch4_2_037}"
+    new "道具はサイトに持たせてあるでしょ。そのリュックはなんだと思ってたの？"
+
+    old "Ah, right. Now that you mention it, yeah.{#ch4_2_038}"
+    new "あ、そうか。そういやそうだったな。"
+
+    old "Let's see, glass cutter… and. What's this, a rope ladder? And… a rope with grappling hooks, I guess.{#ch4_2_039}"
+    new "えっと、ガラス切りは……と。なんだこりゃ、縄ばしご？あとは……かぎ爪のついたザイルか。"
+
+    old "Huh? Is this all that's in here?{#ch4_2_040}"
+    new "あれ？これだけしか入ってないぞ？"
+
+    old "Is something wrong?{#ch4_2_041}"
+    new "何か問題でもあるの？"
+
+    old "How are we supposed to sneak in with just this? Don't you at least have lockpicks?{#ch4_2_042}"
+    new "これだけでどうやって忍び込むんだよ。せめてピッキングの道具とかないのか？"
+
+    old "What's that? I've never even heard of such a thing.{#ch4_2_043}"
+    new "なによそれ。そんな道具聞いたこともないわ。"
+
+    old "What sort of tool is a lockpick?{#ch4_2_044}"
+    new "ピッキングの道具というのは、どんな道具なんですか？"
+
+    old "It's a tool for opening a lock without a key.{#ch4_2_045}"
+    new "カギを使わずに錠前を開ける道具です。"
+
+    old "Hold on—isn't that a crime?!{#ch4_2_046}"
+    new "ちょっと、それって犯罪じゃない！"
+
+    old "Shh! Sister, you're being too loud.{#ch4_2_047}"
+    new "しーっ！お姉さま、声が大きいですわよ。"
+
+    old "Oh, I'm sorry. But I simply cannot do anything so criminal!{#ch4_2_048}"
+    new "あら、ごめんなさい。でも、そんな犯罪者まがいのことなんて、わたくしには出来ません！"
+
+    old "I mean, being a phantom thief is already a crime, isn't it?…{#ch4_2_049}"
+    new "いや、怪盗って時点で既に犯罪だと思うんだけどな……。"
+
+    old "Oh, stop fussing. If a phantom thief breaks into a mansion, they come in through the roof, obviously.{#ch4_2_050}"
+    new "もうなにごちゃごちゃ言ってるのよ。怪盗が屋敷に入るなら、屋根からに決まってるじゃない。"
+
+    old "Through the roof is… standard, huh?…{#ch4_2_051}"
+    new "屋根って決まってるんだ……。"
+
+    old "Yes, it's standard. So hurry up.{#ch4_2_052}"
+    new "そうよ、決まってるのよ。だから、早くして。"
+
+    old "Huh? Do what?{#ch4_2_053}"
+    new "は？なにを？"
+
+    old "Make a path to the roof with that rope, of course.{#ch4_2_054}"
+    new "だから、そのザイルで屋根に行く道を作るのよ。"
+
+    old "Me?{#ch4_2_055}"
+    new "俺が？"
+
+    old "Who else is there?{#ch4_2_056}"
+    new "他に誰がいるの？"
+
+    old "Fine, fine. I got it.{#ch4_2_057}"
+    new "はいはい、分かりましたよ。"
+
+    old "Saito, is anyone down there?{#ch4_2_058}"
+    new "サイト、下には誰もいないの？"
+
+    old "Yeah, looks clear. You can come down now.{#ch4_2_059}"
+    new "ああ、大丈夫みたいだ。もう降りてきてもいいぞ。"
+
+    old "All right. Come on, Louise, go on down.{#ch4_2_060}"
+    new "分かったわ。ほらルイズ、行きなさい。"
+
+    old "Eh? Kyaaaa—!{#ch4_2_061}"
+    new "えっ、きゃぁぁぁぁぁっ！"
+
+    old "Whoa, you idiot! I told you not to shout—guh!{#ch4_2_062}"
+    new "わっ、馬鹿！大声出すなって……ぎゃふん！"
+
+    old "Ow, ow… Looks like we made it inside, anyway.{#ch4_2_063}"
+    new "あいたた……。なんとか潜入出来たみたいね。"
+
+    old "Ouch… Hmm? Something rough and familiar under my hand.{#ch4_2_064}"
+    new "いてて……。ん、なんだ？触り心地に覚えのあるごつごつした感覚。"
+
+    old "Saaaito? What do you think you're doing?{#ch4_2_065}"
+    new "サーイートー？あなた、今何をしているのかしら？"
+
+    old "Eh… eep!? If I'm not mistaken, that's Louise's chest!?{#ch4_2_066}"
+    new "えっ……ひっ！？なにかと思ったら、ルイズの胸か！？"
+
+    old "Louise's… chest?{#ch4_2_067}"
+    new "ルイズの……胸？"
+
+    old "Y-you… you've been muttering about something rough and going 'eep' and stuff…{#ch4_2_068}"
+    new "あ、あんた……さっきからごつごつしてるとかひっ、とか言ったりとか……。"
+
+    old "Nice nerve you've got there.{#ch4_2_069}"
+    new "いい根性してるじゃない。"
+
+    old "No, it's just… force majeure, okay?!{#ch4_2_070}"
+    new "いや、これはその……不可抗力だろ！"
+
+    old "E-even if touching my chest was, by some mistake, by chance, force majeure…{#ch4_2_071}"
+    new "わ、わたしの胸を触るのが万が一、何かの間違いで、偶然、不可抗力だとしても……。"
+
+    old "But that reaction of yours was no force majeure, was it?{#ch4_2_072}"
+    new "その感想は、不可抗力じゃないわよねぇ？"
+
+    old "Ah… Ha-ha. Maybe you're right.{#ch4_2_073}"
+    new "あ……。あはは、そ、そうかもしれないな。"
+
+    old "Y-you…!{#ch4_2_074}"
+    new "こ、この……！"
+
+    old "Louise, don't get too angry.{#ch4_2_075}"
+    new "ルイズ、あんまり怒ってはだめ。"
+
+    old "Sister Cattleya!{#ch4_2_076}"
+    new "カトレアお姉さま！"
+
+    old "Honestly, if you shout like that, the guards might find us.{#ch4_2_077}"
+    new "まったく、そんなに大声出したら、警備の者に見つかるかもしれないでしょ？"
+
+    old "B-but…{#ch4_2_078}"
+    new "で、でも……。"
+
+    old "Landing from a height is nothing if you use magic, is it?{#ch4_2_079}"
+    new "高いところからの着地くらい、魔法を使えば造作もないことよ？"
+
+    old "And you still can't even do that… When we get home, I'll train you properly. Brace yourself!{#ch4_2_080}"
+    new "それすら未だに出来ないなんて……帰ったらしごいてあげるから、覚悟しなさい！"
+
+    old "Yes…{#ch4_2_081}"
+    new "はい……。"
+
+    old "Phew. Well, we did manage to break in.{#ch4_2_082}"
+    new "ふぅ。とりあえず、なんとか潜入出来たな。"
+
+    old "Right. Let's split up and look for the sapphire.{#ch4_2_083}"
+    new "そうね。じゃあ、手分けしてサファイヤを探すわよ。"
+
+    old "Wouldn't it be better if we stuck together?{#ch4_2_084}"
+    new "一緒に行動した方が良くないか？"
+
+    old "What are you talking about? We don't know where it is, so splitting up will be faster.{#ch4_2_085}"
+    new "何言ってるの。どこにあるのか分からないんだから、別れた方が早いじゃない。"
+
+    old "Didn't you check where it might be?{#ch4_2_086}"
+    new "どこにあるのか調べてないのかよ。"
+
+    old "S-shut up. I'm not used to this, so of course I don't know.{#ch4_2_087}"
+    new "う、うるさいわね。慣れてないんだから仕方ないじゃない。"
+
+    old "The path splits four ways here. I'll search this way.{#ch4_2_088}"
+    new "ちょうど道が４方向に分かれているわね。わたくしはこちらから探してみるわ。"
+
+    old "Then I'll take this path.{#ch4_2_089}"
+    new "では、わたしはこの道から探して行きますね。"
+
+    old "I'll go down this one.{#ch4_2_090}"
+    new "わたしはこっちの道を行くわ。"
+
+    old "Then I'll take the one that's left.{#ch4_2_091}"
+    new "それじゃ、俺は残った道から探しに行くよ。"
+
+    old "If you find it, don't panic—tell everyone, okay?{#ch4_2_092}"
+    new "見つけたら焦らずみんなに連絡すること。いい？"
+
+    old "I know.{#ch4_2_093}"
+    new "分かってるよ。"
+
+    old "Oh, and Saito—watch out for sensors and things, okay?{#ch4_2_094}"
+    new "あと、サイト。センサーとかには気をつけてね。"
+
+    old "How exactly am I supposed to watch out?{#ch4_2_095}"
+    new "気をつけるってどうやって？"
+
+    old "Well, I suppose I'll just have to manage somehow.{#ch4_2_096}"
+    new "ま、どうにかするしかないんだよな。"
+
+    old "That's right. For a rookie, you're not half bad.{#ch4_2_097}"
+    new "そうよ。見習いにしてはなかなか分かってるじゃない。"
+
+    old "Gee, thanks.{#ch4_2_098}"
+    new "そりゃどーも。"
+
+    old "Is there something that can detect sensors or what?{#ch4_2_099}"
+    new "センサーを見破る道具とかあるのか？"
+
+    old "No, there isn't. But you'll just have to figure that much out yourself.{#ch4_2_100}"
+    new "ないわよ。でも、そのくらい自分で見つけなさい。"
+
+    old "Yeah… I already went through the backpack, didn't I?{#ch4_2_101}"
+    new "そうだよな……。リュックの中はさっき探したもんな。"
+
+
+# part 4_3: JA lines 1011-1608 (inline tags keep old keys unique)
+    old "There's no way I can. I don't even know where the sensors are.{#ch4_3_001}"
+    new "出来るわけないだろ。センサーがどこにあるのかも分からないのに。"
+
+    old "At this rate, you'll never escape being an apprentice, you know?{#ch4_3_002}"
+    new "そんなことじゃ、見習いから脱出出来ないわよ？"
+
+    old "Before that, I just hope we can get out of this museum in one piece.{#ch4_3_003}"
+    new "その前に、この美術館から無事脱出出来るといいんだけどな。"
+
+    old "Good grief, giving up before you've even started! Think for yourself and do something!{#ch4_3_004}"
+    new "もうっ、やる前から諦めてどうするのよ！自分で考えてなんとかしなさい！"
+
+    old "Heeeey.{#ch4_3_005}"
+    new "へーい。"
+
+    old "Well then, see you later.{#ch4_3_006}"
+    new "それじゃ、また後でね。"
+
+    old "Yeah. Call me right away if anything happens, okay?{#ch4_3_007}"
+    new "ああ。何かあったらすぐに呼べよ？"
+
+    old "Yes. Well, see you.{#ch4_3_008}"
+    new "ええ。それじゃ。"
+
+    old "…She's gone. All right, I'll go too, then!{#ch4_3_009}"
+    new "……行ったか。よし、俺も行くか！"
+
+    old "I found it!{#ch4_3_010}"
+    new "見つけたわ！"
+
+    old "Louise, the sapphire's been found!?{#ch4_3_011}"
+    new "ルイズ、サファイヤが見つかったって！？"
+
+    old "Shh! You're too loud!{#ch4_3_012}"
+    new "しーっ！声が大きいわよ！"
+
+    old "Ah, sorry…{#ch4_3_013}"
+    new "あ、悪い……。"
+
+    old "Fufu. Louise, you're rather loud yourself, aren't you?{#ch4_3_014}"
+    new "ふふっ。ルイズも声が大きいわよ？"
+
+    old "Ah, sorry! Really, it's all Saito's fault that I got scolded.{#ch4_3_015}"
+    new "あっ、ごめんなさい！もう、サイトのせいで怒られちゃったじゃない。"
+
+    old "It's my fault? Well, whatever…{#ch4_3_016}"
+    new "俺のせいなのか？ま、いいけどさ……。"
+
+    old "So, where's the sapphire?{#ch4_3_017}"
+    new "それで、サファイヤはどこ？"
+
+    old "Over there. It's in that case.{#ch4_3_018}"
+    new "あそこよ。あのケースに入ってるわ。"
+
+    old "I see. It's lit up, so it's easy to spot.{#ch4_3_019}"
+    new "なるほど、ライトアップされてるから分かりやすいな。"
+
+    old "Then let's hurry up and take it back.{#ch4_3_020}"
+    new "それじゃ、さっさと持って帰るわよ。"
+
+    old "Yes, quite.{#ch4_3_021}"
+    new "そうですね。"
+
+    old "Then I'll open the case, okay?{#ch4_3_022}"
+    new "それじゃ、ケースを開けるわよ？"
+
+    old "Open it slowly, okay? If the alarm goes off the moment you open it, we're in trouble.{#ch4_3_023}"
+    new "ゆっくり開けろよ？開けた途端、警報が鳴ったら大変だからな。"
+
+    old "It's fine. I wouldn't make a mistake like that.{#ch4_3_024}"
+    new "大丈夫、そんなヘマしないもの。"
+
+    old "But isn't it the kind of thing that makes a noise when you open it?{#ch4_3_025}"
+    new "でも、こういうのって、開けたら鳴るものではないんですか？"
+
+    old "The security system had been shut off by someone. So even if you open it normally, it shouldn't go off.{#ch4_3_026}"
+    new "警備システムは何者かに切られていたわ。だから、普通に開けてもきっと鳴らないはず。"
+
+    old "It seems Sister's right. I opened it and the alarm didn't go off.{#ch4_3_027}"
+    new "お姉さまの言う通りみたい。開けてみたけど警報は鳴らないわ。"
+
+    old "Sure enough, it's not going off.{#ch4_3_028}"
+    new "確かに鳴らないな。"
+
+    old "Here it is. No doubt about it—it's the real sapphire.{#ch4_3_029}"
+    new "これね。間違いないわ、本物のサファイヤよ。"
+
+    old "I see. Then let's get out of here quickly…{#ch4_3_030}"
+    new "そうか。それじゃあさっさとここから脱出……。"
+
+    old "Hahahahahaha!{#ch4_3_031}"
+    new "はーっはっはっはっはっはっ！"
+
+    old "Wh-Who's there!? Where are you!?{#ch4_3_032}"
+    new "だ、誰っ！？どこにいるの！？"
+
+    old "Up on that pillar!{#ch4_3_033}"
+    new "あの柱の上だ！"
+
+    old "That's far enough, you three sisters led by the phantom thief Louise! I see right through your misdeeds!{#ch4_3_034}"
+    new "そこまでだ、怪盗ルイズ率いる３姉妹！君たちの悪事はぼくにはお見通しなのだよ！"
+
+    old "That voice… is it Guiche!?{#ch4_3_035}"
+    new "その声は……ギーシュか！"
+
+    old "Guiche!? He always, always shows up to interfere…!{#ch4_3_036}"
+    new "ギーシュ！？くっ、いつもいつも邪魔してくれちゃって……！"
+
+    old "Hold on—I'm not counted in that number!{#ch4_3_037}"
+    new "待て、人数に俺が入ってないぞ！"
+
+    old "Counting an apprentice among them is an insult to the phantom thief Louise, isn't it?{#ch4_3_038}"
+    new "見習いを頭数に入れるなんて、怪盗ルイズに失礼じゃないか？"
+
+    old "Hmph. At least you understand that much.{#ch4_3_039}"
+    new "ふんっ、そう言うところだけは分かってるじゃない。"
+
+    old "As long as I, Guiche de Gramont, am here, evil will never triumph!{#ch4_3_040}"
+    new "このギーシュ・ド・グラモンがいる限り、悪の栄えた試しはない！"
+
+    old "You say that every time, but you've never actually caught us once.{#ch4_3_041}"
+    new "それ、毎回言ってるけど、一度も捕まえられたことないじゃない。"
+
+    old "Silence! Today I'll catch you for sure! So stay right there!{#ch4_3_042}"
+    new "うるさい、今日こそ捕まえてやる！だから、そこで待っていたまえ！"
+
+    old "You're not going to tell me you can't jump down from there, are you?{#ch4_3_043}"
+    new "まさかお前、そこから飛び降りられないとか言うんじゃないだろうな？"
+
+    old "You're such an idiot. Jump down from there and you'd injure your legs, wouldn't you?{#ch4_3_044}"
+    new "馬鹿だなぁ、きみは。こんなところから飛び降りたら、足をケガしてしまうじゃないか。"
+
+    old "He can't even climb down, yet he climbed up—what an idiot.{#ch4_3_045}"
+    new "下りられないくせに上がるなんて、あいつも馬鹿ね。"
+
+    old "Come on, Louise. Let's take the sapphire and go.{#ch4_3_046}"
+    new "ほらルイズ。さっさとサファイヤを持って帰りましょう。"
+
+    old "Yes, let's. …Eh?{#ch4_3_047}"
+    new "ええ、そうしましょう。……え？"
+
+    old "H-Hey, wait! Can't you wait until I get down…?{#ch4_3_048}"
+    new "お、おい、待ってくれよ。降りるまで待ってくれないのかい……。"
+
+    old "What's wrong, Louise? Huh? Is that… handcuffs?{#ch4_3_049}"
+    new "どうしたんだ、ルイズ？え？それって……手錠？"
+
+    old "Caught in the act—so I'm arresting you.{#ch4_3_050}"
+    new "現行犯だから逮捕。"
+
+    old "Cattleya? What's come over you?{#ch4_3_051}"
+    new "カトレア？一体どうしたの？"
+
+    old "I see! Louise, get away from her! That's not your sister!{#ch4_3_052}"
+    new "そうか！ルイズ、離れろ！そいつはお姉さんじゃない！"
+
+    old "It's me.{#ch4_3_053}"
+    new "わたし。"
+
+    old "Tabitha!? When did you switch places!?{#ch4_3_054}"
+    new "タバサ！？いつの間に入れ替わったんだ！？"
+
+    old "A secret.{#ch4_3_055}"
+    new "ないしょ。"
+
+    old "Is the real Sister Cattleya all right!?{#ch4_3_056}"
+    new "本物のカトレアお姉さまは無事なの！？"
+
+    old "Over there.{#ch4_3_057}"
+    new "そこ。"
+
+    old "Cattleya! Are you all right?{#ch4_3_058}"
+    new "カトレア！大丈夫？"
+
+    old "N-No… Sister? What… what happened to me…?{#ch4_3_059}"
+    new "う、ううん……お姉さま？わたし、一体……。"
+
+    old "Phew. I'm glad you're safe.{#ch4_3_060}"
+    new "ほっ、無事で良かった。"
+
+    old "Idiot, that's not 'good'! We can't escape with those handcuffs still on!{#ch4_3_061}"
+    new "馬鹿、良くねえよ。手錠かけたままじゃ、逃げられないだろ！"
+
+    old "The key to the handcuffs is right here.{#ch4_3_062}"
+    new "手錠のカギならここにある。"
+
+    old "How about you hand over that key?!{#ch4_3_063}"
+    new "そのカギを渡して貰おうか！"
+
+    old "No. If I were going to hand it over when asked, I wouldn't have put the handcuffs on in the first place.{#ch4_3_064}"
+    new "いや。言われて渡すなら、最初から手錠なんてかけない。"
+
+    old "Well, that's a fair point.{#ch4_3_065}"
+    new "ま、正論ね。"
+
+    old "Is this the time to be impressed?! Then I'll fight you for that key!{#ch4_3_066}"
+    new "感心してる場合ですか！だったら、そのカギを賭けて勝負だ！"
+
+    old "Tabitha! Fight me for that key!{#ch4_3_067}"
+    new "タバサ！そのカギを賭けて俺と勝負だ！"
+
+    old "Ah, there's Sylphid over there!{#ch4_3_068}"
+    new "あっ、あんなところにシルフィードが！"
+
+    old "What was that? Sylphid's here too?{#ch4_3_069}"
+    new "なんだって？シルフィードもいるのかい？"
+
+    old "…? I don't see her anywhere.{#ch4_3_070}"
+    new "……？どこにも見当たらないわよ？"
+
+    old "Lying won't work. Trying to create an opening won't work either.{#ch4_3_071}"
+    new "うそついてもだめ。隙を作ろうとしてもそうはいかない。"
+
+    old "Damn it. Then fight me for that key!{#ch4_3_072}"
+    new "くっ、こうなったらそのカギを賭けて、俺と勝負だ！"
+
+    old "All right.{#ch4_3_073}"
+    new "分かったわ。"
+
+    old "Damn. Even though I can't use magic, the pressure is incredible.{#ch4_3_074}"
+    new "くそっ。魔法が使えないにもかかわらず、すごいプレッシャーだ。"
+
+    old "Damn, at this rate…{#ch4_3_075}"
+    new "くそっ、このままでは……。"
+
+    old "Saito, here!{#ch4_3_076}"
+    new "サイトさん、これを！"
+
+    old "Oh, a baton! Thanks, Sister!{#ch4_3_077}"
+    new "おっ、警棒か！ありがと、お姉さん！"
+
+    old "With a weapon, I can manage something. Let's go, Tabitha!{#ch4_3_078}"
+    new "武器さえあればなんとかなる。行くぞ、タバサ！"
+
+    old "I won't let you get close that easily.{#ch4_3_079}"
+    new "そう簡単には近づかせない。"
+
+    old "I'll show you—I'll save Louise! Whaaaah!{#ch4_3_080}"
+    new "俺はルイズを助けてみせる！うおおおおおっ！"
+
+    old "Naive.{#ch4_3_081}"
+    new "甘い。"
+
+    old "Gah! Damn, I can't get close like this!{#ch4_3_082}"
+    new "ぐぁぁっ！くそっ、これじゃ近づけないっ！"
+
+    old "Saito, stop it! Don't worry about me—run!{#ch4_3_083}"
+    new "サイト、もうやめて！わたしに構わず逃げて！"
+
+    old "Heh, don't say stupid things. I came here to save you, didn't I? You think I'd abandon you over something like this?!{#ch4_3_084}"
+    new "へへ、馬鹿なこと言うなよ。俺はお前を助けに来てるんだぞ？この程度でお前を見捨てられるかっての！"
+
+    old "You're still getting up?{#ch4_3_085}"
+    new "まだ立ち上がるの？"
+
+    old "Of course! I'll definitely win!{#ch4_3_086}"
+    new "当たり前だ！俺は必ず勝つ！"
+
+    old "Idiot! If you charge in carelessly, you'll get blown away again!{#ch4_3_087}"
+    new "馬鹿っ！安易に突っ込んだら、また吹き飛ばされるわよ！"
+
+    old "Get blown away once more.{#ch4_3_088}"
+    new "もう一度吹き飛びなさい。"
+
+    old "Gwoooooh!{#ch4_3_089}"
+    new "ぐぉぉぉぉぉっ！"
+
+    old "Saitooo!{#ch4_3_090}"
+    new "サイトぉぉぉぉぉっ！"
+
+    old "He dodged that martial arts move… Don't tell me he's taking it head-on!?{#ch4_3_091}"
+    new "あの体術をかわした……。まさか、正面から受け止めてる！？"
+
+    old "…No way.{#ch4_3_092}"
+    new "……そんな。"
+
+    old "Now! Take thiiiiis!{#ch4_3_093}"
+    new "今だっ、でりゃぁぁぁぁぁっ！"
+
+    old "I give up…{#ch4_3_094}"
+    new "まいった……。"
+
+    old "Pant, pant, pant… I won, didn't I?{#ch4_3_095}"
+    new "はぁっ、はぁっ、はぁっ……。俺の勝ちだな。"
+
+    old "Wh-What? Tabitha lost!? Ooh, you'll remember this!{#ch4_3_096}"
+    new "なっ、タバサが負けるなんて！？お、覚えているがいい！"
+
+    old "He's certainly quick when it comes to running away.{#ch4_3_097}"
+    new "あいつ、逃げ足だけは速いわね。"
+
+    old "Saito, are you all right!?{#ch4_3_098}"
+    new "サイト、大丈夫！？"
+
+    old "Yeah, I'm perfectly fine, as you can see.{#ch4_3_099}"
+    new "ああ、この通りピンピンしてるよ。"
+
+    old "Phew. Good…{#ch4_3_100}"
+    new "ほっ、良かった……。"
+
+    old "…I lost. I'll give you the key.{#ch4_3_101}"
+    new "……わたしの負けね。カギは渡しておくわ。"
+
+    old "Ah, thanks. …Say, Tabitha.{#ch4_3_102}"
+    new "ああ、ありがと。……なあ、タバサ。"
+
+    old "…?{#ch4_3_103}"
+    new "……？"
+
+    old "During that last attack, you weakened it, didn't you?{#ch4_3_104}"
+    new "最後の攻撃の時、威力を弱めてくれただろ？"
+
+    old "…Well, then.{#ch4_3_105}"
+    new "……それじゃ。"
+
+    old "Saito, could you use that key to unlock Louise's handcuffs?{#ch4_3_106}"
+    new "サイトさん、そのカギでルイズの手錠を開けてもらえませんか？"
+
+    old "Ah, sorry to keep you waiting, Louise.{#ch4_3_107}"
+    new "ああ、待たせたなルイズ。"
+
+    old "I-I wasn't waiting or anything.{#ch4_3_108}"
+    new "べ、別に待ってなんかいないわ。"
+
+    old "Yeah, yeah. …There, they're off.{#ch4_3_109}"
+    new "はいはい。……ほら、開いたぞ。"
+
+    old "…Mm. …Thank you.{#ch4_3_110}"
+    new "……うん。……ありがと。"
+
+    old "Hmm? Did you say something?{#ch4_3_111}"
+    new "ん？何か言ったか？"
+
+    old "I-I didn't say anything!{#ch4_3_112}"
+    new "な、何も言ってないわよ！"
+
+    old "There's no reason to get angry, is there? Honestly, treating apprentices this way is too much.{#ch4_3_113}"
+    new "何も怒ることないだろ。ったく、見習いの扱いが酷すぎないか？"
+
+    old "Th-That's just it…{#ch4_3_114}"
+    new "そ、それなんだけど……。"
+
+    old "U-Until now you were a temporary companion, but from now on I'll make you a real one.{#ch4_3_115}"
+    new "い、今までは仮の仲間だったけど、今から本当の仲間にしてあげるわ。"
+
+    old "Does that mean you've accepted me?{#ch4_3_116}"
+    new "それって、認めてくれたってことか？"
+
+    old "Don't ask me every little thing. …I said yes, okay?{#ch4_3_117}"
+    new "いちいち聞かないでよ。……そうだって言ってるでしょ？"
+
+    old "I see. Thanks, Louise.{#ch4_3_118}"
+    new "そっか。ありがとな、ルイズ。"
+
+    old "…Mm-hm!{#ch4_3_119}"
+    new "……うんっ！"
+
+    old "Well, that settles that, then.{#ch4_3_120}"
+    new "とりあえず、これで一件落着ね。"
+
+    old "I'm glad it all worked out safely. And it's all thanks to Saito.{#ch4_3_121}"
+    new "無事成功して良かったですわ。それも、サイトさんのおかげですね。"
+
+    old "Nah, it was nothing… Ouch!{#ch4_3_122}"
+    new "いやあ、それほどでも……いってぇっ！"
+
+    old "Sa~i~to~? Were you flirting with Sister?{#ch4_3_123}"
+    new "サ～イ～ト～？なにお姉さまに色目使ってるのかしら？"
+
+    old "Huh? No, I wasn't flirting or anything…{#ch4_3_124}"
+    new "へ？いや、別に使ってるわけじゃ……。"
+
+    old "Heh… You're talking back to me?{#ch4_3_125}"
+    new "へぇ……わたしに口答えするんだ？"
+
+    old "W-Wait a second. Didn't I stop being an apprentice? Then this treatment is a bit much, don't you think?{#ch4_3_126}"
+    new "ちょ、ちょっと待て。俺は見習いでなくなったんじゃないのか？だったらこの仕打ちはないんじゃないか？"
+
+    old "You went from apprentice to rookie, didn't you? Do rookies get to talk like that?{#ch4_3_127}"
+    new "見習いから新人になったのよ？新人がそんな口を利いていいと思ってるの？"
+
+    old "No, um, well… Let's talk about this calmly, okay?{#ch4_3_128}"
+    new "いや、あの、えっと……冷静に話し合おう、な？"
+
+    old "You… idiooooot!{#ch4_3_129}"
+    new "サイトの……馬鹿ぁぁぁぁぁっ！"
+
+    old "Gyeheeee!{#ch4_3_130}"
+    new "ぎょへぇぇぇぇぇっ！"
+
+# part 4_4: JA lines 1609-2052 (dialogue; inline tags keep old keys unique)
+
+    old "Someone's here. Is that… Louise?{#ch4_4_001}"
+    new "誰かいるな。あれは……ルイズか。"
+
+    old "Who's there!? …Oh, it's just Saito.{#ch4_4_002}"
+    new "誰っ！？……なんだ、サイトか。"
+
+    old "Did you find it over here?{#ch4_4_003}"
+    new "こっちは見つかったか？"
+
+    old "No. I haven't found it yet.{#ch4_4_004}"
+    new "ううん。まだ見つけてないの。"
+
+    old "I see. We haven't found it here either.{#ch4_4_005}"
+    new "そうか。こっちもまだなんだ。"
+
+    old "Honestly, I wonder where they hid it.{#ch4_4_006}"
+    new "まったく、どこに隠したのかしらね。"
+
+    old "…Say, Louise. Can I ask you something?{#ch4_4_007}"
+    new "……なぁ、ルイズ。一つ聞いていいか？"
+
+    old "What? Why so formal all of a sudden?{#ch4_4_008}"
+    new "なに？改まってどうしたの？"
+
+    old "What are you going to do with the stolen sapphire?{#ch4_4_009}"
+    new "盗んだサファイヤってどうするんだ？"
+
+    old "Are you going to give it back to someone?{#ch4_4_010}"
+    new "誰かに返したりするのか？"
+
+    old "Huh? Did I ever explain it to Saito?{#ch4_4_011}"
+    new "あれ？わたし、サイトに説明したっけ？"
+
+    old "Nope. You never told me, so I'm asking.{#ch4_4_012}"
+    new "いいや。教えてもらってないから聞いてるんだよ。"
+
+    old "…Huh. You've actually given it some thought.{#ch4_4_013}"
+    new "……へぇ。結構考えてるのね。"
+
+    old "Are you starting a gem collection or something?{#ch4_4_014}"
+    new "宝石のコレクションでもしてるのか？"
+
+    old "Yeah, I'd love to collect it… but unfortunately, that's not it.{#ch4_4_015}"
+    new "そうね。コレクションしたいところだけど……残念ながら違うわ。"
+
+    old "Are you going to sell it off somewhere for a lot? At a black-market auction, maybe?{#ch4_4_016}"
+    new "どこかに高く売り飛ばすのか？闇のオークションとかで。"
+
+    old "Why on earth would I have to do that? We have more money than we need.{#ch4_4_017}"
+    new "どうしてそんなことしないといけないのよ。お金なんて有り余ってるのに。"
+
+    old "Oh. So that's not it either.{#ch4_4_018}"
+    new "なんだ、違うのか。"
+
+    old "Actually, that sapphire is stolen property.{#ch4_4_019}"
+    new "実は、あのサファイヤは盗品なのよ。"
+
+    old "Stolen… You mean someone stole it from someone?{#ch4_4_020}"
+    new "盗品……誰かに盗まれたってことか。"
+
+    old "Yes. We came to take it back on its owner's behalf.{#ch4_4_021}"
+    new "そう。わたしたちは、それを持ち主に代わって取り返しに来たの。"
+
+    old "I see. So you're a noble thief, Louise.{#ch4_4_022}"
+    new "そうなんだ。ルイズって義賊なんだな。"
+
+    old "I know stealing is wrong. But I can't just leave someone who's grieving.{#ch4_4_023}"
+    new "盗みが悪いことだっていうのは分かってる。でも、悲しんでいる人を放ってはおけないのよ。"
+
+    old "Right. Let's give it our all, Louise.{#ch4_4_024}"
+    new "そっか。よし、頑張ろうな、ルイズ。"
+
+    old "Eep! What came over you? Of course I'll do my best.{#ch4_4_025}"
+    new "きゃっ！なによいきなり。頑張るに決まってるじゃない。"
+
+    old "Ah, right. Then I'll go check the next room.{#ch4_4_026}"
+    new "ああ、そうだな。それじゃ、俺は隣の部屋を見に行くよ。"
+
+    old "Yes, please. I'll keep searching this room a little longer.{#ch4_4_027}"
+    new "ええ、お願い。わたしはもう少しこの部屋を探してみるわ。"
+
+    old "Got it. See you later, then!{#ch4_4_028}"
+    new "分かった。じゃあ、また後で！"
+
+    old "Someone's coming this way. Should I hide for now?{#ch4_4_029}"
+    new "向こうから誰か歩いてくるぞ？一旦隠れるか。"
+
+    old "I can't make out their face in the shadows, but I can sort of tell by the clothes…{#ch4_4_030}"
+    new "影で顔は分からないけど、服装はなんとなく分かるな……。"
+
+    old "Whoa, big breasts! And that narrow waist. Those long, slender legs are beautiful too!{#ch4_4_031}"
+    new "うほっ、大きい胸！それに、あのくびれたウエストライン。細く長い足も美しい！"
+
+    old "…Huh? Isn't she walking straight toward me?{#ch4_4_032}"
+    new "……あれ？なんか、俺の方にまっすぐ歩いてきてないか？"
+
+    old "Don't tell me she spotted me hiding?{#ch4_4_033}"
+    new "もしかして、俺が隠れてるのばれてる？"
+
+    old "Oh my, Saito-san. What are you doing in a place like this?{#ch4_4_034}"
+    new "あら、サイトさん。こんなところでどうしたんですか？"
+
+    old "Oh, it's you, Sister. Sorry — I couldn't help staring.{#ch4_4_035}"
+    new "なんだ、お姉さんだったんですか。すいません、思わず見とれてました。"
+
+    old "Oh my… Could you please not stare so much?{#ch4_4_036}"
+    new "まぁっ……。あまり見ないでいただけます？"
+
+    old "That outfit — you're embarrassed by it, aren't you?{#ch4_4_037}"
+    new "その服装って、やっぱり恥ずかしいんですか？"
+
+    old "Yes, I usually wear a dress, so…{#ch4_4_038}"
+    new "ええ、いつもはドレスですし……。"
+
+    old "But I can really see how good your figure is, and I like it, okay?{#ch4_4_039}"
+    new "でも、スタイルの良さがよく分かって俺は好きですよ？"
+
+    old "Oh my, thank you.{#ch4_4_040}"
+    new "まぁっ、ありがとうございます。"
+
+    old "You mind being looked at that much… Don't tell me you've gained weight?{#ch4_4_041}"
+    new "そんなに視線が気になるって……まさか太ったんですか？"
+
+    old "D-Do I look that way?{#ch4_4_042}"
+    new "そ、そう見えます？"
+
+    old "No, you have a great figure, Sister. You don't look fat at all.{#ch4_4_043}"
+    new "いえ、お姉さんはスタイルがいいし、太ってるようには見えませんけど。"
+
+    old "Is that so… Good.{#ch4_4_044}"
+    new "そうですか。……良かった。"
+
+    old "An opportunity like this is rare, so I want to see more.{#ch4_4_045}"
+    new "こんな機会はめったにないですから、もっと見たいんですけど。"
+
+    old "Really, Saito-san. Staring at a woman like that is against good manners, isn't it?{#ch4_4_046}"
+    new "もうっ、サイトさん。女の人をじろじろ見るのは、礼儀に反しますよ？"
+
+    old "Yes, I'm sorry…{#ch4_4_047}"
+    new "はい、すいません……。"
+
+    old "By the way, did you find the sapphire?{#ch4_4_048}"
+    new "そういえば、サファイヤの方は見つかりましたか？"
+
+    old "I haven't found it yet.{#ch4_4_049}"
+    new "わたしはまだ見つけていないです。"
+
+    old "I see…{#ch4_4_050}"
+    new "そうですか……。"
+
+    old "It's Tabitha we're up against, so she wouldn't leave it somewhere easy to find.{#ch4_4_051}"
+    new "相手はタバサだし、そう簡単に見つかる場所には置いてないか。"
+
+    old "I'll keep looking around here a little longer.{#ch4_4_052}"
+    new "わたしはこの辺りをもう少し探してみますね。"
+
+    old "Then I'll search over there.{#ch4_4_053}"
+    new "それじゃ、俺は向こうを探してみます。"
+
+    old "Doesn't look like there's anything here…{#ch4_4_054}"
+    new "ここには何もなさそうだな……。"
+
+    old "Is that Saito over there?{#ch4_4_055}"
+    new "そこにいるのはサイト？"
+
+    old "Eh!? Oh, it's you, Sister.{#ch4_4_056}"
+    new "えっ！？ああ、なんだ、お姉さんか。"
+
+    old "'What' indeed! Honestly, Louise was brought up terribly.{#ch4_4_057}"
+    new "なんだとはなによ。まったく、ルイズも教育がなってないわね。"
+
+    old "I'm sorry…{#ch4_4_058}"
+    new "すいません……。"
+
+    old "From the look of things, the sapphire isn't here either.{#ch4_4_059}"
+    new "その様子だと、ここにもサファイヤはないみたいね。"
+
+    old "Yeah, I can't find it.{#ch4_4_060}"
+    new "ええ、見当たらないです。"
+
+    old "By the way, Saito, did you notice?{#ch4_4_061}"
+    new "ところでサイト、気付いたかしら？"
+
+    old "Huh? Notice what?{#ch4_4_062}"
+    new "え？なにがですか？"
+
+    old "She mentioned it, didn't she? The sensors.{#ch4_4_063}"
+    new "あの子が言ってたでしょ。センサーのこと。"
+
+    old "Ah, right, she did. What about them?{#ch4_4_064}"
+    new "ああ、言ってましたね。それがどうかしたんですか？"
+
+    old "Not once have we tripped a sensor. And Louise and the others don't look like they did either.{#ch4_4_065}"
+    new "今まで、センサーに引っかかったためしがないのよ。ルイズ達も引っかかった様子はないし。"
+
+    old "True — no alarm went off, and we haven't run into any guards.{#ch4_4_066}"
+    new "確かに、警報はなってないし、警備員にも会ってないな。"
+
+    old "Which means, I think the security system isn't running.{#ch4_4_067}"
+    new "これはつまり、警備システムが動いてないからだと思うのよ。"
+
+    old "True — security this thin has to be deliberate.{#ch4_4_068}"
+    new "確かに、ここまで警備が薄いのはわざととしか考えられない。"
+
+    old "Is this whole thing a trap, or is there another accomplice…?{#ch4_4_069}"
+    new "これ自体が罠なのか、それとも別の協力者がいるのか……。"
+
+    old "That's overthinking it, isn't it? Couldn't it just be a coincidence?{#ch4_4_070}"
+    new "いくらなんでも考えすぎでしょ。偶然じゃないんですか？"
+
+    old "All four of us are splitting up, aren't we? That simply quadruples the chance of tripping a sensor. That's too convenient to be coincidence.{#ch4_4_071}"
+    new "４人とも別れて行動してるのよ？センサーに引っかかる確率は単純に４倍。偶然にしては出来すぎよ。"
+
+    old "Ugh, that's true too…{#ch4_4_072}"
+    new "う、それもそうですね……。"
+
+    old "Why do you think that?{#ch4_4_073}"
+    new "どうしてそう思うんですか？"
+
+    old "We know nothing about the sensors.{#ch4_4_074}"
+    new "わたくし達は、センサーについて何も知らないわ。"
+
+    old "And yet we haven't tripped a single one. In that case, the natural conclusion is that someone turned the sensors off, don't you think?{#ch4_4_075}"
+    new "なのに、ここまでまったく引っかからない。となると、誰かがセンサーを切っていると考えるのが自然でしょう？"
+
+    old "You've got a point…{#ch4_4_076}"
+    new "確かにそうだな……。"
+
+    old "In any case, we won't get anywhere until we find the sapphire. Saito, go find it, quickly.{#ch4_4_077}"
+    new "とにかく、サファイヤを見つけないことには話が進まないわ。サイト、さっさと見つけてきなさい。"
+
+    old "Huh? Aren't you going to look too, Sister?{#ch4_4_078}"
+    new "えっ、お姉さんも探すんじゃないんですか？"
+
+    old "You're Louise's familiar, and you dare tell me to do manual labor?{#ch4_4_079}"
+    new "ルイズの使い魔のくせに、わたくしに肉体労働をしろと言うの？"
+
+    old "Ah, yes. Sorry…{#ch4_4_080}"
+    new "あ、はい、すいません……。"
+
+    old "What are you standing there dazing off for? Go, quickly.{#ch4_4_081}"
+    new "なにをボサッとしてるの。早く行きなさい。"
+
+    old "Y-Yes, yes, I'm going!{#ch4_4_082}"
+    new "は、は、はいぃぃっ！"
+
+    old "An empty corridor is kind of creepy, isn't it…{#ch4_4_083}"
+    new "誰もいない廊下って気味が悪いよな……。"
+
+    old "Stare…{#ch4_4_084}"
+    new "じーっ……。"
+
+    old "Huh? I can feel someone watching me.{#ch4_4_085}"
+    new "なんだ、視線を感じるぞ？"
+
+    old "Stare…{#ch4_4_086}"
+    new "じーっ……。"
+
+    old "Whoa, Tabitha!? What are you doing hiding behind that pillar?{#ch4_4_087}"
+    new "うをっ、タバサ！？柱の影に隠れて何してるんだよ？"
+
+    old "I'm not here.{#ch4_4_088}"
+    new "わたしはここにいない。"
+
+    old "Even if you say that, I can still see you, Tabitha.{#ch4_4_089}"
+    new "そう言われても、タバサの姿が見えてるしな。"
+
+    old "You can't.{#ch4_4_090}"
+    new "見えてない。"
+
+    old "…You want me to pretend I can't see you, is that it?{#ch4_4_091}"
+    new "……。見えてないことにして欲しいわけだな？"
+
+    old "Yes.{#ch4_4_092}"
+    new "そう。"
+
+    old "All right. Then I'll pretend I can't see you.{#ch4_4_093}"
+    new "分かったよ。じゃあ見えてないことにする。"
+
+    old "…{#ch4_4_094}"
+    new "……。"
+
+    old "Even if you say that, you're answering me. If you're pretending not to be here, you shouldn't answer, should you?{#ch4_4_095}"
+    new "そう言われても、タバサが答えてるしな。いないふりをするなら、答えちゃだめだろ。"
+
+    old "Mm… Then I won't answer.{#ch4_4_096}"
+    new "む……。じゃあ答えない。"
+
+    old "My bad. I'll pretend I didn't hear that.{#ch4_4_097}"
+    new "俺が悪かった。聞こえなかったことにするよ。"
+
+    old "…That's fine.{#ch4_4_098}"
+    new "……それでいい。"
+
+    old "Let's leave it at that. It's only a story, after all.{#ch4_4_099}"
+    new "そういうことにしておくよ。これはあくまで物語だしな。"
+
+    old "…Thank you.{#ch4_4_100}"
+    new "……ありがとう。"
+
+    old "Then this is just me talking to myself. I wonder where the sapphire is…{#ch4_4_101}"
+    new "じゃあこれはひとりごとな。サファイヤはどこにあるんだろうなぁ。"
+
+    old "I can't tell you.{#ch4_4_102}"
+    new "教えられない。"
+
+    old "But the story won't end unless we find it…{#ch4_4_103}"
+    new "でも、見つからないことには話が終わらないんだけどな……。"
+
+    old "…The script says she's the one who finds it.{#ch4_4_104}"
+    new "……あの子が見つけるのがシナリオ。"
+
+    old "Ah, so that's how it is. Got it.{#ch4_4_105}"
+    new "ああ、そういうことね。納得。"
+
+    old "But if I slack off, Louise will catch me and yell at me, so I'll at least pretend to look.{#ch4_4_106}"
+    new "でも、サボってるとルイズに見つかって怒られるから、探すふりはしておくよ。"
+
+    old "…Do your best.{#ch4_4_107}"
+    new "……頑張って。"
+
+    old "Right. Well, then.{#ch4_4_108}"
+    new "ああ。じゃあな。"
