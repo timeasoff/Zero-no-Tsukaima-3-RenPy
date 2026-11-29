@@ -1,0 +1,191 @@
+{
+  "anomalies": [
+    "SCENE 0555: unterminated event fields at end of SCENE_ID.BIN_00000555.BIN",
+    "SCENE 0586: unterminated event fields at end of SCENE_ID.BIN_00000586.BIN",
+    "SCENE 0589: unterminated event fields at end of SCENE_ID.BIN_00000589.BIN"
+  ],
+  "deinterleave_factor_counts": {
+    "1": 11,
+    "16": 64,
+    "8": 525
+  },
+  "events": 291087,
+  "instructions": 1707765,
+  "literals": 134131,
+  "opcode_counts": {
+    "0x01": 38965,
+    "0x02": 24163,
+    "0x04": 514548,
+    "0x13": 1200,
+    "0x14": 2,
+    "0x1E": 291087,
+    "0x1F": 600,
+    "0x20": 291087,
+    "0x3C": 546113
+  },
+  "records": 600,
+  "scripts_written": 600,
+  "streams_with_signature": 600,
+  "top_tagnames": [
+    {
+      "count": 44235,
+      "tagname": "ch"
+    },
+    {
+      "count": 30728,
+      "tagname": "savepoint"
+    },
+    {
+      "count": 25065,
+      "tagname": "er"
+    },
+    {
+      "count": 25035,
+      "tagname": "msgon"
+    },
+    {
+      "count": 25034,
+      "tagname": "dispname"
+    },
+    {
+      "count": 25033,
+      "tagname": "p"
+    },
+    {
+      "count": 25033,
+      "tagname": "afterpage"
+    },
+    {
+      "count": 19308,
+      "tagname": "r"
+    },
+    {
+      "count": 8373,
+      "tagname": "blackbase"
+    },
+    {
+      "count": 7277,
+      "tagname": "\\u30B5\\u30A4\\u30C8"
+    },
+    {
+      "count": 4697,
+      "tagname": "wact"
+    },
+    {
+      "count": 3707,
+      "tagname": "msgoff"
+    },
+    {
+      "count": 3549,
+      "tagname": "allchar"
+    },
+    {
+      "count": 3481,
+      "tagname": "\\u30EB\\u30A4\\u30BA"
+    },
+    {
+      "count": 3175,
+      "tagname": "ev"
+    },
+    {
+      "count": 2462,
+      "tagname": "wait"
+    },
+    {
+      "count": 2442,
+      "tagname": "bgm"
+    },
+    {
+      "count": 2277,
+      "tagname": "dellay"
+    },
+    {
+      "count": 2273,
+      "tagname": "newlay"
+    },
+    {
+      "count": 1732,
+      "tagname": "label"
+    },
+    {
+      "count": 1589,
+      "tagname": "se"
+    },
+    {
+      "count": 1323,
+      "tagname": "\\u9ED2"
+    },
+    {
+      "count": 1207,
+      "tagname": "\\u30B7\\u30A8\\u30B9\\u30BF"
+    },
+    {
+      "count": 1126,
+      "tagname": "stage"
+    },
+    {
+      "count": 939,
+      "tagname": "eval"
+    },
+    {
+      "count": 846,
+      "tagname": "seladd"
+    },
+    {
+      "count": 841,
+      "tagname": "beginskip"
+    },
+    {
+      "count": 841,
+      "tagname": "endskip"
+    },
+    {
+      "count": 826,
+      "tagname": "\\u30A2\\u30F3\\u30EA\\u30A8\\u30C3\\u30BF"
+    },
+    {
+      "count": 783,
+      "tagname": "\\u30A8\\u30EC\\u30AA\\u30CE\\u30FC\\u30EB"
+    },
+    {
+      "count": 763,
+      "tagname": "\\u30BF\\u30D0\\u30B5"
+    },
+    {
+      "count": 756,
+      "tagname": "\\u30C6\\u30A3\\u30D5\\u30A1\\u30CB\\u30A2"
+    },
+    {
+      "count": 671,
+      "tagname": "\\u30AD\\u30E5\\u30EB\\u30B1"
+    },
+    {
+      "count": 595,
+      "tagname": "begintrans"
+    },
+    {
+      "count": 595,
+      "tagname": "hideall"
+    },
+    {
+      "count": 595,
+      "tagname": "endtrans"
+    },
+    {
+      "count": 590,
+      "tagname": "\\u30AB\\u30C8\\u30EC\\u30A2"
+    },
+    {
+      "count": 589,
+      "tagname": "goto"
+    },
+    {
+      "count": 588,
+      "tagname": "deffont"
+    },
+    {
+      "count": 588,
+      "tagname": "msgwin"
+    }
+  ]
+}

@@ -7,6 +7,23 @@
 # --- Пример: два speaking role -----------------------------------------
 define s = Character(_("Saito"),          color="#3874a3")
 define l = Character(_("Louise"),         color="#fd7589")
+# Part 1_1: new speaking roles (PROVISIONAL codes/colors, see WORKFLOW/reports/log.md)
+define unk = Character(_("???"),          color="#888888")
+define k = Character(_("Kirche"),         color="#e36566")
+define tf = Character(_("Tiffania"),      color="#9ad0c7")
+define m = Character(_("Montmorency"),    color="#c8a2c8")
+define c = Character(_("Cattleya"),       color="#f0c080")
+# Part 2_1: new speaking roles (PROVISIONAL codes/colors, see WORKFLOW/reports/log.md)
+define si = Character(_("Siesta"),        color="#c0b7a0")
+define e = Character(_("Éléonore"),       color="#7fa8c9")
+define g = Character(_("Guiche"),         color="#a58fd0")
+define t = Character(_("Tabitha"),        color="#8fae9f")
+# Part 3_1: new speaking roles (PROVISIONAL codes/colors, see WORKFLOW/reports/log.md)
+define h = Character(_("Henrietta"),      color="#d98aa0")
+define il = Character(_("Irukukuu"),      color="#9ad0a0")
+define mk = Character(_("Monkey"),        color="#b0a080")
+# Part 3_3: disp="dragon" (events_full 4417/4456/4615/4720) — Irukukuu in dragon form; code/color PROVISIONAL
+define dr = Character(_("Dragon"),        color="#a0b070")
 
 # Мысли — не DISPNAME: определяются по форме строки (в скобках / без name box).
 define th = Character(None,
@@ -33,6 +50,75 @@ define char_data = {
     "thoughts": {
         "name": "Thoughts", "color": "#3874a3",
         "description": "Мысли (в скобках / без name box), не DISPNAME.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    # Part 1_1 (PROVISIONAL: ассеты портретов/спрайтов не доказаны источником)
+    "unknown": {
+        "name": "???", "color": "#888888",
+        "description": "？？？ до узнавания персонажа (disp в events_full = ルイズ).",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "kirche": {
+        "name": "Kirche", "color": "#e36566",
+        "description": "キュルケ; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "tiffania": {
+        "name": "Tiffania", "color": "#9ad0c7",
+        "description": "ティファニア; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "montmorency": {
+        "name": "Montmorency", "color": "#c8a2c8",
+        "description": "モンモランシー; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "cattleya": {
+        "name": "Cattleya", "color": "#f0c080",
+        "description": "カトレア; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    # Part 2_1 (PROVISIONAL: ассеты портретов/спрайтов не доказаны источником)
+    "siesta": {
+        "name": "Siesta", "color": "#c0b7a0",
+        "description": "シエスタ; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "eleonore": {
+        "name": "Éléonore", "color": "#7fa8c9",
+        "description": "エレオノール; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "guiche": {
+        "name": "Guiche", "color": "#a58fd0",
+        "description": "ギーシュ; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "tabitha": {
+        "name": "Tabitha", "color": "#8fae9f",
+        "description": "タバサ; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    # Part 3_1 (PROVISIONAL: ассеты портретов/спрайтов не доказаны источником)
+    "henrietta": {
+        "name": "Henrietta", "color": "#d98aa0",
+        "description": "アンリエッタ; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "ilukukuu": {
+        "name": "Irukukuu", "color": "#9ad0a0",
+        "description": "イルククゥ; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    "monkey": {
+        "name": "Monkey", "color": "#b0a080",
+        "description": "サル; код PROVISIONAL.",
+        "portrait_choice": "", "sprite_choice": "",
+    },
+    # Part 3_3 (PROVISIONAL: disp name of il in dragon form; no portrait/sprite asset)
+    "dragon": {
+        "name": "Dragon", "color": "#a0b070",
+        "description": "ドラゴン (disp for イルククゥ); код/цвет PROVISIONAL.",
         "portrait_choice": "", "sprite_choice": "",
     },
 }

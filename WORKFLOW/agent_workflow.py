@@ -114,7 +114,7 @@ PROJECT_CHAPTER_MAX = _CHAPTER_NUMBERS[-1] if _CHAPTER_NUMBERS else 0
 # Соответствие «проектная глава ↔ глава источника» задаётся профилем проекта
 # (WORKFLOW/reports/project_profile.md). Сдвиг ниже — конвенция шаблона
 # (глава без отдельного номера источника); уточняется из профиля/источника.
-SOURCE_CHAPTER_OFFSET = 1
+SOURCE_CHAPTER_OFFSET = 0  # профиль: проектная глава 1 <-> источник chapter_01 (PROVISIONAL)
 
 
 def _extra_source_numbers() -> list[int]:
@@ -451,14 +451,14 @@ class Chapter:
         pattern = (_number_glob(_extra_source_numbers())
                    if self.source_chapter_number is None
                    else f"{self.source_chapter_number:02d}")
-        return f"SOURCE/decoded_resources/chapters/chapter_{pattern}_*.txt"
+        return f"SOURCE/decoded_resourses/text/chapters/chapter_{pattern}_*.txt"
 
     @property
     def source_events_glob(self) -> str:
         pattern = (_number_glob(_extra_source_numbers())
                    if self.source_chapter_number is None
                    else f"{self.source_chapter_number:02d}")
-        return f"SOURCE/decoded_resources/events_full/chapter_{pattern}_*.txt"
+        return f"SOURCE/decoded_resourses/text/events_full/chapter_{pattern}_*.txt"
 
     # --- переводные файлы (оба языка, плоские бакеты) ---
     @property
@@ -1122,7 +1122,7 @@ def project_context(ch: Chapter) -> str:
 ИСТОЧНИК JA (КАНОН), проектная глава {ch.chapter} = источник {ch.source_name}:
   {ch.source_chapter_glob}            (реплики и события в порядке источника)
   {ch.source_events_glob}             (точные аргументы set/next/selectItem/dateItem)
-  SOURCE/decoded_resources/chapter_stats.json       (ключ "{ch.stats_key}")
+  SOURCE/decoded_resourses/text/chapter_stats.json       (ключ "{ch.stats_key}")
 Глобы даны без японских имён: в командные строки и в вывод консоли передавай
 только глобы, никогда - полные японские имена файлов.
 
@@ -1146,7 +1146,7 @@ def project_context(ch: Chapter) -> str:
   Скиллы: .agents/skills/<name>/SKILL.md (названия - в AGENTS.md, раздел 7).
 
 ИЕРАРХИЯ ИСТОЧНИКОВ
-JA - канон (authoritative source of truth): SOURCE/decoded_resources/chapters/*.txt.
+JA - канон (authoritative source of truth): SOURCE/decoded_resourses/text/chapters/*.txt.
 EN - база сценария; готового эталонного EN НЕТ, EN пишем мы из JA прямо
      в .rpy. RU - перевод из JA в RENPY_GAME/game/tl/russian.
 JA > EN и JA > RU при любом конфликте. Ни EN, ни RU не являются
@@ -1230,7 +1230,7 @@ def sma_forbidden_inputs_note(ch: Chapter) -> str:
 SMA_SOURCE_HIERARCHY_NOTE = (
     "ИЕРАРХИЯ ИСТОЧНИКОВ (SOURCE PRIORITY)\n"
     "JA - authoritative source of truth (авторитетный источник истины):\n"
-    "     SOURCE/decoded_resources/chapters/*.txt; точные аргументы событий - SOURCE/decoded_resources/events_full/*.txt.\n"
+    "     SOURCE/decoded_resourses/text/chapters/*.txt; точные аргументы событий - SOURCE/decoded_resourses/text/events_full/*.txt.\n"
     "RU - text under review (проверяемый перевод): RENPY_GAME/game/tl/russian/<bucket>.rpy.\n"
     "EN - reference only (справочная база сценария, НЕ источник смысла):\n"
     "     RENPY_GAME/game/chapters/<N>/script-*.rpy - наш собственный текст, готового\n"
@@ -1495,7 +1495,7 @@ def prompt_first_launch(ch: Chapter) -> str:
    project-checks; перечитай TRANSLATION/dictionary.md, TRANSLATION/addresses.md, TRANSLATION/PROMTS.md.
 3. Прочитай ВСЮ главу источника: {ch.source_chapter_glob} целиком, затем
    {ch.source_events_glob} (точные set/next/selectItem/dateItem);
-   статистика - SOURCE/decoded_resources/chapter_stats.json (ключ "{ch.stats_key}").
+   статистика - SOURCE/decoded_resourses/text/chapter_stats.json (ключ "{ch.stats_key}").
 4. Определи структуру главы: локации, переходы "next scene", ветки
    (перемещение/выбор/свидания), сцены, уводящие в extra scenes.
 5. Разрежь главу на части по AGENTS.md, раздел 3: целевой размер
@@ -3002,7 +3002,7 @@ def action_voice_check(ch: Chapter) -> int:
     say()
     say("  Отчёт: WORKFLOW/reports/voice_check.md")
     say("  RESULT: ISSUES, если есть voice-строки без пары в")
-    say("  WORKFLOW/references/voice_id_map.csv, без дорожки в SOURCE/decoded_resources/voices_wav/ или")
+    say("  WORKFLOW/references/voice_id_map.csv, без дорожки в SOURCE/decoded_resourses/voices_wav/ или")
     say("  строки манифеста без voice_id.")
     say("  Предупреждения (говорящий без define, неразобранный файл,")
     say("  неиспользуемая строка манифеста) прогон не блокируют, но")
@@ -3023,7 +3023,7 @@ def action_voice_convert(ch: Chapter) -> int:
     say("  Действие: конвертация голосов (финальный этап части)")
     say(f"  Часть: {ch.part_id}")
     say()
-    say("  Источник: SOURCE/decoded_resources/voices_wav/ + WORKFLOW/references/voice_id_map.csv")
+    say("  Источник: SOURCE/decoded_resourses/voices_wav/ + WORKFLOW/references/voice_id_map.csv")
     say("  Приёмник: RENPY_GAME/game/audio/voices/<voice_name>.ogg")
     say("  Режим по умолчанию: dry-run (только список, без записи).")
     say("  Отчёт: WORKFLOW/reports/voice_convert.md")

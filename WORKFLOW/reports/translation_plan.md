@@ -3,4 +3,96 @@
 Статус ведётся под кодом `<PROJECT>` (см. `WORKFLOW/reports/project_profile.md`);
 конкретные главы и части — из профиля проекта.
 
+## Источник (этап извлечения)
+
+- [x] JA-источник восстановлен из PS2-байткода: `SOURCE/decoded_resourses/text/`
+      (600 `scripts/`, 100 `chapters/` + служебная группа, `events_full/`,
+      `all_dialogues.txt`, `chapter_map.txt`, `chapter_stats.json`)
+- [x] верификация извлечения: `WORKFLOW/reports/extraction/verify.md` → `ALL CHECKS PASSED`
+- [x] профиль проекта заполнен фактическими параметрами (обезличенно)
+
+## Главы
+
+### Глава 1 (`PROVISIONAL` ↔ источник `chapter_01`, сцены 0..11) — ✅
+
+- [x] `1_1` ✅ EN/JA/RU · 136 голосов + 136 ogg · old/new в tl · отчёт · аудиты
+- [x] `1_2` ✅ EN/JA/RU · 147 голосов (283 всего) · old/new в tl · отчёт · аудиты
+- [x] `1_3` ✅ EN/JA/RU · 136 голосов (419 всего) · old/new в tl · отчёт · аудиты
+- [x] `1_4` ✅ EN/JA/RU · 100 голосов (519 всего) · old/new в tl · отчёт · аудиты
+- [x] `1_5` ✅ EN/JA/RU · 130 голосов (649 всего) · old/new в tl · отчёт · аудиты
+
+**Итог главы 1:** 649/649 голосов с `.ogg`, 5 отчётов, check_project / syntax /
+typography / compile зелёные; аудиторы A/B/C + Analyzer: 10 CONFIRMED_ERROR
+исправлено, 3 DISPUTED + 20 OPTIONAL REPORT_ONLY, 238 FALSE_POSITIVE; полный
+аудит S13 — 0 правок. Масштаб симпатии закрыт (`10`/`5` по `events_full`).
+OPEN/DEFERRED: ассеты BGM/SE/CG/спрайтов, `-сан`, цундэрэ-параметр, переход
+после главы — в журнале и `WORKFLOW/reports/ch1/5.md` §10.
+
+### Глава 2 (`PROVISIONAL` ↔ источник `chapter_02`, сцены 12..21) — ✅
+
+- [x] `2_1` ✅ EN/JA/RU · 137 голосов + 137 ogg (786 всего) · old/new в tl (219 пар) ·
+      отчёт `ch2/1.md` · check/syntax/typography/compile зелёные; PROVISIONAL: новые
+      speaking roles, `-сан`, `？？？`, BGM/SE/CG/спрайты, цели `【移動】`
+- [x] `2_2` ✅ EN/JA/RU · 100 голосов + 100 ogg (886 всего) · old/new в tl (150 пар) ·
+      отчёт `ch2/2.md` · check/syntax/typography/compile зелёные; PROVISIONAL: имя `ch2.<spk>`,
+      `-сан`, `？？？`/`louise`, BGM/SE/CG/спрайты, цели `【移動】` из 2_1; заглушка `2_3` для E7
+- [x] `2_3` ✅ EN/JA/RU · 135 голосов + 135 ogg (1021 всего) · old/new в tl (166 пар) ·
+      отчёт `ch2/3.md` · check/syntax/typography/compile зелёные; PROVISIONAL: `-сан`
+      (`Tabitha-san`), ключи `tabitha`/`siesta`, BGM/SE/CG/спрайты, title-bg; сцена 0019
+      (`海岸 → scene 19`, `BK1B_M01`) имеет лейбл `ch2_3_s3`, но переадресация метки из 2_1
+      — решение человека; заглушка `2_4` для E7
+- [x] `2_4` ✅ EN/JA/RU · 102 голоса + 102 ogg (1123 всего) · old/new в tl (145 пар) ·
+      отчёт `ch2/4.md` · check/syntax/typography/compile зелёные; M02/M03 из `2_1`
+      закрыты лейблами `ch2_4`/`ch2_4_s2`; PROVISIONAL: переход после главы
+      (`project_entry`), `eleonore`/`louise`, BGM/SE/CG/спрайты/title-bg
+
+**Итог главы 2:** 474/474 голосов с `.ogg`, 4 отчёта, 680 пар `old/new` на язык,
+check_project / syntax / typography ru|en|ja / compile зелёные; цепочка
+`ch2 → ch2_2 → ch2_3 → ch2_4 → project_entry`. OPEN/DEFERRED: соглашение о следующем
+режиме, `-сан` game 2, переадресация `ch2_1_map_01`, реальные ассеты,
+ツンデレパラメータ — в журнале и `WORKFLOW/reports/ch2/4.md` §10.
+Аудиты A/B/C + Analyzer: 7 `CONFIRMED_ERROR`→FIXED, 10 OPTIONAL REPORT_ONLY,
+полный аудит — 2 RU-правки; сводка — `WORKFLOW/reports/ch2/chapter.md`.
+
+### Глава 3 (`PROVISIONAL` ↔ источник `chapter_03`, сцены 22..33)
+
+- [x] `3_1` ✅ EN/JA/RU · 138 голосов + 138 ogg (1261 всего) · 151 пара `old/new` на язык ·
+      отчёт `ch3/1.md` · check/syntax/typography ru|en|ja/compile зелёные; PROVISIONAL: новые
+      speaking roles `h`/`il`/`mk`, заголовок части, `使い魔さん`/`女王陛下`, ассеты, `*sel_join`
+      → `ch3_2`, `ツンデレパラメータ 80` (не реализована); заглушка `3_2` для E7 под замену
+- [x] `3_2` ✅ EN/JA/RU · 114 голосов + 114 ogg (1375 всего) · 126 пар `old/new` на язык ·
+      отчёт `ch3/2.md` · check/syntax/typography ru|en|ja/compile зелёные; PROVISIONAL: `*sel_join`
+      через `choice_result` (OPEN 3_1 закрыт функционально), `【移動】` M00–M03 → локальные
+      лейблы `ch3_2_map_00..03` + `jump ch3_3`, ассеты, заголовок, `sylphid`, цундэрэ;
+      `RECONCILE`: Илуккуку vs Ирукуку; заглушка `3_3` для E7 под замену
+- [x] `3_3` ✅ EN/JA/RU · 127 голосов + 127 ogg (1502 всего) · 150 пар `old/new` на язык ·
+      отчёт `ch3/3.md` · check/syntax/typography ru|en|ja/compile зелёные; PROVISIONAL: новые
+      speaking role `dr` (disp Ирукуку в образе дракона), заголовок, ассеты, `sylphid`, `-сан`,
+      `Derf`/`Дерф`, звукоподражания; `RESOLVED`: канон `Irukukuu`/`Ирукуку` (3_1/3_2 не
+      переписаны); так же OPEN: `ツンデレパラメータ`, цели `ch3_2_map_00..03` → 3_4/3_5;
+      заглушка `3_4` для E7 под замену
+- [x] `3_4` ✅ EN/JA/RU · 137 голосов + 137 ogg (1639 всего) · 154 пары `old/new` на язык ·
+      отчёт `ch3/4.md` · check/syntax/typography ru|en|ja/compile зелёные; PROVISIONAL: новые
+      уникальные overlay K=30/31/32, заголовок, ассеты, `-сан`, звукоподражания; канон
+      `Irukukuu`/`Ирукуку`; OPEN: `ツンデレパラメータ ±80`, ветки選択肢 1746–1748 → 3_5 через
+      `choice_result`, цели `ch3_2_map_02/03` → 3_5; заглушка `3_5` для E7 под замену
+- [x] `3_5` ✅ EN/JA/RU · 95 голосов + 95 ogg (611 всего) · 118 пар `old/new` на язык ·
+      отчёт `ch3/5.md` · check/syntax/typography ru|en|ja/compile зелёные; PROVISIONAL: новые
+      уникальные overlay K=33/34, заголовок, ассеты, `-сан`, звукоподражания, конец главы
+      `jump project_entry`; OPEN: `ツンデレパラメータ ±80`, переадресация `ch3_2_map_02/03`
+      (сквозной проход, как и M00/M01); канон `Irukukuu`/`Ирукуку`; заглушка заменена
+
+**Итог главы 3:** 611/611 голосов с `.ogg`, 5 отчётов, 699 пар `old/new` на язык,
+цепочка `ch3 → ch3_2 → ch3_3 → ch3_4 → ch3_5 → project_entry` (последний переход —
+PROVISIONAL); check_project / syntax / typography ru|en|ja / compile зелёные. OPEN/DEFERRED:
+ассеты, следующий режим, `-сан`, цундэрэ-параметр, прямая переадресация меток 3_2,
+соответствие главы 3 ↔ `chapter_03` — в журнале и `WORKFLOW/reports/ch3/5.md` §10.
+
+### Остальные
+
 - [ ] глава N: EN / JA / RU / голоса / TL-пары / аудиты / отчёт
+
+> Нумерация проектных глав ↔ `title()` источника для главы 1 принята
+> `PROVISIONAL` (см. `WORKFLOW/reports/extraction/canonical_source_decision.md`);
+> эталонных частей нет. Порт идёт по каноническому JA-источнику
+> `chapter_NN_scenesXXXX-YYYY.txt`.

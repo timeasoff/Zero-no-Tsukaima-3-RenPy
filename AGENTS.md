@@ -350,6 +350,7 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 | Скилл | Назначение |
 |---|---|
 | `ps2-source` | разбор JA-источника, CP932-подвохи, две сигнатуры `talk()`, границы главы, порядок обхода, резка на части, `extra scenes:` |
+| `ps2-extraction` | **извлечение данных из PS2-образа:** деинтерлинг записей, дизассемблинг байткода, сборка JA-источника/событий/статистики, верификация извлечения. Заметка: `WORKFLOW/reports/NOTICE_ps2_extraction.md` |
 | `renpy-remaster-api` | машиночитаемая таблица PS2 → Ren'Py, сигнатуры `*_fx` / `show_sprites` / `update_sympathy` / `overlay_screen` / `*_choice`, уникальность `from _call_overlay_screen_K`, что **не** переносится |
 | `renpy-qa` | runtime / functional QA: автоматическое прохождение веток (встроенные Ren'Py testcases SDK 8.5+), route coverage matrix, проверка UI/сохранений/языков/ресурсов, визуальные baseline. Дополняет, а не заменяет `project-checks` (статика), compile/lint и smoke-скриншот |
 | `voice-workflow` | `[voice N]` → id → строка `voice` → манифест голосов → конвертер (`.ogg`), декодированные дорожки, таблица транскрипций, таблица говорящих, правило «идти по id, а не по тексту» |
@@ -384,6 +385,9 @@ majority vote). Запуск — через генератор промптов 
 **Точки входа (инструменты, имена без каталогов):**
 
 ```text
+python TOOLS/extraction/disasm_scene.py       # скилл ps2-extraction: байткод → scripts/
+python TOOLS/extraction/build_ps2_source.py   # скилл ps2-extraction: chapters/, events_full/, stats
+python TOOLS/extraction/verify_extraction.py  # скилл ps2-extraction: ALL CHECKS PASSED
 check_project                  # E1…E10, W1…W6, I1 → отчёт автопроверки
 renpy_gui_smoke precheck       # статический скан tl на дефекты парсинга (evidence)
 renpy_gui_smoke compile        # `renpy <game> compile`: перекомпиляция + выход, список ошибок
@@ -413,6 +417,7 @@ output_util                          # общий безопасный выво�
 
 | Пункт | Где закрыт |
 |---|---|
+| Извлечение канона из байткода, контрольные числа, верификация | `ps2-extraction` + `WORKFLOW/EXTRACTION_METHOD.md` |
 | Парсер источника, порядок обхода, резка главы | `ps2-source` + §2–§3 |
 | Таблица PS2 → Ren'Py машиночитаемо | `renpy-remaster-api` |
 | Голоса | `voice-workflow` |

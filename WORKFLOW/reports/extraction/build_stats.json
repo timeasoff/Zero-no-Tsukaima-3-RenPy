@@ -1,0 +1,1026 @@
+{
+  "chapters": [
+    {
+      "ch_events": 1191,
+      "core_scenes": "0..11",
+      "dialogue_lines": 1191,
+      "dir": "chapter_01_bk1a",
+      "number": 1,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u30B5\\\\u30D0\\\\u30A4\\\\u30D0\\\\u30EB\\\\u30A2\\\\u30A4\\\\u30E9\\\\u30F3\\\\u30C9\\\\u300F",
+      "voice_events": 649
+    },
+    {
+      "ch_events": 966,
+      "core_scenes": "12..21",
+      "dialogue_lines": 966,
+      "dir": "chapter_02_bk1b",
+      "number": 2,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u541B\\\\u3068\\\\u51FA\\\\u4F1A\\\\u3046\\\\u8857\\\\u300F",
+      "voice_events": 474
+    },
+    {
+      "ch_events": 1033,
+      "core_scenes": "22..33",
+      "dialogue_lines": 1033,
+      "dir": "chapter_03_bk1c",
+      "number": 3,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u5357\\\\u6D77\\\\u306E\\\\u5B64\\\\u5CF6\\\\u300F",
+      "voice_events": 611
+    },
+    {
+      "ch_events": 930,
+      "core_scenes": "34..45",
+      "dialogue_lines": 930,
+      "dir": "chapter_04_bk2a",
+      "number": 4,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u4E09\\\\u59C9\\\\u59B9\\\\u7269\\\\u8A9E\\\\u300F",
+      "voice_events": 472
+    },
+    {
+      "ch_events": 992,
+      "core_scenes": "46..57",
+      "dialogue_lines": 992,
+      "dir": "chapter_05_bk2b",
+      "number": 5,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u9B54\\\\u6CD5\\\\u5C11\\\\u5973\\\\u306F\\\\u5927\\\\u5FD9\\\\u3057\\\\u300F",
+      "voice_events": 481
+    },
+    {
+      "ch_events": 842,
+      "core_scenes": "58..69",
+      "dialogue_lines": 842,
+      "dir": "chapter_06_bk3a",
+      "number": 6,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u751F\\\\u5F92\\\\u4F1A\\\\u9577\\\\u306B\\\\u3088\\\\u308D\\\\u3057\\\\u304F\\\\uFF01\\\\u300F",
+      "voice_events": 428
+    },
+    {
+      "ch_events": 920,
+      "core_scenes": "70..81",
+      "dialogue_lines": 920,
+      "dir": "chapter_07_bk3b",
+      "number": 7,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u6D41\\\\u308C\\\\u661F\\\\u3092\\\\u63A2\\\\u3057\\\\u3066\\\\u300F",
+      "voice_events": 477
+    },
+    {
+      "ch_events": 971,
+      "core_scenes": "82..97",
+      "dialogue_lines": 971,
+      "dir": "chapter_08_bk3c",
+      "number": 8,
+      "scene_count": 16,
+      "title_escaped": "\\\\u300E\\\\u540C\\\\u7D1A\\\\u751F\\\\u300F",
+      "voice_events": 506
+    },
+    {
+      "ch_events": 814,
+      "core_scenes": "98..111",
+      "dialogue_lines": 814,
+      "dir": "chapter_09_bk4a",
+      "number": 9,
+      "scene_count": 13,
+      "title_escaped": "\\\\u300E\\\\u821E\\\\u8E0F\\\\u4F1A\\\\u3067\\\\u51FA\\\\u4F1A\\\\u3063\\\\u305F\\\\u541B\\\\u300F",
+      "voice_events": 367
+    },
+    {
+      "ch_events": 965,
+      "core_scenes": "112..125",
+      "dialogue_lines": 965,
+      "dir": "chapter_10_bk4b",
+      "number": 10,
+      "scene_count": 14,
+      "title_escaped": "\\\\u300E\\\\u9B54\\\\u6CD5\\\\u306E\\\\u529B\\\\u304C\\\\u306A\\\\u304F\\\\u306A\\\\u3063\\\\u3066\\\\u3082\\\\u2026\\\\u300F",
+      "voice_events": 408
+    },
+    {
+      "ch_events": 872,
+      "core_scenes": "126..137",
+      "dialogue_lines": 872,
+      "dir": "chapter_11_bk4c",
+      "number": 11,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u7B11\\\\u308F\\\\u306A\\\\u3044\\\\u304A\\\\u59EB\\\\u69D8\\\\u300F",
+      "voice_events": 388
+    },
+    {
+      "ch_events": 905,
+      "core_scenes": "138..151",
+      "dialogue_lines": 905,
+      "dir": "chapter_12_bk5a",
+      "number": 12,
+      "scene_count": 14,
+      "title_escaped": "\\\\u300E\\\\u6708\\\\u306E\\\\u8840\\\\u3068\\\\u57CE\\\\u300F",
+      "voice_events": 433
+    },
+    {
+      "ch_events": 757,
+      "core_scenes": "152..163",
+      "dialogue_lines": 757,
+      "dir": "chapter_13_bk5b",
+      "number": 13,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u602A\\\\u76D7\\\\u3068\\\\u8B66\\\\u5B98\\\\u300F",
+      "voice_events": 363
+    },
+    {
+      "ch_events": 973,
+      "core_scenes": "164..176",
+      "dialogue_lines": 973,
+      "dir": "chapter_14_bk5c",
+      "number": 14,
+      "scene_count": 13,
+      "title_escaped": "\\\\u300E\\\\u6559\\\\u4F1A\\\\u306B\\\\u5411\\\\u304B\\\\u3063\\\\u3066\\\\u300F",
+      "voice_events": 469
+    },
+    {
+      "ch_events": 901,
+      "core_scenes": "177..189",
+      "dialogue_lines": 901,
+      "dir": "chapter_15_bk6a",
+      "number": 15,
+      "scene_count": 13,
+      "title_escaped": "\\\\u300E\\\\u30C9\\\\u30E9\\\\u30B4\\\\u30F3\\\\u3092\\\\u63A2\\\\u3059\\\\u306E\\\\uFF01\\\\u300F",
+      "voice_events": 400
+    },
+    {
+      "ch_events": 898,
+      "core_scenes": "190..203",
+      "dialogue_lines": 898,
+      "dir": "chapter_16_bk6b",
+      "number": 16,
+      "scene_count": 14,
+      "title_escaped": "\\\\u300E\\\\u3048\\\\u3044\\\\u3048\\\\u3093\\\\u306E\\\\u305B\\\\u304B\\\\u3044\\\\u300F",
+      "voice_events": 432
+    },
+    {
+      "ch_events": 762,
+      "core_scenes": "204..215",
+      "dialogue_lines": 762,
+      "dir": "chapter_17_bk6c",
+      "number": 17,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u30C8\\\\u30E9\\\\u30D6\\\\u30EB\\\\u30C0\\\\u30F3\\\\u30B8\\\\u30E7\\\\u30F3\\\\u300F",
+      "voice_events": 352
+    },
+    {
+      "ch_events": 814,
+      "core_scenes": "216..227",
+      "dialogue_lines": 814,
+      "dir": "chapter_18_ck2c",
+      "number": 18,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u30E1\\\\u30A4\\\\u30C9\\\\u306A\\\\u30E1\\\\u30A4\\\\u30C9\\\\u300F",
+      "voice_events": 392
+    },
+    {
+      "ch_events": 3,
+      "core_scenes": "228..228",
+      "dialogue_lines": 3,
+      "dir": "chapter_19_pr00",
+      "number": 19,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30D7\\\\u30ED\\\\u30ED\\\\u30FC\\\\u30B0\\\\u300F",
+      "voice_events": 5
+    },
+    {
+      "ch_events": 1187,
+      "core_scenes": "229..252",
+      "dialogue_lines": 1187,
+      "dir": "chapter_20_st01",
+      "number": 20,
+      "scene_count": 24,
+      "title_escaped": "\\\\u300E\\\\u304A\\\\u308F\\\\u308A\\\\u306E\\\\u306F\\\\u3058\\\\u307E\\\\u308A\\\\u300F",
+      "voice_events": 517
+    },
+    {
+      "ch_events": 659,
+      "core_scenes": "253..261",
+      "dialogue_lines": 659,
+      "dir": "chapter_21_st02",
+      "number": 21,
+      "scene_count": 9,
+      "title_escaped": "\\\\u300E\\\\u53E4\\\\u304D\\\\u672C\\\\u300F",
+      "voice_events": 320
+    },
+    {
+      "ch_events": 151,
+      "core_scenes": "262..266",
+      "dialogue_lines": 151,
+      "dir": "chapter_22_st03",
+      "number": 22,
+      "scene_count": 5,
+      "title_escaped": "\\\\u300E\\\\u304B\\\\u3059\\\\u304B\\\\u306A\\\\u7591\\\\u5FF5\\\\u300F",
+      "voice_events": 69
+    },
+    {
+      "ch_events": 375,
+      "core_scenes": "267..272",
+      "dialogue_lines": 375,
+      "dir": "chapter_23_st04",
+      "number": 23,
+      "scene_count": 6,
+      "title_escaped": "\\\\u300E\\\\u7720\\\\u308A\\\\u59EB\\\\u30EB\\\\u30A4\\\\u30BA\\\\u300F",
+      "voice_events": 170
+    },
+    {
+      "ch_events": 274,
+      "core_scenes": "273..277",
+      "dialogue_lines": 274,
+      "dir": "chapter_24_st05",
+      "number": 24,
+      "scene_count": 5,
+      "title_escaped": "\\\\u300E\\\\u5927\\\\u4E8B\\\\u306A\\\\u4EBA\\\\u300F",
+      "voice_events": 95
+    },
+    {
+      "ch_events": 448,
+      "core_scenes": "278..285",
+      "dialogue_lines": 448,
+      "dir": "chapter_25_st06",
+      "number": 25,
+      "scene_count": 8,
+      "title_escaped": "\\\\u300E\\\\u8B0E\\\\u306E\\\\u5C11\\\\u5E74\\\\u300F",
+      "voice_events": 221
+    },
+    {
+      "ch_events": 407,
+      "core_scenes": "286..291",
+      "dialogue_lines": 407,
+      "dir": "chapter_26_st07",
+      "number": 26,
+      "scene_count": 6,
+      "title_escaped": "\\\\u300E\\\\u308F\\\\u305F\\\\u3057\\\\u306E\\\\u540D\\\\u524D\\\\u300F",
+      "voice_events": 186
+    },
+    {
+      "ch_events": 791,
+      "core_scenes": "292..301",
+      "dialogue_lines": 791,
+      "dir": "chapter_27_st08a",
+      "number": 27,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u521D\\\\u3081\\\\u3066\\\\u306E\\\\u30EB\\\\u30A4\\\\u30BA\\\\u300F",
+      "voice_events": 422
+    },
+    {
+      "ch_events": 1250,
+      "core_scenes": "302..311",
+      "dialogue_lines": 1250,
+      "dir": "chapter_28_st08b",
+      "number": 28,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u30B7\\\\u30A8\\\\u30B9\\\\u30BF\\\\u3068\\\\u30EA\\\\u30FC\\\\u30F4\\\\u30EB\\\\u300F",
+      "voice_events": 587
+    },
+    {
+      "ch_events": 684,
+      "core_scenes": "312..321",
+      "dialogue_lines": 684,
+      "dir": "chapter_29_st08c",
+      "number": 29,
+      "scene_count": 8,
+      "title_escaped": "\\\\u300E\\\\u5973\\\\u738B\\\\u306E\\\\u7591\\\\u5FF5\\\\u300F",
+      "voice_events": 321
+    },
+    {
+      "ch_events": 949,
+      "core_scenes": "322..331",
+      "dialogue_lines": 949,
+      "dir": "chapter_30_st08d",
+      "number": 30,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u308F\\\\u305F\\\\u3057\\\\u306E\\\\u30C7\\\\u30FC\\\\u30C8\\\\u300F",
+      "voice_events": 441
+    },
+    {
+      "ch_events": 899,
+      "core_scenes": "332..341",
+      "dialogue_lines": 899,
+      "dir": "chapter_31_st08e",
+      "number": 31,
+      "scene_count": 9,
+      "title_escaped": "\\\\u300E\\\\u672C\\\\u6C17\\\\u306E\\\\u76F8\\\\u8AC7\\\\u300F",
+      "voice_events": 389
+    },
+    {
+      "ch_events": 799,
+      "core_scenes": "342..352",
+      "dialogue_lines": 799,
+      "dir": "chapter_32_st08f",
+      "number": 32,
+      "scene_count": 11,
+      "title_escaped": "\\\\u300E\\\\u30AB\\\\u30C8\\\\u30EC\\\\u30A2\\\\u306E\\\\u8A66\\\\u7DF4\\\\u300F",
+      "voice_events": 350
+    },
+    {
+      "ch_events": 611,
+      "core_scenes": "353..362",
+      "dialogue_lines": 611,
+      "dir": "chapter_33_st08g",
+      "number": 33,
+      "scene_count": 9,
+      "title_escaped": "\\\\u300E\\\\u30A4\\\\u30EB\\\\u30AF\\\\u30AF\\\\u30A5\\\\u306E\\\\u60A9\\\\u307F\\\\u300F",
+      "voice_events": 279
+    },
+    {
+      "ch_events": 790,
+      "core_scenes": "364..373",
+      "dialogue_lines": 790,
+      "dir": "chapter_34_st09a",
+      "number": 34,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u6D88\\\\u3048\\\\u305F\\\\u30EB\\\\u30A4\\\\u30BA\\\\u300F",
+      "voice_events": 436
+    },
+    {
+      "ch_events": 738,
+      "core_scenes": "374..384",
+      "dialogue_lines": 738,
+      "dir": "chapter_35_st09b",
+      "number": 35,
+      "scene_count": 11,
+      "title_escaped": "\\\\u300E\\\\u9B54\\\\u6CD5\\\\u306E\\\\u30EA\\\\u30F3\\\\u30B4\\\\u300F",
+      "voice_events": 359
+    },
+    {
+      "ch_events": 617,
+      "core_scenes": "385..394",
+      "dialogue_lines": 617,
+      "dir": "chapter_36_st09c",
+      "number": 36,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u5973\\\\u738B\\\\u306E\\\\u6182\\\\u9B31\\\\u300F",
+      "voice_events": 261
+    },
+    {
+      "ch_events": 979,
+      "core_scenes": "395..409",
+      "dialogue_lines": 979,
+      "dir": "chapter_37_st09d",
+      "number": 37,
+      "scene_count": 15,
+      "title_escaped": "\\\\u300E\\\\u308F\\\\u305F\\\\u3057\\\\u306E\\\\u60F3\\\\u3044\\\\u51FA\\\\u300F",
+      "voice_events": 406
+    },
+    {
+      "ch_events": 849,
+      "core_scenes": "410..421",
+      "dialogue_lines": 849,
+      "dir": "chapter_38_st09e",
+      "number": 38,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u305F\\\\u304F\\\\u3055\\\\u3093\\\\u306E\\\\u30EB\\\\u30A4\\\\u30BA\\\\u300F",
+      "voice_events": 436
+    },
+    {
+      "ch_events": 1122,
+      "core_scenes": "422..433",
+      "dialogue_lines": 1122,
+      "dir": "chapter_39_st09f",
+      "number": 39,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u30A8\\\\u30EC\\\\u30AA\\\\u30CE\\\\u30FC\\\\u30EB\\\\u306E\\\\u8A66\\\\u7DF4\\\\u300F",
+      "voice_events": 545
+    },
+    {
+      "ch_events": 681,
+      "core_scenes": "434..443",
+      "dialogue_lines": 681,
+      "dir": "chapter_40_st09g",
+      "number": 40,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u30B5\\\\u30A4\\\\u30C8\\\\u3068\\\\u30C7\\\\u30FC\\\\u30C8\\\\u300F",
+      "voice_events": 334
+    },
+    {
+      "ch_events": 784,
+      "core_scenes": "444..454",
+      "dialogue_lines": 784,
+      "dir": "chapter_41_st10a",
+      "number": 41,
+      "scene_count": 11,
+      "title_escaped": "\\\\u300E\\\\u672C\\\\u306E\\\\u4E2D\\\\u306E\\\\u30EB\\\\u30A4\\\\u30BA\\\\u300F",
+      "voice_events": 403
+    },
+    {
+      "ch_events": 742,
+      "core_scenes": "455..466",
+      "dialogue_lines": 742,
+      "dir": "chapter_42_st10b",
+      "number": 42,
+      "scene_count": 12,
+      "title_escaped": "\\\\u300E\\\\u9B54\\\\u6CD5\\\\u306E\\\\u30AD\\\\u30B9\\\\u300F",
+      "voice_events": 375
+    },
+    {
+      "ch_events": 688,
+      "core_scenes": "467..479",
+      "dialogue_lines": 688,
+      "dir": "chapter_43_st10c",
+      "number": 43,
+      "scene_count": 13,
+      "title_escaped": "\\\\u300E\\\\u5973\\\\u738B\\\\u306E\\\\u6D88\\\\u5931\\\\u300F",
+      "voice_events": 335
+    },
+    {
+      "ch_events": 1005,
+      "core_scenes": "480..494",
+      "dialogue_lines": 1005,
+      "dir": "chapter_44_st10d",
+      "number": 44,
+      "scene_count": 15,
+      "title_escaped": "\\\\u300E\\\\u308F\\\\u305F\\\\u3057\\\\u306E\\\\u52C7\\\\u8005\\\\u300F",
+      "voice_events": 400
+    },
+    {
+      "ch_events": 712,
+      "core_scenes": "495..507",
+      "dialogue_lines": 712,
+      "dir": "chapter_45_st10e",
+      "number": 45,
+      "scene_count": 10,
+      "title_escaped": "\\\\u300E\\\\u3068\\\\u306B\\\\u304B\\\\u304F\\\\u5927\\\\u56E3\\\\u5186\\\\u300F",
+      "voice_events": 336
+    },
+    {
+      "ch_events": 1210,
+      "core_scenes": "508..520",
+      "dialogue_lines": 1210,
+      "dir": "chapter_46_st10f",
+      "number": 46,
+      "scene_count": 13,
+      "title_escaped": "\\\\u300E\\\\u672C\\\\u6C17\\\\u306E\\\\u30AD\\\\u30B9\\\\u300F",
+      "voice_events": 599
+    },
+    {
+      "ch_events": 698,
+      "core_scenes": "521..533",
+      "dialogue_lines": 698,
+      "dir": "chapter_47_st10g",
+      "number": 47,
+      "scene_count": 11,
+      "title_escaped": "\\\\u300E\\\\u30A4\\\\u30EB\\\\u30AF\\\\u30AF\\\\u30A5\\\\u306E\\\\u9858\\\\u3044\\\\u300F",
+      "voice_events": 367
+    },
+    {
+      "ch_events": 173,
+      "core_scenes": "534..534",
+      "dialogue_lines": 173,
+      "dir": "chapter_48_stana",
+      "number": 48,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30EB\\\\u30A4\\\\u30BA\\\\u306E\\\\u8A18\\\\u61B6\\\\u300F",
+      "voice_events": 97
+    },
+    {
+      "ch_events": 105,
+      "core_scenes": "535..535",
+      "dialogue_lines": 105,
+      "dir": "chapter_49_stanb",
+      "number": 49,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30EA\\\\u30F3\\\\u30B4\\\\u72C2\\\\u60F3\\\\u66F2\\\\u300F",
+      "voice_events": 51
+    },
+    {
+      "ch_events": 157,
+      "core_scenes": "536..536",
+      "dialogue_lines": 157,
+      "dir": "chapter_50_stanc",
+      "number": 50,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u5973\\\\u738B\\\\u306E\\\\u4F11\\\\u65E5\\\\u300F",
+      "voice_events": 66
+    },
+    {
+      "ch_events": 156,
+      "core_scenes": "537..537",
+      "dialogue_lines": 156,
+      "dir": "chapter_51_stand",
+      "number": 51,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u308F\\\\u305F\\\\u3057\\\\u306E\\\\u6C34\\\\u7740\\\\u300F",
+      "voice_events": 62
+    },
+    {
+      "ch_events": 107,
+      "core_scenes": "538..538",
+      "dialogue_lines": 107,
+      "dir": "chapter_52_stane",
+      "number": 52,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u672C\\\\u6C17\\\\u306E\\\\u3054\\\\u8912\\\\u7F8E\\\\u300F",
+      "voice_events": 53
+    },
+    {
+      "ch_events": 130,
+      "core_scenes": "539..539",
+      "dialogue_lines": 130,
+      "dir": "chapter_53_stanf",
+      "number": 53,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\uFF14\\\\u4EBA\\\\u3067\\\\u66AE\\\\u3089\\\\u3059\\\\u306E\\\\uFF1F\\\\uFF01\\\\u300F",
+      "voice_events": 52
+    },
+    {
+      "ch_events": 97,
+      "core_scenes": "540..540",
+      "dialogue_lines": 97,
+      "dir": "chapter_54_stang",
+      "number": 54,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u6700\\\\u9AD8\\\\u306E\\\\u30D7\\\\u30EC\\\\u30BC\\\\u30F3\\\\u30C8\\\\u300F",
+      "voice_events": 47
+    },
+    {
+      "ch_events": 5,
+      "core_scenes": "543..543",
+      "dialogue_lines": 5,
+      "dir": "chapter_55_test",
+      "number": 55,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u672C\\\\u9078\\\\u629E\\\\u8D77\\\\u52D5\\\\u30C6\\\\u30B9\\\\u30C8\\\\u300F",
+      "voice_events": 0
+    },
+    {
+      "ch_events": 9,
+      "core_scenes": "545..545",
+      "dialogue_lines": 9,
+      "dir": "chapter_56_test",
+      "number": 56,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30B3\\\\u30FC\\\\u30D2\\\\u30FC\\\\u30D6\\\\u30EC\\\\u30A4\\\\u30AF\\\\u8D77\\\\u52D5\\\\u30C6\\\\u30B9\\\\u30C8\\\\u300F",
+      "voice_events": 0
+    },
+    {
+      "ch_events": 0,
+      "core_scenes": "555..555",
+      "dialogue_lines": 0,
+      "dir": "chapter_57_tun",
+      "number": 57,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30B9\\\\u30BF\\\\u30C3\\\\u30D5\\\\u30C7\\\\u30E2\\\\u300F",
+      "voice_events": 0
+    },
+    {
+      "ch_events": 105,
+      "core_scenes": "556..556",
+      "dialogue_lines": 105,
+      "dir": "chapter_58_tu",
+      "number": 58,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30AB\\\\u30C3\\\\u30D7\\\\u30EB\\\\u98F2\\\\u307F\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 57
+    },
+    {
+      "ch_events": 135,
+      "core_scenes": "557..557",
+      "dialogue_lines": 135,
+      "dir": "chapter_59_tu",
+      "number": 59,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30AB\\\\u30C3\\\\u30D7\\\\u30EB\\\\u98F2\\\\u307F\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 68
+    },
+    {
+      "ch_events": 135,
+      "core_scenes": "558..558",
+      "dialogue_lines": 135,
+      "dir": "chapter_60_tu",
+      "number": 60,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30AB\\\\u30C3\\\\u30D7\\\\u30EB\\\\u98F2\\\\u307F\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 77
+    },
+    {
+      "ch_events": 114,
+      "core_scenes": "559..559",
+      "dialogue_lines": 114,
+      "dir": "chapter_61_tu",
+      "number": 61,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u304A\\\\u59EB\\\\u69D8\\\\u3060\\\\u3063\\\\u3053\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 70
+    },
+    {
+      "ch_events": 128,
+      "core_scenes": "560..560",
+      "dialogue_lines": 128,
+      "dir": "chapter_62_tu",
+      "number": 62,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u304A\\\\u59EB\\\\u69D8\\\\u3060\\\\u3063\\\\u3053\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 72
+    },
+    {
+      "ch_events": 159,
+      "core_scenes": "561..561",
+      "dialogue_lines": 159,
+      "dir": "chapter_63_tu",
+      "number": 63,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u304A\\\\u59EB\\\\u69D8\\\\u3060\\\\u3063\\\\u3053\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 107
+    },
+    {
+      "ch_events": 111,
+      "core_scenes": "562..562",
+      "dialogue_lines": 111,
+      "dir": "chapter_64_tu",
+      "number": 64,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u80CC\\\\u4E2D\\\\u306B\\\\u30AA\\\\u30A4\\\\u30EB\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 60
+    },
+    {
+      "ch_events": 117,
+      "core_scenes": "563..563",
+      "dialogue_lines": 117,
+      "dir": "chapter_65_tu",
+      "number": 65,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u80CC\\\\u4E2D\\\\u306B\\\\u30AA\\\\u30A4\\\\u30EB\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 62
+    },
+    {
+      "ch_events": 103,
+      "core_scenes": "564..564",
+      "dialogue_lines": 103,
+      "dir": "chapter_66_tu",
+      "number": 66,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u80CC\\\\u4E2D\\\\u306B\\\\u30AA\\\\u30A4\\\\u30EB\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 56
+    },
+    {
+      "ch_events": 128,
+      "core_scenes": "565..565",
+      "dialogue_lines": 128,
+      "dir": "chapter_67_tu",
+      "number": 67,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u7802\\\\u306B\\\\u57CB\\\\u3081\\\\u308B\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 65
+    },
+    {
+      "ch_events": 128,
+      "core_scenes": "566..566",
+      "dialogue_lines": 128,
+      "dir": "chapter_68_tu",
+      "number": 68,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u7802\\\\u306B\\\\u57CB\\\\u3081\\\\u308B\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 56
+    },
+    {
+      "ch_events": 154,
+      "core_scenes": "567..567",
+      "dialogue_lines": 154,
+      "dir": "chapter_69_tu",
+      "number": 69,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u7802\\\\u306B\\\\u57CB\\\\u3081\\\\u308B\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 68
+    },
+    {
+      "ch_events": 96,
+      "core_scenes": "568..568",
+      "dialogue_lines": 96,
+      "dir": "chapter_70_tu",
+      "number": 70,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u3042\\\\u30FC\\\\u3093\\\\u3092\\\\u3057\\\\u3066\\\\u3042\\\\u3052\\\\u308B\\\\u308F\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 50
+    },
+    {
+      "ch_events": 106,
+      "core_scenes": "569..569",
+      "dialogue_lines": 106,
+      "dir": "chapter_71_tu",
+      "number": 71,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u3042\\\\u30FC\\\\u3093\\\\u3092\\\\u3057\\\\u3066\\\\u3042\\\\u3052\\\\u308B\\\\u308F\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 50
+    },
+    {
+      "ch_events": 108,
+      "core_scenes": "570..570",
+      "dialogue_lines": 108,
+      "dir": "chapter_72_tu",
+      "number": 72,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u3042\\\\u30FC\\\\u3093\\\\u3092\\\\u3057\\\\u3066\\\\u3042\\\\u3052\\\\u308B\\\\u308F\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 54
+    },
+    {
+      "ch_events": 120,
+      "core_scenes": "571..571",
+      "dialogue_lines": 120,
+      "dir": "chapter_73_tu",
+      "number": 73,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u304A\\\\u99AC\\\\u306E\\\\u7A3D\\\\u53E4\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 65
+    },
+    {
+      "ch_events": 95,
+      "core_scenes": "572..572",
+      "dialogue_lines": 95,
+      "dir": "chapter_74_tu",
+      "number": 74,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u304A\\\\u99AC\\\\u306E\\\\u7A3D\\\\u53E4\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 49
+    },
+    {
+      "ch_events": 120,
+      "core_scenes": "573..573",
+      "dialogue_lines": 120,
+      "dir": "chapter_75_tu",
+      "number": 75,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u304A\\\\u99AC\\\\u306E\\\\u7A3D\\\\u53E4\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 64
+    },
+    {
+      "ch_events": 109,
+      "core_scenes": "574..574",
+      "dialogue_lines": 109,
+      "dir": "chapter_76_tu",
+      "number": 76,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u5438\\\\u8840\\\\u9B3C\\\\u306A\\\\u79C1\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 49
+    },
+    {
+      "ch_events": 122,
+      "core_scenes": "575..575",
+      "dialogue_lines": 122,
+      "dir": "chapter_77_tu",
+      "number": 77,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u5438\\\\u8840\\\\u9B3C\\\\u306A\\\\u79C1\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 62
+    },
+    {
+      "ch_events": 107,
+      "core_scenes": "576..576",
+      "dialogue_lines": 107,
+      "dir": "chapter_78_tu",
+      "number": 78,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u5438\\\\u8840\\\\u9B3C\\\\u306A\\\\u79C1\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 58
+    },
+    {
+      "ch_events": 100,
+      "core_scenes": "577..577",
+      "dialogue_lines": 100,
+      "dir": "chapter_79_tu",
+      "number": 79,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u9774\\\\u4E0B\\\\u3092\\\\u306F\\\\u304B\\\\u305B\\\\u306A\\\\u3055\\\\u3044\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 47
+    },
+    {
+      "ch_events": 125,
+      "core_scenes": "578..578",
+      "dialogue_lines": 125,
+      "dir": "chapter_80_tu",
+      "number": 80,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u9774\\\\u4E0B\\\\u3092\\\\u306F\\\\u304B\\\\u305B\\\\u306A\\\\u3055\\\\u3044\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 54
+    },
+    {
+      "ch_events": 151,
+      "core_scenes": "579..579",
+      "dialogue_lines": 151,
+      "dir": "chapter_81_tu",
+      "number": 81,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u9774\\\\u4E0B\\\\u3092\\\\u306F\\\\u304B\\\\u305B\\\\u306A\\\\u3055\\\\u3044\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 69
+    },
+    {
+      "ch_events": 156,
+      "core_scenes": "580..580",
+      "dialogue_lines": 156,
+      "dir": "chapter_82_tu",
+      "number": 82,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u305F\\\\u304F\\\\u3057\\\\u3042\\\\u3052\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 68
+    },
+    {
+      "ch_events": 112,
+      "core_scenes": "581..581",
+      "dialogue_lines": 112,
+      "dir": "chapter_83_tu",
+      "number": 83,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u305F\\\\u304F\\\\u3057\\\\u3042\\\\u3052\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 62
+    },
+    {
+      "ch_events": 145,
+      "core_scenes": "582..582",
+      "dialogue_lines": 145,
+      "dir": "chapter_84_tu",
+      "number": 84,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u305F\\\\u304F\\\\u3057\\\\u3042\\\\u3052\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 76
+    },
+    {
+      "ch_events": 119,
+      "core_scenes": "583..583",
+      "dialogue_lines": 119,
+      "dir": "chapter_85_tu",
+      "number": 85,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u6BD2\\\\u86C7\\\\uFF0D\\\\uFF11\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 64
+    },
+    {
+      "ch_events": 132,
+      "core_scenes": "584..584",
+      "dialogue_lines": 132,
+      "dir": "chapter_86_tu",
+      "number": 86,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u6BD2\\\\u86C7\\\\uFF0D\\\\uFF12\\\\u4EBA\\\\u3067\\\\u300F",
+      "voice_events": 77
+    },
+    {
+      "ch_events": 123,
+      "core_scenes": "585..585",
+      "dialogue_lines": 123,
+      "dir": "chapter_87_tu",
+      "number": 87,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u6BD2\\\\u86C7\\\\uFF0D\\\\u307F\\\\u3093\\\\u306A\\\\u3067\\\\u300F",
+      "voice_events": 74
+    },
+    {
+      "ch_events": 11,
+      "core_scenes": "586..589",
+      "dialogue_lines": 11,
+      "dir": "chapter_88_tu",
+      "number": 88,
+      "scene_count": 2,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30C1\\\\u30A7\\\\u30C3\\\\u30AF\\\\u300F",
+      "voice_events": 8
+    },
+    {
+      "ch_events": 9,
+      "core_scenes": "587..587",
+      "dialogue_lines": 9,
+      "dir": "chapter_89_tu",
+      "number": 89,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30A4\\\\u30D9\\\\u30F3\\\\u30C8\\\\u7D42\\\\u4E86\\\\uFF01\\\\u300F",
+      "voice_events": 1
+    },
+    {
+      "ch_events": 12,
+      "core_scenes": "588..588",
+      "dialogue_lines": 12,
+      "dir": "chapter_90_tu",
+      "number": 90,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30A4\\\\u30D9\\\\u30F3\\\\u30C8\\\\u958B\\\\u59CB\\\\uFF01\\\\u300F",
+      "voice_events": 6
+    },
+    {
+      "ch_events": 50,
+      "core_scenes": "590..590",
+      "dialogue_lines": 50,
+      "dir": "chapter_91_tlesson",
+      "number": 91,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u7A7A\\\\u6E2F\\\\u7DE8\\\\u300F",
+      "voice_events": 20
+    },
+    {
+      "ch_events": 59,
+      "core_scenes": "591..591",
+      "dialogue_lines": 59,
+      "dir": "chapter_92_tlesson",
+      "number": 92,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u904A\\\\u5712\\\\u5730\\\\u7DE8\\\\u300F",
+      "voice_events": 26
+    },
+    {
+      "ch_events": 55,
+      "core_scenes": "592..592",
+      "dialogue_lines": 55,
+      "dir": "chapter_93_tlesson",
+      "number": 93,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u30B3\\\\u30F3\\\\u30D3\\\\u30CB\\\\u7DE8\\\\u300F",
+      "voice_events": 23
+    },
+    {
+      "ch_events": 64,
+      "core_scenes": "593..593",
+      "dialogue_lines": 64,
+      "dir": "chapter_94_tlesson",
+      "number": 94,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u53EC\\\\u559A\\\\u7DE8\\\\u300F",
+      "voice_events": 27
+    },
+    {
+      "ch_events": 64,
+      "core_scenes": "594..594",
+      "dialogue_lines": 64,
+      "dir": "chapter_95_tlesson",
+      "number": 95,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u8B01\\\\u898B\\\\u7DE8\\\\u300F",
+      "voice_events": 27
+    },
+    {
+      "ch_events": 68,
+      "core_scenes": "595..595",
+      "dialogue_lines": 68,
+      "dir": "chapter_96_tlesson",
+      "number": 96,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u6E29\\\\u6CC9\\\\u7DE8\\\\u300F",
+      "voice_events": 29
+    },
+    {
+      "ch_events": 52,
+      "core_scenes": "596..596",
+      "dialogue_lines": 52,
+      "dir": "chapter_97_tlesson",
+      "number": 97,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u901A\\\\u5B66\\\\u8DEF\\\\u7DE8\\\\u300F",
+      "voice_events": 22
+    },
+    {
+      "ch_events": 56,
+      "core_scenes": "597..597",
+      "dialogue_lines": 56,
+      "dir": "chapter_98_tlesson",
+      "number": 98,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u521D\\\\u8A63\\\\u7DE8\\\\u300F",
+      "voice_events": 25
+    },
+    {
+      "ch_events": 58,
+      "core_scenes": "598..598",
+      "dialogue_lines": 58,
+      "dir": "chapter_99_tlesson",
+      "number": 99,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u96FB\\\\u8A71\\\\u7DE8\\\\u300F",
+      "voice_events": 25
+    },
+    {
+      "ch_events": 61,
+      "core_scenes": "599..599",
+      "dialogue_lines": 61,
+      "dir": "chapter_100_tlesson",
+      "number": 100,
+      "scene_count": 1,
+      "title_escaped": "\\\\u300E\\\\u30C4\\\\u30F3\\\\u30C7\\\\u30EC\\\\u30EC\\\\u30C3\\\\u30B9\\\\u30F3\\\\uFF0D\\\\u906D\\\\u9047\\\\u7DE8\\\\u300F",
+      "voice_events": 24
+    },
+    {
+      "ch_events": 1406,
+      "core_scenes": "100..554",
+      "dialogue_lines": 1406,
+      "dir": "chapter_00_service",
+      "number": 0,
+      "scene_count": 25,
+      "title_escaped": "(service group - not ported)",
+      "voice_events": 32
+    }
+  ],
+  "generated_by": "TOOLS/extraction/build_ps2_source.py",
+  "grouping": "PROVISIONAL: one chapter per unique title(); untitled -> service",
+  "totals": {
+    "ch_events": 44235,
+    "chapter_files": 101,
+    "chapters": 100,
+    "dialogue_lines": 44235,
+    "events_full_files": 101,
+    "scenes": 600,
+    "service_chapters": 1,
+    "voice_events": 20699
+  }
+}

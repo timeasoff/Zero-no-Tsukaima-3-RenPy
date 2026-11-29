@@ -1,0 +1,96 @@
+# overlays — part 1_1 (auto-generated from canonical JA source)
+translate russian strings:
+    old "Survival Island"
+    new "Остров выживания"
+
+# part 1_2 (canonical JA lines 634-1133)
+    old "{#ch1_2_143}Survival Island"
+    new "Остров выживания"
+    old "{#ch1_2_283}Survival Island"
+    new "Остров выживания"
+
+# part 1_3 (canonical JA lines 1134-1689)
+    old "{#ch1_3_1135}Survival Island"
+    new "Остров выживания"
+    old "{#ch1_3_1449}Survival Island"
+    new "Остров выживания"
+
+# part 1_4 (canonical JA lines 1690-2078)
+    old "{#ch1_4_1691}Survival Island"
+    new "Остров выживания"
+
+    old "{#ch1_4_1776}Survival Island"
+    new "Остров выживания"
+
+    old "{#ch1_4_1983}Survival Island"
+    new "Остров выживания"
+
+
+# part 1_5 (canonical JA lines 2079-2544)
+    old "{#ch1_5_2121}Survival Island"
+    new "Остров выживания"
+    old "{#ch1_5_2356}Survival Island"
+    new "Остров выживания"
+translate russian strings:
+    old "The Town Where We Met"
+    new "Город, где мы встретились"
+    old "The Town Where We Met{#ch2_1_s2}"
+    new "Город, где мы встретились"
+    old "The Town Where We Met{#ch2_1_s3}"
+    new "Город, где мы встретились"
+
+# part 2_2 (canonical JA lines 749-1228)
+translate russian strings:
+    old "The Town Where We Met{#ch2_2_s15}"
+    new "Город, где мы встретились"
+    old "The Town Where We Met{#ch2_2_s16}"
+    new "Город, где мы встретились"
+
+# part 2_3 (canonical JA lines 1229-1717)
+translate russian strings:
+    old "The Town Where We Met{#ch2_3_s17}"
+    new "Город, где мы встретились"
+    old "The Town Where We Met{#ch2_3_s18}"
+    new "Город, где мы встретились"
+    old "The Town Where We Met{#ch2_3_s19}"
+    new "Город, где мы встретились"
+
+    old "The Town Where We Met{#ch2_4_s20}"
+    new "Город, где мы встретились"
+    old "The Town Where We Met{#ch2_4_s21}"
+    new "Город, где мы встретились"
+
+# part 3_1: canonical JA lines 1-408, scenes 0022-0023
+    old "The Solitary Island in the South Seas{#ch3_1_s22}"
+    new "Одинокий остров в Южных морях"
+    old "The Solitary Island in the South Seas{#ch3_1_s23}"
+    new "Одинокий остров в Южных морях"
+
+# part 3_2: title cards (JA lines 463, 680)
+    old "The Solitary Island in the South Seas{#ch3_2_s24}"
+    new "Одинокий остров в Южных морях"
+    old "The Solitary Island in the South Seas{#ch3_2_s25}"
+    new "Одинокий остров в Южных морях"
+
+# part 3_3: title cards, JA lines 793, 932, 1118
+    old "The Solitary Island in the South Seas{#ch3_3_s26}"
+    new "Одинокий остров в Южных морях"
+    old "The Solitary Island in the South Seas{#ch3_3_s27}"
+    new "Одинокий остров в Южных морях"
+    old "The Solitary Island in the South Seas{#ch3_3_s28}"
+    new "Одинокий остров в Южных морях"
+
+# part 3_4 (canonical JA lines 1329-1748)
+    old "The Solitary Island in the South Seas{#ch3_4_s29}"
+    new "Одинокий остров в Южных морях"
+    old "The Solitary Island in the South Seas{#ch3_4_s30}"
+    new "Одинокий остров в Южных морях"
+    old "The Solitary Island in the South Seas{#ch3_4_s31}"
+    new "Одинокий остров в Южных морях"
+
+
+# part 3_5 (canonical JA lines 1749-2108)
+    old "The Solitary Island in the South Seas{#ch3_5_s32}"
+    new "Одинокий остров в Южных морях"
+    old "The Solitary Island in the South Seas{#ch3_5_s33}"
+    new "Одинокий остров в Южных морях"

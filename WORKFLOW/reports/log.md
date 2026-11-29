@@ -4,3 +4,909 @@
 `WORKFLOW/reports/project_profile.md`.
 
 Шаблон: дата → DETECT / CLASSIFY / INVESTIGATE / DECIDE / EDIT / RECHECK / RECORD.
+
+---
+
+## 2026-11-29 — извлечение канона из PS2-байткода (S1)
+
+**DETECT.** `SOURCE/decoded_resourses/text/` была пуста; JA-источника не существовало.
+В архиве `scene_id.bin/` — 600 записей, первые байты `FA 00 …` вместо сигнатуры потока.
+
+**INVESTIGATE.** Перебор кандидатских `k` по `EXTRACTION_METHOD.md` §1 дал единственный
+корректный фактор для каждой записи: `k=8` (525), `k=16` (64), `k=1` (11).
+После деинтерлинга поток начинается `FA FA RIQS … TRAP`. Прототип функции разобран
+структурно (7 счётчиков, литералы, outer/localvars/lineinfos, инструкции).
+Все 134131 литералы — строки с тегом `0x08000010`, строго CP932.
+Инструкция = `u32 operand | u8 op | u8 arg1 | u8 arg2 | u8 arg3`; поля события
+собираются `LOAD key` + (`DLOAD` | `LOAD value` | `LOADINT value`) + `CLOSE`,
+событие закрывается полем `tagname`.
+
+**COMPARE.** Независимые счётчики двух проходов совпали: 291087 событий,
+1707765 инструкций, 44235 `ch` с текстом, 20699 событий с `voice`,
+100 уникальных `title()`, 25 сцен без заголовка. `verify_extraction.py` →
+`ALL CHECKS PASSED`.
+
+**CLASSIFY / DISPOSITION (по каждому кандидату):**
+
+1. Кандидат: `k` отличается от ожидаемой константы 8. CLASSIFY `WARNING`;
+   INVESTIGATE — проверка: у 75 записей `k=16`, у 11 `k=1`, у каждой ровно один
+   вариант даёт сигнатуру. DECIDE — деинтерлинг по найденному `k`, не «на глазок».
+   DISPOSITION `FIXED` (в утилите `detect_factor`).
+2. Кандидат: строки выглядят как `\uXXXX` при записи. CLASSIFY `ERROR` (в файле,
+   не в консоли); INVESTIGATE — консольная функция экранирования применялась к
+   содержимому файлов. DECIDE — разделить «ASCII-консоль» и «UTF-8-файл».
+   DISPOSITION `FIXED`; RECHECK — в `chapters/` и `all_dialogues.txt` реальная японская
+   запись, U+FFFD = 0.
+3. Кандидат: 4495 событий `ch` без поля `text`. CLASSIFY `ERROR`; INVESTIGATE —
+   байткод использует `LOAD key="text"` + `LOAD value=<литерал>` + `CLOSE`, а парсер
+   принимал второй `LOAD` за новый ключ. DISPOSITION `FIXED`; RECHECK — 44235 `ch`
+   с текстом, 0 без текста, события 289679 → 291087.
+4. Кандидат: хвостовые незакрытые поля в 3 записях. CLASSIFY `WARNING`;
+   INVESTIGATE — полей нет `tagname`, текста они не несут. DECIDE — не выдумывать
+   событие. DISPOSITION `PRESERVED — FUNCTIONAL` (зафиксировано в
+   `_diagnostics/anomalies.txt`).
+5. Кандидат: 387 событий `ch` с полем `disp`. CLASSIFY `CANDIDATE` (какой speaker
+   писать в JA-источник). INVESTIGATE — `dispname.name` — канонический говорящий,
+   `ch.disp` — отображаемое имя (например, скрытое под `？？？`). DECIDE — в
+   JA-источнике использовать `disp`, каноническое `name` оставить в `events_full`.
+   DISPOSITION `ACCEPTABLE ADAPTATION`; RECHECK — проверка `voice` по `name` не
+   нарушена.
+6. Кандидат: 19308 событий `r`, из них часть перед `p`. CLASSIFY `WARNING`
+   (пустые физические строки в `all_dialogues.txt`). DECIDE — пустую строку не
+   порождать; `r` остаётся в `events_full`. DISPOSITION `FIXED`.
+7. Кандидат: подстановка `t{K-1}` для BGM и `id(K)` для картинок. CLASSIFY
+   `CANDIDATE`; INVESTIGATE — в events_full только символические флаги, числового `K`
+   в байткоде нет. DECIDE — не подставлять. DISPOSITION `???` → `OPEN` (см. профиль §5).
+   RECHECK — `verify_extraction.py` не требует числовых id.
+8. Кандидат: две параллельные реализацией извлечения (`TOOLS/extraction/` и
+   `TOOLS/s1_extraction/`, плюс файлы `chapter_NN_scenesXXXX-YYYY.txt`).
+   CLASSIFY `WARNING`; INVESTIGATE — обе реализации дают одинаковые контрольные числа,
+   но разные соглашения вывода (44235 физических строк против 25033 реплик).
+   DECIDE — ничего не удалять; оставить оба набора,записано в профиле `OPEN`.
+   DISPOSITION `USER DECISION` (требуется выбрать каноничный набор утилит).
+
+**EDIT.** Созданы `TOOLS/extraction/{ps2_bytecode.py,disasm_scene.py,build_ps2_source.py,
+verify_extraction.py}`; сгенерировано 600 `scripts/`, 101 пара `chapters/` +
+`events_full/` (100 глав + служебная группа), `all_dialogues.txt`,
+`chapter_map.txt`, `chapter_stats.json`, `_diagnostics/`, отчёты извлечения.
+Ни один `.BIN` и ни одна JA-строка не редактировались.
+
+**RECHECK.** `python TOOLS/extraction/disasm_scene.py` → 600/600 записей;
+`python TOOLS/extraction/build_ps2_source.py` → 101 файл; 
+`python TOOLS/extraction/verify_extraction.py` → `ALL CHECKS PASSED` (20 проверок);
+U+FFFD = 0; voice id ↔ STV — 0 пропусков; повторный парс детерминирован.
+Профиль `project_profile.md` обновлён фактами под `<PROJECT>`.
+
+**RECORD.** Источник готов к порту. `PROVISIONAL`: группировка по `title()`,
+символические BGM/SE/картинки, соответствие «проектная глава ↔ глава источника».
+`OPEN/???` — выбор каноничного набора утилит при параллельной работе S1.
+
+## 2026-11-29 — выбор канонического JA-источника для порта (S1/S2 закрыты)
+
+**DETECT.** Два набора выходов извлечения: `chapter_NN_<title>.txt` (101 файл,
+44235 физических строк, сырые теги) и `chapter_NN_scenesXXXX-YYYY.txt`
+(100 файлов, 25033 реплики, нормализованные `[BG]/[SPRITE]/[BGM]/[SE]/ветки`).
+**CLASSIFY.** `WARNING` — разное соглашение вывода, не расхождение канона.
+**INVESTIGATE.** Сверка по `chapter_01_*`: второй набор соблюдает формат
+`ps2-source` §2; event-счётчики обоих наборов совпадают (291087 событий,
+546113 полей). Верификация второго набора перенесена в
+`WORKFLOW/reports/extraction/verify_canonical.md` → `ALL CHECKS PASSED`.
+**DECIDE.** Канон для порта — `chapter_NN_scenesXXXX-YYYY.txt` +
+соответствующие `events_full/`; первый набор оставлен как сырая диагностика,
+ничего не удалялось. Проектная глава `1` ↔ источник `chapter_01` (сцены
+0..11, 649 голосовых) — `PROVISIONAL`, т.к. эталонов нет и номер не
+выводится молча.
+**DISPOSITION.** сырой набор — `PRESERVED — FUNCTIONAL`; соответствие глав —
+`ACCEPTABLE ADAPTATION` (PROVISIONAL). **EDIT/RECHECK.** Созданы
+`WORKFLOW/reports/extraction/canonical_source_decision.md` и
+`verify_canonical.md`, обновлён профиль, `check_project` → `RESULT: OK`.
+**RECORD.** Порт главы 1 идёт только по каноническому JA-источнику.
+
+## 2026-11-29 — порт части `1_1` (субагент S4)
+
+**DETECT.** authorities: канон — `chapter_01_scenes0000-0011.txt` строки 1–633;
+136 `[voice N]`; символические BGM/SE/CG/SPRITE без числовых id; три `【選択肢】`
+с target `*sel1_1/2/3`, два `【好感度】` (`tef +`, `cat +`); три `[TITLE]`.
+
+**INVESTIGATE.** `events_full` подтвердил `selectItem`→`*sel1_1/2/3`, `like`-события
+и то, что BGM — символические флаги (`bgmb04`, `bgma09`, `bgma12`), числового `K`
+нет. Справочник `image_id_map.csv`: 2596 id, `filename` пуст у всех → ни один
+спрайт/CG/фон не может быть сопоставлен без доказательства. `sympathy_characters`
+не содержит `tiffania`/`cattleya`, но `update_sympathy` допускает произвольный ключ.
+`omission_precheck` сверил с неканоническим `chapter_01_bk1a.txt` → 238 ложных
+кандидатов; собственная сверка по канону дала 136/136 и 0 расхождений JA `new`.
+
+**CLASSIFY / DECIDE.**
+- 136 голосов, 22 мысли, 3 выбора и 3 title-карточки — `ERROR` если пропустить → перенесены.
+- BGM/SE/CG/SPRITE/LAYER-анимация — `CANDIDATE` без доказательства → `DEFERRED`,
+  в скрипт не вставлялись, перечислены в отчёте части.
+- `？？？` (disp JA) против `ルイズ` (name в `events_full`) — `CANDIDATE`, `???`:
+  порт по `disp`, имя не раскрывал (решение человека).
+- `サイトさん` / `お姉さん` / `ダーリン` — локальные неопределённости; выбраны
+  «Сайто-сан»/«сестрица»/«Дорогой» по PROMTS п.4 и словарю, с пометкой PROVISIONAL
+  для `-сан` (конфликт с общим правилом `addresses.md`, game 2 — `???`).
+- Новые коды `k/tf/m/c/unk` и ключи симпатии `tiffania/cattleya` — PROVISIONAL.
+- Типографика: ASCII `...` → `…` (PROMTS п.5), `‥‥‥‥` → `……`.
+
+**DISPOSITION.** Перенесённое — `FIXED`; непортированные ассеты —
+`PRESERVED — JA`/`DEFERRED` (PROVISIONAL); omission-evidence —
+`FALSE POSITIVE` (неканонический вход), файл оставлен как история;
+W5 UI — `PRESERVED — FUNCTIONAL` (85 → 83, не регресс).
+
+**EDIT / RECHECK.** Записаны `script-ch1_1.rpy`, оба `tl/*`, манифест голосов,
+`characters.rpy`, 136 `.ogg`, отчёт `ch1/1.md`; добавлена явно помеченная
+заглушка `script-ch1_2.rpy` (закрыть E7; заменить при порте `1_2`).
+`check_project` → `RESULT: OK` (errors=0, warnings=3), `check_renpy_syntax --chapter 1`
+→ OK, `check_typography --lang ru` → OK, `renpy RENPY_GAME compile` → rc=0,
+`audio_converter check` → `RESULT: OK` (136 ogg, no_audio=0, unmapped=0).
+
+**RECORD.** PROVISIONAL/??? внесены в отчёт `ch1/1.md` §§5,8; замена заглушки
+`ch1_2` и подключение реальных ассетов — следующей порции / человеку.
+
+---
+
+## 2026-11-29 — порт части `1_2` (субагент S5)
+
+**DETECT.** Канон — `chapter_01_scenes0000-0011.txt` строки 634–1133: 147 `[voice N]`,
+10 мыслей, choice-ветки `*sel1_2`/`*sel1_3` scene 0002 и `*sel1_1/2/3` scene 0003,
+8 `【好感度】` (`riz ±10`, `tundere ±80`), 2 `[TITLE]`. Символические BGM/SE/CG/SPRITE
+без числовых id; `image_id_map.csv` — 2596 id с пустым `filename`.
+
+**INVESTIGATE.** `events_full` подтвердил target-метки choice и точные значения
+`f.like_riz+=10`/`-=10`, `ツンデレパラメータ param=±80`, а также `*join_point` в обеих
+сценах. В `script-ch1_1.rpy` обе ветки `"Why not Louise?"` и конец `ch1_1_agree`
+вели на `ch1_2` без различения. E11 в `check_project` требует уникальности `old`;
+в `tl` уже заняты `Survival Island`, `……`, `Saito…`, `Eh?`, `But…` и др.
+
+**CLASSIFY / DECIDE.**
+- Маршрутизация `1_1` — `ERROR` без правки: `"Why not Louise?"` → `ch1_2_louise`,
+  `ch1_1_agree` → `ch1_2_join` (изменены 2 строки, текст не тронут).
+- Повторяющиеся EN-строки — `ERROR` (удвоение `old` ломает загрузку перевода):
+  25 вхождений получили inline `{#ch1_2_<idx>}` в сценарии и в `old` обоих `tl`.
+- `riz ±10` — канон `events_full` → `update_sympathy(±10, char_key="louise")`.
+  В `1_1` символические `tef +`/`cat +` были нормализованы к `1`: расхождение
+  масштаба зафиксировано как `RECONCILE`/`OPEN`, решение человека — пересмотр `1_1`.
+- `tundere ±80` — отдельной механики нет (tsun/dere в `sympathy.rpy` выводится из
+  общего уровня Луизы) → `DEFERRED`, значения оставлены в комментариях скрипта.
+- `ミス・カトレア` — артефакт JP-источника; по `addresses.md` п.4 выбран вариант
+  «мадемуазель Каттлея» / “Mademoiselle Cattleya”.
+- `サイトさん` — «Сайто-сан» по PROMTS п.4, `PROVISIONAL`, конфликт game 2 — `???`.
+- BGM/SE/CG/SPRITE/LAYER — `CANDIDATE` без доказательства → не портировались.
+
+**DISPOSITION.** Перенесённое — `FIXED`; ассеты — `PRESERVED — JA`/`DEFERRED`;
+маршрутизация — `FIXED`; W5/W2 — `PRESERVED — FUNCTIONAL`; пропуск `ch1_3` —
+`FIXED` явной заглушкой с `OPEN` на замену; omission-evidence `1_1` —
+`FALSE POSITIVE` (неканонический вход), не перезаписывалась.
+
+**EDIT / RECHECK.** Записаны `script-ch1_2.rpy` (заглушка заменена целиком),
+162 пары `old/new` на язык в обоих `tl`, 147 строк манифеста, 147 новых `.wav`/`.ogg`,
+временная заглушка `ch1_3`, отчёт `ch1/2.md`, обновлён `translation_plan.md`.
+`audio_converter check` → `RESULT: OK` (283/283), `check_project` → `RESULT: OK`
+(errors=0, warnings=3), `check_renpy_syntax --chapter 1` → OK, `check_typography`
+ru/en/ja → OK, `renpy RENPY_GAME compile` → rc=0, `.tmp/S5/verify.py` → 0 ошибок.
+
+**RECORD.** PROVISIONAL/DEFERRED/???/RECONCILE — в отчёте `ch1/2.md` §§3,5,7,8.
+Замена заглушки `ch1_3`, подтверждение ассетов и решение по масштабу симпатии —
+следующей порции / человеку. Git-коммит не выполнялся (явный запрет субагенту).
+
+---
+
+## 2026-11-29 — порт части `1_3` (субагент S6)
+
+**DETECT.** Канон — `chapter_01_scenes0000-0011.txt` строки 1134–1689: 136 `[voice N]`,
+24 мысли + 1 «точечная» вставка `null`, choice ×3, move ×4, title ×2,
+`【好感度】riz ±10` и `ツンデレパラメータ ±80`. `events_full` дал точные
+`f.like_riz±10`, `*sel1_1/2/3`, `*sel_join`, `BK1A_M00..M03.ks`,
+`next BK1A_07.ks`. Символические BGM/SE/CG/SPRITE без числовых id.
+
+**INVESTIGATE.** Заглушка `ch1_3` от `1_2` подлежала замене. Четыре пункта
+`【移動】` ведут в сцены 0008–0011 вне границ части — это `move()` с `return`
+(по контракту `sprite_choice`), поэтому сделаны лейблы-заглушки с `return`
+и продолжением в сцене 0006. `[TITLE]` ×2 → K=6/7 (до работы max=5).
+Повторяющиеся EN-строки требуют inline `{#ch1_3_<line>}` (E11).
+
+**CLASSIFY / DECIDE.**
+- Отсутствующая метка ветки 3 — `ERROR`: добавлен `label ch1_3_inexperienced:`.
+- Дубли `old` — `ERROR`: 30 тегов `{#ch1_3_<line>}`, E11=0.
+- `riz +`/`riz -?` нормализованы к `±10` по коду `events_full` (как в `1_2`);
+  расхождение масштаба с `1_1` остаётся `RECONCILE`/`OPEN`.
+- `ツンデレパラメータ ±80` — отдельной механики нет → `DEFERRED`.
+- `いただきます……` → “Let's eat…” / «Едим…» — `ACCEPTABLE ADAPTATION`,
+  гоноратив японского застолья в европейском сеттинге не сохранён.
+- `[BGM]/[SE]/[EVENT_CG]/[SPRITE]/[LAYER]` — `CANDIDATE` без доказательства
+  соответствия id→ассет → в скрипт не вставлялось.
+- Голоса: Continuation после `1_2` — `s`047–097, `l`054–114, `k`026–040,
+  `c`008–010, `tf`010–012, `m`008–010; префикс `ch1.<spk>_<NNN>` унаследован.
+
+**DISPOSITION.** Перенесённое — `FIXED`; ассеты — `PRESERVED — JA`/`PROVISIONAL`;
+заглушки `ch1_4` и `【移動】` — `FIXED` как временное решение с `OPEN` на замену;
+W5/W2 и предупреждения конвертера — `PRESERVED — FUNCTIONAL`.
+
+**EDIT / RECHECK.** Записаны `script-ch1_3.rpy` (заглушка заменена), 172 пары
+`old/new` на язык в обоих `tl`, 136 строк манифеста, 136 новых `.wav`/`.ogg`,
+временная заглушка `ch1_4`, отчёт `ch1/3.md`, обновлён `translation_plan.md`.
+`audio_converter check` → `RESULT: OK` (419/419), `check_project` → `RESULT: OK`
+(errors=0, warnings=3), `check_renpy_syntax --chapter 1` → OK, `check_typography`
+ru/en/ja → OK, `check_placeholders`/`check_assets` → OK, `renpy RENPY_GAME compile`
+→ rc=0, `.tmp/s6_verify.py` → 0 ошибок.
+
+**RECORD.** PROVISIONAL/DEFERRED/???/RECONCILE — в отчёте `ch1/3.md` §§3,5,7,8.
+Замена заглушек, подтверждение ассетов и решение по масштабу симпатии —
+следующей порции / человеку. Git-коммит не выполнялся (явный запрет субагенту).
+
+---
+
+## 2026-11-29 — порт части `1_4` (субагент S7)
+
+**DETECT.** Канон — `chapter_01_scenes0000-0011.txt` строки 1690–2078: 100
+`[voice N]`, 10 мыслей + 1 «точечная» вставка `null`, choice ×2 (3+3 пункта),
+title ×3, `【好感度】riz ±10` ×3 и `ツンデレパラメータ ±80` ×3. `events_full`
+дал точные `BK1A_M00..M03.ks` для четырёх `【移動】` из `1_3`, `f.like_riz±10`,
+`*sel1_1/2/3`, `*sel_join`. Физическая граница 2078 включает часть сцены 0009,
+хотя в задании упоминались «сцены 0007, 0008» — расхождение зафиксировано
+в отчёте `ch1/4.md` §1.
+
+**INVESTIGATE.** Заглушка `ch1_4` от `1_3` подлежала замене. Два из четырёх
+лейблов `【移動】` (M00=сцена 0008, M01=сцена 0009) имеют реплики внутри
+границы; два (M02/M03 = сцены 0010/0011) — вне неё. `[TITLE]` ×3 → K=8/9/10
+(до работы max=7). Повторяющиеся EN-строки требуют inline `{#ch1_4_<line>}`.
+
+**CLASSIFY / DECIDE.**
+- Отсутствие файла `1_5` и целевых лейблов — `ERROR`: создана явная временная
+  заглушка `script-ch1_5.rpy` (`ch1_5`, `ch1_5_s9_join`, `ch1_5_s9_watch`,
+  `ch1_5_s9_everyone`, `ch1_5_s10`, `ch1_5_s11`); `OPEN` на замену.
+- Заглушечные `return` в `ch1_3_map_beach`/`ch1_3_map_camp` не проигрывали
+  сцену назначения → `WARNING`: заменены на `jump ch1_4_s8`/`jump ch1_4_s9`;
+  `ch1_3_map_jungle`/`ch1_3_map_camp2` получили явные цели в `1_5`.
+  `ACCEPTABLE ADAPTATION`: контракт `sprite_choice` (return) нарушен осознанно,
+  чтобы выбор направления реально проигрывал сцену; `???` на подтверждение.
+- Дубли `old` — `ERROR`: 13 тегов `{#ch1_4_<line>}`, E11=0.
+- `riz +`/`riz -?` нормализованы к `±10` по коду `events_full`; расхождение
+  масштаба с `1_1` остаётся `RECONCILE`/`OPEN`.
+- `ツンデレパラメータ ±80` — отдельной механики нет → `DEFERRED`.
+- `お姉さん` (1792) отождествлено с Каттлеей по составу группы (JA имя не
+  называет) → `PROVISIONAL` / `???`.
+- `ダーリン` → «darling»/«Дорогой» по решению пользователя в `dictionary.md`.
+- `[BGM]/[SE]/[EVENT_CG]/[SPRITE]/[LAYER]` — `CANDIDATE` без доказательства
+  id→ассет → в скрипт не вставлялось.
+- Голоса: Continuation после `1_3` — `s`098–147 (50), `l`115–159 (45),
+  `k`041–045 (5); префикс `ch1.<spk>_<NNN>` унаследован.
+
+**DISPOSITION.** Перенесённое — `FIXED`; ассеты — `PRESERVED — JA`/`PROVISIONAL`;
+заглушка `1_5` — `FIXED` как временное решение с `OPEN` на замену; W5/W2 и
+предупреждения конвертера — `PRESERVED — FUNCTIONAL`.
+
+**EDIT / RECHECK.** Записаны `script-ch1_4.rpy` (заглушка заменена), две строки
+маршрутизации в `script-ch1_3.rpy`, 120 пар `old/new` на язык в обоих `tl`,
+100 строк манифеста, 100 новых `.wav`/`.ogg`, временная заглушка `ch1_5`,
+отчёт `ch1/4.md`, обновлён `translation_plan.md`. `audio_converter check` →
+`RESULT: OK` (519/519), `check_project` → `RESULT: OK` (errors=0, warnings=3),
+`check_renpy_syntax --chapter 1` → OK, `check_typography` ru/en/ja → OK,
+`check_placeholders`/`check_assets` → OK, `renpy RENPY_GAME compile` → rc=0,
+`.tmp/ch14_verify.py` и `.tmp/ch14_verify_ja.py` → 0 ошибок.
+
+**RECORD.** PROVISIONAL/DEFERRED/???/RECONCILE — в отчёте `ch1/4.md` §§3,5,7,8.
+Сцены 0010/0011 и ветки 2/3 сцены 0009 за заглушкой `1_5`, подтверждение
+ассетов, форма `-сан` и решение по масштабу симпатии — следующей порции /
+человеку. Git-коммит не выполнялся (явный запрет субагенту).
+
+---
+
+## 2026-11-29 — порт части `1_5` (финальной части главы 1, субагент S8)
+
+**DETECT.** Канон — `chapter_01_scenes0000-0011.txt` физические строки
+2079–2544 включительно (до конца файла): 130 `[voice N]`, 7 безголосых мыслей
+в `（…）`, choice ×2 (3+3 пункта), title ×2, `【好感度】` ×6 (`riz`/`cat`)
+и `ツンデレパラメータ` ×6. `events_full` (сцены 0009 хвост, 0010, 0011) дал
+точные значения: `f.like_riz±10`, `f.like_cat+=5` (2185), `f.like_cat±10`
+(2267/2293), `*sel1_1/2/3`, `*sel_join`. Классификация временной заглушки
+`script-ch1_5.rpy` (создана `1_4`) — `ERROR/OPEN`: подлежала целиком замене.
+
+**INVESTIGATE.** Заглушечные лейблы `ch1_5`, `ch1_5_s9_join`,
+`ch1_5_s9_watch`, `ch1_5_s9_everyone`, `ch1_5_s10`, `ch1_5_s11` сохранены и
+заполнены реальными репликами в порядке канона: ветка 2 (`s9_watch`), ветка 3
+(`s9_everyone`), join (`s9_join`), сцена 0010, сцена 0011. Две новые
+title-карточки получили K=11/12 (до работы max=10). Continuation-нумерация
+голосов после `1_4`: `s`148–197, `l`160–201, `c`046–063, `m`011–030.
+
+**CLASSIFY / DECIDE.**
+- 130 голосов → 130 строк `voice` + 130 пар манифеста; порядок id сверен
+  с каноном (`.tmp/s8_build.py`, `.tmp/s8_verify.py`) → `FIXED`.
+- Дубли `old` (`……` ×4, `Hm?`, `L-Louise?`, `Survival Island` ×2) — `ERROR`:
+  8 inline-тегов `{#ch1_5_<line>}`, E11=0.
+- `お姉さん` (2184, 2221, 2321): JA не называет имя; по образцу
+  части `1_4` отождествлено с Каттлеей → `PROVISIONAL` / `???`.
+- `サイトさん` (2188) → «Saito-san»/«Сайто-сан» по PROMTS п.4, как в `1_1`–`1_4`;
+  конфликт с общим правилом `addresses.md` для game 2 остаётся `???`.
+- `【好感度】cat +` (2185) → `+5` по коду `events_full` (`f.like_cat+=5`);
+  `cat -?`/`riz -?` → `-10`. Масштаб 1_1 (1) ↔ 1_2–1_5 (±10/±5) —
+  унаследованный `RECONCILE`/`OPEN`.
+- `ツンデレパラメータ ±80` ×6 — отдельной механики нет → `DEFERRED`, значения
+  зафиксированы комментариями в скрипте.
+- `[BGM]/[SE]/[EVENT_CG]/[SPRITE]/[LAYER]` с символическими id — `CANDIDATE`
+  без доказательства id→ассет → в скрипт не вставлялось.
+- Конец главы: `jump project_entry`; соглашения о следующем режиме проекта
+  нет → `PROVISIONAL` / `???` (в отчёте `ch1/5.md` §8).
+- `sprite_choice` из `1_3` aims `ch1_5_s10`/`ch1_5_s11` закрыты реальными
+  сценами; осознанное нарушение контракта `return` (принято в `1_4`) сохранено
+  → `PRESERVED — FUNCTIONAL`, `???` на подтверждение маршрутизации человеком.
+
+**DISPOSITION.** Перенесённое — `FIXED`; нераз proven ассеты — `PRESERVED — JA` /
+`PROVISIONAL`; W5/W2 и 2 предупреждения конвертера — `PRESERVED — FUNCTIONAL`;
+W2 `0 ogg not referenced` — `FALSE POSITIVE`.
+
+**EDIT / RECHECK.** Записаны `script-ch1_5.rpy` (заглушка заменена), 145 пар
+`old/new` на язык в обоих `tl`, 130 строк манифеста, 130 новых `.wav`/`.ogg`,
+отчёт `ch1/5.md`, обновлён `translation_plan.md`. `audio_converter check` →
+`RESULT: OK` (649/649 голосов главы 1), `check_project` → `RESULT: OK`
+(errors=0, warnings=3), `check_renpy_syntax --chapter 1` → OK, `check_typography`
+ru/en/ja → OK, `check_placeholders`/`check_assets` → OK,
+`renpy RENPY_GAME compile` → rc=0, `.tmp/s8_verify.py` → 0 расхождений JA `new`
+с каноном, 0 дублей `old`, все строки сценария покрыты переводами.
+Git-коммит не выполнялся (явный запрет субагенту).
+
+**RECORD.** PROVISIONAL/DEFERRED/???/RECONCILE — в отчёте `ch1/5.md` §§3,5,7,8.
+Подтверждение ассетов, форма `-сан` в game 2, масштаб симпатии, конец главы
+и маршрутизация `【移動】` — решение человека. Все части главы 1 портированы;
+итоговая сводка — в отчёте `ch1/5.md` §10.
+
+---
+
+## 2026-11-29 — Analyzer Фаза 2, ch1 (субагент S12, analysis_id 20261129-115245-0b88)
+
+**DETECT.** Подключены ВСЕ существующие запуски: A `20261129-115327-a07b`
+(17 находок), B `20261129-115327-6b2c` (6), C `20261129-115327-c651` (8),
+pre-check `20261129-103516-p0a1` (238), слепой вывод Фазы 1
+`20261129-120007-7f84.phase1` (10). Итого 271 кандидат после группировки
+совпавших по строке находок (33 семантических + 238 omission).
+
+**INVESTIGATE / COMPARE.** Каждый кандидат проверен независимо по JA → RU с
+привлечением EN только как справочной базы; majority vote не применялся.
+Pre-check: все 238 FULL-кандидатов имеют EN-строку с тем же voice-id
+(символические имена голосов сведены в `voice_id_map.csv`: 0 без id) и непустые
+JA-/RU-пары; 649 JA-голосов = 649 EN-голосов. Причина ложного срабатывания —
+двойной учёт JA-наборов (`chapter_01_bk1a.txt` + `chapter_01_scenes0000-0011.txt`)
+для сцен 0..2: 374 JA-записи против 136 EN, разница 238. Пропусков нет.
+
+**CLASSIFY / DECIDE.** CONFIRMED_ERROR 10 → FIXED; FALSE_POSITIVE 238 →
+PRESERVED; DISPUTED 3 (жест `指を立てる`, идиома `踊らされていた`, ирония
+`悪かったわね`) → REPORT_ONLY / `???`; OPTIONAL 20 → PRESERVED — FUNCTIONAL
+или ACCEPTABLE ADAPTATION. Находки B и Фазы 1 по адресату «ルイズ……。» не
+голосовали: исправление вынесено из независимой сверки JA с каноническим JA-new.
+
+**EDIT / RECHECK.** Исправлены 4 подмены адресата (EN `Saito…` → `Louise…`,
+RU `Сайто…` → `Луиза…` с сохранением inline-маркеров `{#ch1_2_45/167/187/400}`),
+инверсия времени «до/после входа в книгу» (EN и RU), `参っちゃう` →
+«просто не выдержишь», `効率` → «эффективность», `喜ばないだろうしな` →
+«наверное, не обрадуется», `気にしてた` → «переживаешь» с сохранением гипотезы
+`もしかして`, `助けます` → «поможем» (без конкретизации способа). `old` синхронизированы
+в обоих `tl/`; JA-`new` не трогались; голоса и `.ogg` не трогались. Self-review:
+строгий UTF-8, без U+FFFD, все EN-строки покрыты `old` в JA/RU.
+`python TOOLS/check_project.py` → `RESULT: OK` (errors=0, warnings=3);
+`python TOOLS/check_renpy_syntax.py --chapter 1` → OK. Git-коммит не выполнялся.
+
+**RECORD.** Отчёт: `WORKFLOW/reports/sma/ch1/chapter/analysis/20261129-115245-0b88.md`
+(271 результат с classification/disposition, JSON-блок, явная секция omission).
+DISPUTED-позиции требуют решения человека; претензии pre-check закрыты как
+FALSE_POSITIVE с указанием технической причины. Отчёты частей не переписывались
+(запрет задания «писать только в analysis/», снятый лишь для result-маркера
+и этой дозаписи в журнал).
+
+- 2026-11-29 / S13 (полный аудит главы 1, все 5 частей). **DETECT.** Слои
+  `russian-prose-rules`, `russian-humanizer`, `russian-grammar-control`,
+  `russian-style-audit` + собственная смысловая сверка JA → EN/RU; предфильтры
+  (.tmp/: `s13_align.py`, `s13_ja_check.py`, `s13_heuristics.py`,
+  `s13_semantic_scan.py`, `s13_perpart.py`) дали 23 кандидата по роду/числу,
+  52 срабатывания отрицаний, 1 модальное и 0 тавтологий/повторов. **INVESTIGATE /
+  COMPARE.** Структура: 649/649 `[voice N]` канона = 649 `voice` в EN-частях,
+  совпадение по id и порядку, 0 неразмечённых имён; 763/763 JA-`new` дословно
+  в каноне; множества `old` в JA и RU идентичны (763 = 763). Результаты Analyzer
+  S12 (10 FIXED, 3 DISPUTED, 20 OPTIONAL, 238 FALSE_POSITIVE) приняты как входные
+  данные и без новых доказательств не переоткрывались; 10 правок проверены на
+  месте. **CLASSIFY / DECIDE.** Все 23 кандидата рода/числа — CANDIDATE →
+  FALSE POSITIVE (форма согласуется не с говорящим, а с упомянутым лицом, либо
+  безличная конструкция: «у меня не получилось», «это была фигура речи»);
+  52 отрицания — CANDIDATE → FALSE POSITIVE (японская риторическая negate
+  `じゃないか`/`ないといけない`/`しかない`/`ず` передана по смыслу); 1 модальный
+  (JA `逃がすしかないんじゃないか` → RU «стоит отпустить») — CANDIDATE →
+  PRESERVED — JA/EN, ослабление модальности унаследовано от принятой EN-базы,
+  для исправления нет нового доказательства. **EDIT.** Новых правок не вносилось
+  (0): грамматически корректные формы ради «естественности» не менялись;
+  JA-строки, голоса, `.ogg` не трогались. **RECHECK.** Строгий UTF-8 изменений
+  нет (файлы проекта не перезаписывались); `python TOOLS/check_project.py` →
+  `RESULT: OK` (errors=0, warnings=3, info=5); `check_renpy_syntax --chapter 1`
+  → OK; `check_typography --chapter 1 --lang ru|en|ja` → OK (721/726/763).
+  **RECORD.** Итоговые разделы — в `WORKFLOW/reports/ch1/1.md` … `5.md` (раздел
+  «Полный аудит S13»), настоящий маркер — `WORKFLOW/reports/tasks/T20261129-094315-07ec/S13.result.md`.
+  Открытые вопросы (масштаб `update_sympathy`, `-сан`, цундэрэ-параметр,
+  следующий режим после главы 1) сохраняют статус OPEN и не переоткрываются.
+
+## 2026-11-29 — масштаб симпатии в 1_1 (закрытие OPEN)
+
+**DETECT.** В `script-ch1_1.rpy` стояло `update_sympathy(1, …)` для `tef` и
+`cat`, тогда как в остальных частях — `±10`/`5`. **CLASSIFY.** `ERROR`
+(расхождение с каноном кода, не редактурный вкус). **INVESTIGATE.**
+`SOURCE/decoded_resourses/text/events_full/chapter_01_scenes0000-0011.txt`:
+line 164 `LIKE eval(exp="f.like_tef+=10")`, line 190 `f.like_cat+=5`.
+JA `【好感度】tef +` / `cat +` в читаемом источнике magnitudes не показывает;
+точный аргумент — только в `events_full`. **DECIDE.** Исправить значения на
+`10` и `5`; char_key (`tiffania`/`cattleya`) не трогать — это принятая
+интерпретация, отдельный вопрос OPEN. **DISPOSITION.** `FIXED`.
+**EDIT.** `RENPY_GAME/game/chapters/1/script-ch1_1.rpy`, строки с
+`update_sympathy` (2 правки). **RECHECK.** `python TOOLS/check_project.py`
+→ `RESULT: OK`, `check_renpy_syntax --chapter 1` → OK, compile → rc=0.
+**RECORD.** OPEN «масштаб симпатии 1_1» закрыт; остальные OPEN сохраняются.
+
+**GIT (2026-11-29).** По правилу `AGENTS.md` §5 завершённая глава должна быть
+закоммичена сразу, но `git add` / `git commit` отклонены конфигурационной
+политикой окружения (`permission.rejected`). Изменения остаются на диске в
+рабочем дереве; пользователю нужно выполнить коммит вручную.
+
+## 2026-11-29 — глава 2: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Эталонной части для главы 2 нет; в профиле соответствие не задано.
+**CLASSIFY.** `CANDIDATE` (локальная неопределённость нумерации).
+**INVESTIGATE.** Канонический JA-источник `chapter_02_scenes0012-0021.txt`:
+10 сцен (0012..0021), 2088 физических строк, 474 `[voice N]`, уникальный
+`title()` главы 2. **DECIDE.** Принять `PROVISIONAL` соответствие проектная
+глава `2` ↔ источник `chapter_02`; резка на 4 части по сильным границам:
+`2_1` — строки 1–748 (137 голосов, конец — ветка `【移動】` сцены 0014),
+`2_2` — 749–1228 (100, `→ next scene 17`), `2_3` — 1229–1717 (135, конец
+сцены 0018 перед `---- SCENE 0019 ----` в 1718), `2_4` — 1718–2088 (102,
+до конца главы). **DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL до
+появления эталона). **EDIT/RECHECK.** Профиль и `translation_plan.md`
+обновлены, задача `T20261129-122718-6be3` создана с 10 подзадачами.
+**RECORD.** Порт идёт по каноническому `chapter_NN_scenesXXXX-YYYY.txt`;
+новый тип события главы 2 — `【条件分岐】` (условия `f.tmp_*`) — переносить
+только по точным аргументам `events_full`.
+
+## 2026-11-29 — глава 3: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Эталона для главы 3 нет, профиль соответствие не задавал.
+**CLASSIFY.** `CANDIDATE`. **INVESTIGATE.** `chapter_03_scenes0022-0033.txt`:
+12 сцен (0022..0033), 2108 строк, 611 `[voice N]`, уникальный `title()`.
+**DECIDE.** `PROVISIONAL` глава `3` ↔ `chapter_03`; резка:
+`3_1` — строки 1–408 (138 голосов, `→ next scene 23`), `3_2` — 409–791
+(114, `→ next scene 26`), `3_3` — 792–1328 (127, `→ next scene 29`),
+`3_4` — 1329–1748 (137, choice-ветка сцены 0031), `3_5` — 1749–2108
+(95, до конца главы). **DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL).
+**EDIT/RECHECK.** Профиль, план и задача `T20261129-142319-c813` созданы.
+**RECORD.** Порт по каноническому файлу; `【移動】`-цели сцен 30–33 из 3_1
+закрываются в последующих частях; концы частей — `jump ch3_<M+1>`.
+
+## 2026-11-29 — канон имени Ирукуку (3_2)
+
+**DETECT.** В RU `tl/` появилось `Илуккуку`. **CLASSIFY.** `ERROR`
+(расхождение со словарём). **INVESTIGATE.** `TRANSLATION/dictionary.md`:
+`イルククゥ → Irukukuu → Ирукуку` — каноническая лексическая идентичность.
+**DECIDE/EDIT.** Заменены два `new` в `tl/russian/characters.rpy` и
+`tl/russian/dialogs.rpy`; `old`, JA и голоса не трогались. **DISPOSITION.**
+`FIXED`. **RECHECK.** `check_project` → `RESULT: OK`. **RECORD.** Вопрос
+субагента «Илуккуку vs Ирукуку» закрыт в пользу словаря.
+
+**DETECT (3_4).** EN-форма имени в `characters.rpy` и `script-ch3_1.rpy` —
+`Ilukukuu`. **CLASSIFY.** `ERROR` (словарь даёт `Irukukuu`). **INVESTIGATE.**
+`TRANSLATION/dictionary.md` строка 172: `イルククゥ → Irukukuu → Ирукуку`.
+**DECIDE/EDIT.** EN-имя приведено к словарю в `characters.rpy` (define,
+комментарий, `char_data`), `script-ch3_1.rpy` и `old` обоих `tl/`
+(`characters.rpy`, `dialogs.rpy`). **DISPOSITION.** `FIXED`. **RECHECK.**
+`python TOOLS/check_project.py` → `RESULT: OK`. **RECORD.** Обе формы
+(EN/RU) теперь совпадают со словарём; JA и голоса не трогались.
+
+## 2026-11-29 — часть 2_1: порт, развилки и сущности
+
+**DETECT.** В границах 1–748 новый тип `【条件分岐】f.tmp_bk1b_03 == N` (lines 524–526)
+и `【移動】` с символическими storage `BK1B_M00.ks … M03.ks` (events_full 2509–2514);
+часть требует четырёх новых говорящих и 137 новых voice-id. **CLASSIFY.** `CANDIDATE`
+(локальная/средняя неопределённость: символические цели, новые коды, обращение).
+**INVESTIGATE.** `events_full` даёт точные условия `==1/2/3` и цели `*param_up`,
+`*param_none`, `*param_down`, fallback `*param_end` (1699–1702), значение счётчика
+инициализируется `0` (1537) и меняется ветками выбора (1592/1613/1648). Для `【移動】`
+числовых scene-id нет: JA даёт `scene ?` для `BK1B_M00.ks` и `19/20/21` для остальных,
+но лейблы будущих частей ещё не созданы. `ミスタ・グラモン` — англо-артефакт в JA.
+**DECIDE.** 1) Условную развилку перенести дословно: `if tmp_bk1b_03 == 1/2/3` →
+лейблы `ch2_1_param_up/none/down`, `else` → `ch2_1_param_end`; метки не выдумывать.
+2) `【移動】` → `$ sprite_choice` с четырьмя локальными целями `ch2_1_map_00..03`,
+временно ведущими в `ch2_2`; пометить `PROVISIONAL` + `???`, заменить при порте
+частей `2_2..2_4`. 3) Зарегистрировать `si`/`e`/`g`/`t` в `characters.rpy` + `char_data`
+и `tl/*/characters.rpy` как `PROVISIONAL`. 4) `ミスタ・グラモン` → EN `Monsieur de
+Gramont` / RU «месье де Грамон» — **ОБРАЩЕНИЕ**, по `addresses.md` п.4. 5) `ツンデレパラメータ
+±80` — отдельный механизм отсутствует, `DEFERRED` (как в главе 1). 6) 137 `.STV`
+декодированы конвертером источника в `.wav`, затем `audio_converter convert --apply`.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` (1, 2), `PROVISIONAL` (3, цели 2),
+`USER DECISION` ожидается для `-сан` и `？？？`, `PRESERVED — FUNCTIONAL` для
+`DEFERRED`. **EDIT/RECHECK.** `script-ch2_1.rpy`, оба `tl/`, `characters.rpy`,
+`voice_id_map.csv`, отчёт `WORKFLOW/reports/ch2/1.md`; `check_project` → `RESULT: OK`,
+`check_renpy_syntax --chapter 2` → OK, типографика ru/en/ja → OK, compile → rc=0,
+`audio_converter check` → `RESULT: OK`. **RECORD.** Заглушка `script-ch2_2.rpy`
+создана только для E7 и подлежит замене субагентом `2_2`.
+
+**DETECT (signal lifecycle).** `omission_precheck --chapter 2_1` дал 137 кандидатов
+`MISSING_TRANSLATION`. **INVESTIGATE.** Evidence прямо указывает неканонический вход
+`chapter_02_bk1b.txt` (274 JA-реплики); по каноническому файлу 137/137 voice-id
+совпадают со скриптом и `.ogg`. **CLASSIFY.** `WARNING` (неверный вход инструмента).
+**DISPOSITION.** `FALSE POSITIVE`, evidence `PRESERVED — FUNCTIONAL` (не перезаписывать).
+**RECORD.** Две подобных находки уже были в части `1_1`; инструмент требует замены
+источника на `chapter_NN_scenesXXXX-YYYY.txt`.
+
+## 2026-11-29 — часть 2_2: порт сцен 0015–0016 и развилки выбора
+
+**DETECT.** Границы 749–1228 содержат 100 `[voice N]`, 145 реплик, `【選択肢】` ×3
+(`*sel1_1/2/3`), `*sel_join`, 2 события `【好感度】riz`, 2 title-карточки; цели `【移動】`
+из 2_1 здесь отсутствуют. **CLASSIFY.** `CANDIDATE` (имя voice-строки и форма ветвления
+`*sel1_3` → fallthrough). **INVESTIGATE.** `events_full` 3920–4095 даёт точные метки
+выбора и отсутствие `goto` между 4022 и 4095; `like_riz` = `±10` с clamp 0/255 (3947–3949,
+3995–3997); сцены 19/20/21 (`BK1B_M*`) находятся в `events_full` 4931/6035/6874 — вне
+границ части. **DECIDE.** 1) Строки `voice "ch2.<spk>_<NNN>"` (без `.ogg`) с
+продолжением нумерации после 2_1: `s` 066–107, `si` 034–061, `e` 016–025, `g` 010–021,
+`t` 016–023; форма `ch2.<spk>` — по заданию и практике частей 2+ главы 1. 2) Три ветви
+через `menu:` → `ch2_2_no/yes/drink`; `*sel1_3` переходит в `ch2_2_join` fallthrough,
+как в источнике; `resolve`-метки не выдумывались. 3) `like_riz` → `update_sympathy(∓10,
+"louise")`; `ツンデレパラメータ ±80` — `DEFERRED` (комментарий). 4) Заглушка
+`script-ch2_3.rpy` создана **явно** только для закрытия E7, подлежит замене S4.
+5) 32 дубля `old` получили inline-теги `{#ch2_2_…}` в скрипте и обоих `tl`.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` (1–3), `PROVISIONAL` (имя voice, ключ `louise`,
+ассеты, `-сан`), `USER DECISION` / `???` для целей `【移動】` из 2_1, `PRESERVED —
+FUNCTIONAL` для `DEFERRED` и evidence-заглушки. **EDIT/RECHECK.** `script-ch2_2.rpy`,
+оба `tl/`, `voice_id_map.csv` (786→886), отчёт `ch2/2.md`, translation_plan;
+`check_project` → `RESULT: OK`, syntax/typography ru|en|ja → OK, compile → rc=0,
+`audio_converter check` → `names=886 ogg=886 RESULT: OK`. **RECORD.** Часть `2_1` не
+перезаписывалась: её четыре `【移動】`-цели остаются PROVISIONAL и ведут в `ch2_2`;
+реплики сцен 19/20/21 лежат за пределами 2_2 и будут доступны в `2_4`.
+**ДОПОЛНИТЕЛЬНЫЙ СИГНАЛ.** Первый прогон верификатора `tl` показал 3 ложных расхождения
+на пунктах меню (верификатор искал их среди реплик) → `FALSE POSITIVE`, после правки
+верификатора 0 расхождений; на данные файлы правки не вносились.
+
+## 2026-11-29 — часть 2_3: порт сцен 0017–0019 и цель `海岸 → scene 19`
+
+**DETECT.** Границы 1229–1717 содержат 135 `[voice N]`, 157 реплик/мысей, две
+`【選択肢】` по 3 пункта (`*sel1_1/2/3`), три `*sel_join`, 6 событий `【好感度】`
+(`tav +10/+10/-10`, `sie +10/+10/-10`), 3 title-карточки, 4 `ツンデレパラメータ ±80`.
+Отдельный сигнал: цель `【移動】海岸 → scene 19` из эталонной части `2_1` (`BK1B_M01.ks`).
+**CLASSIFY.** `CANDIDATE` (доступность реплик сцены 0019 в границах, fallthrough `*sel1_3`,
+первое озвученное `l` в главе 2, обращение `タバサさん`). **INVESTIGATE.** Канонический
+источник — `chapter_02_scenes0012-0021.txt` 1229–1717 (строка 1718 не взята);
+`events_full` 4243–6034 даёт точные метки выбора и симпатий (`f.like_tav±10` clamp
+0/255, `f.like_sie±10` clamp 0/255), `goto *sel_join` (5305/5361/5813/5844) и
+отсутствие `goto` между 5381–5386 / 5860–5866 (fallthrough). `events_full` 5473 содержит
+`DECL label(page="BK1B_M01")` для сцены 0019, её реплики лежат в 1564–1708 — внутри
+границ части; `events_full` 6036 даёт `page="BK1B_M02"` для сцены 0020.
+**DECIDE.** 1) Заглушка `2_3` заменена целиком: лейбл `ch2_3`, 11 лейблов части,
+последняя строка `jump ch2_4`. 2) Menu → `ch2_3_book/effort/limit` и
+`ch2_3_no/maybe/serious`; `*sel1_3` — fallthrough в `*sel_join`, как в источнике.
+3) `update_sympathy(±10, char_key="tabitha"/"siesta")`; цундэрэ — `DEFERRED`.
+4) Title → `K=18/19/20` (до работы max=17). 5) Голоса: 135 `.STV` → `.wav`, 135 пар
+в манифест (886 → 1021), имена продолжают `2_2`: `s` 108–164, `si` 062–088, `e` 026–031,
+`g` 022–027, `t` 024–047, `l` 001–015 (первый раз в главе 2). 6) 166 пар `old/new`
+на язык, 28 уникальных inline-тегов. 7) `タバサさん` сохранено как `Tabitha-san` /
+«Табита-сан» по PROMTS п.4 (game 2 — `PROVISIONAL`, решение пользователя).
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` (1–6), `PROVISIONAL` (ключи, -сан, ассеты,
+title-bg, имя voice-строки), `USER DECISION` / `???` (переадресация `ch2_1_map_01` →
+`ch2_3_s3`: эталонная часть `2_1` не переписывается; форма `-сан` game 2).
+**EDIT/RECHECK.** `script-ch2_3.rpy`, оба `tl/`, `voice_id_map.csv`, отчёт `ch2/3.md`,
+translation_plan; явная заглушка `script-ch2_4.rpy` только для E7.
+`check_project` → `RESULT: OK` (errors=0, warnings=3), syntax/typography ru|en|ja → OK,
+`renpy ... compile` → rc=0, `audio_converter check` → `names=1021 ogg=1021 RESULT: OK`.
+**RECORD.** Прямая сверка канона 157/157 JA `new`, 135/135 voice-id, 166/166 `old`
+в обоих `tl`; `omission_precheck` не запускался (в 2_1 дал FALSE POSITIVE из-за
+неканонического входа). Части `2_1`/`2_2` не перезаписывались.
+
+## 2026-11-29 — часть 2_4: порт сцен 0020–0021 и закрытие главы 2
+
+**DETECT.** Границы 1718–2088 содержат 102 `[voice N]`, 137 реплик/мысей (125 реплик
++ 12 мыслей), две `【選択肢】` по 3 пункта (`*sel1_1/2/3`), два `*sel_join`,
+6 событий `【好感度】` (`ere +5/+10/-10`, `riz +10/-10/+10`), 4 `ツンデレパラメータ ±80`,
+2 title-карточки. Отдельный сигнал: две незакрытые заглушки `ch2_1_map_02/03` в
+эталонной части `2_1` (JA `海岸 → scene 20/21`, `BK1B_M02/M03`).
+**CLASSIFY.** `ERROR` (заглушки в `2_1` при наличии реальных реплик в границах),
+`CANDIDATE` (fallthrough `*sel1_3`, продолжение нумерации голосов, обращение
+`お姉さん` → `Sis`, отсутствие соглашения о следующем режиме). **INVESTIGATE.**
+Канон — `chapter_02_scenes0012-0021.txt` 1718–2088 (1717 не взята, за 2088 текста
+нет); `events_full` 6035–7515: `DECL label(page="BK1B_M02")` = 6036,
+`page="BK1B_M03"` = 6875, выборы 6428–6431 / 8181–8184, `goto *sel_join`
+6489/6569/7242/7329, отсутствие `goto` между 6570–6629 и 7330–7408 (fallthrough),
+`MAPDEST move` 6873/7515. Симпатия: 6115 (`ere+=5`), 6443 (`+10`), 6503 (`-10`),
+6963 (`riz+=10`), 7285 (`-10`), 7393 (`+10`), clamp 0/255.
+**DECIDE.** 1) Заглушка `2_4` заменена целиком: лейбл `ch2_4` и 9 локаций
+(`ch2_4_continue/question/unsure/join/s2/letter/juice/soil/join2`), последняя
+строка `jump project_entry` — `PROVISIONAL` (соглашения о следующем режиме нет).
+2) Menu → `*sel1_1/2/3`, `*sel1_3` — fallthrough, симпатия по канону, цундэрэ —
+`DEFERRED`. 3) Title → `K=21/22` (до работы max=20). 4) Две заглушки в `2_1`
+заменены на `jump ch2_4` (M02) и `jump ch2_4_s2` (M03) — изменены только строки
+`jump` и комментарии, реплики/голоса эталонной части не тронуты. 5) Голоса:
+102 `.STV` → `.wav`, 102 пар в манифест (1021 → 1123), `s` 165–232 (68),
+`e` 032–065 (34). 6) 145 пар `old/new` на язык (125 dialogs, 12 thoughts,
+6 choices, 2 overlays), уникальный inline-тег на каждую строку. 7) `お姉さん`
+(Сайто → Элеонора) → `Sis`/«сестрица» — не новое обращение, а установленный
+образец предыдущих частей.
+**DISPOSITION.** `FIXED` (заглушки `2_1`/`2_4`, голоса, E7), `ACCEPTABLE ADAPTATION`
+(1–3 варианта PROMTS), `PROVISIONAL` (переход после главы, ключи симпатии, voice-имена,
+ассеты, title-bg, `Sis`), `USER DECISION` / `???` (соглашение о следующем режиме,
+`ch2_1_map_01` → `ch2_3_s3`, `-сан` game 2, реальные ассеты, цундэрэ).
+**EDIT/RECHECK.** `script-ch2_4.rpy`, два `jump` в `script-ch2_1.rpy`, оба `tl/`,
+`voice_id_map.csv`, отчёты `ch2/4.md` и `voice_*`, translation_plan; `check_project`
+→ `RESULT: OK` (errors=0, warnings=3 — базовые), `check_renpy_syntax --chapter 2`
+→ OK, `check_typography --chapter 2 --lang ru|en|ja` → OK,
+`check_placeholders`/`check_assets --chapter 2` → OK, `renpy RENPY_GAME compile`
+→ rc=0, `audio_converter check` → `names=1123 ogg=1123 pending=0 RESULT: OK`.
+**RECORD.** Прямая сверка 137/137 JA `new` по канону, 145/145 `old` в обоих `tl`,
+102/102 voice-id и имён; `omission_precheck` не запускался (в `2_1` — FALSE POSITIVE
+из-за неканонического входа). Глава 2 закрыта: 474/474 голоса, 680 пар `old/new`
+на язык, 4 отчёта; итог — `WORKFLOW/reports/ch2/4.md` §10. Части `2_1` (кроме двух
+строк `jump` по прямому заданию), `2_2` и `2_3` иначе не перезаписывались.
+
+---
+
+## 2026-11-29 — Analyzer, Фаза 2 (evidence review), ch2, run `20261129-135857-f314`
+
+**DETECT.** Прочитаны все запуски A (`20261129-134318-47ac`, 7), B (`20261129-134319-44e5`, 2),
+C (`20261129-134319-ef76`, 4), blind-файл Фазы 1 (`20261129-134319-546c.phase1`, 5) и
+pre-check (`20261129-124913-p0a1`, 137); после группировки дубля `ch2_1:20` — 17 смысловых
+кандидатов + 1 системный omission-набор. **INVESTIGATE/COMPARE.** Каждый кандидат сверен
+по JA-контексту `chapter_02_scenes0012-0021.txt` и актуальной паре `old/new`; EN не считался
+доказательством (JA > EN). Pre-check проверен отдельно: 137/137 JA-текстов присутствуют в
+каноне и в JA-бакете, JA/RU выровнены 1447/1447 — пропусков нет; пречек искал в EN десятичный
+`[voice N]`, а в EN используются имена манифеста `ch2.s_*`, плюс ссылался на неканонический
+`chapter_02_bk1b.txt` (его строка 123 в каноне — `[SPRITE …]`). **CLASSIFY/DECIDE.** 7
+CONFIRMED_ERROR, 10 OPTIONAL, 0 DISPUTED, 1 системный FALSE_POSITIVE. **DISPOSITION.** 7
+FIXED, 10 REPORT_ONLY, 1 PRESERVED. **EDIT.** Исправлены 7 строк в `tl/russian/dialogs.rpy`;
+в двух случаях (ч2_2:212, ч2_4:67) по JA исправлена и EN-база с синхронизацией `old` в обоих
+`tl/`; JA `new`, голоса и `.ogg` не тронуты. Конкретика before/after — в
+`WORKFLOW/reports/sma/ch2/chapter/analysis/20261129-135857-f314.md`. **RECHECK.**
+`check_project` → `RESULT: OK` (errors=0, warnings=3, info=5 — базовый уровень),
+`check_renpy_syntax --chapter 2` → OK; self-review и russian-grammar-control по 7 строкам —
+7 PASS. **RECORD.** Спорные прагматические и intensity-находки (A: 49/73/169/128/367; C:
+423/440/292/111; A/Phase1: 20) оставлены без правки как OPTIONAL — это допустимые
+парафразы, а не искажения смысла; повторный аудит не запускался (цикл Analyzer завершён).
+Open-вопросы главы 2 (переадресация `ch2_1_map_01 → ch2_3_s3`, ассеты, `-сан`, цундэрэ,
+переход после главы) не переоткрывались.
+
+---
+
+## 2026-11-29 — Полный аудит S10, глава 2 (все четыре части)
+
+**DETECT.** Построена упорядоченная таблица 676 строк (215 / 150 / 166 / 145) JA `new` ↔
+RU `new` ↔ EN `old`; JA/RU выровнены 676/676. Механический предфильтр дал 4 сигнала
+(2 TAUTOLOGY, 1 KANTSEL-подстрока, 1 CALQUE); ручная сверка добавила 1 кандидат.
+**INVESTIGATE/COMPARE.** Каждый сигнал прочитан в контексте JA-канона
+`chapter_02_scenes0012-0021.txt` и `dictionary.md`; решения S9 не переоткрывались (новых
+доказательств по 18 их кандидатам нет). **CLASSIFY/DECIDE.** 2 ERROR, 4 FALSE_POSITIVE,
+1 CANDIDATE. **DISPOSITION.** 2 FIXED, 4 FALSE_POSITIVE / PRESERVED — JA, 1 PRESERVED — JA /
+REPORT_ONLY. **EDIT.** Исправлены только две строки RU `new` в `tl/russian/dialogs.rpy`:
+
+- ПРАВКА (КАНОН ИМЕНИ), `script-ch2_1.rpy:47` / `dialogs.rpy:1431`: «Вы о месье де
+  Грапоне?» → «Вы о месье де Грамон?» — JA `ミスタ・グラモン` = «Mister Gramont», канон
+  `dictionary.md`: ギーシュ・ド・グラモン = Гиш де Грамон. В JA нет оговорки, оправдывающей
+  искажение фамилии, значит это не речевая характеристика.
+- ПРАВКА (ОРФОГРАФИЯ), `script-ch2_3.rpy:77` / `dialogs.rpy:2061`: «Вообщем» → «В общем» —
+  литературная норма (раздельное написание); в том же файле строка 502 уже «Да, в общем…».
+
+EN `old`, JA `new`, голоса и `.ogg` не изменялись. **RECHECK.** Self-review и
+russian-grammar-control по двум строкам — 2 PASS; `check_project` → `RESULT: OK`
+(errors=0, warnings=3, info=5), `check_renpy_syntax --chapter 2` → OK, типографика
+ru/en/ja → OK, `renpy RENPY_GAME compile` → rc=0. **RECORD.** «и вправду» (ch2_2:160,
+ch2_4:165) и «на самом деле» (ch2_4:67) сохранены: это разговорное усиление / точная
+передача JA `本当は`, а не тавтология и не калька. Кандидат ch2_4:306 «из места, дорогого
+тебе воспоминаниями» сохранён как CANDIDATE: конструкция тяжеловата, но грамматически
+допустима и смысл JA сохранён; предпочтение редактора не является доказательством ошибки.
+Open-вопросы (`-сан`, переадресация, ассеты, цундэрэ, переход после главы) не переоткрывались.
+
+---
+
+## 2026-11-29 — Порт части 3_1 (S1)
+
+**DETECT.** Канонический JA-источник `chapter_03_scenes0022-0033.txt`, строки 1–408 (сцены 22–23),
+138 `[voice N]`; граница — `→ next scene 23` на line 408, строка 409 (ветка `*sel1_3`) не взята.
+Точные аргументы: `events_full` 129/143/166/1499 (`+=10`), 1406–1409 (`seladd`), 863/1497/1598
+(`next`/`goto`), 1503 (`ツンデレパラメータ 80`).
+
+**CLASSIFY / INVESTIGATE.** Заглушки FX и подстановка имён ассетов — `CANDIDATE`: в `events_full`
+нет числовых `K` для BGM и нет доказанного соответствия символических id записям архива; по
+образцу эталонных частей 1–2 FX не portятся, `id(K)` «на глазок» не выдумываются →
+`PRESERVED — JA / USER DECISION` (OPEN, как в главах 1–2). `女王陛下` (JA line 212) ↔ статус
+«принцесса» в `dictionary.md` — `ERROR` по словарю, но JA прямо говорит «Ваше Величество» →
+`RECONCILE`, канон JA, EN/RU оставлены «Your Majesty» / «Ваше Величество». `使い魔さん` —
+японский гоноратив: по общему правилу сеттинга не сохраняется → `PROVISIONAL`, новая форма не выдумана.
+
+**DECIDE / EDIT.** Добавлены `script-ch3_1.rpy` (лейбл `ch3`, локация `ch3_1_s23`, ветки
+`ch3_1_distract`/`ch3_1_force`, `overlay K=23/24`, конец `jump ch3_2`), 151 пара `old/new` в
+оба `tl/`, 138 пар в `voice_id_map.csv` (1123 → 1261), временная заглушка `script-ch3_2.rpy`
+(под заменой S2), новые speaking roles `h` (Henrietta), `il` (Ilukukuu), `mk` (Monkey) в
+`characters.rpy` + `char_data` + `tl/*/characters.rpy` — все коды/цвета `PROVISIONAL`.
+Симпатия: +10 `anl`/`syl`/`tef`/`riz` строго по `events_full`; ключи приведены к каноническим по
+образцу глав 1–2: `anl`→`henrietta`, `tef`→`tiffania`, `riz`→`louise`, `syl`→`sylphid`
+(**PROVISIONAL**, нового ключа нет в реестре `sympathy_characters`, работает fallback).
+`ツンデレパラメータ 80` не portирован (механика не реализована, данные сохранены). Заголовок 『南海の孤島』 → EN «The Solitary Island in
+the South Seas» / RU «Одинокий остров в Южных морях» — `PROVISIONAL`.
+
+**RECHECK.** 138 `.STV` декодированы в `.wav` (утилита `stv_decode.py`, в `voices_wav` дорожек для
+этих id не было), `audio_converter convert --apply --chapter 3` → 138/138, `check` → 1261/1261
+`RESULT: OK`. `check_project` → OK (errors=0, warnings=3 legacy), `check_renpy_syntax --chapter 3`
+→ OK, типографика ru|en|ja → OK, `renpy_gui_smoke compile` → rc=0. Сверка id: первые 138
+`[voice N]` канонического источника == 138 id сценария == 138 строк манифеста.
+
+**RECORD.** `omission_precheck` (178 `FULL`) и `audio_converter scan` (`MISMATCH 138 vs 611`)
+классифицированы как `FALSE POSITIVE`: оба инструмента читают неканонический `chapter_03_bk1c.txt`,
+а `scan` сверяет часть со всей главой (611 голосов) — `PRESERVED — FUNCTIONAL`, правок нет.
+Модальность line 145 (`のね`) восстановлена как вопрос (EN «isn't good, is it?», RU «…правда?»)
+— `FIXED`. OPEN для 3_2: уточнить метку `*sel_join` вместо временного `jump ch3_2`; заменить
+заглушку `script-ch3_2.rpy`. OPEN для 3_3–3_5: PROVISIONAL-цели `【移動】` сцен 30–33.
+Предупреждения `voice_check.md` (`ch1.c_*`, `.gitkeep`, `README.md`) унаследованы, не новые.
+
+
+## 2026-11-29 — Порт части 3_2 (S2)
+
+**DETECT.** Канонический JA-источник `chapter_03_scenes0022-0033.txt`, строки 409–791
+(продолжение сцены 0023, сцены 0024–0025), 114 `[voice N]`; граница — `→ next scene 26`
+на line 791, строка 792 не взята. Точные аргументы: `events_full` 1608–1612/1643/1655/1667
+(`*sel1_3`, −10), 2049–2052 (`seladd`), 2067/2092/2110/2114 и 2146/2182/2196/2200
+(ветви «ночь»/«еда»), 2571–2576 (`moveadd` M00–M03), 1854/3013 (`next`).
+
+**CLASSIFY / INVESTIGATE.** OPEN из 3_1 (`*sel_join`): все три ветви ведут на `label ch3_2`,
+но строки 409–423 принадлежат только `*sel1_3`. По `choice_result`, уже устанавливаемому
+меню 3_1, найдено решение без правки эталонной части: ветка 3 играет свои строки, ветви 1/2
+сразу переходят к общему `*sel_join` (424+). `【移動】` M00–M03: реальные метки — в ещё не
+портированных 3_3–3_5, подстановка имён «на глазок» запрещена. FX/BGM/SE — `CANDIDATE`:
+числовых `K` и доказанного id-соответствия нет → `PRESERVED — JA / USER DECISION`.
+
+**DECIDE / EDIT.** Замена заглушки `script-ch3_2.rpy` полностью (лейблы `ch3_2`,
+`ch3_2_s24`, `ch3_2_s24_join`, `ch3_2_map_00..03`, `ch3_2_s25`; `overlay K=25/26`;
+конец `jump ch3_3`). 126 пар `old/new` в оба `tl/`, 114 пар в `voice_id_map.csv`
+(1261 → 1375). Симпатия строго по `events_full`: −10 riz/anl/tef/syl в `*sel1_3`,
+−10 syl/tef/anl в «ночь», +10 anl/tef/syl в «еда»; ключи как в 3_1 (`sylphid` PROVISIONAL).
+`ツンデレパラメータ ±80` (events 1612/2114/2200) не portирован.
+Создана **явно помеченная временная заглушка** `script-ch3_3.rpy` (`label ch3_3: pass`)
+только для E7/compile — под замену S3.
+
+**RECHECK.** 114 `.STV` декодированы (`stv_decode.py`) в зону источника, т.к. готовых `.wav`
+для этих id не было; `audio_converter convert --apply --chapter 3` → 114/114,
+`check` → 1375/1375 `RESULT: OK`. `check_project` → OK (errors=0, warnings=3 legacy),
+`check_renpy_syntax --chapter 3` → OK, типографика ru|en|ja → OK,
+`renpy_gui_smoke compile` → rc=0. Прямая сверка: 114 id канонических строк 409–791 ==
+114 `voice` сценария == 114 строк манифеста; 126/126 inline-тегов присутствуют в обоих
+`tl/`, 0 расхождений JA `new` с источником. Self-review: 12 правок (EN/RU) на модальность
+вопросительных частиц, согласование обезьяны («он/его»), снятие избыточной категоричности
+и уточнение «перед площадью» — `FIXED`, JA не тронут.
+
+**RECORD.** `omission_precheck` (250 `FULL`) и `audio_converter scan` (`MISMATCH 252 vs 611`)
+— `FALSE POSITIVE` (неканонический `chapter_03_bk1c.txt`; scan сравнивает часть со всей
+главой) → `PRESERVED — FUNCTIONAL`. OPEN для S3+: заменить заглушку `script-ch3_3.rpy`,
+закрыть `【移動】` M00–M03 реальными лейблами, уточнить точную метку `*sel_join` в 3_1.
+`RECONCILE`: форма `Ilukukuu`/`Илуккуку` (3_1) против `Irukukuu`/`Ирукуку`
+(`dictionary.md`) — сохранена форма 3_1, вопрос пользователю. PROVISIONAL: ассеты,
+заголовок части, ключ `sylphid`, соответствие главы 3 ↔ `chapter_03`, цундэрэ-параметр.
+
+
+## 2026-11-29 — Порт части 3_3 (S3)
+
+**DETECT.** Канонический JA-источник `chapter_03_scenes0022-0033.txt`, строки 792–1328
+(сцены 0026–0028, 127 `[voice N]`); граница — `→ next scene 29` на line 1328, строка 1329
+не взята. Точные аргументы `events_full`: TITLE 3021/3560/4181, CHOICE 3702–3705,
+LIKE 3718/3847/3861/3875/3887, ツンデレ 3722/3891, GOTO goto(*sel_join) 3834/3918,
+DECL *sel_join 3983, next 3552/4173/4865. E7 `jump ch3_4` до создания заглушки.
+
+**CLASSIFY / INVESTIGATE.** Граница `*sel_join` уточнена по events_full: метка 3983 стоит
+перед репликой voice 14744 (JA line 1062), а не перед 1082 — ветка 3 = 1043–1058, общий
+блок = 1062–1106. `【移動】` M00–M03 из 3_2: их сцены 30–33 лежат на line 1458/1617/1821/
+1954, т.е. вне границы 3_3 → переданы в 3_4/3_5. `disp="ドラゴン"` (events 4417/4456/
+4615/4720) — это имя ILUKUKUU в образе дракона; по образцу `disp=？？？`→`unk` (глава 1)
+заведён отдельный код `dr`. Форма `Ilukukuu`/`Илуккуку` 3_1/3_2 расходится с каноном
+`dictionary.md` — пользователь подтвердил канон `Ирукуку`. Примечание словаря о 女難
+(«script-ch3_3.rpy, сцены 1307–1311») не соответствует каноническому диапазону: в 792–1328
+термина нет, адрес записи требует уточнения пользователем.
+
+**DECIDE / EDIT.** Замена заглушки `script-ch3_3.rpy` целиком: лейблы `ch3_3`,
+`ch3_3_s27`, `ch3_3_s27_join`, `ch3_3_s28`; `overlay K=27/28/29`; меню на 3 пункта с
+`choice_result`; `update_sympathy` +10/−10; конец `jump ch3_4`. 150 пар `old/new` в оба
+`tl/` (130 dialogs + 14 thoughts + 3 choices + 3 overlays), JA `new` дословно (0 расхождений).
+127 пар в манифест голосов (1375 → 1502); новый speaking role `dr` зарегистрирован в
+`characters.rpy` + `char_data` + оба `tl/*/characters.rpy`. `ツンデレパラメータ` не portирован.
+Создана **явно помеченная** заглушка `script-ch3_4.rpy` (E7/compile; под замену S4).
+
+**RECHECK.** 127 `.STV` декодированы в зону источника (готовых `.wav` не было);
+`audio_converter convert --apply --chapter 3` → 127/127, `check` → 1502/1502 `RESULT: OK`.
+`check_project` → OK (errors=0, warnings=3 legacy), `check_renpy_syntax --chapter 3` → OK,
+типографика ru|en|ja → OK, `renpy_gui_smoke compile` → rc=0/parse_errors=0. Прямая сверка:
+127/127 id канона == 127 `voice` == 127 строк манифеста; 150/150 тегов в обоих `tl/`,
+0 дублей `old`. `omission_precheck` (127 `FULL`) и `audio_converter scan` (`MISMATCH
+379 vs 611`) — `FALSE POSITIVE` (неканонический файл / сравнение со всей главой) →
+`PRESERVED — FUNCTIONAL`.
+
+**RECORD.** `RESOLVED`: канон `Irukukuu`/`Ирукуку` применён в 3_3; 3_1/3_2 не переписаны
+(утверждённые части, `PRESERVED — JA`). PROVISIONAL: `dr` (код/цвет), заголовок части,
+ассеты (named=0/2596), `sylphid`, `-сан`, `Derf`/`Дерф`, звукоподражания, соответствие
+главы 3 ↔ `chapter_03`. OPEN: `ツンデレパラメータ`, цели `ch3_2_map_00..03` → 3_4 (M00/M01)
+и 3_5 (M02/M03), заглушка `script-ch3_4.rpy`, уточнение адреса записи 女難 в словаре.
+
+
+## 2026-11-29 — Порт части 3_4 (S4)
+
+**DETECT.** Канонический JA-источник `chapter_03_scenes0022-0033.txt`, физические строки
+1329–1748 включительно (сцена 0029, сцена 0030, начало сцены 0031; 137 `[voice N]`).
+Граница — третий пункт `【選択肢】大きさは関係ない → scene 31` на line 1748; строка 1749
+не взята. Вызовы `ch3_2_map_00/01` из 3_2 указывают на BK1C_M00/M01 = сцены 0030 (line
+1458) и 0031 (line 1617) — обе внутри границы; M02/M03 (1821/1954) вне неё. Точные
+аргументы `events_full`: TITLE 4873/5294/5999; LIKE riz+10 5413, riz−10 5588,
+riz+10 5725, anl+10 6081; CHOICE seladd 5539–5542 / 6524–6527; GOTO goto(*sel_join)
+5645/5691; DECL *sel_join 5778; disp=？？？ (name=アンリエッタ) 6019/6036/6059.
+
+**CLASSIFY / INVESTIGATE.** Метка `*sel_join` (events 5778) стоит перед репликой voice
+7012 (JA 1575): ветка 1 = 1529–1550, ветка 2 = 1552–1558, ветка 3 = 1560–1574, общий
+блок = 1575–1607. 【移動】-цели 3_2: M00/M01 реализованы лейблами `ch3_4_m00`/`ch3_4_m01`;
+архитектура утверждённой 3_2 не переписывалась — её локальные `ch3_2_map_00..03` по-прежнему
+ведут в `ch3_3`, поэтому маршрут работает как сквозной проход (функциональная адаптация).
+Три реплики `？？？` — это Генриетта до узнавания (`name=アンリエッタ, disp=？？？`); по образцу
+главы 1 (`disp=？？？` → `unk`) использован уже заведённый код `unk` с новыми номерами
+`ch3.4_unk_001..003`. Форма `Ирукуку` — канон `dictionary.md` (подтверждено пользователем
+в 3_3), в EN — `Irukukuu` по образцу 3_3; `define il` в `characters.rpy` (EN «Ilukukuu»)
+не переписывался как утверждённая архитектура. `女王` (JA 1700) — RECONCILE из 3_1
+закрыт: в JA прямо «королева», EN queen / RU королева.
+
+**DECIDE / EDIT.** Замена заглушки `script-ch3_4.rpy` целиком: лейблы `ch3_4`,
+`ch3_4_m00`, `ch3_4_m00_join`, `ch3_4_m01`; новые уникальные overlay K=30/31/32 (до части
+max=29); два меню по 3 пункта с `choice_result`; `update_sympathy` +10/−10/+10/+10
+строго по events_full (5413/5588/5725/6081). Конец — `jump ch3_5` со значениями
+`choice_result` (`ch3_4_smaller`/`ch3_4_bigger`/`ch3_4_size_irrelevant`) для веток 1749+.
+154 пары `old/new` на язык (137 dialogs + 8 thoughts + 6 choices + 3 overlays), у каждой
+уникальный inline-тег `{#ch3_4_…}`, JA `new` дословно из канона (0 расхождений). 137 пар
+в манифест голосов (1502 → 1639). `ツンдереパラメータ` (±80, events 5592/5729) не portирован.
+Создана **явно помеченная** заглушка `script-ch3_5.rpy` (E7/compile; под замену S5).
+
+**RECHECK.** 137 `.STV` декодированы в зону источника (`stv_decode.py`; готовых `.wav`
+не было); `audio_converter convert --apply --chapter 3` → 137/137, `check` → 1639/1639
+`RESULT: OK`. `check_project` → OK (errors=0, warnings=3 legacy), `check_renpy_syntax
+--chapter 3` → OK, типографика ru|en|ja → OK, `renpy_gui_smoke compile` → rc=0,
+parse_errors=0. Прямая сверка: 137/137 id канонических строк 1329–1748 == 137 `voice`
+сценария == 137 строк манифеста (по порядку); 154/154 тегов в обоих `tl/`, 0 дублей `old`,
+0 U+FFFD. `omission_precheck --chapter 3_4` (183 `FULL`) — `FALSE POSITIVE`
+(неканонический `chapter_03_bk1c.txt`) → `PRESERVED — JA`, правок нет.
+
+**RECORD.** PROVISIONAL: уникальные overlay K=30/31/32; заголовок 『南海の孤島』; ассеты
+(фоны/CG/спрайты/BGM/SE — `filename` не заполнен, `id(K)` не выдумывались); `-сан` в
+`サイトさん`; звукоподражания (`Grrrrrr`/`Уууууу`, `Furachi`/`Фурати`, `Heh`/`Хе-хе`);
+код `unk` для ？？？ (уже заведён, перечислен по правилу §5); нумерация `ch3.4_*` —
+продолжение 3_3. `ACCEPTABLE ADAPTATION`: сквозной проход `ch3_2_map_00/01` → `ch3_3`
+→ `ch3_4` вместо прямой переадресации. OPEN: `ツンデレパラメータ ±80`; ветки選択肢
+1746–1748 и цели `ch3_2_map_02/03` → 3_5; заглушка `script-ch3_5.rpy` под замену;
+соответствие главы 3 ↔ `chapter_03` (профиль). Японский текст не редактировался.
+
+---
+
+## 2026-11-29 — S5: порт финальной части 3_5 (JA 1749–2108, 95 голосов)
+
+**DETECT.** Заглушка `script-ch3_5.rpy` (создана S4) закрывала E7 `jump ch3_5` из 3_4,
+но не портировала continuation выбора 1746–1748, сцены 0032/0033 и цели `ch3_2_map_02/03`.
+
+**CLASSIFY / INVESTIGATE.** Канон — `chapter_03_scenes0022-0033.txt` строки 1749–2108
+(конец файла), аргументы — `events_full` 6528–7835. `*sel_join` сцены 0031 стоит перед
+voice 701 (6728): ветка 1/2 уходят `goto`, ветка 3 — сквозной проход. `moveadd` 2574/2575
+доказывает `BK1C_M02.ks`/`BK1C_M03.ks` = сцены 0032/0033 → лейблы `beach_ch3_5`/
+`cave_ch3_5`; M00/M01 (`BK1C_M00/M01`) подтверждены как `ch3_4_m00/m01`. При первом
+проходе генератора пункты `menu:` не присваивали `choice_result` — ветви были бы
+недостижимы.
+
+**DECIDE / EDIT.** Заглушка заменена целиком: лейблы `ch3_5`, `trap_join_ch3_5`,
+`beach_ch3_5`, `beach_join_ch3_5`, `cave_ch3_5`, `cave_join_ch3_5`; 3 меню по 3 пункта
+с `choice_result`; 8 вызовов `update_sympathy(±10)` строго по `f.like_anl/tef/syl`
+(6623/6680/6916/7072/7209/7494/7545/7609); новые уникальные overlay K=33/34; конец —
+`jump project_entry`. 118 пар `old/new` на язык (96 dialogs + 11 thoughts + 6 choices +
+2 overlays) с уникальными тегами `{#ch3_5_…}`, JA `new` дословен (0 расхождений).
+95 пар voice в манифест (1639 → 1734). `ツンデレパラメータ ±80` (6 событий) не портирован.
+
+**RECHECK.** 95 `.STV` декодированы (`stv_decode.py`); `audio_converter convert --apply
+--chapter 3 --jobs 4` → 95/95, `check` → 1734/1734 `RESULT: OK`. `check_project` → OK
+(errors=0, warnings=3 legacy), `check_renpy_syntax --chapter 3` → OK, типографика
+ru|en|ja → OK, `renpy_gui_smoke compile` → rc=0 parse_errors=0. Прямая сверка:
+95/95 id == 95 `voice` == 95 строк манифеста; 118/118 тегов в обоих `tl/`, 0 дублей
+`old`, 0 U+FFFD. Ложное срабатывание verifier на идеографические пробелы `　` в JA-мыслях
+(classification `FALSE POSITIVE`) — это `strip()` инструмента, JA не тронут.
+
+**RECORD.** PROVISIONAL: overlay K=33/34; заголовок 『南海の孤島』; ассеты (фоны/CG/
+спрайты/BGM `bgmb12`/`bgmb13`/SE без доказанного id); `-сан` в `サイトさん`;
+звукоподражания; `jump project_entry` как конец главы 3 (соглашения о следующем режиме
+нет). `ACCEPTABLE ADAPTATION`: сквозной проход `ch3_2_map_00..03` → `ch3_3` → `ch3_4`
+→ `ch3_5`; архитектура 3_2/3_4 не переписывалась. `RESOLVED`: `Irukukuu`/`Ирукуку`.
+OPEN: `ツンデレパラメータ ±80`, прямая переадресация меток 3_2, реальные ассеты,
+следующий режим, соответствие главы 3 ↔ `chapter_03`. `FIXED`: присваивания `choice_result`
+в обоих меню 3_5. Японский текст не редактировался. Итог главы 3: 611/611 голосов,
+699 пар `old/new` на язык, 5 отчётов, все проверки зелёные.
