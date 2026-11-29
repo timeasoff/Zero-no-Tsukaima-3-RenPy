@@ -1533,3 +1533,10 @@ ch1 15 PASS, ch2 12 PASS, ch3 14 PASS, ch4 15 PASS, ch5 14 PASS; 649/474/611/
 finding; найденные случаи следует классифицировать по этому решению, а не
 как ERROR. **RECORD.** После заполнения справочника id имена подставляются
 утилитой; правило действует до доказательства соответствия.
+**EDIT (перенос в workflow).** Добавлен скилл `image-naming` с самодостаточным
+примером цепочки `SET → [SPRITE] → show_sprites` (без ссылок на файлы конкретного
+проекта: все ступени приведены в `references/set_tokens_example.md`), утилита
+`TOOLS/rename_sprite_tags.py` и карта `WORKFLOW/references/sprite_tag_map.csv`.
+Переименование — только по явной карте, dry-run по умолчанию; записи в
+`AGENTS.md` и `TOOLS/README.md` обновлены. **RECHECK.** `py_compile` и dry-run
+утилиты — rc=0; `check_project` — `RESULT: OK`.
