@@ -352,6 +352,7 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 | `ps2-source` | разбор JA-источника, CP932-подвохи, две сигнатуры `talk()`, границы главы, порядок обхода, резка на части, `extra scenes:` |
 | `ps2-extraction` | **извлечение данных из PS2-образа:** деинтерлинг записей, дизассемблинг байткода, сборка JA-источника/событий/статистики, верификация извлечения. Заметка: `WORKFLOW/reports/NOTICE_ps2_extraction.md` |
 | `renpy-remaster-api` | машиночитаемая таблица PS2 → Ren'Py, сигнатуры `*_fx` / `show_sprites` / `update_sympathy` / `overlay_screen` / `*_choice`, уникальность `from _call_overlay_screen_K`, что **не** переносится |
+| `renpy-examples` | рабочие примеры порта: `references/` — отдельные операторы с пояснениями, `full_port/` — целые готовые главы (состав примеров может расширяться). При порте сверяйте наличие вызовов по этим образцам |
 | `renpy-qa` | runtime / functional QA: автоматическое прохождение веток (встроенные Ren'Py testcases SDK 8.5+), route coverage matrix, проверка UI/сохранений/языков/ресурсов, визуальные baseline. Дополняет, а не заменяет `project-checks` (статика), compile/lint и smoke-скриншот |
 | `voice-workflow` | `[voice N]` → id → строка `voice` → манифест голосов → конвертер (`.ogg`), декодированные дорожки, таблица транскрипций, таблица говорящих, правило «идти по id, а не по тексту» |
 | `tl-en-ru` | EN-база в сценарии + `old/new` в `tl/{japanese,russian}`, бакеты, дословный `old`, правила `PROMTS.md` |
@@ -423,6 +424,7 @@ output_util                          # общий безопасный выво�
 | Голоса | `voice-workflow` |
 | Переводы (EN-база, `old/new`, бакеты, `PROMTS.md`) | `tl-en-ru` |
 | Ren'Py API ремастера | `renpy-remaster-api` |
+| Примеры готового порта (проверка наличия вызовов по JA) | `renpy-examples`: `references/` + `full_port/` |
 | Ассеты (BGM, SE, справочник id, оригиналы) | `assets` |
 | Проверка качества | `project-checks` + автопроверка |
 | Ограничения | `project-constraints` + §1, §5, §6 |

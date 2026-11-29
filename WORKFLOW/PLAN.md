@@ -8,7 +8,9 @@
    конкретные числа, главы и имена.
 3. Построение справочников в `WORKFLOW/references/` из источника.
 4. Каркас игры в `RENPY_GAME/game/` (не переписывать без нужды).
-5. Резка глав на части по канону, генерация EN + JA/RU-пар.
+5. Резка глав на части по канону, генерация EN + JA/RU-пар; набор вызовов
+   (`*_fx`, `show_sprites`, `*_choice`, `overlay_screen`, `voice`) сверяйте
+   со скиллом `renpy-examples` (`references/` — пояснения, `full_port/` — целые главы).
 6. Голоса и медиа: id → `.ogg`, картинки → `.webp`.
 7. Проверки: `check_project.py`, compile, QA: сцены, ветки, голоса, звук.
 8. Отчёты в `WORKFLOW/reports/`, статус в `translation_plan.md`.
