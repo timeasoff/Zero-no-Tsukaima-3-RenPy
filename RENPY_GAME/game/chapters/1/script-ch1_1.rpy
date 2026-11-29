@@ -19,6 +19,7 @@ label ch1:
     voice "ch1_s_001"
     s "Ah!"
     stop music fadeout 1.0
+    play music bgmb04  # PROVISIONAL: JA BGM bgmb04, no numeric K
     $ show_sprites("ルイズ 水着 呆れ ポーズＢ")
     voice "ch1_l_001"
     l "Honestly, how long are you going to sleep?"
@@ -123,7 +124,7 @@ label ch1_1_s1:
     call overlay_screen("title", "Survival Island") from _call_overlay_screen_2
     th "I remember! When I entered this book, I suddenly ended up on a sea voyage…"
     stop music fadeout 1.0
-    $ fade_fx("BGA30A", type="cg")
+    $ fade_fx("BGA30A", type="cg", new_music="bgma09")  # PROVISIONAL: JA BGM bgma09, no numeric K
     voice "ch1_s_011"
     s "Ah, Louise!"
     $ show_sprites("ルイズ 呆れ ポーズＢ 貴族服")
@@ -185,6 +186,7 @@ label ch1_1_s2:
     call overlay_screen("title", "Survival Island") from _call_overlay_screen_3
     $ dissolve_fx("BGA30A", type="cg")
     stop music fadeout 1.0
+    play music bgmb04  # PROVISIONAL: JA BGM bgmb04, no numeric K
     $ show_sprites("ルイズ 平常 水着 ポーズＢ")
     voice "ch1_l_015"
     l "In any case!"
@@ -305,6 +307,7 @@ label ch1_1_s2:
     c "Heh, thank you."
     th "　・　・"
     stop music fadeout 1.0
+    play music bgma12  # PROVISIONAL: JA BGM bgma12, no numeric K
     voice "ch1_s_024"
     s "All right! That's everything."
     $ show_sprites(("サイト 平常 水着 ポーズＡ", "ルイズ 平常 水着 ポーズＡ"))

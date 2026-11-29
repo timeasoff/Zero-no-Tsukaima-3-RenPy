@@ -180,6 +180,7 @@ label ch1_2_s3:
 
     call overlay_screen("title", "{#ch1_2_143}Survival Island") from _call_overlay_screen_4
     stop music fadeout 1.0
+    play music bgma02  # PROVISIONAL: JA BGM bgma02, no numeric K
     voice "ch1.s_017"
     s "Hey, Louiiise!"
     $ show_sprites("ルイズ 平常 水着 ポーズＢ")
@@ -371,6 +372,7 @@ label ch1_2_s4:
 
     call overlay_screen("title", "{#ch1_2_283}Survival Island") from _call_overlay_screen_5
     stop music fadeout 1.0
+    play music bgm18  # PROVISIONAL: JA BGM bgm18, no numeric K
     $ show_sprites("サイト 水着 ポーズＡ 疑念")
     voice "ch1.s_043"
     s "{#ch1_2_296}……"

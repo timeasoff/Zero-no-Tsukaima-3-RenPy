@@ -22,7 +22,7 @@ label ch5_2:
     voice "ch5.l_052"
     l "…Saito!{#ch5_2_003}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 貴族服",))
+    $ show_sprites(("l 平常 ポーズＡ 貴族服",))
     voice "ch5.s_052"
     s "Guh…!{#ch5_2_004}"
     voice "ch5.l_053"
@@ -85,7 +85,7 @@ label ch5_2:
     l "Hmph. Stay like that and sleep a little longer.{#ch5_2_026}"
     th "　・　・　・{#ch5_2_t02}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 学生服 出 平常 ポーズＡ 中央",))
+    $ show_sprites(("l 学生服 平常 ポーズＡ",))
     voice "ch5.l_065"
     l "Come on, how long are you going to lie there?{#ch5_2_027}"
     voice "ch5.s_063"
@@ -142,7 +142,7 @@ label ch5_2:
     $ fade_fx("ev32", type="cg")
     $ dissolve_fx("ev32a", type="cg", new_music="bgmb05")
     $ flash_fx("flwhite", duration=1)
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 魔法少女",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.s_072"
     s "Yeah, yeah. Whoa, what are you wearing?!{#ch5_2_047}"
     $ show_sprites(("l ポーズＢ 笑い",))
@@ -174,9 +174,10 @@ label ch5_2:
     #   BK2B_M01.KS 商店街   (TCG31_1D1) -> scene ?
     #   BK2B_M02.KS 学校前   (TCG34_1D1) -> scene 56
     #   BK2B_M03.KS 駅前     (TCG01_1C1) -> scene 57
-    # PROVISIONAL: real targets live in 5_3/5_4 (not yet ported).
-    # S6: sprite_choice() uses renpy.call(target); the target records the choice
-    # and returns, then this line dispatches to the chosen scene exactly once.
+    # S9: sprite_choice() uses renpy.call(target). Each target plays its
+    # destination scene via a wrapper, then returns. PS2: MAPDEST move() in the
+    # destination returns to BK2B_03 (scene 0049) — so the basic line resumes
+    # here at scene 0049, not at the chosen destination's tail.
     $ ch5_move_chosen = None
     $ sprite_choice([
         {"char": "saito", "text": "Student council room{#ch5_2_c01}", "target": "ch5_2_map_00"},
@@ -184,14 +185,6 @@ label ch5_2:
         {"char": "saito", "text": "In front of the school{#ch5_2_c03}", "target": "ch5_2_map_02"},
         {"char": "louise", "text": "In front of the station{#ch5_2_c04}", "target": "ch5_2_map_03"},
     ])
-    if ch5_move_chosen == 0:
-        jump ch5_3_map_00
-    if ch5_move_chosen == 1:
-        jump ch5_3
-    if ch5_move_chosen == 2:
-        jump ch5_4_map_02
-    if ch5_move_chosen == 3:
-        jump ch5_4_map_03
     jump ch5_2_s49
 
 label ch5_2_s49:
@@ -201,7 +194,7 @@ label ch5_2_s49:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgma12")
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 魔法少女",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_080"
     l "Phew. Looks like I've met today's helping quota.{#ch5_2_057}"
     voice "ch5.s_077"
@@ -363,7 +356,7 @@ label ch5_2_s50:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgma18")
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 魔法少女",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.s_096"
     s "Louise, look! There's fire coming from over there!{#ch5_2_096}"
     $ show_sprites(("l 呆れ ポーズＢ",))
@@ -388,7 +381,7 @@ label ch5_2_s50:
     th "　・　・　・{#ch5_2_t06}"
     th "…Damn it, there are too many sounds. I can't find any meaningful words!{#ch5_2_t07}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 出 ポーズＡ 中央 悲しみ 魔法少女",))
+    $ show_sprites(("l ポーズＡ 悲しみ 魔法少女",))
     voice "ch5.l_105"
     l "…It sounds like there's still someone inside. I hear people saying someone got left behind.{#ch5_2_104}"
     voice "ch5.s_099"
@@ -533,30 +526,55 @@ label ch5_2_50_join:
     # events_full 3336: next(BK2B_05.ks) -> scene 0051 (part 5_3)
     jump ch5_3
 
-# PROVISIONAL 移動 targets: scenes 54-57 live in 5_3/5_4. S6: no `jump` inside a
-# sprite_choice target — the choice dispatches right after sprite_choice() instead.
+# S9: sprite_choice targets. Each target plays its destination scene through a
+# wrapper (call ... from _call_ch5_move_NN, then return); the scene ends with an
+# early return back here, so control resumes at the line after sprite_choice().
+# PS2: destination's MAPDEST move() returns to BK2B_03 = scene 0049.
 label ch5_2_map_00:
 
-    # BK2B_M00.KS / 生徒会室 -> scene 54 (JA line 1329), real label ch5_3_map_00.
-    # S3 fixed this one stub; S4 resolved 02/03 to ch5_4_map_02/03; 01 is still PROVISIONAL.
+    # BK2B_M00.KS / 生徒会室 -> scene 54 (JA line 1329), label ch5_3_map_00.
     $ ch5_move_chosen = 0
+    call ch5_move_00 from _call_ch5_move_00
     return
 
 label ch5_2_map_01:
 
-    # BK2B_M01.KS / 商店街 -> scene ? (5_3/5_4). PROVISIONAL: falls into part 5_3.
+    # BK2B_M01.KS / 商店街 -> JA says "scene ?": PROVISIONAL fall-back to scene 51.
     $ ch5_move_chosen = 1
+    call ch5_move_01 from _call_ch5_move_01
     return
 
 label ch5_2_map_02:
 
-    # BK2B_M02.KS / 学校前 -> scene 56 (JA 1664); resolved by S4 to ch5_4_map_02.
+    # BK2B_M02.KS / 学校前 -> scene 56 (JA 1664), label ch5_4_map_02.
     $ ch5_move_chosen = 2
+    call ch5_move_02 from _call_ch5_move_02
     return
 
 label ch5_2_map_03:
 
-    # BK2B_M03.KS / 駅前 -> scene 57 (JA 1841); resolved by S4 to ch5_4_map_03.
+    # BK2B_M03.KS / 駅前 -> scene 57 (JA 1841), label ch5_4_map_03.
     $ ch5_move_chosen = 3
+    call ch5_move_03 from _call_ch5_move_03
+    return
+
+label ch5_move_00:
+
+    call ch5_3_map_00 from _call_ch5_move_00_scene
+    return
+
+label ch5_move_01:
+
+    call ch5_3 from _call_ch5_move_01_scene
+    return
+
+label ch5_move_02:
+
+    call ch5_4_map_02 from _call_ch5_move_02_scene
+    return
+
+label ch5_move_03:
+
+    call ch5_4_map_03 from _call_ch5_move_03_scene
     return
 

@@ -9,6 +9,7 @@ label ch1_3:
 
     call overlay_screen("title", "{#ch1_3_1135}Survival Island") from _call_overlay_screen_6
     stop music fadeout 1.0
+    play music bgma03  # PROVISIONAL: JA BGM bgma03, no numeric K
     play sound "seb06"
     voice "ch1.s_047"
     s "…Mm, it's bright."
@@ -280,53 +281,42 @@ label ch1_3_join:
     $ show_sprites("ルイズ ポーズＢ 笑い")
     voice "ch1.l_096"
     l "Dead serious. Now, let's go!"
-    # S6: sprite_choice() uses renpy.call(target); the target records the choice
-    # and returns, then this line dispatches to the chosen scene exactly once.
-    $ ch1_move_chosen = None
+    # S7: sprite_choice() uses renpy.call(target). Each target is a wrapper that
+    # CALLs the chosen map scene (the scene ends with `return`) and then returns
+    # here. After the choice the BASIC LINE resumes: scene 0006 -> scene 0007
+    # (bookdone) -> ch2. PS2: MAPDEST move -> BK1A_Mxx -> MAPDEST move -> BK1A_06/07.
     $ sprite_choice([
         {"char": "saito", "text": "Beach", "target": "ch1_3_map_beach"},
         {"char": "louise", "text": "Campsite", "target": "ch1_3_map_camp"},
         {"char": "saito", "text": "Jungle", "target": "ch1_3_map_jungle"},
         {"char": "louise", "text": "{#ch1_3_1447}Campsite", "target": "ch1_3_map_camp2"},
     ])
-    if ch1_move_chosen == 0:
-        jump ch1_4_s8
-    if ch1_move_chosen == 1:
-        jump ch1_4_s9
-    if ch1_move_chosen == 2:
-        jump ch1_5_s10
-    if ch1_move_chosen == 3:
-        jump ch1_5_s11
     jump ch1_3_s6
     return
 
 label ch1_3_map_beach:
 
-    # Closed in part 1_4: source scene 0008 (BK1A_M00.ks, 海岸) is ported there.
-    # S6: renpy.call(target) requires a reachable `return`. The chosen scene is
-    # entered by the dispatch right after sprite_choice(), so no jump here and
-    # no double playback.
-    $ ch1_move_chosen = 0
+    # Scene 0008 (BK1A_M00.ks, 海岸), ported in part 1_4. The wrapper returns to
+    # the map so the main line continues with scene 0006; no flag dispatch.
+    call ch1_4_s8 from _call_ch1_3_map_beach
     return
 
 label ch1_3_map_camp:
 
-    # Closed in part 1_4: source scene 0009 (BK1A_M01.ks, キャンプ場) is ported there.
-    $ ch1_move_chosen = 1
+    # Scene 0009 (BK1A_M01.ks, キャンプ場), ported in parts 1_4/1_5.
+    call ch1_4_s9 from _call_ch1_3_map_camp
     return
 
 label ch1_3_map_jungle:
 
-    # PROVISIONAL: source scene 0010 (BK1A_M02.ks) is outside part 1_4's lines
-    # 1690-2078; explicit target for part 1_5 (see WORKFLOW/reports/ch1/4.md).
-    $ ch1_move_chosen = 2
+    # Scene 0010 (BK1A_M02.ks), ported in part 1_5.
+    call ch1_5_s10 from _call_ch1_3_map_jungle
     return
 
 label ch1_3_map_camp2:
 
-    # PROVISIONAL: source scene 0011 (BK1A_M03.ks) is outside part 1_4's lines
-    # 1690-2078; explicit target for part 1_5 (see WORKFLOW/reports/ch1/4.md).
-    $ ch1_move_chosen = 3
+    # Scene 0011 (BK1A_M03.ks), ported in part 1_5.
+    call ch1_5_s11 from _call_ch1_3_map_camp2
     return
 
 label ch1_3_s6:
@@ -334,6 +324,7 @@ label ch1_3_s6:
     call overlay_screen("title", "{#ch1_3_1449}Survival Island") from _call_overlay_screen_7
     th "After everyone's fruit-only lunch was over, Kirche suddenly spoke up…"
     stop music fadeout 1.0
+    play music bgmb04  # PROVISIONAL: JA BGM bgmb04, no numeric K
     $ show_sprites(("キュルケ 平常 水着 ポーズＡ", "ルイズ 水着 ポーズＡ 怒り"))
     voice "ch1.k_026"
     k "Now, Louise… You know what I mean."
@@ -355,6 +346,7 @@ label ch1_3_s6:
     th "And after all that effort of mine, Louise's cooking was finally done!!"
     th "{#ch1_3_1514}　・　・"
     stop music fadeout 1.0
+    play music bgm26  # PROVISIONAL: JA BGM bgm26, no numeric K
     $ show_sprites("ルイズ 平常 水着 ポーズＡ")
     voice "ch1.l_099"
     l "{#ch1_3_1527}……"
@@ -430,6 +422,7 @@ label ch1_3_s6:
     voice "ch1.l_106"
     l "{#ch1_3_1615}……"
     stop music fadeout 1.0
+    play music bgma01  # PROVISIONAL: JA BGM bgma01, no numeric K
     voice "ch1.k_033"
     k "…Well, it's fine, isn't it."
     voice "ch1.l_107"

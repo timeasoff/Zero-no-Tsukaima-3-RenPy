@@ -16,6 +16,7 @@ label ch1_4:
     th "Wait a minute. Everyone here except me is a girl. And every single one is either cute or beautiful!!"
     th "Could this be… what they commonly call a harem…?"
     stop music fadeout 1.0
+    play music bgmb03  # PROVISIONAL: JA BGM bgmb03, no numeric K
     $ show_sprites("サイト 水着 照れ ポーズＡ")
     voice "ch1.s_098"
     s "Heh, heh heh heh…"
@@ -50,11 +51,15 @@ label ch1_4:
     voice "ch1.s_102"
     s "Yes, yes."
     th "Seven days until help arrives. Looks like we won't be bored at all. As long as everyone's here—and Louise too…"
+    # JA events_full 6108: SET bookdone — scene 0007 closes the book (service
+    # call, not ported). This is the real ending; control goes to chapter 2.
+    jump ch2
 
 label ch1_4_s8:
 
     call overlay_screen("title", "{#ch1_4_1776}Survival Island") from _call_overlay_screen_9
     stop music fadeout 1.0
+    play music bgm04  # PROVISIONAL: JA BGM bgm04, no numeric K
     $ show_sprites(("ルイズ 平常 水着 ポーズＡ", "サイト 平常 水着 ポーズＡ"))
     voice "ch1.l_121"
     l "First things first for cooking: we need to get ingredients."
@@ -265,11 +270,14 @@ label ch1_4_s8_join:
     $ show_sprites("ルイズ 水着 ポーズＢ 笑い")
     voice "ch1.l_150"
     l "Heh, thanks. All right, I'll catch a whole bunch!"
+    # End of scene 0008 (MAPDEST move): return to the map via the wrapper.
+    return
 
 label ch1_4_s9:
 
     call overlay_screen("title", "{#ch1_4_1983}Survival Island") from _call_overlay_screen_10
     stop music fadeout 1.0
+    play music bgm06  # PROVISIONAL: JA BGM bgm06, no numeric K
     $ show_sprites(("ルイズ 平常 水着 ポーズＡ", "サイト 平常 水着 ポーズＡ"))
     voice "ch1.l_151"
     l "All right! Now let's clean up!"

@@ -10,6 +10,7 @@ label ch2_3:
     call overlay_screen("title", "The Town Where We Met{#ch2_3_s17}") from _call_overlay_screen_18
     $ fade_fx("flblack")
     stop music fadeout 1.0
+    $ fade_fx("flblack", new_music="bgmb02")  # PROVISIONAL: JA 1238 [BGM play=bgmb02], no numeric K
     $ show_sprites(("ルイズ 水着 ポーズＡ 悲しみ", "サイト 水着 ポーズＡ 怒り"))
     voice "ch2.l_001"
     l "…A… ahh…"
@@ -192,6 +193,7 @@ label ch2_3:
 label ch2_3_s2:
 
     call overlay_screen("title", "The Town Where We Met{#ch2_3_s18}") from _call_overlay_screen_19
+    $ fade_fx("flblack", new_music="bgm07")  # PROVISIONAL: JA 1435 [BGM play=bgm07], no numeric K
     voice "ch2.s_121"
     s "Mm… Bottle, bottle…"
     $ show_sprites("サイト 水着 呆れ")
@@ -362,6 +364,7 @@ label ch2_3_s3:
     call overlay_screen("title", "The Town Where We Met{#ch2_3_s19}") from _call_overlay_screen_20
     $ fade_fx("flblack")
     stop music fadeout 2.0
+    $ fade_fx("flblack", new_music="bgm05")  # PROVISIONAL: JA 1573 [BGM play=bgm05], no numeric K
     $ show_sprites("サイト 平常 水着 ポーズＢ")
     voice "ch2.s_144"
     s "It's floating out at sea… No, of course not, huh."

@@ -9,11 +9,14 @@ label ch2:
     call overlay_screen("title", "The Town Where We Met") from _call_overlay_screen_13
     $ fade_fx("flblack")
     stop music fadeout 1.0
+    $ fade_fx("flblack", new_music="bgmb26")  # PROVISIONAL: JA 31 [BGM play=bgmb26], no numeric K
     $ show_sprites("サイト 平常 水着 ポーズＢ")
     th "We entered the book and walked through a town along the shore."
     th "We didn't run into Louise in particular, and nothing much happened either."
     th "Then we heard something from an old lady at a shop."
     th "She said a mermaid appears off this coast. That has to be the clue to finishing the book."
+    # JA 52-53: stop=0, BGM play=bgma12; port has no fx at this point
+    play music bgma12  # PROVISIONAL: JA 53 [BGM play=bgma12], no numeric K
     th "So we went out to the beach and began looking for the mermaid…"
     voice "ch2_s_001"
     s "Hmm… I don't see any mermaids."
@@ -310,6 +313,7 @@ label ch2_1_join:
 label ch2_1_s2:
 
     call overlay_screen("title", "The Town Where We Met{#ch2_1_s2}") from _call_overlay_screen_14
+    $ fade_fx("flblack", new_music="bgmb26")  # PROVISIONAL: JA 393 [BGM play=bgmb26], no numeric K
     # JA chapters:397-398 — シエスタ/サイト before voice 18986 / 14418
     $ show_sprites(("シエスタ 平常 水着 ポーズＢ", "サイト 水着 ポーズＢ 悲しみ"))
     voice "ch2_si_020"
@@ -378,6 +382,7 @@ label ch2_1_s3:
     $ tmp_bk1b_03 = 0
     $ fade_fx("flblack")
     stop music fadeout 2.0
+    $ fade_fx("flblack", new_music="bgma02")  # PROVISIONAL: JA 484 [BGM play=bgma02], no numeric K
     $ show_sprites("サイト 水着 ポーズＡ 悲しみ")
     th "…Ah! There she is!"
     th "Finally found her… I never thought it would take this long."

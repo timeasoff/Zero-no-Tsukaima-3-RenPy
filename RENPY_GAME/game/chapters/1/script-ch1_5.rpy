@@ -56,11 +56,14 @@ label ch1_5_s9_join:
     $ show_sprites("サイト 平常 ポーズＡ")
     voice "ch1.s_153"
     s "Ah. Got it."
+    # End of scene 0009 (MAPDEST move): return to the map via the wrapper.
+    return
 
 label ch1_5_s10:
 
     call overlay_screen("title", "{#ch1_5_2121}Survival Island") from _call_overlay_screen_11
     stop music fadeout 1.0
+    play music bgmb10  # PROVISIONAL: JA BGM bgmb10, no numeric K
     $ show_sprites(("ルイズ 平常 水着 ポーズＡ", "サイト 水着 呆れ ポーズＢ"))
     voice "ch1.s_154"
     s "Hey, what are you planning to do, coming all the way out here?"
@@ -219,7 +222,8 @@ label ch1_5_s10_release:
     $ show_sprites("ルイズ 平常 水着 ポーズＡ")
     voice "ch1.l_181"
     l "Well, it can't be helped."
-    jump ch1_5_s11
+    # End of scene 0010 branch (MAPDEST move): return to the map via the wrapper.
+    return
 
 label ch1_5_s10_meat:
 
@@ -244,7 +248,8 @@ label ch1_5_s10_meat:
     $ show_sprites("サイト 水着 ポーズＡ 笑い")
     voice "ch1.s_172"
     s "Ah, yeah, that's right. Ha ha ha ha!"
-    jump ch1_5_s11
+    # End of scene 0010 branch (MAPDEST move): return to the map via the wrapper.
+    return
 
 label ch1_5_s10_keep:
 
@@ -292,11 +297,14 @@ label ch1_5_s10_keep:
     $ show_sprites("カトレア 平常 水着 ポーズＢ")
     voice "ch1.c_063"
     c "Mm-hm."
+    # End of scene 0010 branch (MAPDEST move): return to the map via the wrapper.
+    return
 
 label ch1_5_s11:
 
     call overlay_screen("title", "{#ch1_5_2356}Survival Island") from _call_overlay_screen_12
     stop music fadeout 1.0
+    play music bgm09  # PROVISIONAL: JA BGM bgm09, no numeric K
     $ show_sprites("モンモランシー 水着 ポーズＡ 呆れ")
     voice "ch1.m_011"
     m "Heave… ho. …Phew."
@@ -435,7 +443,9 @@ label ch1_5_s11_nobody:
     $ show_sprites("サイト 悲しみ")
     voice "ch1.s_192"
     s "Ugh! You hit me right where it hurts most…"
-    jump ch2
+    # End of scene 0011 branch (MAPDEST move): return to the map; bookdone/ch2
+    # now happens once on the main line after scene 0007.
+    return
 
 label ch1_5_s11_dontcare:
 
@@ -451,7 +461,9 @@ label ch1_5_s11_dontcare:
     $ show_sprites("サイト 悲しみ")
     voice "ch1.s_194"
     s "Sniff, sniff…"
-    jump ch2
+    # End of scene 0011 branch (MAPDEST move): return to the map; bookdone/ch2
+    # now happens once on the main line after scene 0007.
+    return
 
 label ch1_5_s11_river:
 
@@ -496,6 +508,9 @@ label ch1_5_s11_river:
     th "…She really looks worn out. Maybe I will help her later."
     $ show_sprites("サイト")
     stop music fadeout 1.0
-    jump ch2
+    # End of scene 0011 branch (MAPDEST move): return to the map; bookdone/ch2
+    # now happens once on the main line after scene 0007.
+    return
 
-# End of chapter 1; transition to next mode is not agreed in the project (PROVISIONAL).
+# End of chapter 1; the book's ending is scene 0007 (bookdone, events_full 6108),
+# which jumps to ch2. Transition to next mode is not agreed in the project (PROVISIONAL).

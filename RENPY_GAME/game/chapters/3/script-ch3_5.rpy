@@ -97,7 +97,11 @@ label trap_join_ch3_5:
     $ show_sprites(("アンリエッタ 水着 ポーズＢ 笑い",))
     voice "ch3.h_120"
     h "Familiar… thank you.{#ch3_5_023}"
-    # JA 1812-1820 SE/BGM stop, blackbase, CG hide; scene 0032 follows.
+    # JA 1812-1820 SE/BGM stop, blackbase, CG hide; scene 0032 follows on the
+    # main line. A side trip for scene 31 returns to scene 25 here.
+    if ch3_move_chosen is not None:
+        $ ch3_move_chosen = None
+        return
     jump beach_ch3_5
 
 label beach_ch3_5:
@@ -109,7 +113,7 @@ label beach_ch3_5:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ fade_fx("flblack", new_music="bgmb12")
-    $ show_sprites(("サイト 出 平常 水着 ポーズＡ 中央",))
+    $ show_sprites(("サイト 平常 水着 ポーズＡ",))
     voice "ch3.s_216"
     s "So this is… the shore.{#ch3_5_024}"
     th "Huh, the sea was closer than I thought.{#ch3_5_t01}"
@@ -119,7 +123,7 @@ label beach_ch3_5:
     voice "ch3.s_217"
     s "…Hmm?{#ch3_5_026}"
     $ show_sprites(None)
-    $ show_sprites(("ティファニア 出 水着 ポーズＡ 中央 笑い",))
+    $ show_sprites(("ティファニア 水着 ポーズＡ 笑い",))
     voice "ch3.tf_072"
     tf "Eep! That startled me. Waves sure get big all of a sudden, don't they?{#ch3_5_027}"
     th "Tefa… what are you doing?{#ch3_5_t02}"
@@ -127,14 +131,14 @@ label beach_ch3_5:
     voice "ch3.tf_073"
     tf "But… it feels nice…{#ch3_5_028}"
     $ show_sprites(None)
-    $ show_sprites(("サイト 出 平常 水着 ポーズＡ 中央",))
+    $ show_sprites(("サイト 平常 水着 ポーズＡ",))
     voice "ch3.s_218"
     s "…Tefa?{#ch3_5_029}"
     # JA 1854 【好感度】tef + = events_full 6916 f.like_tef+=10.
     $ update_sympathy(10, char_key="tiffania")
     $ show_sprites(None)
-    $ show_sprites(("ティファニア 出 水着 ポーズＢ 悲しみ 左",))
-    $ show_sprites(("サイト 出 平常 水着 ポーズＡ 右",))
+    $ show_sprites(("ティファニア 水着 ポーズＢ 悲しみ",))
+    $ show_sprites(("サイト 平常 水着 ポーズＡ",))
     voice "ch3.tf_074"
     tf "Eh! S-Saito-san!?{#ch3_5_030}"
     $ show_sprites(("サイト 平常 水着 ポーズＢ",))
@@ -263,7 +267,11 @@ label beach_join_ch3_5:
     $ show_sprites(("ティファニア 平常",))
     voice "ch3.tf_089"
     tf "Saito-san, I understand!{#ch3_5_062}"
-    # JA 1945-1953 SE/BGM stop, blackbase, CG hide; scene 0033 follows.
+    # JA 1945-1953 SE/BGM stop, blackbase, CG hide; scene 0033 follows on the
+    # main line. A side trip for scene 32 returns to scene 25 here.
+    if ch3_move_chosen is not None:
+        $ ch3_move_chosen = None
+        return
     jump cave_ch3_5
 
 label cave_ch3_5:
@@ -275,7 +283,7 @@ label cave_ch3_5:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ fade_fx("flblack", new_music="bgmb13")
-    $ show_sprites(("サイト 出 平常 水着 ポーズＡ 中央",))
+    $ show_sprites(("サイト 平常 水着 ポーズＡ",))
     voice "ch3.s_236"
     s "…Hmm?{#ch3_5_063}"
     th "Something smells good…{#ch3_5_t04}"
@@ -291,7 +299,7 @@ label cave_ch3_5:
     th "What? It didn't smell like this a moment ago. Why now…{#ch3_5_t07}"
     $ show_sprites(("サイト 水着 ポーズＢ 疑念",))
     $ fade_fx("flblack")
-    $ show_sprites(("シルフィード 出 平常 水着 ポーズＡ 中央",))
+    $ show_sprites(("シルフィード 平常 水着 ポーズＡ",))
     voice "ch3.il_056"
     il "Mugumugu… it's delicious.{#ch3_5_066}"
     th "…Irukukuu? What on earth is she doing?{#ch3_5_t08}"
@@ -303,8 +311,8 @@ label cave_ch3_5:
     voice "ch3.il_058"
     il "Nmu, nmu… I'm so happy.{#ch3_5_068}"
     $ show_sprites(None)
-    $ show_sprites(("シルフィード 出 水着 照れ ポーズＡ 左",))
-    $ show_sprites(("サイト 出 水着 怒り ポーズＢ 右",))
+    $ show_sprites(("シルフィード 水着 照れ ポーズＡ",))
+    $ show_sprites(("サイト 水着 怒り ポーズＢ",))
     voice "ch3.s_239"
     s "Hey!! What are you doing in there?!{#ch3_5_069}"
     $ show_sprites(("シルフィード 怒り ポーズＢ",))
@@ -429,9 +437,13 @@ label cave_join_ch3_5:
     il "Understood.{#ch3_5_095}"
     # JA 2100-2108 closing SE/BGM stop and blackbase; end of chapter 3.
     # Etalon convention: end of chapter -> jump to the next chapter label.
+    # A side trip for scene 33 returns to scene 25 instead.
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack")
+    if ch3_move_chosen is not None:
+        $ ch3_move_chosen = None
+        return
     jump ch4
     return              # unreachable, left for parser clarity (etalon)
 

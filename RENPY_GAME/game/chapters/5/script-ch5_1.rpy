@@ -23,7 +23,7 @@ label ch5:
     $ fade_fx("flblack", new_music="bgmb06")
     stop sound
     play sound seb12
-    $ show_sprites(("l 学生服 出 平常 ポーズＡ 中央",))
+    $ show_sprites(("l 学生服 平常 ポーズＡ",))
     voice "ch5_l_001"
     l "Phew, I'm tired. I'm home, Saito. Were you a good boy?{#ch5_1_001}"
     voice "ch5_s_001"
@@ -192,7 +192,7 @@ label ch5_1_s47:
     voice "ch5_s_022"
     s "Thank you for the meal.{#ch5_1_042}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 学生服 出 平常 ポーズＡ 中央",))
+    $ show_sprites(("l 学生服 平常 ポーズＡ",))
     voice "ch5_l_021"
     l "You cleaned your bowl, I see.{#ch5_1_043}"
     voice "ch5_s_023"
@@ -243,7 +243,7 @@ label ch5_1_s47:
     voice "ch5_l_029"
     l "Hmph. Do you know better now?{#ch5_1_060}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 学生服 出 ポーズＡ 中央 怒り",))
+    $ show_sprites(("l 学生服 ポーズＡ 怒り",))
     voice "ch5_s_033"
     s "Cough, cough… Isn't this just her usual magic going wrong?{#ch5_1_061}"
     voice "ch5_l_030"

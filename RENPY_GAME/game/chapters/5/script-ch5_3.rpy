@@ -15,7 +15,7 @@ label ch5_3:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgm24")
-    $ show_sprites(("l 出 ポーズＡ 中央 悲しみ 魔法少女",))
+    $ show_sprites(("l ポーズＡ 悲しみ 魔法少女",))
     voice "ch5.s_117"
     s "Tch. With the fire closing in on every side, it's hotter than I can stand.{#ch5_3_n001}"
     $ show_sprites(("l ポーズＢ 悲しみ",))
@@ -55,7 +55,7 @@ label ch5_3:
     l "Mm. I'm counting on it.{#ch5_3_n017}"
     th "　・　・　・{#ch5_3_n018}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 出 中央 ポーズＢ 悲しみ 魔法少女",))
+    $ show_sprites(("l ポーズＢ 悲しみ 魔法少女",))
     voice "ch5.l_132"
     l "Hah… hah…. The flames have closed in. I can't go on….{#ch5_3_n019}"
     voice "ch5.s_124"
@@ -74,7 +74,7 @@ label ch5_3:
     voice "ch5.s_126"
     s "Whew, that was close….{#ch5_3_n024}"
     th "Barely in time — I rammed into Louise, and the falling pillar missed her.{#ch5_3_n025}"
-    $ show_sprites(("l 出 ポーズＡ 中央 怒り 魔法少女",))
+    $ show_sprites(("l ポーズＡ 怒り 魔法少女",))
     voice "ch5.l_134"
     l "Ow… Hey, what did you do that for?!{#ch5_3_n026}"
     voice "ch5.s_127"
@@ -114,6 +114,12 @@ label ch5_3:
     voice "ch5.l_140"
     l "Right. Well then, let's go.{#ch5_3_n040}"
 
+    # S9: when scene 0051 is played as the M01 移動 side trip, MAPDEST move()
+    # returns to BK2B_03 (scene 0049) — end the trip here; the basic line
+    # continues with 0049 -> 0050 -> this scene again.
+    if ch5_move_chosen is not None:
+        $ ch5_move_chosen = None
+        return
     # JA 1060 / events_full 3852: next(BK2B_06.ks) -> scene 0052
     jump ch5_3_s52
 
@@ -124,7 +130,7 @@ label ch5_3_s52:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgma17")
-    $ show_sprites(("il 学生服 出 中央 ポーズＢ 悲しみ",))
+    $ show_sprites(("il 学生服 ポーズＢ 悲しみ",))
     voice "ch5.il_001"
     il "What to do, what to do! Why is this happening to Irukukuu?{#ch5_3_n041}"
     voice "ch5.il_002"
@@ -140,7 +146,7 @@ label ch5_3_s52:
     voice "ch5.s_133"
     s "………{#ch5_3_n046}"
     $ show_sprites(None)
-    $ show_sprites(("l 出 ポーズＡ 中央 魔法少女 疑念",))
+    $ show_sprites(("l ポーズＡ 魔法少女 疑念",))
     voice "ch5.l_141"
     l "………{#ch5_3_n047}"
     voice "ch5.s_134"
@@ -149,8 +155,8 @@ label ch5_3_s52:
     voice "ch5.l_142"
     l "True. My ears are starting to hurt, too.{#ch5_3_n049}"
     $ show_sprites(None)
-    $ show_sprites(("l 出 左",))
-    $ show_sprites(("il 出 平常 右",))
+    $ show_sprites(("ルイズ",))
+    $ show_sprites(("il 平常",))
     voice "ch5.il_006"
     il "Eh… Huh? Did you come to save me?{#ch5_3_n050}"
     $ show_sprites(("l ポーズＡ 笑い",))
@@ -206,8 +212,8 @@ label ch5_3_s52:
     voice "ch5.il_011"
     il "Saito went somewhere. He became a star.{#ch5_3_n067}"
     $ fade_fx("flblack")
-    $ show_sprites(("il 出 笑い 右",))
-    $ show_sprites(("l 出 ポーズＡ 左 魔法少女 疑念",))
+    $ show_sprites(("il 笑い",))
+    $ show_sprites(("l ポーズＡ 魔法少女 疑念",))
     voice "ch5.l_149"
     l "Honestly, she's utterly shameless. Are you hurt, Irukukuu?{#ch5_3_n068}"
     voice "ch5.il_012"
@@ -232,7 +238,7 @@ label ch5_3_s52:
     il "Well then, bye-bye!{#ch5_3_n075}"
     stop music fadeout 0.5
     $ fade_fx("flblack", new_music="bgmb05")
-    $ show_sprites(("l 出 平常 中央",))
+    $ show_sprites(("l 平常",))
     voice "ch5.l_153"
     l "Whew, she's finally gone. Still, I'm glad she wasn't hurt.{#ch5_3_n076}"
     voice "ch5.s_141"
@@ -264,7 +270,7 @@ label ch5_3_s53:
     voice "ch5.s_144"
     s "Good work today. You really did your best.{#ch5_3_n084}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 貴族服",))
+    $ show_sprites(("l 平常 ポーズＡ 貴族服",))
     voice "ch5.l_157"
     l "Really. We've been collecting points for ages, and today's the first time I actually helped anyone, isn't it?{#ch5_3_n085}"
     voice "ch5.s_145"
@@ -344,12 +350,12 @@ label ch5_3_map_00:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgm08")
-    $ show_sprites(("h 学生服 出 中央 ポーズＢ 悲しみ",))
+    $ show_sprites(("h 学生服 ポーズＢ 悲しみ",))
     voice "ch5.h_001"
     h "Oh dear. This is a problem.{#ch5_3_n114}"
     $ show_sprites(None)
-    $ show_sprites(("h 出 左",))
-    $ show_sprites(("l 出 平常 ポーズＡ 魔法少女 右",))
+    $ show_sprites(("アンリエッタ",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_172"
     l "Henrietta! You look troubled. Let the magical girl Louise lend you a hand!{#ch5_3_n115}"
     # JA 1352 / events_full 4850-4852: f.like_anl+=20 (clamp 255)

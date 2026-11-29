@@ -9,6 +9,7 @@ label ch2_2:
     call overlay_screen("title", "The Town Where We Met{#ch2_2_s15}") from _call_overlay_screen_16
     $ fade_fx("flblack")
     stop music fadeout 1.0
+    $ fade_fx("flblack", new_music="bgma02")  # PROVISIONAL: JA 758 [BGM play=bgma02], no numeric K
     voice "ch2.s_066"
     s "Whew… I can't believe we can't find it after searching this much."
     $ show_sprites("サイト 水着 呆れ ポーズＢ")
@@ -27,7 +28,7 @@ label ch2_2:
     voice "ch2.s_070"
     s "……{#ch2_2_009}"
     stop music fadeout 1.0
-    $ fade_fx("ev28b", type="cg")
+    $ fade_fx("ev28b", type="cg", new_music="bgma01")  # PROVISIONAL: JA 809 [BGM play=bgma01], no numeric K
     th "At this point, anything's worth a look. Might as well go check."
     th "　・　・　・{#ch2_2_011}"
     voice "ch2.s_071"
@@ -182,6 +183,7 @@ label ch2_2:
     s "Hmm?{#ch2_2_077}"
     stop music fadeout 1.0
     $ show_sprites(("シエスタ 水着 悲しみ", "サイト 水着 ポーズＡ 悲しみ"))
+    play music bgmb26  # PROVISIONAL: JA 1011 [BGM play=bgmb26], no numeric K; no fx at this point
     voice "ch2.si_050"
     si "What's inside… Could it be poison?"
     $ show_sprites(("シエスタ 水着 悲しみ", "サイト 水着 呆れ ポーズＢ"))
@@ -230,6 +232,7 @@ label ch2_2_s2:
     l "……{#ch2_2_092}"
     $ fade_fx("flblack")
     stop music fadeout 2.0
+    $ fade_fx("flblack", new_music="bgmb24")  # PROVISIONAL: JA 1064 [BGM play=bgmb24], no numeric K
     play sound seb37
     $ show_sprites(("ルイズ 平常 水着 ポーズＡ", "エレオノール 平常 水着 ポーズＡ"))
     voice "ch2.e_022"

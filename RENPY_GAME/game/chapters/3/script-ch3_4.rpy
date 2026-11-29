@@ -14,8 +14,8 @@ label ch3_4:
     call overlay_screen("title", "The Solitary Island in the South Seas{#ch3_4_s29}") from _call_overlay_screen_30
     # JA 1331-1343 / 1349-1457: FX, BGM bgm23, SE, sprites — no proven id; not ported.
     $ fade_fx("flblack", new_music="bgm23")
-    $ show_sprites(("ルイズ 出 水着 ポーズＡ 怒り 左",))
-    $ show_sprites(("サイト 出 水着 ポーズＡ 呆れ 右",))
+    $ show_sprites(("ルイズ 水着 ポーズＡ 怒り",))
+    $ show_sprites(("サイト 水着 ポーズＡ 呆れ",))
     voice "ch3.4_l_023"
     l "What's the big idea, calling this a job well done! Honestly!{#ch3_4_001}"
     voice "ch3.4_s_139"
@@ -27,14 +27,14 @@ label ch3_4:
     voice "ch3.4_s_140"
     s "You should be grateful I saved you at all!{#ch3_4_004}"
     $ show_sprites(None)
-    $ show_sprites(("アンリエッタ 出 水着 ポーズＡ 笑い 左",))
-    $ show_sprites(("シルフィード 出 水着 ポーズＢ 笑い 右",))
+    $ show_sprites(("アンリエッタ 水着 ポーズＡ 笑い",))
+    $ show_sprites(("シルフィード 水着 ポーズＢ 笑い",))
     voice "ch3.4_h_085"
     h "My, my…{#ch3_4_005}"
     voice "ch3.4_il_052"
     il "Honestly, seeing you two get along makes me jealous.{#ch3_4_006}"
     $ show_sprites(None)
-    $ show_sprites(("サイト 出 水着 ポーズＡ 呆れ 左",))
+    $ show_sprites(("サイト 水着 ポーズＡ 呆れ",))
     voice "ch3.4_s_141"
     s "Ah! Irukukuu, when did you…?{#ch3_4_007}"
     $ show_sprites(("シルフィード 平常",))
@@ -44,7 +44,7 @@ label ch3_4:
     voice "ch3.4_s_142"
     s "Safely, she says… Now's not the time…{#ch3_4_009}"
     $ show_sprites(None)
-    $ show_sprites(("ルイズ 出 水着 ポーズＡ 怒り 右",))
+    $ show_sprites(("ルイズ 水着 ポーズＡ 怒り",))
     voice "ch3.4_l_025"
     l "Saito! Don't look away. I'm the one lecturing you right now!{#ch3_4_010}"
     $ show_sprites(("サイト 疑念",))
@@ -54,7 +54,7 @@ label ch3_4:
     voice "ch3.4_l_026"
     l "Wha—!? S-Saito, of all people…{#ch3_4_012}"
     $ show_sprites(None)
-    $ show_sprites(("アンリエッタ 出 平常 水着 ポーズＡ 左",))
+    $ show_sprites(("アンリエッタ 平常 水着 ポーズＡ",))
     voice "ch3.4_h_086"
     h "Now, now, Louise, calm down.{#ch3_4_013}"
     $ show_sprites(("ルイズ 呆れ",))
@@ -72,22 +72,22 @@ label ch3_4:
     voice "ch3.4_l_029"
     l "Saito… was?{#ch3_4_018}"
     $ show_sprites(None)
-    $ show_sprites(("サイト 出 水着 ポーズＢ 悲しみ 左",))
+    $ show_sprites(("サイト 水着 ポーズＢ 悲しみ",))
     voice "ch3.4_s_144"
     s "W-Wait! Princess!{#ch3_4_019}"
     $ show_sprites(None)
-    $ show_sprites(("ティファニア 出 水着 ポーズＡ 笑い 左",))
+    $ show_sprites(("ティファニア 水着 ポーズＡ 笑い",))
     voice "ch3.4_tf_069"
     tf "To get Louise out as quickly as possible, I tried all sorts of things and even thought up a plan.{#ch3_4_020}"
     $ show_sprites(None)
-    $ show_sprites(("シルフィード 出 水着 ポーズＡ 笑い 左",))
+    $ show_sprites(("シルフィード 水着 ポーズＡ 笑い",))
     voice "ch3.4_il_054"
     il "And in the end, even knowing he had no weapon, he said he'd fight for Louise — and said it so firmly.{#ch3_4_021}"
     $ show_sprites(("ルイズ ポーズＢ",))
     voice "ch3.4_l_030"
     l "R-Really?{#ch3_4_022}"
     $ show_sprites(None)
-    $ show_sprites(("サイト 出 水着 ポーズＡ 悲しみ 左",))
+    $ show_sprites(("サイト 水着 ポーズＡ 悲しみ",))
     voice "ch3.4_s_145"
     s "Ugh…{#ch3_4_023}"
     $ show_sprites(("サイト 水着 照れ ポーズＡ",))
@@ -100,22 +100,22 @@ label ch3_4:
     voice "ch3.4_l_031"
     l "Saito…{#ch3_4_026}"
     $ show_sprites(None)
-    $ show_sprites(("ティファニア 出 水着 ポーズＢ 笑い 左",))
+    $ show_sprites(("ティファニア 水着 ポーズＢ 笑い",))
     voice "ch3.4_tf_070"
     tf "Heh.{#ch3_4_027}"
     $ show_sprites(None)
-    $ show_sprites(("アンリエッタ 出 水着 ポーズＢ 笑い 左",))
+    $ show_sprites(("アンリエッタ 水着 ポーズＢ 笑い",))
     voice "ch3.4_h_089"
     h "A flustered Louise is cute, too.{#ch3_4_028}"
     $ show_sprites(("ルイズ ポーズＡ",))
     voice "ch3.4_l_032"
     l "……{#ch3_4_029}"
     $ show_sprites(None)
-    $ show_sprites(("サイト 出 水着 照れ ポーズＡ 左",))
+    $ show_sprites(("サイト 水着 照れ ポーズＡ",))
     voice "ch3.4_s_148"
     s "……{#ch3_4_030}"
     $ show_sprites(None)
-    $ show_sprites(("シルフィード 出 水着 ポーズＡ 笑い 右",))
+    $ show_sprites(("シルフィード 水着 ポーズＡ 笑い",))
     voice "ch3.4_il_055"
     il "In any case, this is really a job well done! Now, let's eat and go play in the sea!{#ch3_4_031}"
     $ show_sprites(("サイト 水着 怒り ポーズＢ",))
@@ -144,7 +144,7 @@ label ch3_4_m00:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ fade_fx("flblack")
-    $ show_sprites(("サイト 出 平常 水着 ポーズＡ 中央",))
+    $ show_sprites(("サイト 平常 水着 ポーズＡ",))
     $ fade_fx("flblack")
     $ fade_fx("flblack")
     $ fade_fx("flblack")
@@ -300,7 +300,11 @@ label ch3_4_m00_join:
     l "…Hmph.{#ch3_4_097}"
 
     # JA 1608-1616: SE/FX/BGM stop — no proven id; not ported.
-    # JA 1616 → scene 0031 (BK1C_M01, the real target of 3_2's ch3_2_map_01).
+    # JA 1616 → scene 0031 on the main line. A 【移動】 side trip for scene 30
+    # ends here and returns to scene 25 (moveinit back/storage = BK1C_03).
+    if ch3_move_chosen is not None:
+        $ ch3_move_chosen = None
+        return
     jump ch3_4_m01
 
 label ch3_4_m01:
@@ -314,19 +318,19 @@ label ch3_4_m01:
     $ fade_fx("flblack", new_music="bgm08")
     voice "ch3.4_unk_001"
     unk "There… now…{#ch3_4_098}"
-    $ show_sprites(("サイト 出 水着 呆れ 中央 ポーズＢ",))
+    $ show_sprites(("サイト 水着 呆れ ポーズＢ",))
     voice "ch3.4_s_178"
     s "Hmm?{#ch3_4_099}"
     voice "ch3.4_unk_002"
     unk "Phew… I suppose this will do.{#ch3_4_100}"
     th "Something's rustling over there…{#ch3_4_101}"
     $ show_sprites(None)
-    $ show_sprites(("アンリエッタ 出 水着 ポーズＡ 中央 悲しみ",))
+    $ show_sprites(("アンリエッタ 水着 ポーズＡ 悲しみ",))
     voice "ch3.4_unk_003"
     unk "Now I just need to make more…{#ch3_4_102}"
     $ show_sprites(None)
-    $ show_sprites(("アンリエッタ 出 水着 ポーズＡ 悲しみ 左",))
-    $ show_sprites(("サイト 出 平常 水着 ポーズＡ 右",))
+    $ show_sprites(("アンリエッタ 水着 ポーズＡ 悲しみ",))
+    $ show_sprites(("サイト 平常 水着 ポーズＡ",))
     voice "ch3.4_s_179"
     s "…Princess?{#ch3_4_103}"
     # JA 1644 【好感度】anl + -> events_full 6081 f.like_anl+=10.

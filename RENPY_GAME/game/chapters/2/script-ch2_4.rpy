@@ -9,6 +9,7 @@ label ch2_4:
     call overlay_screen("title", "The Town Where We Met{#ch2_4_s20}") from _call_overlay_screen_21
     $ fade_fx("flblack")
     stop music fadeout 1.0
+    $ fade_fx("flblack", new_music="bgmb11")  # PROVISIONAL: JA 1727 [BGM play=bgmb11], no numeric K
     $ show_sprites("サイト 水着 呆れ ポーズＢ")
     th "Ugh… I thought maybe someone had picked it up and thrown it away as trash…{#ch2_4_001}"
     voice "ch2.s_165"
@@ -261,6 +262,7 @@ label ch2_4_join:
 label ch2_4_s2:
 
     call overlay_screen("title", "The Town Where We Met{#ch2_4_s21}") from _call_overlay_screen_22
+    $ fade_fx("flblack", new_music="bgm04")  # PROVISIONAL: JA 1934 [BGM play=bgm04], no numeric K
     # JA chapters:1938 — サイト before voice 14592
     $ show_sprites("サイト 平常 水着 ポーズＢ")
     voice "ch2.s_201"

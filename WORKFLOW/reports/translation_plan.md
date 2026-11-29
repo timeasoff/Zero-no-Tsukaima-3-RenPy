@@ -15,6 +15,9 @@
       переходы `jump ch<N+1>`; проверки зелёные (отчёты `ch{1..5}/etalon.md`)
 - [x] независимая перепроверка глав 1–5 по эталону: 7 FAIL найдено и FIXED,
       RECHECK FAIL=0 (`WORKFLOW/reports/ch{1..5}/etalon_verify.md`, `etalon_fix.md`)
+- [x] аудит v3 (свежие изолированные сессии): BGM ch1/ch2, теги ch3/ch4/ch5,
+      CG ev32/ev32a, главная линия ch3/ch5 — все FAIL FIXED; финальный RECHECK
+      PASS, FAIL=0 (`WORKFLOW/reports/ch{1..5}/etalon_audit3.md`)
 
 ## Главы
 

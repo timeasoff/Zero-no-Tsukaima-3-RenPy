@@ -51,8 +51,8 @@ label ch5_4_54_join:
     h "Shall we get started, then?{#ch5_4_n011}"
     th "　・　・　・{#ch5_4_n012}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 出 平常 ポーズＢ 左 魔法少女",))
-    $ show_sprites(("h 学生服 出 平常 ポーズＡ 右",))
+    $ show_sprites(("l 平常 ポーズＢ 魔法少女",))
+    $ show_sprites(("h 学生服 平常 ポーズＡ",))
     voice "ch5.l_183"
     l "Whew. Finally done.{#ch5_4_n013}"
     $ show_sprites(("h 学生服 ポーズＢ 笑い",))
@@ -98,6 +98,11 @@ label ch5_4_54_join:
     voice "ch5.l_190"
     l "Yes, thank you! H-Hey, Saito, wait up!{#ch5_4_n029}"
 
+    # S9: scene 0054 is the M00 移動 destination. As a side trip its MAPDEST
+    # move() returns to BK2B_03 (scene 0049); the basic line continues normally.
+    if ch5_move_chosen is not None:
+        $ ch5_move_chosen = None
+        return
     # events_full 5419: MAPDEST move -> scene 0055 (BK2B_01.ks, JA 1503)
     jump ch5_4_s55
 
@@ -108,7 +113,7 @@ label ch5_4_s55:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgmb12")
-    $ show_sprites(("tf 学生服 出 中央 ポーズＢ 悲しみ",))
+    $ show_sprites(("tf 学生服 ポーズＢ 悲しみ",))
     voice "ch5.tf_001"
     tf "Oh dear. What should I do?{#ch5_4_n030}"
     th "Hm? What I saw over there was… a chest!? No — it's Tiffania, isn't it!{#ch5_4_n031}"
@@ -119,7 +124,7 @@ label ch5_4_s55:
     voice "ch5.s_174"
     s "Ow!{#ch5_4_n032}"
     $ show_sprites(None)
-    $ show_sprites(("l 出 ポーズＡ 中央 魔法少女 疑念",))
+    $ show_sprites(("l ポーズＡ 魔法少女 疑念",))
     voice "ch5.l_191"
     l "You just thought something incredibly rude, didn't you?{#ch5_4_n033}"
     voice "ch5.s_175"
@@ -130,8 +135,8 @@ label ch5_4_s55:
     # JA 1537 / events_full 5526-5528: f.like_tef+=20 (clamp 255)
     $ update_sympathy(20, char_key="tiffania")
     $ show_sprites(None)
-    $ show_sprites(("l 出 左",))
-    $ show_sprites(("tf 学生服 出 平常 ポーズＡ 右",))
+    $ show_sprites(("ルイズ",))
+    $ show_sprites(("tf 学生服 平常 ポーズＡ",))
     voice "ch5.tf_002"
     tf "Oh? Louise and Saito. Hello.{#ch5_4_n036}"
     $ show_sprites(("l 平常 ポーズＢ",))
@@ -244,8 +249,8 @@ label ch5_4_55_join:
     s "Sure. Put it on my back.{#ch5_4_n058}"
     th "　・　・　・{#ch5_4_n059}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 出 平常 ポーズＡ 左 魔法少女",))
-    $ show_sprites(("tf 学生服 出 平常 ポーズＢ 右",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
+    $ show_sprites(("tf 学生服 平常 ポーズＢ",))
     voice "ch5.tf_008"
     tf "Now I can carry these home. Thank you so much.{#ch5_4_n060}"
     $ show_sprites(("tf ポーズＡ 笑い",))
@@ -262,7 +267,7 @@ label ch5_4_55_join:
     l "Ugh, whatever. Do as you like.{#ch5_4_n064}"
     th "But Louise, all you did was hold it in your hand. It looked like you were only pretending to help….{#ch5_4_n065}"
     $ show_sprites(None)
-    $ show_sprites(("l 出 平常 中央 ポーズＢ",))
+    $ show_sprites(("l 平常 ポーズＢ",))
     $ show_sprites(("l 平常 ポーズＡ",))
     voice "ch5.l_203"
     l "Saito, what are you doing? I'm leaving without you, you know.{#ch5_4_n066}"
@@ -280,7 +285,7 @@ label ch5_4_map_02:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgmb13")
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 魔法少女",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_204"
     l "We came here on a whim, but it looks like nobody's around after all.{#ch5_4_n068}"
     voice "ch5.s_186"
@@ -293,12 +298,12 @@ label ch5_4_map_02:
     voice "ch5.s_187"
     s "I heard it too. It's over there — let's go check.{#ch5_4_n072}"
     $ fade_fx("flblack")
-    $ show_sprites(("il 学生服 出 ポーズＡ 中央 悲しみ",))
+    $ show_sprites(("il 学生服 ポーズＡ 悲しみ",))
     voice "ch5.il_017"
     il "Oh no. This is hopeless. It just won't finish.{#ch5_4_n073}"
     $ show_sprites(None)
-    $ show_sprites(("il 出 左",))
-    $ show_sprites(("l 出 平常 ポーズＡ 魔法少女 右",))
+    $ show_sprites(("シルフィード",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_206"
     l "There's someone in trouble!{#ch5_4_n074}"
     # JA 1702 / events_full 6079-6081: f.like_syl+=20 (clamp 255)
@@ -416,8 +421,8 @@ label ch5_4_56_join:
 
     th "　・　・　・{#ch5_4_n098}"
     $ fade_fx("flblack")
-    $ show_sprites(("il 学生服 出 平常 ポーズＡ 左",))
-    $ show_sprites(("l 出 平常 ポーズＡ 魔法少女 右",))
+    $ show_sprites(("il 学生服 平常 ポーズＡ",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_215"
     l "There. That's the last of it.{#ch5_4_n099}"
     $ show_sprites(("il 照れ ポーズＢ",))
@@ -430,7 +435,7 @@ label ch5_4_56_join:
     voice "ch5.il_029"
     il "Okay. Bye-bye.{#ch5_4_n102}"
     $ fade_fx("flblack")
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 魔法少女",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.s_193"
     s "Amazing. How did you manage to teach every subject?{#ch5_4_n103}"
     $ show_sprites(("l ポーズＢ",))
@@ -447,6 +452,11 @@ label ch5_4_56_join:
     voice "ch5.l_219"
     l "Well, Irukukuu's gone home. Let's move on!{#ch5_4_n108}"
 
+    # S9: scene 0056 is the M02 移動 destination. As a side trip its MAPDEST
+    # move() returns to BK2B_03 (scene 0049); the basic line continues normally.
+    if ch5_move_chosen is not None:
+        $ ch5_move_chosen = None
+        return
     # events_full 6546: MAPDEST move -> scene 0057 (BK2B_M03.ks, JA 1841)
     # This is the real target of 5_2's ch5_2_map_03 (in front of the station).
     jump ch5_4_map_03
@@ -458,7 +468,7 @@ label ch5_4_map_03:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", new_music="bgm04")
-    $ show_sprites(("l 出 平常 ポーズＡ 中央 魔法少女",))
+    $ show_sprites(("l 平常 ポーズＡ 魔法少女",))
     voice "ch5.l_220"
     l "There doesn't seem to be anyone in trouble here.{#ch5_4_n109}"
     voice "ch5.s_196"
@@ -552,6 +562,11 @@ label ch5_4_57_join:
     # JA 1907-1915: SE stop, BGM stop=2000, blackbase flblack.
     $ fade_fx("flblack")
     stop music fadeout 2.0
+    # S9: scene 0057 is the M03 移動 destination. As a side trip its MAPDEST
+    # move() returns to BK2B_03 (scene 0049); the basic line continues normally.
+    if ch5_move_chosen is not None:
+        $ ch5_move_chosen = None
+        return
     # Etalon: end of chapter 5 -> next chapter.
     jump ch6
 
