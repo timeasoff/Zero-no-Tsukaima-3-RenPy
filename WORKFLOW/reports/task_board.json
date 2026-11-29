@@ -1098,6 +1098,112 @@
           "manual": ""
         }
       ]
+    },
+    {
+      "id": "T20261129-215422-8db5",
+      "created": "2026-11-29 21:54:22",
+      "request": "Переделать порты глав 1-5 по эталону renpy-examples: добавить *_fx, show_sprites, tndl, choice-return, переходы",
+      "target": "1",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "1",
+          "scope": "part",
+          "title": "Ретрофит главы 1",
+          "status": "done",
+          "created": "2026-11-29 21:54:22",
+          "started": null,
+          "finished": "2026-11-29 22:27:50",
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Ретрофит главы 1: добавить пропущенные вызовы по etalon renpy-examples во все части"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "2",
+          "scope": "part",
+          "title": "Ретрофит главы 2",
+          "status": "done",
+          "created": "2026-11-29 21:54:22",
+          "started": null,
+          "finished": "2026-11-29 22:27:50",
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Ретрофит главы 2: добавить пропущенные вызовы по etalon renpy-examples во все части"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "3",
+          "scope": "part",
+          "title": "Ретрофит главы 3",
+          "status": "done",
+          "created": "2026-11-29 21:54:22",
+          "started": null,
+          "finished": "2026-11-29 22:27:51",
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Ретрофит главы 3: добавить пропущенные вызовы по etalon renpy-examples во все части"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "4",
+          "scope": "part",
+          "title": "Ретрофит главы 4",
+          "status": "done",
+          "created": "2026-11-29 21:54:23",
+          "started": null,
+          "finished": "2026-11-29 22:27:51",
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Ретрофит главы 4: добавить пропущенные вызовы по etalon renpy-examples во все части"
+        },
+        {
+          "id": "S5",
+          "kind": "manual",
+          "prompt": "",
+          "target": "5",
+          "scope": "part",
+          "title": "Ретрофит главы 5",
+          "status": "done",
+          "created": "2026-11-29 21:54:23",
+          "started": null,
+          "finished": "2026-11-29 22:27:51",
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Ретрофит главы 5: добавить пропущенные вызовы по etalon renpy-examples во все части"
+        },
+        {
+          "id": "S6",
+          "kind": "manual",
+          "prompt": "",
+          "target": "1",
+          "scope": "part",
+          "title": "return в sprite_choice целях",
+          "status": "done",
+          "created": "2026-11-29 22:19:46",
+          "started": null,
+          "finished": "2026-11-29 22:27:51",
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Исправить sprite_choice target-лейблы во всех главах: call+return вместо jump, убрать дублирование сцен"
+        }
+      ],
+      "closed": "2026-11-29 22:27:51"
     }
   ]
 }

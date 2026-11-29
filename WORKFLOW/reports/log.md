@@ -1464,3 +1464,29 @@ Git-коммит и удаления не выполнялись (прямой �
 - **Проверки:** `check_project` `RESULT: OK` (errors=0, warnings=3 legacy, info=5);
   `check_renpy_syntax --chapter 5` OK; 563 ch5-пар `old/new` с RU-парами, дублей нет.
   Git-коммит/удаления не выполнялись (прямой запрет задания).
+
+## 2026-11-29 — переделка портов глав 1–5 по эталону `renpy-examples`
+
+**DETECT.** В готовых частях глав 1–5 почти отсутствовали `*_fx`, `show_sprites`,
+`tndl`, `play sound`, а цели `sprite_choice` завершались `jump` (или были пустыми);
+концы глав шли в `jump project_entry`. По `renpy-examples` это пропуск порта.
+**CLASSIFY.** `ERROR` (недостаток конвенции при наличии событий в JA).
+**INVESTIGATE.** Прочитаны все `references/*.md` и все `full_port/ZnT1/script-ch*.rpy`,
+сверены сигнатуры хелперов в `scripts/features/`. Control numbers до правки:
+`fx=0`, `show_sprites=0`, `tndl=0` во всех пяти главах.
+**DECIDE.** Переделать все пять глав по правилам `WORKFLOW/reports/PORT_ETALON_RETROFIT.md`:
+имена ассетов — только из JA; числовые `tN` и имена «на глазок» не подставлять;
+новые translatable-строки не вводить. **DISPOSITION.** `FIXED` для пропущенных
+операторов; `PRESERVED — FUNCTIONAL` для PROVISIONAL-имен ассетов; OPEN —
+подтверждение алиасов/файлов человеком.
+**EDIT.** Добавлено: глава 1 — 548 `show_sprites`, 6 CG-fx, 19 `stop music`, 3 `play sound`,
+14 `tndl`; глава 2 — 18 fx, 398 спрайтов, 14 `tndl`; глава 3 — 74 fx, 517 спрайтов,
+16 `new_music`, 14 `tndl`; глава 4 — 73 fx, 613 спрайтов, 14 `tndl`; глава 5 —
+67 fx, 267 спрайтов, 19 `tndl`. Конец глав → `jump ch<N+1>`, цели `sprite_choice`
+(20 штук) переведены на `call`+`return`, дублирование сцен устранено флагом
+`ch4_move_chosen`. Заглушка `label ch6:` вынесена из `script-ch5_4.rpy` в
+`RENPY_GAME/game/chapters/6/script-ch6_1.rpy`.
+**RECHECK.** `check_project` → `RESULT: OK`, `check_renpy_syntax --chapter 1..5` OK,
+`renpy_gui_smoke.py compile` rc=0. EN/RU, `old/new`, голоса и `.ogg` не менялись.
+**RECORD.** Отчёты `WORKFLOW/reports/ch{1..5}/etalon.md`, маркеры
+`T20261129-215422-8db5/S1..S6`; недоказанные ассеты помечены PROVISIONAL в них.

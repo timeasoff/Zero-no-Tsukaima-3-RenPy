@@ -10,6 +10,9 @@
       `all_dialogues.txt`, `chapter_map.txt`, `chapter_stats.json`)
 - [x] верификация извлечения: `WORKFLOW/reports/extraction/verify.md` → `ALL CHECKS PASSED`
 - [x] профиль проекта заполнен фактическими параметрами (обезличенно)
+- [x] **переделка глав 1–5 по эталону `renpy-examples`**: добавлены `*_fx`,
+      `show_sprites`, `tndl`, `play sound/music`, `return` в целях `sprite_choice`,
+      переходы `jump ch<N+1>`; проверки зелёные (отчёты `ch{1..5}/etalon.md`)
 
 ## Главы
 
