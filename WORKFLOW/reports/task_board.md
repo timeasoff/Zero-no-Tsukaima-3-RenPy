@@ -45,3 +45,24 @@
 | S9 | [x] done | `analyzer-phase2` | `2` | Аудит: analyzer-phase2 |
 | S10 | [x] done | `full-audit` | `2` | Аудит: full-audit |
 
+## T20261129-142319-c813 — [closed] (закрыто 11 из 11)
+
+* Запрос: Портировать главу 3: 5 частей с EN/RU, голосами и аудитами
+* Цель: `3`
+* Создана: 2026-11-29 14:23:19
+* Закрыта: 2026-11-29 16:42:42
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `port-part` | `3_1` | Порт части 3_1 |
+| S2 | [x] done | `port-part` | `3_2` | Порт части 3_2 |
+| S3 | [x] done | `port-part` | `3_3` | Порт части 3_3 |
+| S4 | [x] done | `port-part` | `3_4` | Порт части 3_4 |
+| S5 | [x] done | `port-part` | `3_5` | Порт части 3_5 |
+| S6 | [x] done | `semantic-audit-a` | `3` | Аудит: semantic-audit-a |
+| S7 | [x] done | `semantic-audit-b` | `3` | Аудит: semantic-audit-b |
+| S8 | [x] done | `pragmatic-c` | `3` | Аудит: pragmatic-c |
+| S9 | [x] done | `analyzer-phase1` | `3` | Аудит: analyzer-phase1 |
+| S10 | [x] done | `analyzer-phase2` | `3` | Аудит: analyzer-phase2 |
+| S11 | [x] done | `full-audit` | `3` | Аудит: full-audit |
+

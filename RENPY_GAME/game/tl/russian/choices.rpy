@@ -149,7 +149,7 @@ translate russian strings:
 
 # part 3_3: 【選択肢】 JA lines 980-982
     old "We have to find an opening!{#ch3_3_c01}"
-    new "Нужно выискать хоть какую-то лазейку!"
+    new "Нужно как-нибудь выждать просвет и ударить!"
     old "Run away!{#ch3_3_c02}"
     new "Убежать!"
     old "A war of attrition!{#ch3_3_c03}"
@@ -176,7 +176,7 @@ translate russian strings:
     old "That's not like you, Tefa{#ch3_5_bb}"
     new "На тебя не похоже, Тефа"
     old "I understand the feeling, though{#ch3_5_bc}"
-    new "Я её понимаю, но…"
+    new "Не то чтобы я её не понимал, но…"
     old "Confiscate it all{#ch3_5_ca}"
     new "Забрать всё"
     old "We'll all share it, so don't eat any more{#ch3_5_cb}"

@@ -64,7 +64,7 @@ check_project / syntax / typography ru|en|ja / compile зелёные; цепо�
       отчёт `ch3/2.md` · check/syntax/typography ru|en|ja/compile зелёные; PROVISIONAL: `*sel_join`
       через `choice_result` (OPEN 3_1 закрыт функционально), `【移動】` M00–M03 → локальные
       лейблы `ch3_2_map_00..03` + `jump ch3_3`, ассеты, заголовок, `sylphid`, цундэрэ;
-      `RECONCILE`: Илуккуку vs Ирукуку; заглушка `3_3` для E7 под замену
+      `RESOLVED`: канон `Irukukuu`/`Ирукуку` по `dictionary.md`; заглушка `3_3` для E7 под замену
 - [x] `3_3` ✅ EN/JA/RU · 127 голосов + 127 ogg (1502 всего) · 150 пар `old/new` на язык ·
       отчёт `ch3/3.md` · check/syntax/typography ru|en|ja/compile зелёные; PROVISIONAL: новые
       speaking role `dr` (disp Ирукуку в образе дракона), заголовок, ассеты, `sylphid`, `-сан`,
@@ -87,6 +87,8 @@ check_project / syntax / typography ru|en|ja / compile зелёные; цепо�
 PROVISIONAL); check_project / syntax / typography ru|en|ja / compile зелёные. OPEN/DEFERRED:
 ассеты, следующий режим, `-сан`, цундэрэ-параметр, прямая переадресация меток 3_2,
 соответствие главы 3 ↔ `chapter_03` — в журнале и `WORKFLOW/reports/ch3/5.md` §10.
+Аудиты A/B/C + Analyzer: 31 `CONFIRMED_ERROR`→FIXED, 5 REPORT_ONLY, 4 группы
+пречека FALSE_POSITIVE; полный аудит — 1 RU-правка; сводка — `ch3/chapter.md`.
 
 ### Остальные
 
