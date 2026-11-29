@@ -137,3 +137,36 @@ translate japanese strings:
 
     old "Tale of the Three Sisters{#ch4_4_s45}"
     new "『三姉妹物語』"
+
+# part 5_1 (canonical JA lines 1-385, scenes 0046-0047) — overlays
+translate japanese strings:
+    old "The Magical Girl Is Very Busy{#ch5_1_s46}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_1_s47}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_2_s48}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_2_s49}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_2_s50}"
+    new "『魔法少女は大忙し』"
+
+# part 5_3 (canonical JA lines 919-1405)
+translate japanese strings:
+    old "The Magical Girl Is Very Busy{#ch5_3_s51}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_3_s52}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_3_s53}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_3_s54}"
+    new "『魔法少女は大忙し』"
+
+# part 5_4 (canonical JA lines 1406-1915)
+translate japanese strings:
+    old "The Magical Girl Is Very Busy{#ch5_4_s55}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_4_s56}"
+    new "『魔法少女は大忙し』"
+    old "The Magical Girl Is Very Busy{#ch5_4_s57}"
+    new "『魔法少女は大忙し』"

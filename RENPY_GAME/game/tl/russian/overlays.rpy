@@ -137,3 +137,36 @@ translate russian strings:
 
     old "Tale of the Three Sisters{#ch4_4_s45}"
     new "Сказка о трёх сёстрах"
+
+# part 5_1 (canonical JA lines 1-385, scenes 0046-0047) — overlays
+translate russian strings:
+    old "The Magical Girl Is Very Busy{#ch5_1_s46}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_1_s47}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_2_s48}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_2_s49}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_2_s50}"
+    new "Волшебница очень занята"
+
+# part 5_3 (canonical JA lines 919-1405)
+translate russian strings:
+    old "The Magical Girl Is Very Busy{#ch5_3_s51}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_3_s52}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_3_s53}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_3_s54}"
+    new "Волшебница очень занята"
+
+# part 5_4 (canonical JA lines 1406-1915)
+translate russian strings:
+    old "The Magical Girl Is Very Busy{#ch5_4_s55}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_4_s56}"
+    new "Волшебница очень занята"
+    old "The Magical Girl Is Very Busy{#ch5_4_s57}"
+    new "Волшебница очень занята"
