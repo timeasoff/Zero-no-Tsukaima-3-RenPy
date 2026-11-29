@@ -206,14 +206,16 @@ label ch1_3_terrible:
 
 label ch1_3_inexperienced:
 
-label ch1_3_join:
-
     $ show_sprites("サイト 水着 ポーズＡ 呆れ")
     voice "ch1.s_077"
     s "You… You really have no experience cooking, do you."
     voice "ch1.l_083"
     l "That's what I just said."
     th "That's what you'd call a young lady, I suppose…"
+    jump ch1_3_join
+
+label ch1_3_join:
+
     $ show_sprites(("サイト ポーズＢ 疑念", "サイト 平常 水着 ポーズＡ"))
     voice "ch1.s_078"
     s "Come on, I'll show you how. Just hand me the knife."

@@ -13,7 +13,11 @@ default choice_result = None
 label ch4_2:
 
     # JA 609-663: branch *sel1_2 / *sel1_3 after the choice made in part 4_1.
-    if choice_result == "b":
+    # S8: result "a" was already resolved in part 4_1 (JA 574-607), so keep it
+    # out of the *sel1_3 branch below and let it rejoin at JA 670+.
+    if choice_result == "a":
+        pass
+    elif choice_result == "b":
         # JA 612-613; events 1968/1970/1972: f.like_riz+=10; tsundere +80 (not implemented).
         $ update_sympathy(10, char_key="louise")
         $ show_sprites("s 1 shy")

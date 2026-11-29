@@ -13,6 +13,8 @@
 - [x] **переделка глав 1–5 по эталону `renpy-examples`**: добавлены `*_fx`,
       `show_sprites`, `tndl`, `play sound/music`, `return` в целях `sprite_choice`,
       переходы `jump ch<N+1>`; проверки зелёные (отчёты `ch{1..5}/etalon.md`)
+- [x] независимая перепроверка глав 1–5 по эталону: 7 FAIL найдено и FIXED,
+      RECHECK FAIL=0 (`WORKFLOW/reports/ch{1..5}/etalon_verify.md`, `etalon_fix.md`)
 
 ## Главы
 

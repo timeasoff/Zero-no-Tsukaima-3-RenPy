@@ -1490,3 +1490,24 @@ Git-коммит и удаления не выполнялись (прямой �
 `renpy_gui_smoke.py compile` rc=0. EN/RU, `old/new`, голоса и `.ogg` не менялись.
 **RECORD.** Отчёты `WORKFLOW/reports/ch{1..5}/etalon.md`, маркеры
 `T20261129-215422-8db5/S1..S6`; недоказанные ассеты помечены PROVISIONAL в них.
+
+## 2026-11-29 — независимая перепроверка глав 1–5 по `renpy-examples`
+
+**DETECT.** Пять независимых аудиторов прочитали SKILL.md, все `references/*.md`
+и все `full_port/ZnT1/script-ch*.rpy`, затем сверили с `.rpy` и JA/events_full.
+Первичный итог: ch1 14 PASS / 1 FAIL / 3 CANDIDATE (2 ERROR: утечка реплик
+третьей ветки в join, `tndl(-80)` в общей точке); ch2 10/2/2 (пропущенные
+группы SPRITE, маршрут `map_01`); ch3 14/0/3; ch4 13/2/3 (`blow_fx` вместо
+`shake_fx`, неисключительность результата выбора на стыке частей); ch5 13/1/3
+(`tndl(80)` в неверной ветке). **CLASSIFY.** `ERROR` для 7 находок, остальные
+CANDIDATE — PROVISIONAL/допустимые адаптации. **INVESTIGATE.** Каждая находка
+сверена с JA-строками и `events_full`; голоса и EN/RU-тексты не менялись.
+**DECIDE/EDIT.** Четыре субагента (S6–S9) исправили только управляющие строки:
+перенос реплик и `tndl` в нужные ветки, добавление `show_sprites`, маршрут
+`map_01 → ch2_3_s3`, `shake_fx(strength=3)`, гейты `choice_result` в ch4.
+**DISPOSITION.** `FIXED` (7), `PRESERVED — FUNCTIONAL` / `ACCEPTABLE ADAPTATION`
+для CANDIDATE. **RECHECK.** Те же аудиторы подтвердили FAIL=0 во всех главах:
+ch1 15 PASS, ch2 12 PASS, ch3 14 PASS, ch4 15 PASS, ch5 14 PASS; 649/474/611/
+472/481 голосов на месте, `check_project` OK, compile rc=0. **RECORD.** Отчёты
+`WORKFLOW/reports/ch{1..5}/etalon_verify.md` и `etalon_fix.md`, маркеры
+`T20261129-222944-425e/S1..S9`, задача закрыта с verify 0 проблем.

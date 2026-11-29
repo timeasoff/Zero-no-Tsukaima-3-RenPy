@@ -310,6 +310,8 @@ label ch2_1_join:
 label ch2_1_s2:
 
     call overlay_screen("title", "The Town Where We Met{#ch2_1_s2}") from _call_overlay_screen_14
+    # JA chapters:397-398 — シエスタ/サイト before voice 18986 / 14418
+    $ show_sprites(("シエスタ 平常 水着 ポーズＢ", "サイト 水着 ポーズＢ 悲しみ"))
     voice "ch2_si_020"
     si "Maybe Miss Vallière is the mermaid."
     voice "ch2_s_027"
@@ -440,6 +442,9 @@ label ch2_1_join2:
 
 label ch2_1_param_up:
 
+    # JA chapters:528-532 / events_full:1705-1710 — allchar hide + ルイズ/サイト
+    $ show_sprites(None)
+    $ show_sprites(("ルイズ ポーズＢ 悲しみ", "サイト 平常 水着 ポーズＢ"))
     # 【好感度】riz + -> f.like_riz+=10 (events_full line 1711); *param_up
     $ update_sympathy(10, char_key="louise")
     # ツンデレパラメータ 80 (events_full)
@@ -448,11 +453,17 @@ label ch2_1_param_up:
 
 label ch2_1_param_none:
 
+    # JA chapters:534-536 / events_full:1721-1726 — allchar hide + ルイズ/サイト
+    $ show_sprites(None)
+    $ show_sprites(("ルイズ 平常 ポーズＢ", "サイト 平常 水着 ポーズＢ"))
     # *param_none: no sympathy change (events_full 1719-1727)
     jump ch2_1_param_end
 
 label ch2_1_param_down:
 
+    # JA chapters:538-540 / events_full:1730-1735 — allchar hide + ルイズ/サイト
+    $ show_sprites(None)
+    $ show_sprites(("ルイズ 呆れ ポーズＢ", "サイト 平常 水着 ポーズＢ"))
     # 【好感度】riz - -> f.like_riz-=10 (events_full line 1736); *param_down
     $ update_sympathy(-10, char_key="louise")
     # ツンデレパラメータ -80 (events_full)
@@ -461,7 +472,6 @@ label ch2_1_param_down:
 label ch2_1_param_end:
 
     l "……{#ch2_1_135}"
-    $ show_sprites(("ルイズ 呆れ ポーズＢ", "サイト 平常 水着 ポーズＢ"))
     voice "ch2_s_033"
     s "Phew, phew… I finally found you."
     $ show_sprites(("ルイズ 呆れ ポーズＢ", "サイト 水着 ポーズＡ"))
@@ -619,6 +629,8 @@ label ch2_1_param_end:
         {"char": "louise", "text": "Town along the shore", "target": "ch2_1_map_02"},
         {"char": "tabitha", "text": "Beach{#ch2_1_map03}", "target": "ch2_1_map_03"},
     ])
+    if sprite_choice_result == "ch2_1_map_01":
+        jump ch2_3_s3
     if sprite_choice_result == "ch2_1_map_02":
         jump ch2_4
     if sprite_choice_result == "ch2_1_map_03":
@@ -636,8 +648,8 @@ label ch2_1_map_00:
 
 label ch2_1_map_01:
 
-    # PROVISIONAL / ???: events_full storage BK1B_M01.ks (JA 'scene 19') has no
-    # resolved label in the not-yet-ported parts 2_2..2_4; temporary jump to ch2_2.
+    # events_full storage BK1B_M01.ks = JA 'scene 19' -> real label ch2_3_s3 (part 2_3).
+    # Closed by S7: routed above via sprite_choice_result (see ch2/etalon_fix.md).
     $ sprite_choice_result = "ch2_1_map_01"
     $ show_sprites(None)
     return

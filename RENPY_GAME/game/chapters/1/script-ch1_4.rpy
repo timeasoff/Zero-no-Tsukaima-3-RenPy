@@ -241,11 +241,12 @@ label ch1_4_s8_anyone:
     # 【好感度】 source line 1955: riz down (f.like_riz-=10 in events_full)
     $ update_sympathy(-10, char_key="louise")
     # 【好感度】 source line 1956: tundere parameter -80: no separate Ren'Py mechanic (DEFERRED)
+    $ tndl(-80)
+    jump ch1_4_s8_join
 
 label ch1_4_s8_join:
 
     $ show_sprites("ルイズ 水着 ポーズＡ 疑念")
-    $ tndl(-80)
     voice "ch1.l_147"
     l "…Excuse me for not knowing."
     $ show_sprites("サイト ポーズＢ 悲しみ")

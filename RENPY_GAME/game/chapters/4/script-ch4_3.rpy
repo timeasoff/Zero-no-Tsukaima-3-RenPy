@@ -12,30 +12,33 @@ label ch4_3:
 
     # JA 1011-1053: branch *sel1_3 of the choice made at the end of part 4_2.
     # events 3326-3388; goto(*sel_join) 3389 already closed by 4_2.
-    # JA 1011-1011: サイト — FX/SE/BGM ported (PROVISIONAL id-to-asset).
-    $ show_sprites("s 2 worried")
-    voice "ch4.s_040"
-    s "There's no way I can. I don't even know where the sensors are.{#ch4_3_001}"
-    # JA 1015-1015: ルイズ — FX/SE/BGM ported (PROVISIONAL id-to-asset).
-    # JA 1016; events 3341-3343: f.like_riz-=10 (clamped at 0).
-    $ update_sympathy(-10, char_key="louise")
-    # JA 1017: 【好感度】tundere -80 — tsundere parameter not implemented (OPEN).
-    $ tndl(-80)  # JA ツンデレパラメータ
-    $ show_sprites(("s 2 worried", "l 2 shy"))
-    voice "ch4.l_042"
-    l "At this rate, you'll never escape being an apprentice, you know?{#ch4_3_002}"
-    # JA 1020-1020: サイト — FX/SE/BGM ported (PROVISIONAL id-to-asset).
-    $ show_sprites(("s 2 shy", "l 2 shy"))
-    voice "ch4.s_041"
-    s "Before that, I just hope we can get out of this museum in one piece.{#ch4_3_003}"
-    # JA 1023-1023: ルイズ — FX/SE/BGM ported (PROVISIONAL id-to-asset).
-    $ show_sprites(("s 2 shy", "l 2 angry"))
-    voice "ch4.l_043"
-    l "Good grief, giving up before you've even started! Think for yourself and do something!{#ch4_3_004}"
-    # JA 1026-1026: サイト — FX/SE/BGM ported (PROVISIONAL id-to-asset).
-    $ show_sprites(("s 2 worried", "l 2 angry"))
-    voice "ch4.s_042"
-    s "Heeeey.{#ch4_3_005}"
+    # S8: gate this branch by the second choice result; "a"/"b" goto(*sel_join)
+    # at events 3285/3325 and must see only the common part from JA 1028 on.
+    if choice_result == "c":
+        # JA 1011-1011: サイト — FX/SE/BGM ported (PROVISIONAL id-to-asset).
+        $ show_sprites("s 2 worried")
+        voice "ch4.s_040"
+        s "There's no way I can. I don't even know where the sensors are.{#ch4_3_001}"
+        # JA 1015-1015: ルイズ — FX/SE/BGM ported (PROVISIONAL id-to-asset).
+        # JA 1016; events 3341-3343: f.like_riz-=10 (clamped at 0).
+        $ update_sympathy(-10, char_key="louise")
+        # JA 1017: 【好感度】tundere -80 — tsundere parameter not implemented (OPEN).
+        $ tndl(-80)  # JA ツンデレパラメータ
+        $ show_sprites(("s 2 worried", "l 2 shy"))
+        voice "ch4.l_042"
+        l "At this rate, you'll never escape being an apprentice, you know?{#ch4_3_002}"
+        # JA 1020-1020: サイト — FX/SE/BGM ported (PROVISIONAL id-to-asset).
+        $ show_sprites(("s 2 shy", "l 2 shy"))
+        voice "ch4.s_041"
+        s "Before that, I just hope we can get out of this museum in one piece.{#ch4_3_003}"
+        # JA 1023-1023: ルイズ — FX/SE/BGM ported (PROVISIONAL id-to-asset).
+        $ show_sprites(("s 2 shy", "l 2 angry"))
+        voice "ch4.l_043"
+        l "Good grief, giving up before you've even started! Think for yourself and do something!{#ch4_3_004}"
+        # JA 1026-1026: サイト — FX/SE/BGM ported (PROVISIONAL id-to-asset).
+        $ show_sprites(("s 2 worried", "l 2 angry"))
+        voice "ch4.s_042"
+        s "Heeeey.{#ch4_3_005}"
     # JA 1028-1028: ルイズ — FX/SE/BGM ported (PROVISIONAL id-to-asset).
     $ show_sprites(("s 2 worried", "l 1"))
     voice "ch4.l_044"
@@ -717,7 +720,7 @@ label ch4_3:
     $ dissolve_fx("BGA30C", type="cg")  # PROVISIONAL: JA BGA30C
     $ blow_fx()  # JA seb17 + vibrate(3)
     $ fade_fx("stage")  # PROVISIONAL: JA stage
-    $ blow_fx()  # JA vibrate(3)
+    $ shake_fx(strength=3)  # JA vibrate(3)
     $ fade_fx("stage")  # PROVISIONAL: JA stage
     voice "ch4.s_089"
     s "Gyeheeee!{#ch4_3_130}"

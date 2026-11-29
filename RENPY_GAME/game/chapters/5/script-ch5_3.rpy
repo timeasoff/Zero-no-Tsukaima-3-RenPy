@@ -415,13 +415,13 @@ label ch5_3_54_help:
     # JA 1391-1392 / events_full 5003-5007: f.like_riz+=10 (clamp 255);
     # ツンデレパラメータ 80 — tundere scale added ($ tndl)
     $ update_sympathy(10, char_key="louise")
+    $ tndl(80)
     # events_full 5010: goto *sel_join
     jump ch5_3_54_join
 
 # events_full 5011: label *sel1_2
 label ch5_3_54_cheer:
 
-    $ tndl(80)
     voice "ch5.s_161"
     s "I can't be of use the way I am. At least I can cheer you on.{#ch5_3_n130}"
     $ show_sprites(("l ポーズＡ 呆れ",))

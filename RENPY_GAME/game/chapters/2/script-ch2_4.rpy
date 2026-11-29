@@ -261,6 +261,8 @@ label ch2_4_join:
 label ch2_4_s2:
 
     call overlay_screen("title", "The Town Where We Met{#ch2_4_s21}") from _call_overlay_screen_22
+    # JA chapters:1938 — サイト before voice 14592
+    $ show_sprites("サイト 平常 水着 ポーズＢ")
     voice "ch2.s_201"
     s "Bottle, bottle… Ugh.{#ch2_4_079}"
     $ show_sprites("サイト 水着 ポーズＡ")

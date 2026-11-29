@@ -86,11 +86,12 @@
 | S9 | [x] done | `analyzer-phase2` | `4` | Аудит: analyzer-phase2 |
 | S10 | [x] done | `full-audit` | `4` | Аудит: full-audit |
 
-## T20261129-183227-c721 — [open] (закрыто 8 из 10)
+## T20261129-183227-c721 — [closed] (закрыто 10 из 10)
 
 * Запрос: Портировать главу 5: 4 части с EN/RU, голосами и аудитами
 * Цель: `5`
 * Создана: 2026-11-29 18:32:27
+* Закрыта: 2026-11-29 22:28:47
 
 | # | статус | режим | цель | заголовок |
 |---|---|---|---|---|
@@ -102,8 +103,8 @@
 | S6 | [x] done | `semantic-audit-b` | `5` | Аудит: semantic-audit-b |
 | S7 | [x] done | `pragmatic-c` | `5` | Аудит: pragmatic-c |
 | S8 | [x] done | `analyzer-phase1` | `5` | Аудит: analyzer-phase1 |
-| S9 | [~] running | `analyzer-phase2` | `5` | Аудит: analyzer-phase2 |
-| S10 | [ ] pending | `full-audit` | `5` | Аудит: full-audit |
+| S9 | [x] done | `analyzer-phase2` | `5` | Аудит: analyzer-phase2 |
+| S10 | [-] skipped | `full-audit` | `5` | Аудит: full-audit |
 
 ## T20261129-193914-20d7 — [open] (закрыто 0 из 10)
 
@@ -139,4 +140,23 @@
 | S4 | [x] done | `manual` | `4` | Ретрофит главы 4 |
 | S5 | [x] done | `manual` | `5` | Ретрофит главы 5 |
 | S6 | [x] done | `manual` | `1` | return в sprite_choice целях |
+
+## T20261129-222944-425e — [closed] (закрыто 9 из 9)
+
+* Запрос: Перепроверить главы 1-5 на соответствие эталону renpy-examples
+* Цель: `1`
+* Создана: 2026-11-29 22:29:44
+* Закрыта: 2026-11-29 22:59:39
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `manual` | `1` | Проверка etalon главы 1 |
+| S2 | [x] done | `manual` | `2` | Проверка etalon главы 2 |
+| S3 | [x] done | `manual` | `3` | Проверка etalon главы 3 |
+| S4 | [x] done | `manual` | `4` | Проверка etalon главы 4 |
+| S5 | [x] done | `manual` | `5` | Проверка etalon главы 5 |
+| S6 | [x] done | `manual` | `1` | Фикс FAIL главы 1 |
+| S7 | [x] done | `manual` | `2` | Фикс FAIL главы 2 |
+| S8 | [x] done | `manual` | `4` | Фикс FAIL главы 4 |
+| S9 | [x] done | `manual` | `5` | Фикс FAIL главы 5 |
 
