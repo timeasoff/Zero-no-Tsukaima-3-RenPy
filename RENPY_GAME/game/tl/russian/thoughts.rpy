@@ -1295,7 +1295,7 @@ translate russian strings:
     old "Before I knew it…{#ch8_4_t031}"
     new "Не заметил, как…"
     old "She kept petting me, again and again.{#ch8_4_t032}"
-    new "Она гладила меня всё больше и больше."
+    new "Она гладила меня всё больше и больше, и я всё громче мурлыкал…"
     old "Ah… this is heaven…{#ch8_4_t033}"
     new "Ах… блаженство…"
     old "Sorry, Louise!{#ch8_4_t034}"

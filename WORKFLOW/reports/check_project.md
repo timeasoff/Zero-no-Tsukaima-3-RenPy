@@ -20,5 +20,5 @@
 - overlay K: max=98 used=98 next_free=99
 - voices: refs=4096 ogg=4096 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=241 rpy=64 strings(strict=5107) tl_old=japanese:5123,russian:5123
+- labels=246 rpy=64 strings(strict=5107) tl_old=japanese:5123,russian:5123
 

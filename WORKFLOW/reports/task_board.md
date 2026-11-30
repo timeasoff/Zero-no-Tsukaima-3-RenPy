@@ -231,3 +231,23 @@
 | S10 | [x] done | `full-audit` | `7` | Аудит: full-audit |
 | S11 | [x] done | `manual` | `7` | Фикс веток ch7_2 |
 
+## T20261130-052831-a560 — [closed] (закрыто 10 из 10)
+
+* Запрос: Портировать главу 8: 4 части с EN/RU по эталону + аудиты
+* Цель: `8`
+* Создана: 2026-11-30 05:28:31
+* Закрыта: 2026-11-30 07:48:40
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `port-part` | `8_1` | Порт части 8_1 |
+| S2 | [x] done | `port-part` | `8_2` | Порт части 8_2 |
+| S3 | [x] done | `port-part` | `8_3` | Порт части 8_3 |
+| S4 | [x] done | `port-part` | `8_4` | Порт части 8_4 |
+| S5 | [x] done | `semantic-audit-a` | `8` | Аудит: semantic-audit-a |
+| S6 | [x] done | `semantic-audit-b` | `8` | Аудит: semantic-audit-b |
+| S7 | [x] done | `pragmatic-c` | `8` | Аудит: pragmatic-c |
+| S8 | [x] done | `analyzer-phase1` | `8` | Аудит: analyzer-phase1 |
+| S9 | [x] done | `analyzer-phase2` | `8` | Аудит: analyzer-phase2 |
+| S10 | [x] done | `full-audit` | `8` | Аудит: full-audit |
+

@@ -2174,3 +2174,65 @@ OK, typography ru|en|ja OK, `check_placeholders`/`check_assets --chapter 8` OK,
 главе 8; OPEN/DEFERRED — заполнение `filename`, реальные SE-алиасы, аудиты
 A/B/C + Analyzer. Git-коммит, удаления, JA-правки и интернет по заданию
 субагента не использовались.
+
+## 2026-11-30 — Analyzer Фаза 2, глава 8 (T20261130-052831-a560, S9)
+
+**DETECT.** Evidence A (`20261130-065358-6722`, 11), B (`...-e65c`, 6), C (`...-01a9`, 8),
+слепой вывод Фазы 1 (`...-25a8.phase1`, 4) и pre-check четырёх частей
+(100+132+134+140 = 506 omission-кандидатов). **INVESTIGATE.** Каждый candidate
+сверен с JA-источником `chapter_08_scenes0082-0097.txt` и (для структурного)
+`events_full`; pre-check проверен четырьмя независимыми точками (JA:99/1520/2600/3989
+→ реальные RU-пары). **COMPARE.** JA → RU; EN не арбитр, majority vote не применялся.
+**CLASSIFY / DECIDE.** 25 смысловых/структурных кандидатов: CONFIRMED_ERROR 13
+(12 текстовых + 1 структурная), DISPUTED 5, OPTIONAL 3, FALSE_POSITIVE 4;
+506 pre-check-кандидатов — FALSE_POSITIVE (детерминированный артефакт сопоставления
+`[voice N]` с EN voice name; `RU missing=0`, покрытие 100 %).
+**DISPOSITION.** 12 — FIXED (RU `new`), структурный — PRESERVED / `REPORT_ONLY`
+с `LEAD FIX REQUIRED`, спорные — PRESERVED, символические `ev37`/`bgma03`/теги
+спрайтов — PRESERVED / ACCEPTABLE ADAPTATION (PROVISIONAL, §6).
+**EDIT.** `tl/russian/dialogs.rpy` (11 строк), `tl/russian/thoughts.rpy` (1 строка):
+удалены добавления «в угол», «говорю вам», «но», смеховые «Ха» заменены на «Фух»
+по образцу той же главы, «крепко» → «горячо», «забавно» → «удобно»,
+«нападаете» → «напряжение», восстановлены «прости» и «ごろごろ» (мурлыканье).
+EN, JA-`new`, голоса, теги спрайтов и BGM не трогались; `old` не менялся
+(EN-база по JA в этих местах не ошиблась). **RECHECK.** Грамматический контроль
+12 изменённых предложений (RGC-1/2/3/4), `check_project` `RESULT: OK`
+(errors=0 warnings=3 info=5), `check_renpy_syntax --chapter 8` OK, UTF-8 без U+FFFD.
+**RECORD.** Отчёт `sma/ch8/chapter/analysis/20261130-065359-279f.md`.
+**RECONCILE.** EN-база сохраняет «I tell you» (`ch8_4_n023`) и «but…» (`ch8_3_n079`),
+а также прочтение `男子に` как «as far as he's concerned» (`ch8_1_n045`); RU
+исправлена по JA, EN-интерпретации оставлены без правки (смысл проверен по JA).
+**OPEN / LEAD FIX REQUIRED.** `script-ch8_3.rpy:202`: четыре цели `【移動】` — пустые
+`label: return`, сцены 94–97 играются линейно в `script-ch8_4.rpy`; JA:1235–1238 и
+`events_full:4385–4388` (`moveadd storage="bk3c_m00.KS"…"m03.KS"`) подтверждают
+разорванную макро-связь. Код субагентом не правился — решение lead.
+Git-коммит, удаления и интернет не использовались.
+
+## 2026-11-30 — Полный аудит главы 8 (T20261130-052831-a560, S10)
+
+**DETECT.** 694 строки с уникальными inline-тегами во всех четырёх частях
+(140+150+199+205) и тройки JA-`new` / EN / RU-`new` для каждой; триггеры
+механического скана: два вопросительных «нет?!/правда?!», три служебных `\n`
+в строках паузы — не дефекты. **INVESTIGATE.** Каждая тройка сверена по JA
+(многострочные реплики склеены), спорные места — по исходнику
+`chapter_08_scenes0082-0097.txt` (строки 43–44, 267, 328, 385, 467, 577, 1381,
+1676–1677, 2112) и по speaking ID в `.rpy` (род при раздвоении сознания).
+**COMPARE.** JA → EN и JA → RU; обратный перевод только как диагностика;
+12 правок S9 и структурное исправление S11 проверены на месте. DISPUTED,
+OPTIONAL и FALSE_POSITIVE Analyzer без новых доказательств не пересматривались.
+**CLASSIFY / DECIDE.** Новых `CONFIRMED_ERROR` нет; 9 CANDIDATE
+(`ch8_1_t004`, `ch8_1_t025`, `ch8_1_t030`, `ch8_1_n056`, `ch8_1_n087`,
+`ch8_2_n016`, `ch8_3_n086`, `ch8_4_n016/017`, `ch8_4_n117`) и 8 PASS.
+**DISPOSITION.** Все CANDIDATE — `REPORT_ONLY`: PRESERVED — ACCEPTABLE
+ADAPTATION (7), PRESERVED — FUNCTIONAL (`ch8_4_n016/017`), PRESERVED —
+CHARACTER VOICE (`ch8_4_n117`). **EDIT.** Правок нет (0); тексты игровых
+файлов, JA, EN, голоса, `old` и `tl/japanese` не изменялись. **RECHECK.**
+Слои пройдены в порядке: prose → humanizer (с `false-positives.md`) →
+grammar (RGC-1…4, кандидаты предфильтра 0) → style → self-review;
+`check_project` `RESULT: OK` (errors=0 warnings=3 info=5),
+`check_renpy_syntax --chapter 8` OK, `check_typography --chapter 8 --lang
+ru|en` OK (653/653), SDK `renpy … compile` rc=0. **RECORD.** Разделы 11 в
+`WORKFLOW/reports/ch8/{1,2,3,4}.md`, сводка — раздел 12 в `ch8/4.md`,
+маркер `WORKFLOW/reports/tasks/T20261130-052831-a560/S10.result.md`.
+OPEN без изменений: PROVISIONAL-ассеты, `-сан`, цундэрэ, режим после ch9.
+Git-коммит, удаления и интернет не использовались.

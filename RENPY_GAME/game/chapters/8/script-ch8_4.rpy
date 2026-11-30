@@ -5,7 +5,9 @@
 # PROVISIONAL by AGENTS §6: symbolic sprite tags from SET events (tagname +
 # true flags except 出/消去/左/右/中/中央); symbolic BGM/SE/BG/CG names, no invented tK.
 # Menus: choice_result branches join at sel1_join_ch8_4_{1,2,3,4}.
-# 【移動】 targets from part 8_3 (scene 94-97) are closed by these scene labels.
+# 【移動】 targets from part 8_3 call scenes 94-97 here; ch8_move_state is
+# 0..3 while a scene plays as a side trip, then "doneN" so the continuation
+# main line skips that scene (each voice is heard exactly once).
 # End of chapter: jump ch9 (label ch9 already defined in chapters/9).
 
 label ch8_4:
@@ -173,6 +175,12 @@ label ch8_4:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack")
+
+# S11: scene 0094 (廊下) starts here (first voice ch8.4_l_026). Also the 【移動】
+# side-trip target from part 8_3; the main line skips it when already played.
+label scene94_ch8_4:
+    if ch8_move_state == "done0":
+        jump sel1_join_ch8_4_1
     call overlay_screen("title", "Classmates{#ch8_4_s03}") from _call_overlay_screen_95
     $ fade_fx("flblack", new_music="bgm09")
     $ show_sprites(("ルイズ 学生服 平常 ポーズＡ"))
@@ -262,6 +270,12 @@ label ch8_4:
         stop music fadeout 2.0
         $ fade_fx("flblack")
 label sel1_join_ch8_4_1:
+    # Scene 0094 (廊下) end: side trip returns before scene 0095.
+    if ch8_move_state == 0:
+        return
+    # Main line: skip scene 0095 if it was already played as a side trip.
+    if ch8_move_state == "done1":
+        jump sel1_join_ch8_4_2
     call overlay_screen("title", "Classmates{#ch8_4_s04}") from _call_overlay_screen_96
     $ fade_fx("flblack", new_music="bgmb11")
     $ show_sprites(("ルイズ 学生服 平常 ポーズＡ"))
@@ -367,6 +381,12 @@ label sel1_join_ch8_4_1:
         stop music fadeout 2.0
         $ fade_fx("flblack")
 label sel1_join_ch8_4_2:
+    # Scene 0095 (生徒会室) end: side trip returns before scene 0096.
+    if ch8_move_state == 1:
+        return
+    # Main line: skip scene 0096 if it was already played as a side trip.
+    if ch8_move_state == "done2":
+        jump sel1_join_ch8_4_3
     call overlay_screen("title", "Classmates{#ch8_4_s05}") from _call_overlay_screen_97
     $ fade_fx("flblack", new_music="bgmb10")
     $ show_sprites(("ルイズ 学生服 平常 ポーズＡ"))
@@ -477,6 +497,12 @@ label sel1_join_ch8_4_2:
         stop music fadeout 2.0
         $ fade_fx("flblack")
 label sel1_join_ch8_4_3:
+    # Scene 0096 (教室) end: side trip returns before scene 0097.
+    if ch8_move_state == 2:
+        return
+    # Main line: skip scene 0097 if it was already played as a side trip.
+    if ch8_move_state == "done3":
+        jump sel1_join_ch8_4_4
     call overlay_screen("title", "Classmates{#ch8_4_s06}") from _call_overlay_screen_98
     $ fade_fx("flblack", new_music="bgm06")
     $ show_sprites(("ルイズ 学生服 ポーズＡ 呆れ"))
@@ -604,6 +630,9 @@ label sel1_join_ch8_4_3:
         stop music fadeout 2.0
         $ fade_fx("flblack")
 label sel1_join_ch8_4_4:
+    # Scene 0097 (屋上) end: side trip returns to part 8_3.
+    if ch8_move_state == 3:
+        return
     jump ch9
 
     return

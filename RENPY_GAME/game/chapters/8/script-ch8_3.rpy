@@ -5,7 +5,8 @@
 # PROVISIONAL by AGENTS §6: symbolic sprite tags from SET events (tagname +
 # true flags except 出/消去/左/右/中/中央); symbolic BGM/SE/BG names, no invented tK.
 # Menus: choice_result branches join at sel1_join_ch8_3_{1,2};
-# 【移動】 targets are local wrappers with return (destinations are part 8_4).
+# 【移動】 targets call wrappers that play the destination scene (94-97 in 8_4)
+# once and return; ch8_move_state marks the played scene so the main line skips it.
 # End of part: jump ch8_4 (script-ch8_4.rpy is an explicit STUB to be replaced).
 
 label ch8_3:
@@ -199,6 +200,10 @@ label ch8_3:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack")
+    # S11: the map is a side trip to one of scenes 94-97 (part 8_4). The chosen
+    # scene is played by call and then skipped on the continuation main line,
+    # so it is heard exactly once per playthrough.
+    $ ch8_move_state = None
     $ sprite_choice([
         {"char": "saito", "text": "Hallway{#ch8_3_m01}", "target": "hallway_ch8_3"},
         {"char": "saito", "text": "Student Council Room{#ch8_3_m02}", "target": "council_room_ch8_3"},
@@ -550,22 +555,51 @@ label sel1_join_ch8_3_2:
 
     return
 
-# 【移動】 destinations (scenes 94-97) are outside part 8_3; their dialogue
-# is not in this part. Labels exist so sprite_choice() can call+return.
-# PROVISIONAL: destination assets/content are not in this part (report §PROVISIONAL).
+# S11: 【移動】 destinations (scenes 94-97) live in part 8_4. Each sprite_choice
+# target sets the state, calls a wrapper that plays the real scene, and returns.
+# The wrapper marks the scene done ("doneN"); scene starts in 8_4 skip the
+# already-played scene on the main line, so no voice is heard twice.
 label hallway_ch8_3:
-    # 【移動】廊下 → scene 94
+    # 【移動】廊下 → scene 94 (scene94_ch8_4, first voice ch8.4_l_026)
+    $ ch8_move_state = 0
+    call ch8_move_00 from _call_ch8_3_move_00
     return
 
 label council_room_ch8_3:
-    # 【移動】生徒会室 → scene 95
+    # 【移動】生徒会室 → scene 95 (sel1_join_ch8_4_1, first voice ch8.4_e_001)
+    $ ch8_move_state = 1
+    call ch8_move_01 from _call_ch8_3_move_01
     return
 
 label classroom_ch8_3:
-    # 【移動】教室 → scene 96
+    # 【移動】教室 → scene 96 (sel1_join_ch8_4_2, first voice ch8.4_c_001)
+    $ ch8_move_state = 2
+    call ch8_move_02 from _call_ch8_3_move_02
     return
 
 label rooftop_ch8_3:
-    # 【移動】屋上 → scene 97
+    # 【移動】屋上 → scene 97 (sel1_join_ch8_4_3, first voice ch8.4_l_055)
+    $ ch8_move_state = 3
+    call ch8_move_03 from _call_ch8_3_move_03
+    return
+
+label ch8_move_00:
+    call scene94_ch8_4 from _call_ch8_3_move_00_scene
+    $ ch8_move_state = "done0"
+    return
+
+label ch8_move_01:
+    call sel1_join_ch8_4_1 from _call_ch8_3_move_01_scene
+    $ ch8_move_state = "done1"
+    return
+
+label ch8_move_02:
+    call sel1_join_ch8_4_2 from _call_ch8_3_move_02_scene
+    $ ch8_move_state = "done2"
+    return
+
+label ch8_move_03:
+    call sel1_join_ch8_4_3 from _call_ch8_3_move_03_scene
+    $ ch8_move_state = "done3"
     return
 
