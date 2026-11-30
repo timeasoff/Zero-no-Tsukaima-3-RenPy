@@ -2433,3 +2433,112 @@ W5/W2), `check_renpy_syntax --chapter 9` OK, `check_typography --chapter 9
 OK, SDK `renpy … compile` rc=0. OPEN/DEFERRED без изменений: PROVISIONAL-ассеты
 и BGM/теги, `-сан`, цундэрэ, режим после `ch10`. Git-коммит, удаления и интернет
 не использовались. Отчёты: `WORKFLOW/reports/ch9/{1,2,3,4}.md` (раздел 11).
+
+## 2026-11-30 — глава 10: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Порт дошёл до главы 10; в `chapters/10/` была только заглушка
+`label ch10:`. **CLASSIFY.** `CANDIDATE`. **INVESTIGATE.**
+`chapter_10_scenes0112-0125.txt`: 14 сцен (0112..0125), 1969 физических
+строк, 408 `[voice N]`. Перебор сильных границ: 3 части дают 157/118/133;
+часть 1 превышает окно 115±25, т.к. сцена 115 (79 голосов) монолитна и не
+имеет пригодной внутренней границы — резать внутри сцены запрещено.
+**DECIDE.** `PROVISIONAL` глава `10` ↔ `chapter_10`; `10_1`=1–638
+(157 голосов, `→ next scene 116`), `10_2`=639–1304 (118, `→ next scene 121`),
+`10_3`=1305–1969 (133, до конца главы). **DISPOSITION.**
+`ACCEPTABLE ADAPTATION`. **EDIT/RECHECK.** Профиль, план, задача
+`T20261130-101032-3335` (9 подзадач), заглушка `ch11` созданы; план detailed
+в `.tmp/ch10_plan.md`. **RECORD.** Порт сразу по эталону; конец → `jump ch11`.
+
+## 2026-11-30 — глава 10, часть 1 (`10_1`): порт завершён (S1)
+
+**DETECT.** Заглушка `label ch10:` подлежала полной замене; `ch10_2` отсутствовал.
+**INVESTIGATE.** Канон `chapter_10_scenes0112-0125.txt` строки 1–638 (сцены
+0112–0115, 157 `[voice N]`); точные аргументы — `events_full` (LIKE 81/138/290,
+ツンデレ 682/731, CHOICE 668–670, `*sel_join` 853). Число 157 > окна 140 —
+вынужденно: сцена 0115 монолитна (79 голосов), внутренней границы нет.
+**COMPARE.** 157/157 id скрипта совпадают с каноном по порядку; 197/197 JA
+`new` дословны; 5 `update_sympathy` и 2 `tndl` сверены с кодом. **CLASSIFY.**
+Кандидаты: omission_precheck 157 FULL (FALSE POSITIVE — пречек прочитал
+побочный event-level `chapter_10_bk4b.txt` с 314 фрагментами и не нашёл маркеров
+`# ==== SCENE`), E7 на `ch10_2` (ERROR), 157 E3 до конвертации (ERROR), 4
+RU-формулы с управлением/порядком слов (CANDIDATE). **DECIDE/EDIT.** Создан
+скрипт + 197 пар old/new в обоих `tl/`; добавлены 157 строк манифеста
+(4463→4620); 157 `.STV` декодированы в `.wav` и сконвертированы в `.ogg`;
+создан явный STUB `ch10_2`; 4 RU-строки исправлены. **RECHECK.**
+`check_project` → RESULT: OK; `check_renpy_syntax --chapter 10` OK;
+`check_typography --chapter 10 --lang ru|en|ja` OK; `audio_converter check`
+4620/4620 RESULT: OK; SDK compile rc=0; 0 латинских/служебных токенов.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL-теги и символические
+ассеты), `FIXED` (STUB, ogg, RU-правки), `FALSE POSITIVE` / `PRESERVED — JA`
+(precheck). **RECORD.** Отчёт `WORKFLOW/reports/ch10/1.md`, план обновлён.
+Git-коммит, удаления и интернет не использовались. OPEN/DEFERRED: реальные
+ассеты, подтверждение соответствия главы в профиле, замена STUB `ch10_2`
+частью 10_2.
+
+## 2026-11-30 — глава 10, часть 2 (`10_2`): порт завершён (S2)
+
+**DETECT.** Заглушка `label ch10_2:` подлежала полной замене; `ch10_3` отсутствовал.
+**INVESTIGATE.** Канон `chapter_10_scenes0112-0125.txt` строки 639–1304 (сцены
+0116–0120, 118 `[voice N]`); точные аргументы — `events_full` (MAPDEST 4
+`moveadd` со storages `bk4b_m00..m03.KS`, CHOICE/seladd 0117 и 0118, LIKE
+`f.like_riz-=10/-=5/+10` и `ツンデレパラメータ` -80/-60/+80, `GOTO *sel_join`,
+`next(bk4b_06/07/08/09.ks)`). Реплика L888 (`サイト`) и три «・»-нарратива
+без `[voice N]` оставлены без строки `voice`. **COMPARE.** 118/118 id скрипта
+совпадают с каноном по порядку; 196/196 JA `new` дословны; 4 `update_sympathy`
+и 4 `tndl` сверены с `eval`/`ツンデレパラメータ`; 4 цели `【移動】` сверены с
+`moveadd(storage=…)`. **CLASSIFY.** Кандидаты: omission_precheck 118 FULL
+(FALSE POSITIVE — пречек прочитал побочный event-level `chapter_10_bk4b.txt`
+с 236 фрагментами вместо 118 и не нашёл маркеров `# ==== SCENE`), E7 на
+`ch10_3` (ERROR), 118 E3 до конвертации (ERROR), W4 для `ga`/`gb`/`nb`
+(WARNING), цели sprite_choice в другой части (CANDIDATE). **DECIDE/EDIT.**
+Создан скрипт + 196 пар old/new в обоих `tl/`; добавлены 118 строк манифеста
+(4620→4738); 118 `.STV` декодированы в `.wav` и сконвертированы в `.ogg`;
+зарегистрированы `ga`/`gb`/`nb` (`define` + `tl/*/characters.rpy`); создан явный
+STUB `ch10_3`; зафиксированы 4 PROVISIONAL-лейбла `corridor_ch10_3`,
+`dance_hall_ch10_3`, `waiting_room_ch10_3`, `dance_hall_2_ch10_3`, которые
+обязан закрыть S3 (каждый заканчивается `return`). **RECHECK.**
+`check_project` → RESULT: OK; `check_renpy_syntax --chapter 10` OK;
+`check_typography --chapter 10 --lang ru|en|ja` OK; `check_placeholders`/
+`check_assets` OK; `audio_converter check` 4738/4738 RESULT: OK; SDK compile
+rc=0; 0 латинских/служебных токенов в тегах спрайтов. **DISPOSITION.**
+`ACCEPTABLE ADAPTATION` (PROVISIONAL-теги, символические ассеты, имена
+return-лейблов), `FIXED` (STUB, ogg, define/Pairs для NPC), `FALSE POSITIVE` /
+`PRESERVED — JA` (precheck). **RECORD.** Отчёт `WORKFLOW/reports/ch10/2.md`,
+план обновлён. Git-коммит, удаления и интернет не использовались.
+OPEN/DEFERRED: реальные ассеты, подтверждение соответствия главы в профиле,
+замена STUB `ch10_3` частью 10_3.
+
+## 2026-11-30 — глава 10, часть 3 (`10_3`): порт завершён (S3)
+
+**DETECT.** Заглушка `label ch10_3:` подлежала полной замене; четыре цели
+`【移動】` из 10_2 (`corridor_ch10_3`, `dance_hall_ch10_3`,
+`waiting_room_ch10_3`, `dance_hall_2_ch10_3`) не были определены, а сцены
+0122–0125 лежали линейно в хвосте части. **INVESTIGATE.** Канон
+`chapter_10_scenes0112-0125.txt` строки 1305–1968 (сцены 0121–0125, 133
+`[voice N]`); точные аргументы — `events_full` блоки 4684…7152 (`SET`,
+`LIKE eval`/`好感度`/`ツンデレパラメータ`, `CHOICE seladd`, `GOTO *sel_join`,
+`TITLE`, `BGM`, `SE`, `VIBRATE`); образец Structural finding B — `ch9/move_fix.md`.
+**COMPARE.** 133/133 id скрипта совпадают с каноном по порядку; 218/218 JA
+`new` дословны; 19 `【好感度】` сверены с `eval`/`ツンデレパラメータ`;
+4 `moveadd(storage=bk4b_m00..m03.KS)` ↔ 4 сцены адресаты. **CLASSIFY.**
+Кандидаты: E7 на 4 target-лейбла (ERROR), STUB (ERROR), 133 E3 до
+конвертации (ERROR), 12 `[LAYER … flblack]` потеряны первым генератором
+(ERROR), 4 compile-ошибки `if cond: return` (ERROR), CFG-реachable 369/408
+и 39/408 и «дубли» голосов (FALSE POSITIVE инструмента). **DECIDE/EDIT.**
+Скрипт 685 строк + 218 пар old/new в обоих `tl/`; 133 строк манифеста
+(4738→4871); 133 `.STV` декодированы и сконвертированы; четыре сцены
+закрыты через `call`+`return` и флаг `ch10_move_state` (по образцу ch9),
+в 10_2 добавлена одна структурная строка `$ ch10_move_state = None` без
+правки текста; конец главы → `jump ch11`. **RECHECK.** `check_project` →
+RESULT: OK; `check_renpy_syntax --chapter 10` OK; `check_typography
+--chapter 10 --lang ru|en|ja` OK; `check_placeholders` / `check_assets` OK;
+`audio_converter check` 4871/4871 RESULT: OK; SDK compile rc=0;
+reachability 408/408 при каждом из 4 вариантов move; 0 дублей `old`;
+0 латинских/служебных токенов в тегах спрайтов. **DISPOSITION.**
+`ACCEPTABLE ADAPTATION` (PROVISIONAL-теги, символические ассеты, имена
+return-лейблов), `FIXED` (STUB, 12 fades, compile, ogg, флаг move),
+`FALSE POSITIVE` / `PRESERVED — FUNCTIONAL` (ошибки проверяющего CFG).
+**RECORD.** Отчёт `WORKFLOW/reports/ch10/3.md` с итоговой сводкой по главе,
+план обновлён. Git-коммит, удаления и интернет не использовались.
+OPEN/DEFERRED: реальные ассеты, подтверждение соответствия главы в профиле,
+канонические имена четырёх `*_ch10_3`-лейблов, аудиты A/B/C + Analyzer.

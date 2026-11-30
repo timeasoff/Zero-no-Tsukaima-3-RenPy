@@ -304,6 +304,42 @@ Git-коммит/удаления по запрету задания не вып
       overlay K=99..111; reachability 367/367, `audio_converter check` 4463/4463;
       PROVISIONAL/DEFERRED — как в отчётах частей
 
+### Глава 10 (`PROVISIONAL` ↔ источник `chapter_10`, сцены 112..125)
+
+- [x] `10_1` ✅ EN/JA/RU · 157/157 голосов + ogg (манифест 4620) · 197 пар
+      `old/new` на язык (157 dialogs + 33 thoughts + 3 choices + 4 overlays) ·
+      отчёт `ch10/1.md` · check/syntax/typography ru|en|ja/compile зелёные;
+      PROVISIONAL: теги спрайтов из `SET` (126 показ + 13 `None`, 0 латинских/
+      служебных), BGM `bgm17/bgm18/bgm20/bgm21/bgmb22`, CG `ev42`, титры
+      K=112..115, ветки `【選択肢】` сцены 0113 через `choice_result` + `tndl(±80)`,
+      speaking role `unk` для `？？？`, заглушка `ch10_2` явно помечена;
+      omission_precheck 157 FULL — `FALSE POSITIVE` (пречек взял побочный
+      event-level источник вместо канонического)
+- [x] `10_2` ✅ EN/JA/RU · 118/118 голосов + ogg (манифест 4738) · 196 пар
+      `old/new` на язык (119 dialogs + 62 thoughts + 10 choices + 5 overlays) ·
+      отчёт `ch10/2.md` · check/syntax/typography ru|en|ja/placeholders/assets/
+      compile зелёные; PROVISIONAL: теги спрайтов из `SET` (121 показ + 26 `None`,
+      0 латинских/служебных), BGM `bgm18/bgma17/bgma10/bgmb07/bgm28`, CG
+      `EV42/ev40/ev40a/ev40b/ev42`, SE `seb24`, титры K=116…120,
+      `【移動】`×4 → sprite_choice с 4 PROVISIONAL return-целями в 10_3,
+      `【選択肢】`×2 → menu + 6 веток с `update_sympathy`/`tndl` по `events_full`,
+      новые NPC `ga`/`gb`/`nb` зарегистрированы, заглушка `ch10_3` явно помечена;
+      omission_precheck 118 FULL — `FALSE POSITIVE` (пречек взял побочный
+      event-level источник вместо канонического)
+- [x] `10_3` ✅ EN/JA/RU · 133/133 голосов + ogg (манифест 4871) · 218 пар
+      `old/new` на язык (133 dialogs + 68 thoughts + 12 choices + 5 overlays) ·
+      отчёт `ch10/3.md` · check/syntax/typography ru|en|ja/placeholders/assets/
+      compile зелёные; PROVISIONAL: теги спрайтов (126 показ + 28 `None`,
+      0 латинских/служебных), BGM `bgmb24/bgm09/bgm05/bgmb12/bgmb13`, SE
+      `seb36/seb28/seb51`, титры K=121…125; `【移動】`×4 из 10_2 закрыты
+      реальными сценами 0122–0125 через `call`+`return` и флаг (нет повторного
+      проигрывания), `【選択肢】`×4 → 4 menu + 12 веток, 11 `update_sympathy`
+      + 8 `tndl`, `unk` для `？？？`; STUB заменён целиком, конец главы → `ch11`
+- [x] **Глава 10 целиком** ✅ все 3 части (157+118+133 = 408/408 голосов,
+      611 пар `old/new` на язык), цепочка `ch10 → ch10_2 → ch10_3 → ch11`,
+      overlay K=112…125; reachability 408/408 при каждом из 4 выборов `【移動】`,
+      `audio_converter check` 4871/4871; PROVISIONAL/DEFERRED — как в отчётах частей
+
 ### Остальные
 
 - [ ] глава N: EN / JA / RU / голоса / TL-пары / аудиты / отчёт

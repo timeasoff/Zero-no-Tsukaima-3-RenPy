@@ -314,3 +314,39 @@ translate russian strings:
     new "Девушка, встреченная на балу"
     old "The Girl I Met at the Ball{#ch9_4_s04}"
     new "Девушка, встреченная на балу"
+
+# part 10_1 (canonical JA lines 1-638, scenes 0112-0115)
+translate russian strings:
+    old "Even Without Magic…{ch10_1_s01}"
+    new "Даже без магии…"
+    old "Even Without Magic…{ch10_1_s02}"
+    new "Даже без магии…"
+    old "Even Without Magic…{ch10_1_s03}"
+    new "Даже без магии…"
+    old "Even Without Magic…{ch10_1_s04}"
+    new "Даже без магии…"
+
+# part 10_2 (canonical JA lines 639-1304)
+    old "Even Without Magic…{ch10_2_s01}"
+    new "Даже без магии…{ch10_2_s01}"
+    old "Even Without Magic…{ch10_2_s02}"
+    new "Даже без магии…{ch10_2_s02}"
+    old "Even Without Magic…{ch10_2_s03}"
+    new "Даже без магии…{ch10_2_s03}"
+    old "Even Without Magic…{ch10_2_s04}"
+    new "Даже без магии…{ch10_2_s04}"
+    old "Even Without Magic…{ch10_2_s05}"
+    new "Даже без магии…{ch10_2_s05}"
+
+# part 10_3 (canonical JA lines 1305-1968, scenes 0121-0125)
+translate russian strings:
+    old "Even Without Magic…{ch10_3_s01}"
+    new "Даже без магии…"
+    old "Even Without Magic…{ch10_3_s02}"
+    new "Даже без магии…"
+    old "Even Without Magic…{ch10_3_s03}"
+    new "Даже без магии…"
+    old "Even Without Magic…{ch10_3_s04}"
+    new "Даже без магии…"
+    old "Even Without Magic…{ch10_3_s05}"
+    new "Даже без магии…"

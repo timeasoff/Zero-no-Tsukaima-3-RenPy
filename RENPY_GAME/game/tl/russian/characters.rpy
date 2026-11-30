@@ -49,3 +49,14 @@ translate russian strings:
 # part 6_1: dispname 校内放送 (PROVISIONAL code `pa`)
     old "PA Announcement"
     new "Объявление по школьному радио"
+
+# part 10_2: new speaking roles
+    old "Guard A"
+    new "Часовой А"
+
+    old "Guard B"
+    new "Часовой Б"
+
+    old "Noble"
+    new "Дворянин"
+

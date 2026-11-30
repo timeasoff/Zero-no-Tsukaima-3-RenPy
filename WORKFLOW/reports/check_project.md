@@ -4,9 +4,141 @@
 
 Строго (ERROR) проверяются строки в `RENPY_GAME/game/chapters/`; остальной игре — предупреждения; `game/remark/` исключён (у него свои файлы на каждый язык).
 
-## ERROR (0)
+## ERROR (133)
 
-- нет
+- E3 voice without ogg: ch10.3_s_001 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:32
+- E3 voice without ogg: ch10.3_l_001 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:35
+- E3 voice without ogg: ch10.3_s_002 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:41
+- E3 voice without ogg: ch10.3_l_002 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:50
+- E3 voice without ogg: ch10.3_l_003 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:57
+- E3 voice without ogg: ch10.3_s_003 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:62
+- E3 voice without ogg: ch10.3_l_004 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:64
+- E3 voice without ogg: ch10.3_l_005 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:69
+- E3 voice without ogg: ch10.3_l_006 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:72
+- E3 voice without ogg: ch10.3_s_004 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:75
+- E3 voice without ogg: ch10.3_l_007 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:78
+- E3 voice without ogg: ch10.3_s_005 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:81
+- E3 voice without ogg: ch10.3_l_008 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:85
+- E3 voice without ogg: ch10.3_s_006 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:88
+- E3 voice without ogg: ch10.3_m_001 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:92
+- E3 voice without ogg: ch10.3_l_009 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:95
+- E3 voice without ogg: ch10.3_m_002 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:98
+- E3 voice without ogg: ch10.3_l_010 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:101
+- E3 voice without ogg: ch10.3_m_003 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:104
+- E3 voice without ogg: ch10.3_s_007 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:108
+- E3 voice without ogg: ch10.3_l_011 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:111
+- E3 voice without ogg: ch10.3_s_008 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:114
+- E3 voice without ogg: ch10.3_l_012 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:117
+- E3 voice without ogg: ch10.3_m_004 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:121
+- E3 voice without ogg: ch10.3_m_005 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:123
+- E3 voice without ogg: ch10.3_l_013 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:126
+- E3 voice without ogg: ch10.3_m_006 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:128
+- E3 voice without ogg: ch10.3_l_014 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:131
+- E3 voice without ogg: ch10.3_m_007 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:134
+- E3 voice without ogg: ch10.3_l_015 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:137
+- E3 voice without ogg: ch10.3_s_009 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:141
+- E3 voice without ogg: ch10.3_l_016 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:144
+- E3 voice without ogg: ch10.3_s_010 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:147
+- E3 voice without ogg: ch10.3_l_017 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:150
+- E3 voice without ogg: ch10.3_s_011 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:153
+- E3 voice without ogg: ch10.3_l_018 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:156
+- E3 voice without ogg: ch10.3_s_012 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:159
+- E3 voice without ogg: ch10.3_s_013 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:162
+- E3 voice without ogg: ch10.3_s_014 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:165
+- E3 voice without ogg: ch10.3_l_019 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:168
+- E3 voice without ogg: ch10.3_s_015 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:171
+- E3 voice without ogg: ch10.3_l_020 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:174
+- E3 voice without ogg: ch10.3_si_001 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:178
+- E3 voice without ogg: ch10.3_tf_001 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:182
+- E3 voice without ogg: ch10.3_il_001 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:186
+- E3 voice without ogg: ch10.3_s_016 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:190
+- E3 voice without ogg: ch10.3_l_021 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:195
+- E3 voice without ogg: ch10.3_s_017 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:198
+- E3 voice without ogg: ch10.3_m_008 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:204
+- E3 voice without ogg: ch10.3_l_022 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:207
+- E3 voice without ogg: ch10.3_si_002 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:211
+- E3 voice without ogg: ch10.3_l_023 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:213
+- E3 voice without ogg: ch10.3_s_018 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:217
+- E3 voice without ogg: ch10.3_l_024 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:220
+- E3 voice without ogg: ch10.3_l_025 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:225
+- E3 voice without ogg: ch10.3_s_019 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:228
+- E3 voice without ogg: ch10.3_l_026 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:231
+- E3 voice without ogg: ch10.3_l_027 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:233
+- E3 voice without ogg: ch10.3_s_020 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:237
+- E3 voice without ogg: ch10.3_l_028 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:239
+- E3 voice without ogg: ch10.3_l_029 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:242
+- E3 voice without ogg: ch10.3_l_030 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:245
+- E3 voice without ogg: ch10.3_m_009 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:249
+- E3 voice without ogg: ch10.3_l_031 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:264
+- E3 voice without ogg: ch10.3_m_010 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:268
+- E3 voice without ogg: ch10.3_unk_001 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:272
+- E3 voice without ogg: ch10.3_l_032 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:276
+- E3 voice without ogg: ch10.3_m_011 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:284
+- E3 voice without ogg: ch10.3_s_021 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:287
+- E3 voice without ogg: ch10.3_m_012 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:290
+- E3 voice without ogg: ch10.3_m_013 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:293
+- E3 voice without ogg: ch10.3_s_022 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:296
+- E3 voice without ogg: ch10.3_m_014 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:298
+- E3 voice without ogg: ch10.3_m_015 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:300
+- E3 voice without ogg: ch10.3_s_023 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:302
+- E3 voice without ogg: ch10.3_m_016 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:305
+- E3 voice without ogg: ch10.3_s_024 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:308
+- E3 voice without ogg: ch10.3_l_033 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:316
+- E3 voice without ogg: ch10.3_l_034 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:333
+- E3 voice without ogg: ch10.3_l_035 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:355
+- E3 voice without ogg: ch10.3_l_036 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:357
+- E3 voice without ogg: ch10.3_l_037 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:369
+- E3 voice without ogg: ch10.3_si_003 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:374
+- E3 voice without ogg: ch10.3_si_004 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:382
+- E3 voice without ogg: ch10.3_si_005 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:386
+- E3 voice without ogg: ch10.3_si_006 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:389
+- E3 voice without ogg: ch10.3_si_007 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:417
+- E3 voice without ogg: ch10.3_l_038 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:422
+- E3 voice without ogg: ch10.3_tf_002 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:439
+- E3 voice without ogg: ch10.3_tf_003 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:445
+- E3 voice without ogg: ch10.3_l_039 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:447
+- E3 voice without ogg: ch10.3_tf_004 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:449
+- E3 voice without ogg: ch10.3_l_040 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:451
+- E3 voice without ogg: ch10.3_tf_005 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:453
+- E3 voice without ogg: ch10.3_l_041 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:457
+- E3 voice without ogg: ch10.3_tf_006 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:460
+- E3 voice without ogg: ch10.3_tf_007 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:462
+- E3 voice without ogg: ch10.3_tf_008 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:465
+- E3 voice without ogg: ch10.3_l_042 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:468
+- E3 voice without ogg: ch10.3_tf_009 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:471
+- E3 voice without ogg: ch10.3_l_043 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:484
+- E3 voice without ogg: ch10.3_tf_010 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:487
+- E3 voice without ogg: ch10.3_l_044 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:489
+- E3 voice without ogg: ch10.3_tf_011 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:491
+- E3 voice without ogg: ch10.3_l_045 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:502
+- E3 voice without ogg: ch10.3_tf_012 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:505
+- E3 voice without ogg: ch10.3_l_046 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:511
+- E3 voice without ogg: ch10.3_tf_013 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:516
+- E3 voice without ogg: ch10.3_l_047 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:518
+- E3 voice without ogg: ch10.3_l_048 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:522
+- E3 voice without ogg: ch10.3_tf_014 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:527
+- E3 voice without ogg: ch10.3_l_049 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:529
+- E3 voice without ogg: ch10.3_l_050 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:531
+- E3 voice without ogg: ch10.3_tf_015 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:535
+- E3 voice without ogg: ch10.3_l_051 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:538
+- E3 voice without ogg: ch10.3_l_052 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:552
+- E3 voice without ogg: ch10.3_l_053 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:562
+- E3 voice without ogg: ch10.3_il_002 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:565
+- E3 voice without ogg: ch10.3_l_054 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:569
+- E3 voice without ogg: ch10.3_il_003 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:572
+- E3 voice without ogg: ch10.3_l_055 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:585
+- E3 voice without ogg: ch10.3_il_004 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:590
+- E3 voice without ogg: ch10.3_l_056 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:593
+- E3 voice without ogg: ch10.3_l_057 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:597
+- E3 voice without ogg: ch10.3_il_005 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:600
+- E3 voice without ogg: ch10.3_l_058 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:603
+- E3 voice without ogg: ch10.3_l_059 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:608
+- E3 voice without ogg: ch10.3_il_006 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:613
+- E3 voice without ogg: ch10.3_il_007 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:615
+- E3 voice without ogg: ch10.3_l_060 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:618
+- E3 voice without ogg: ch10.3_l_061 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:620
+- E3 voice without ogg: ch10.3_il_008 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:624
+- E3 voice without ogg: ch10.3_il_009 at RENPY_GAME/game/chapters/10/script-ch10_3.rpy:627
 
 ## WARNING (3)
 
@@ -16,9 +148,9 @@
 
 ## INFO (5)
 
-- speakers defined: 17
-- overlay K: max=111 used=111 next_free=112
-- voices: refs=4463 ogg=4463 missing=0
+- speakers defined: 20
+- overlay K: max=125 used=125 next_free=126
+- voices: refs=4871 ogg=4738 missing=133
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=269 rpy=68 strings(strict=5616) tl_old=japanese:5632,russian:5632
+- labels=302 rpy=71 strings(strict=6227) tl_old=japanese:6246,russian:6246
 

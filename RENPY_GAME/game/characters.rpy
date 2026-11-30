@@ -125,3 +125,8 @@ define char_data = {
         "portrait_choice": "", "sprite_choice": "",
     },
 }
+
+# Part 10_2: new speaking roles (PROVISIONAL codes/colors, see WORKFLOW/reports/log.md)
+define ga = Character(_("Guard A"), color="#a0a0a0")
+define gb = Character(_("Guard B"), color="#a0a0a0")
+define nb = Character(_("Noble"), color="#b0a090")

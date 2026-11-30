@@ -49,3 +49,14 @@ translate japanese strings:
 # part 6_1: dispname 校内放送 (PROVISIONAL code `pa`)
     old "PA Announcement"
     new "校内放送"
+
+# part 10_2: new speaking roles
+    old "Guard A"
+    new "番兵Ａ"
+
+    old "Guard B"
+    new "番兵Ｂ"
+
+    old "Noble"
+    new "貴族"
+
