@@ -1825,3 +1825,157 @@ RU missing = 0; причина — сравнение числового `[voice
 `check_typography --chapter 6 --lang ru` → OK; SDK compile rc=0; повторная
 выгрузка 535 пар: missing JA/RU = 0. **RECORD.** §12 отчётов `ch6/{1,2,3,4}.md`,
 маркер S10. Коммит/удаления/интернет не использовались.
+
+## 2026-11-30 — глава 7: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Порт дошёл до главы 7; в `chapters/7/` была только заглушка
+`label ch7:`, перенесённая из главы 6. **CLASSIFY.** `CANDIDATE`.
+**INVESTIGATE.** `chapter_07_scenes0070-0081.txt`: 12 сцен (0070..0081),
+2014 физических строк, 477 `[voice N]`, уникальный `title()`.
+**DECIDE.** `PROVISIONAL` глава `7` ↔ `chapter_07`; резка: `7_1`=1–585
+(119 голосов, `→ next scene 73`), `7_2`=586–1087 (128, `→ next scene 76`),
+`7_3`=1088–1581 (124, `→ next scene 79`), `7_4`=1582–2014 (106, до конца
+главы). **DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL).
+**EDIT/RECHECK.** Профиль, план, задача `T20261130-031642-1c41` (10
+подзадач), заглушка `ch8` в `chapters/8/script-ch8_1.rpy` созданы.
+**RECORD.** Порт ведётся сразу по эталону `renpy-examples` + `AGENTS.md` §6,
+без последующего ретрофита; конец главы → `jump ch8`.
+
+## 2026-11-30 — часть 7_1: порт по эталону (S1, T20261130-031642-1c41)
+
+**DETECT.** Задача на порт части `7_1` (строки 1–585, 119 голосов); в каталоге
+`chapters/7/` была только заглушка `label ch7: return`. **CLASSIFY.** `CANDIDATE`
+(порт без ретрофита, сразу по `renpy-examples` + `AGENTS.md` §6).
+**INVESTIGATE.**JA-канон `chapter_07_scenes0070-0081.txt` строки 1–585, точные
+аргументы — `events_full/` (events 1..~1929). Вопреки формулировке задания
+«сцены 0070–0072`, `---- SCENE 0073 ----` начинается на строке 510: строгий
+диапазон 1–585 включает начало сцены 0073 до `→ next scene 73` (конец ветки
+`【選択肢】`). Канон и границы не менялись; расхождение зафиксировано в отчёте
+`ch7/1.md` §1. **DECIDE.** Порт по физическим строкам 1–585; 4 титра K=71..74;
+119 голосов; ветка choice 2 «闇討ち?» портируется здесь, остальные — в 7_2.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL).
+**EDIT.** `script-ch7_1.rpy` (заглушка заменена целиком), 8 файлов `tl/`,
+`voice_id_map.csv` (3113→3232), 119 `.ogg`, заглушка `script-ch7_2.rpy`,
+отчёт `ch7/1.md`, `translation_plan.md`. **RECHECK.** `check_project` → OK;
+`check_renpy_syntax --chapter 7` → OK; typography ru|en|ja → OK;
+`check_placeholders`/`check_assets` → OK; `audio_converter check` → 3232/3232;
+SDK compile rc=0;JA-сверка 157/157, голосов 119/119, E11=0. **RECORD.**
+PROVISIONAL: символические `bgma12`/`bgmb06`/`bgma15`, SE `seb20`/`seb37`/
+`seb30`/`seb24`, PROVISIONAL-теги спрайтов из `SET`, обращения `-сан`
+(`Saito-san`, `Éléonore-san`), `生徒会長` = «президент учсовета», оговорка
+`マザラン彗星` → «комета Магелана», заголовок части, заглушка `7_2`.
+OPEN/DEFERRED: `image_id_map.csv` (`filename`), реальные SE-алиасы, режим после
+главы 7, ветки choice 2 в 7_2. `omission_precheck` (197 `FULL`) —
+FALSE_POSITIVE: утилита удваивает счёт, читая два JA-файла (316 = 158×2).
+Git-коммит, удаления и интернет не использовались.
+
+
+## 2026-11-30 — часть 7_2: порт по эталону (S2, T20261130-031642-1c41)
+
+**DETECT.** Порт дошёл до части `7_2` (строки 586–1087, 128 голосов); в
+`chapters/7/` была только объявленная заглушка `label ch7_2: return`.
+**CLASSIFY.** `CANDIDATE` (порт без ретрофита, сразу по `renpy-examples` +
+`AGENTS.md` §6). **INVESTIGATE.** JA-канон `chapter_07_scenes0070-0081.txt`
+строки 586–1087 (ветки 0073 «土下座？/色仕掛け？», сцены 0074–0076), точные
+аргументы — `events_full/` (events ~1930–3687). Граница 1087 — `→ next scene 76`
+(`goto *sel_join` сцены 0076); строка 1088 (ветка 3) не захвачена. Симпатия
+сверена по коду: `riz -10`/`tndl(-80)` (1957/1961, 2062/2066), `sie -10` (2079),
+`riz +10`/`tndl(80)` (3474/3478). **DECIDE.** Порт по физическим строкам
+586–1087; 128 голосов; продолжение `choice_result` из 7_1; 3 титра K=75..77;
+имена голосов `ch7.2_<spk>_<NNN>` (по `AGENTS.md` §3 и образцу `ch6.2_…`,
+formula задания `ch7.<spk>_<NNN>` — сокращённая); `【移動】` → `sprite_choice` с
+4 return-лейблами; `【選択肢】` → `menu`/`choice76_result`, ветка 3 → 7_3;
+`*sel_join` → `jump ch7_3`. **DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL).
+**EDIT.** `script-ch7_2.rpy` (заглушка заменена целиком), 8 файлов `tl/`,
+`voice_id_map.csv` (3232→3360), 128 `.ogg`, заглушка `script-ch7_3.rpy`,
+отчёт `ch7/2.md`, `translation_plan.md`. **RECHECK.** `check_project` → OK;
+`check_renpy_syntax --chapter 7` → OK; typography ru|en|ja → OK;
+`check_placeholders`/`check_assets` → OK; `audio_converter check` → 3360/3360;
+SDK compile rc=0; JA-сверка 157/157, голосов 128/128, E11=0; теги спрайтов —
+0 служебных/латинских. **RECORD.** PROVISIONAL: символические BGM
+`bgma19`/`bgma13`/`bgma17`/`bgm28`, PROVISIONAL-теги спрайтов из `SET`,
+заголовок, `ちびルイズ` → «маленькая Луиза», `生徒会長` → «президент учсовета»,
+`-сан` (Сайто-сан), каламбур `さ・い・て・い` → «са-и-тэ-и», `萌える` → «таю»,
+overlay K=75..77, `ch7.2_…`, заглушка `7_3`, цели `【移動】` сцен 78–81.
+OPEN/DEFERRED: `image_id_map.csv` (`filename`), реальные SE-алиасы, режим после
+главы 7, аудиты A/B/C+Analyzer по главе 7 — по решению оркестратора.
+**Сигналы:** `ERROR` — пропущенный mid-scene `play music bgm28` (исправлен, diff
+генератор↔скрипт = 0); `ERROR` — отсутствовавшая заглушка `ch7_3` (создана,
+E7 закрыт); `CANDIDATE` — ручная правка спрайтов у 937–942 отменена
+сверкой с SET (`PRESERVED — JA`); RU-правки `ch7_2_n007`/`ch7_2_n022` — `FIXED`.
+Git-коммит, удаления, JA-правки и интернет не использовались.
+
+## 2026-11-30 — порт части 7_3 (субагент S3, T20261130-031642-1c41)
+
+**DETECT.** Часть `script-ch7_3.rpy` была пустой заглушкой (`label ch7_3: return`),
+хотя канон `chapter_07_scenes0070-0081.txt` содержит строки 1088–1581 с 124 голосами.
+**CLASSIFY.** `CANDIDATE` (порт по эталону `renpy-examples` + `AGENTS.md` §6 без
+ретрофита). **INVESTIGATE.** Граница 1581 — `→ next scene 79` (`goto *sel_join`
+сцены 0079); строка 1582 не захвачена. Точные аргументы — `events_full/` events
+3688–5458: `riz -10/tndl(-80)` (3753/3757), `riz +10` (4728), `riz -10/tndl(-80)`
+(4965/4969), `riz +10/tndl(80)` (5058/5062), `sie +10` (5321), `sie -10/tndl(80)`
+(5443/5447). **DECIDE.** Порт строк 1088–1581; ветка 3 сцены 0076 продолжает
+`choice76_result == "dance"` из 7_2 линейно; сцена 0078 — `menu` + `choice78_result`
+с merge-лейблом `ch7_3_s78_join`; сцена 0079 — `menu` + `choice79_result`, ветка 1
+портирована, ветки 2/3 → 7_4; титры K=78..80; имена голосов `ch7.3_<spk>_<NNN>`;
+конец `jump ch7_4`. **DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL).
+**EDIT.** `script-ch7_3.rpy` (заглушка заменена целиком), 8 файлов `tl/`,
+`voice_id_map.csv` (3360→3484), 124 `.ogg`, заглушка `script-ch7_4.rpy`,
+отчёт `ch7/3.md`, `translation_plan.md`. **RECHECK.** `check_project` → OK;
+`check_renpy_syntax --chapter 7` → OK; typography ru|en|ja → OK;
+`check_placeholders`/`check_assets` → OK; `audio_converter check` → 3484/3484;
+SDK compile rc=0; JA-сверка 154/154, голосов 124/124, E11=0; 140 вызовов
+`show_sprites` — 0 служебных/латинских первых токенов. **RECORD.** PROVISIONAL:
+BGM `bgmb25`/`bgm04`/`bgm05`/`bgma20`, SE `seb24`/`seb17`/`seb20`, CG `ev36`/
+`BGB21C`, теги спрайтов из `SET`, заголовок «Looking for a Shooting Star»,
+`生徒会長`/«президент учсовета», `-сан`, `サーイートー`, `ボウサイ`,
+overlay K=78..80, `ch7.3_…`, заглушка `7_4`, перенос веток 2/3 сцены 0079.
+OPEN/DEFERRED: `image_id_map.csv` (`filename`), реальные алиасы SE, режим после
+главы 7, аудиты A/B/C + Analyzer по главе 7 — по решению оркестратора.
+**Сигналы:** `ERROR` — отсутствие заглушки `ch7_4` (создана, E7 закрыт);
+`ERROR` — неверный отступ `jump ...s78_join` в генераторе (исправлен до записи,
+`elif` восстановлен); `ERROR`/`FIXED` — RU `n075` «казнят» → «убьют» по JA
+`命まで取られる`; `CANDIDATE`/`FIXED` — RU `n096` «не противна» по JA `嫌いじゃない`,
+EN/RU `n083` «channeled it all into confidence» по JA `回ってる`;
+`CANDIDATE`/`PASS` — теги спрайтов (0 нарушений). Git-коммит, удаления,
+JA-правки и интернет не использовались.
+
+## 2026-11-30 — порт части 7_4 (субагент S4, T20261130-031642-1c41)
+
+**DETECT.** `script-ch7_4.rpy` был заглушкой (`label ch7_4: return`), хотя канон
+`chapter_07_scenes0070-0081.txt` содержит строки 1582–2014 с 106 голосами.
+**CLASSIFY.** `CANDIDATE`: порт финальной части прямо по эталону `renpy-examples`
+и `AGENTS.md` §6, без последующего ретрофита. **INVESTIGATE.** Границы 1582–2014 —
+ветки 2/3 сцены 0079 (`choice79_result == costume/naughty` из 7_3), сцены
+0080/0081 до конца файла; 106 `[voice N]`, 6 реплик `‥‥‥‥。` без голоса,
+0 `【移動】`. Точные аргументы `events_full`: `sie +10`/`tndl(-80)` (5546/5550),
+`tav +10` (5856), `tav -10`/`tndl(80)` (6096/6100), `tav +10`/`tndl(-80)`
+(6375/6379), `ere +5` (6618), `ere -10`/`tndl(80)` (6885/6889),
+`ere +10`/`tndl(-80)` (6943/6947). **DECIDE.** Заглушка заменена целиком:
+`label ch7_4` → merge `ch7_4_s79_join` → сцена 0080 → `menu`/`choice80_result`
+с merge `ch7_4_s80_join` → сцена 0081 → `menu`/`choice81_result` → merge
+`ch7_4_s81_join` → `jump ch8` (дубля `label ch8` не создано). Титры K=81/82,
+имена голосов `ch7.4_<spk>_<NNN>` (Continuation), inline-теги `{#ch7_4_*}`
+по прямому указанию задания (в 7_1–7_3 применялся `{tag}` — расхождение
+конвенции зафиксировано; обе формы проходят проверки).
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL). **EDIT.**
+`script-ch7_4.rpy`, 8 файлов `tl/`, `voice_id_map.csv` (3484→3590), 106 `.ogg`,
+отчёт `ch7/4.md`, `translation_plan.md`. **RECHECK.** `check_project` → OK
+(errors=0, warnings=3 — исторические W2/W5); `check_renpy_syntax --chapter 7`
+→ OK; typography ru|en|ja → OK; placeholders/assets → OK; `audio_converter check`
+→ 3590/3590, `RESULT: OK` (2 исторических предупреждения: нестандартные имена
+`ch1.*` и неразобранные `.gitkeep`/`README.md`); SDK compile rc=0,
+parse_errors=0; JA-сверка 160/160; голосов 106/106; 477/477 голосов главы;
+117 вызовов `show_sprites` — 0 служебных/латинских первых токенов; E11=0;
+overlay K глобально 82/82 уникальны. **RECORD.** PROVISIONAL: BGM `bgm07`/
+`bgmb11`, SE `seb37`/`seb36`/`seb20`, теги спрайтов из `SET`, заголовок,
+`ボウサイ`, `-сан` (Сайто-сан), overlay K=81/82, `ch7.4_…`, inline `{#tag}`,
+ветки 2/3 сцены 0079 и результат-лейблы сцен 0080/0081. OPEN/DEFERRED:
+`image_id_map.csv` (`filename`), реальные SE-алиасы, аудиты A/B/C+Analyzer по
+главе 7 — по решению оркестратора. **Сигналы:** `FALSE POSITIVE` —
+`omission_precheck` дал 154 кандидата (24 строки 1526–1581 канонического файла
+и 130 строк дублирующего `chapter_07_bk3b.txt`); в границах 1582–2014 истинного
+пропуска 0, `PRESERVED — FUNCTIONAL`; `ERROR`/`FIXED` — RU `n020` «Хозяин»
+→ «Хозяйка» (реплика Луизы о себе как о ご主人様, согласование по JA);
+`CANDIDATE`/`PASS` — теги спрайтов (0 нарушений). Git-коммит, удаления,
+JA-правки и интернет не использовались.

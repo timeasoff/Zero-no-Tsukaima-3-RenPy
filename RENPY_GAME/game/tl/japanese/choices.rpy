@@ -377,3 +377,65 @@ translate japanese strings:
     new "色気で"
     old "With eloquence{#ch6_4_c06}"
     new "弁舌で"
+
+
+
+
+
+# part 7_1 (canonical JA lines 1-585, scenes 0070-0073 branch 1)
+    old "The principal.{ch7_1_c01}"
+    new "理事長だ"
+    old "A teacher.{ch7_1_c02}"
+    new "教師だ"
+    old "A student.{ch7_1_c03}"
+    new "生徒だ"
+    old "An ambush?{ch7_1_c04}"
+    new "闇討ち？"
+    old "Groveling?{ch7_1_c05}"
+    new "土下座？"
+    old "Seduction?{ch7_1_c06}"
+    new "色仕掛け？"
+
+# part 7_2 (canonical JA lines 586-1087, scenes 0073 branches-0076)
+    old "Roof{ch7_2_m01}"
+    new "屋上"
+    old "Classroom{ch7_2_m02}"
+    new "教室"
+    old "Library{ch7_2_m03}"
+    new "図書室"
+    old "Student Council Room{ch7_2_m04}"
+    new "生徒会室"
+    old "That's a bit harsh, isn't it?{ch7_2_c01}"
+    new "それはひどいんじゃないかな"
+    old "Come on, just this once{ch7_2_c02}"
+    new "まあそこを何とか"
+    old "How about dancing with me instead?{ch7_2_c03}"
+    new "それより僕と踊りませんか"
+
+# part 7_3 (canonical JA lines 1088-1581, scenes 0076 branch-0079)
+    old "She's got a plan{ch7_3_c01}"
+    new "策だ"
+    old "It's her chest{ch7_3_c02}"
+    new "胸だ"
+    old "It's love{ch7_3_c03}"
+    new "愛だ"
+    old "It's a drill to protect yourself from disasters{ch7_3_c04}"
+    new "災害から身を守る訓練だよ"
+    old "It's a costume party{ch7_3_c05}"
+    new "仮装パーティーのことさ"
+    old "It's something naughty{ch7_3_c06}"
+    new "エッチなことだよ"
+
+# part 7_4 (canonical JA lines 1582-2014, scenes 0079 branches-0081)
+    old "On top of the bookshelf!{#ch7_4_c01}"
+    new "本棚の上だ！"
+    old "Inside the checkout counter!{#ch7_4_c02}"
+    new "カウンターの中だ！"
+    old "In the closed stacks!{#ch7_4_c03}"
+    new "書庫だ！"
+    old "I got the wrong room.{#ch7_4_c04}"
+    new "部屋を間違えました"
+    old "No, it's not that I have any particular business.{#ch7_4_c05}"
+    new "いえ、特に用というわけでは"
+    old "I came to see you.{#ch7_4_c06}"
+    new "貴女に会いに来ました"

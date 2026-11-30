@@ -196,3 +196,39 @@ translate japanese strings:
     new "『生徒会長によろしく！』"
     old "Say Hello to the Student Council President!{#ch6_4_s02}"
     new "『生徒会長によろしく！』"
+
+
+
+
+
+# part 7_1 (canonical JA lines 1-585, scenes 0070-0073 branch 1)
+    old "Looking for a Shooting Star{ch7_1_s01}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{ch7_1_s02}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{ch7_1_s03}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{ch7_1_s04}"
+    new "『流れ星を探して』"
+
+# part 7_2 (canonical JA lines 586-1087, scenes 0073 branches-0076)
+    old "Looking for a Shooting Star{ch7_2_s01}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{ch7_2_s02}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{ch7_2_s03}"
+    new "『流れ星を探して』"
+
+# part 7_3 (canonical JA lines 1088-1581, scenes 0076 branch-0079)
+    old "Looking for a Shooting Star{ch7_3_s01}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{ch7_3_s02}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{ch7_3_s03}"
+    new "『流れ星を探して』"
+
+# part 7_4 (canonical JA lines 1582-2014, scenes 0079 branches-0081)
+    old "Looking for a Shooting Star{#ch7_4_s01}"
+    new "『流れ星を探して』"
+    old "Looking for a Shooting Star{#ch7_4_s02}"
+    new "『流れ星を探して』"

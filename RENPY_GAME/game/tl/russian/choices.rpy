@@ -377,3 +377,65 @@ translate russian strings:
     new "Обаянием"
     old "With eloquence{#ch6_4_c06}"
     new "Красноречием"
+
+
+
+
+
+# part 7_1 (canonical JA lines 1-585, scenes 0070-0073 branch 1)
+    old "The principal.{ch7_1_c01}"
+    new "Директор."
+    old "A teacher.{ch7_1_c02}"
+    new "Учительница."
+    old "A student.{ch7_1_c03}"
+    new "Ученица."
+    old "An ambush?{ch7_1_c04}"
+    new "Засада?"
+    old "Groveling?{ch7_1_c05}"
+    new "Поклон?"
+    old "Seduction?{ch7_1_c06}"
+    new "Соблазнение?"
+
+# part 7_2 (canonical JA lines 586-1087, scenes 0073 branches-0076)
+    old "Roof{ch7_2_m01}"
+    new "Крыша"
+    old "Classroom{ch7_2_m02}"
+    new "Класс"
+    old "Library{ch7_2_m03}"
+    new "Библиотека"
+    old "Student Council Room{ch7_2_m04}"
+    new "Комната учсовета"
+    old "That's a bit harsh, isn't it?{ch7_2_c01}"
+    new "Это немного жестоко, не правда ли?"
+    old "Come on, just this once{ch7_2_c02}"
+    new "Ну давай же, ну пожалуйста"
+    old "How about dancing with me instead?{ch7_2_c03}"
+    new "А не потанцевать ли тебе со мной?"
+
+# part 7_3 (canonical JA lines 1088-1581, scenes 0076 branch-0079)
+    old "She's got a plan{ch7_3_c01}"
+    new "У неё есть план"
+    old "It's her chest{ch7_3_c02}"
+    new "Дело в груди"
+    old "It's love{ch7_3_c03}"
+    new "Это любовь"
+    old "It's a drill to protect yourself from disasters{ch7_3_c04}"
+    new "Это тренировка, как защищаться от бедствий"
+    old "It's a costume party{ch7_3_c05}"
+    new "Речь о костюмированной вечеринке"
+    old "It's something naughty{ch7_3_c06}"
+    new "Это непристойность"
+
+# part 7_4 (canonical JA lines 1582-2014, scenes 0079 branches-0081)
+    old "On top of the bookshelf!{#ch7_4_c01}"
+    new "Наверху книжной полки!"
+    old "Inside the checkout counter!{#ch7_4_c02}"
+    new "Внутри стойки выдачи!"
+    old "In the closed stacks!{#ch7_4_c03}"
+    new "В хранилище книг!"
+    old "I got the wrong room.{#ch7_4_c04}"
+    new "Я перепутал комнату."
+    old "No, it's not that I have any particular business.{#ch7_4_c05}"
+    new "Нет, у меня нет особого дела."
+    old "I came to see you.{#ch7_4_c06}"
+    new "Я пришёл повидаться с вами."

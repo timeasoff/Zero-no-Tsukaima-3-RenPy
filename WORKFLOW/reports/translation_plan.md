@@ -194,6 +194,44 @@ check_project / syntax / typography ru|en|ja / compile зелёные; reachabil
 переоткрывались; check_project / syntax / typography ru / compile зелёные.
 Статус частей 6_1–6_4 остаётся ✅.
 
+### Глава 7 (`PROVISIONAL` ↔ источник `chapter_07`, сцены 70..81)
+
+- [x] `7_1` ✅ EN/JA/RU · 119/119 голосов + ogg (манифест 3232) · 157 пар `old/new`
+      на язык · отчёт `ch7/1.md` · check/syntax/typography ru|en|ja/compile зелёные;
+      PROVISIONAL: символические BGM/SE и теги спрайтов из `SET`, титры K=71..74,
+      `-сан`/`生徒会長`/оговорка `マザラン`, заглушка `7_2` под замену; ветки
+      «土下座？/色仕掛け？」 → 7_2 через `choice_result`. Граница 585 захватывает
+      начало сцены 0073 (конец ветки choice) — зафиксировано в журнале
+- [x] `7_2` ✅ EN/JA/RU · 128/128 голосов + ogg (манифест 3360) · 157 пар `old/new`
+      на язык · отчёт `ch7/2.md` · check/syntax/typography ru|en|ja/compile зелёные;
+      PROVISIONAL: символические BGM (`bgma19`/`bgma13`/`bgma17`/`bgm28`) и теги
+      спрайтов из `SET`, титры K=75..77, имена `ch7.2_<spk>_<NNN>`, `ちびルイズ`,
+      `生徒会長`, `-сан`, каламбур `さ・い・て・い`, заглушка `7_3`; ветки 7_1
+      «土下座？/色仕掛け？」 продолжены через `choice_result`, `【移動】`×4 → 4
+      return-лейбла, `【選択肢】`×3 → `menu` + ветки 1–2 здесь, ветка 3 → 7_3
+- [x] `7_3` ✅ EN/JA/RU · 124/124 голосов + ogg (манифест 3484) · 154 пары `old/new`
+      на язык · отчёт `ch7/3.md` · check/syntax/typography ru|en|ja/compile зелёные;
+      PROVISIONAL: символические BGM/SE/CG и теги спрайтов из `SET`, титры K=78..80,
+      имена `ch7.3_<spk>_<NNN>`, `生徒会長`, `-сан`, `サーイートー`, `ボウサイ`,
+      заглушка `7_4`; ветка 3 сцены 0076 (`choice76_result == "dance"`) продолжена,
+      `【選択肢】`×6 → 2 `menu`, ветки 2/3 сцены 0079 → 7_4 через `choice79_result`
+- [x] `7_4` ✅ EN/JA/RU · 106/106 голосов + ogg (манифест 3590) · 160 пар `old/new`
+      на язык · отчёт `ch7/4.md` · check/syntax/typography ru|en|ja/compile зелёные;
+      PROVISIONAL: символические BGM `bgm07`/`bgmb11`, SE `seb37`/`seb36`/`seb20`,
+      теги спрайтов из `SET`, титры K=81/82, имена `ch7.4_<spk>_<NNN>`, `ボウサイ`,
+      `-сан`, inline `{#tag}`; ветки 2/3 сцены 0079 закрыты через `choice79_result`,
+      `【選択肢】`×6 → 2 `menu` + merge-лейблы; конец главы → `jump ch8`.
+      Заглушка `7_4` заменена целиком, заглушек в главе 7 не осталось
+
+**Итог главы 7:** 477/477 голосов с `.ogg`, 4 отчёта (`ch7/{1,2,3,4}.md`),
+628 пар `old/new` на язык (157+157+154+160), цепочка
+`ch7 → ch7_2 → ch7_3 → ch7_4 → ch8`; overlay K=71..82;
+check_project / syntax / typography ru|en|ja / placeholders / assets / compile
+зелёные; reachability всех 477 голосов — OK; `audio_converter check`
+3590/3590. OPEN/DEFERRED: заполнить `filename` в `image_id_map.csv`, реальные
+SE-алиасы, аудиты A/B/C + Analyzer по главе 7 — по решению оркестратора.
+Git-коммит/удаления по запрету задания не выполнялись.
+
 ### Остальные
 
 - [ ] глава N: EN / JA / RU / голоса / TL-пары / аудиты / отчёт
