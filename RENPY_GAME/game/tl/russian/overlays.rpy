@@ -400,3 +400,15 @@ translate russian strings:
     new "Принцесса, которая никогда не смеётся"
     old "The Princess Who Never Laughs{#ch11_4_s004}"
     new "Принцесса, которая никогда не смеётся"
+
+# part 12_1 (canonical JA source chapter_12 lines 1-578)
+    old "The Moon's Blood and the Castle{#ch12_1_s001}"
+    new "Кровь Луны и замок{#ch12_1_s001}"
+    old "The Moon's Blood and the Castle{#ch12_1_s002}"
+    new "Кровь Луны и замок{#ch12_1_s002}"
+    old "The Moon's Blood and the Castle{#ch12_1_s003}"
+    new "Кровь Луны и замок{#ch12_1_s003}"
+    old "The Moon's Blood and the Castle{#ch12_1_s004}"
+    new "Кровь Луны и замок{#ch12_1_s004}"
+    old "The Moon's Blood and the Castle{#ch12_1_s005}"
+    new "Кровь Луны и замок{#ch12_1_s005}"

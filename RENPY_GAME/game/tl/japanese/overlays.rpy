@@ -400,3 +400,15 @@ translate japanese strings:
     new "『笑わないお姫様』"
     old "The Princess Who Never Laughs{#ch11_4_s004}"
     new "『笑わないお姫様』"
+
+# part 12_1 (canonical JA source chapter_12 lines 1-578)
+    old "The Moon's Blood and the Castle{#ch12_1_s001}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_1_s002}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_1_s003}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_1_s004}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_1_s005}"
+    new "『月の血と城』"
