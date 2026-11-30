@@ -2236,3 +2236,151 @@ ru|en` OK (653/653), SDK `renpy … compile` rc=0. **RECORD.** Разделы 11
 маркер `WORKFLOW/reports/tasks/T20261130-052831-a560/S10.result.md`.
 OPEN без изменений: PROVISIONAL-ассеты, `-сан`, цундэрэ, режим после ch9.
 Git-коммит, удаления и интернет не использовались.
+
+## 2026-11-30 — глава 9: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Порт дошёл до главы 9; в `chapters/9/` была только заглушка
+`label ch9:`, перенесённая из главы 8. **CLASSIFY.** `CANDIDATE`.
+**INVESTIGATE.** `chapter_09_scenes0098-0111.txt`: 14 сцен (0098..0111),
+1706 физических строк, 367 `[voice N]`, уникальный `title()`. Перебор сильных
+границ показал, что ни 3, ни 4, ни 5 частей не попадают в окно 90–140
+одновременно; выбраны ближайшие границы с минимальным отклонением от 115.
+**DECIDE.** `PROVISIONAL` глава `9` ↔ `chapter_09`; резка: `9_1`=1–578
+(94 голоса, `→ next scene 104`), `9_2`=579–967 (95, `→ next scene 106`),
+`9_3`=968–1313 (88, `---- SCENE 0108 ----`), `9_4`=1314–1706 (90, до конца
+главы). **DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL).
+**EDIT/RECHECK.** Профиль, план, задача `T20261130-075049-7d13` (10
+подзадач), заглушка `ch10` созданы. **RECORD.** Порт сразу по эталону
+`renpy-examples` + `AGENTS.md` §6; конец главы → `jump ch10`.
+
+## 2026-11-30 — глава 9, часть 9_1: порт по эталону (S1, T20261130-075049-7d13)
+
+**DETECT.** `RENPY_GAME/game/chapters/9/script-ch9_1.rpy` содержал только
+заглушку `label ch9:`; манифест голосов — 4096 записей. **CLASSIFY.**
+`CANDIDATE` (пропуск порта). **INVESTIGATE.** JA-канон
+`chapter_09_scenes0098-0111.txt:1–578` (сцены 0098–0103, 94 `[voice N]`),
+точные аргументы — `events_full` (SCENE 0098…0103, строки 1–1906):
+`like_anl +10`, `like_cat +5`, `like_riz ±10`, `ツンデレパラメータ ±80`,
+CHOICE ×3 (`*sel1_1..3` → `*sel_join`), MAPDEST ×4 (`bk4a_m00..m03` → сцены
+108–111). **COMPARE.** Образцы: `renpy-examples` references + full_port ZnT1,
+`PORT_ETALON_RETROFIT.md`, отчёты `ch8/{1,3}.md` и `ch8/move_fix.md`.
+Порядок операторов: fx → sprites → voice → реплика → menu → jump.
+**DECIDE.** `PROVISIONAL`: символические BGM/SE/BG, теги спрайтов из `SET`
+(tagname + true-флаги без служебных), заголовок, K=99..103, return-лейблы
+`【移動】` до порта сцен 108–111. `RESOLVED`: JA `【好感度】riz -?` (строка 394)
+против точного `eval(exp="f.like_riz-=10")` в `events_full:1316` — значение
+−10, JA не правился. **DISPOSITION.** `ACCEPTABLE ADAPTATION` для PROVISIONAL;
+`FIXED` для найденных при генерации E4 и дубля `fade_fx` (подробности — раздел 7
+`WORKFLOW/reports/ch9/1.md`). **EDIT.** Заглушка 9_1 заменена целиком; создана
+заглушка `script-ch9_2.rpy`; добавлены 140 пар `old/new` на язык в `tl/` и 94
+пары в манифест (4096→4190); 94 `.STV → .wav → .ogg`. **RECHECK.**
+`check_project` OK (errors=0 warnings=3), `check_renpy_syntax --chapter 9` OK,
+`check_typography --chapter 9 --lang ru|en|ja` OK, placeholders/assets OK,
+`audio_converter check` 4190/4190 `RESULT: OK`, SDK compile rc=0; 94/94
+voice-id, 0 латинских/служебных токенов в тегах спрайтов. **RECORD.**
+`WORKFLOW/reports/ch9/1.md`, `WORKFLOW/reports/translation_plan.md`, маркер
+`WORKFLOW/reports/tasks/T20261130-075049-7d13/S1.result.md`. OPEN/DEFERRED:
+заполнение `filename`, реальные SE-алиасы, перенос сцен 108–111, аудиты A/B/C
+по главе 9 — по решению оркестратора. Git-коммит, удаления и интернет
+не использовались.
+
+---
+
+2026-11-30 — S2, задача `T20261130-075049-7d13`: порт части `9_2` (`script-ch9_2.rpy`,
+JA-источник `chapter_09_scenes0098-0111.txt` строки **579–967**, 95 голосов,
+сцены 0104–0106, конец `→ next scene 106` = `GOTO *sel_join`). **DETECT**
+(classification): границы заданы оркестратором; в источнике есть 3 `seladd`,
+пара `好感度 riz +`/`tundere 80` (точные значения из `events_full:3394/3398`),
+94 `[SPRITE]`, 3 `[TITLE]`, 2 `stop=2000`. **INVESTIGATE/COMPARE**: аргументы
+сверены с `events_full` (SCENE 0104–0106), эталонные сигнатуры — с
+`renpy-examples` и `PORT_ETALON_RETROFIT.md`. **PROVISIONAL RESOLUTION**:
+`riz` → `char_key="louise"` (по образцу 9_1); `ルイズ嬢` → Miss Louise /
+мадемуазель Луиза; символические BGM/SE/BG и PROVISIONAL-теги спрайтов без
+выдуманных `tK` и латинских кодов; ветки 2/3 и `*sel_join` за границей 967
+перенаправляются в 9_3. **EXECUTION/EDIT**: заглушка 9_2 заменена целиком
+(379 строк), добавлены 140 пар `old/new` на язык в `tl/`, 95 пар в манифест
+(4190→4285), 95 `.STV → .wav → .ogg`, создана явно помеченная заглушка
+`script-ch9_3.rpy`. **СИГНАЛЫ**: (1) 57/58 `ELLIPSIS` в check_typography ru/en —
+`ERROR`, ASCII `...` в таблице переводов → `FIXED` (`\.{3,}` → `…`), RECHECK OK;
+(2) `missing wav=95` — `ERROR`, дорожки не декодированы → `FIXED` батчем
+`stv_decode.py`, RECHECK 0; (3) `extra=3`/`JA mismatches=140` в первой версии
+`verify_9_2.py` — `FALSE POSITIVE` (дефект regex проверки), RECHECK 140/140;
+(4) `omission_precheck --chapter 9_2`: 219 FULL, все ссылки line≥969 —
+`FALSE POSITIVE` (пречек сканирует всю сцену 106 вне границы части), OPEN → 9_3.
+**RECHECK**: `check_project` OK (errors=0 warnings=3), `check_renpy_syntax
+--chapter 9` OK, typography ru|en|ja OK, placeholders/assets OK,
+`audio_converter check` 4285/4285 `RESULT: OK`, SDK compile rc=0, 95/95
+voice-id, 0 латинских/служебных токенов, JA-new 140/140 дословно. **RECORD**:
+`WORKFLOW/reports/ch9/2.md`, `WORKFLOW/reports/translation_plan.md`, маркер
+`WORKFLOW/reports/tasks/T20261130-075049-7d13/S2.result.md`. OPEN/DEFERRED:
+ветки `*sel1_2`/`*sel1_3` и `*sel_join` (968+), заполнение `filename`, реальные
+алиасы SE, аудиты A/B/C по главе 9 — по решению оркестратора. Git-коммит,
+удаления и интернет не использовались.
+
+2026-11-30 — S3, задача `T20261130-075049-7d13`: порт части `9_3` (`script-ch9_3.rpy`,
+JA-источник `chapter_09_scenes0098-0111.txt` строки **968–1313**, 88 голосов,
+ветки 2/3 сцены 0106, `*sel_join`, сцена 0107, конец `---- SCENE 0108 ----` —
+строку 1314 не захватывать). **DETECT**: границы заданы оркестратором; в
+источнике 2 `[SPRITE]`-ветки, 2 `【好感度】` ветки 3, CG-серии `ev39*`, 1 `[TITLE]`,
+62 уникальных voice id (часть повторяется в сцене 0107). **INVESTIGATE/COMPARE**:
+аргументы сверены с `events_full` (3410–3457: `f.like_riz-=10` при 3441,
+`ツンデレパラメータ(param="-80")` при 3445), сигнатуры — с `renpy-examples` и
+`PORT_ETALON_RETROFIT.md`. **PROVISIONAL RESOLUTION**: ветки 2/3 продолжены
+через сохранённый `choice_result` (`c2`/`c3`) без правки 9_2, `*sel_join` идёт
+общей линией; `riz` → `char_key="louise"`; CG `fade_fx`→`dissolve_fx` `type="cg"`;
+символические CG/BGM/BG и PROVISIONAL-теги спрайтов без выдуманных `tK` и
+латинских кодов; `好き` → «like»/«любить» по образцу 9_2. **EXECUTION/EDIT**:
+заглушка 9_3 заменена целиком (322 строки), добавлены 109 пар `old/new` на язык
+в `tl/` с inline `{#ch9_3_*}`, 88 пар в манифест (4285→4373), 62 `.STV → .wav`
+и 88 `.ogg`, создана явно помеченная заглушка `label ch9_4`. **СИГНАЛЫ**:
+(1) `missing wav=88` — `ERROR`, 62 id не декодированы → `FIXED` батчем
+`stv_decode.py`, RECHECK 0; (2) `omission_precheck --chapter 9_3`: 72 FULL,
+все ссылки line 911–966 вне границ 968–1313 — `FALSE POSITIVE` (артефакт
+сканирования всей сцены 106), `PRESERVED — FUNCTIONAL`; (3) перестановка тегов
+после speaker-based нумерации — `CANDIDATE` → `FALSE POSITIVE` дефекта TSV,
+`FIXED` перемаппингом 109 меток, RECHECK 109/109; (4) `bad_first_token` у
+`ルイズ`/`サイト` — `PASS`, `PRESERVED — JA`. **RECHECK**: `check_project` OK
+(errors=0 warnings=3 info=5, overlayK=107), `check_renpy_syntax --chapter 9` OK,
+typography ru|en|ja OK, placeholders/assets OK, `audio_converter check`
+4373/4373 `RESULT: OK`, SDK compile rc=0, 88/88 voice-id, 0 латинских/служебных
+токенов, JA-new 109/109 дословно. **RECORD**: `WORKFLOW/reports/ch9/3.md`,
+`WORKFLOW/reports/translation_plan.md`, маркер
+`WORKFLOW/reports/tasks/T20261130-075049-7d13/S3.result.md`. OPEN/DEFERRED:
+сцена 0108+ (9_4), заполнение `filename`, реальные алиасы SE, аудиты A/B/C по
+главе 9 — по решению оркестратора. Git-коммит, удаления и интернет не
+использовались.
+
+## 2026-11-30 — S4: порт части 9_4 (финал главы 9)
+
+Задача `T20261130-075049-7d13`, субагент S4. **ANALYSIS**: JA-канон
+`chapter_09_scenes0098-0111.txt` строки 1314–1706 (90 голосов, сцены 0108–0111),
+точные аргументы — `events_full:4741–6107`. **CLASSIFICATION**: 4 `【選択肢】`
+с `*sel1_1/*sel1_2/*sel1_3` и `*sel_join` в каждой сцене; `anl/sie/cat ±`,
+`tundere ±60/80`; BGM `bgm08/bgm05/bgmb10/bgm09`, SE `seb15`, 4 титра.
+**PROVISIONAL RESOLUTION**: `menu:` + `choice_result` (`c1/c2/c3`), ветки 1/2 →
+`jump sel_join_<scene>_ch9_4`, ветка 3 впадает в join после `else:`; точные
+значения симпатии/цундэрэ из `eval`/`ツンデレパラメータ` (JA даёт только знак);
+символические BGM/SE/BG и PROVISIONAL-теги спрайтов без выдуманных `tK` и
+латинских кодов; `使い魔さん` → «Familiar»/«фамильяр» по образцу 9_1,
+`サイトさ～ん` → «Saito-san!»/«Сайто-сан!» по `addresses.md`. **EXECUTION/EDIT**:
+создан `script-ch9_4.rpy` (410 строк, `ch9_4` → `jump ch10`), заглушка `ch9_4`
+удалена из 9_3, дубль `ch10` не создан; 120 пар `old/new` на язык с inline
+`{#ch9_4_*}`, 90 пар в манифест (4373→4463), 90 `.STV → .wav` и 90 `.ogg`.
+**СИГНАЛЫ**: (1) `omission_precheck --chapter 9_4`: 90 FULL — `CANDIDATE` →
+`FALSE POSITIVE`, `parse_ja_all()` отдаёт по две записи на `[voice N]` (`ch` +
+`talk()`), `ja_in_scope=180=2×90`, все 90 id в скрипте и в порядке JA,
+`PRESERVED — FUNCTIONAL`; (2) генератор сначала дал `play sound se` — `ERROR`,
+`FIXED` парсом `play=`, RECHECK `play sound seb15`; (3) генератор сначала
+потерял 4 голоса на строках `*sel_join` — `ERROR`, `FIXED` (лейблы эмитируются
+без `continue`), RECHECK 90/90; (4) `bad_first_token` у CJK-тегов — `PASS`,
+`PRESERVED — JA`. **RECHECK**: `check_project` OK (errors=0 warnings=3 info=5,
+labels=260, overlayK=111, voices=4463), `check_renpy_syntax --chapter 9` OK,
+typography ru|en|ja OK, placeholders/assets OK, `audio_converter check`
+4463/4463 `RESULT: OK`, SDK compile rc=0, 90/90 voice-id и 367/367 по главе,
+0 латинских/служебных токенов, JA-new 120/120 дословно. **RECORD**:
+`WORKFLOW/reports/ch9/4.md` с итоговой сводкой по главе 9,
+`WORKFLOW/reports/translation_plan.md` (9_4 и глава 9 → ✅), маркер
+`WORKFLOW/reports/tasks/T20261130-075049-7d13/S4.result.md`. OPEN/DEFERRED:
+заполнение `filename`, реальные алиасы SE, аудиты A/B/C + Analyzer по главе 9 —
+по решению оркестратора. Git-коммит, удаления, правки JA и интернет не
+использовались.

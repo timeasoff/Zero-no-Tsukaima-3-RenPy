@@ -267,6 +267,43 @@ Git-коммит/удаления по запрету задания не вып
       overlay K=83..98; reachability 506/506, `audio_converter check` 4096/4096;
       PROVISIONAL/DEFERRED — как в отчётах частей
 
+### Глава 9 (`PROVISIONAL` ↔ источник `chapter_09`, сцены 98..111)
+
+- [x] `9_1` ✅ EN/JA/RU · 94/94 голосов + ogg (манифест 4190) · 140 пар `old/new`
+      на язык · отчёт `ch9/1.md` · check/syntax/typography ru|en|ja/placeholders/assets/compile
+      зелёные; PROVISIONAL: теги спрайтов из `SET` (104 вызова, 0 латинских/служебных),
+      символические BGM `bgmb07/bgm27/bgm04/bgm17` и SE `seb37/seb36`, BG `stage`,
+      титры K=99..103, заголовок «The Girl I Met at the Ball»/«Девушка, встреченная
+      на балу», `【選択肢】`×3 → menu + 3 ветки с `update_sympathy(±10, louise)`/`tndl(±80)`,
+      `【好感度】` anl+10/cat+5, `【移動】`×4 → sprite_choice с return-лейблами;
+      заглушка `9_2` явно помечена
+- [x] `9_2` ✅ EN/JA/RU · 95/95 голосов + ogg (манифест 4285) · 140 пар `old/new`
+      на язык · отчёт `ch9/2.md` · check/syntax/typography ru|en|ja/placeholders/assets/
+      compile зелёные; PROVISIONAL: теги спрайтов из `SET` (94 показа, 0 латинских/
+      служебных), символические BGM `bgm15/bgma09/bgmb26`, BG `flblack`, титры
+      K=104..106, `【選択肢】`×3 → menu + ветка 1 с `update_sympathy(10, louise)`/
+      `tndl(80)`, `GOTO *sel_join` → `sel_join_ch9_2` → `jump ch9_3`;
+      заглушка `9_3` явно помечена
+- [x] `9_3` ✅ EN/JA/RU · 88/88 голосов + ogg (манифест 4373) · 109 пар `old/new`
+      на язык · отчёт `ch9/3.md` · check/syntax/typography ru|en|ja/placeholders/assets/
+      compile зелёные; PROVISIONAL: CG `ev39a/ev39c/ev39b/ev39`, BGM `bgmb07`,
+      BG `flblack`, теги спрайтов, титр K=107, ветки 2/3 `*sel1_2`/`*sel1_3` через
+      `choice_result` и `*sel_join` на базовом отступе, `【好感度】riz -?` →
+      `update_sympathy(-10, louise)` + `tndl(-80)` (точные значения из events_full);
+      заглушка `ch9_4` явно помечена
+- [x] `9_4` ✅ EN/JA/RU · 90/90 голосов + ogg (манифест 4463) · 120 пар `old/new`
+      на язык · отчёт `ch9/4.md` · check/syntax/typography ru|en|ja/placeholders/assets/
+      compile зелёные; PROVISIONAL: теги спрайтов из `SET` (88 показа, 0 латинских/
+      служебных), символические BGM `bgm08/bgm05/bgmb10/bgm09` и SE `seb15`, BG
+      `flblack`, титры K=108..111, `【選択肢】`×12 → 4 menu + 12 веток +
+      `sel_join_0108…0111_ch9_4`, `【好感度】` → 9 `update_sympathy` + 8 `tndl`
+      (значения из events_full); заглушка `ch9_4` удалена, конец главы → `jump ch10`;
+      omission_precheck 90 FULL — `FALSE POSITIVE` (дубли `ch`/`talk` в источнике)
+- [x] **Глава 9 целиком** ✅ все 4 части (94+95+88+90 = 367/367 голосов,
+      509 пар `old/new` на язык), цепочка `ch9 → ch9_2 → ch9_3 → ch9_4 → ch10`,
+      overlay K=99..111; reachability 367/367, `audio_converter check` 4463/4463;
+      PROVISIONAL/DEFERRED — как в отчётах частей
+
 ### Остальные
 
 - [ ] глава N: EN / JA / RU / голоса / TL-пары / аудиты / отчёт

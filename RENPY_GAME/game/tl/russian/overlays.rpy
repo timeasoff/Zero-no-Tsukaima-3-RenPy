@@ -272,3 +272,45 @@ translate russian strings:
     new "Одноклассники"
     old "Classmates{#ch8_4_s06}"
     new "Одноклассники"
+
+# part 9_1 (canonical JA lines 1-578, scenes 0098-0103)
+translate russian strings:
+    old "The Girl I Met at the Ball{ch9_1_s01}"
+    new "Девушка, встреченная на балу{ch9_1_s01}"
+    old "The Girl I Met at the Ball{ch9_1_s02}"
+    new "Девушка, встреченная на балу{ch9_1_s02}"
+    old "The Girl I Met at the Ball{ch9_1_s03}"
+    new "Девушка, встреченная на балу{ch9_1_s03}"
+    old "The Girl I Met at the Ball{ch9_1_s04}"
+    new "Девушка, встреченная на балу{ch9_1_s04}"
+    old "The Girl I Met at the Ball{ch9_1_s05}"
+    new "Девушка, встреченная на балу{ch9_1_s05}"
+
+
+
+
+# part 9_2 (canonical JA lines 579-967, scenes 0104-0106)
+translate russian strings:
+    old "The Girl I Met at the Ball{ch9_2_s01}"
+    new "Девушка, встреченная на балу{ch9_2_s01}"
+    old "The Girl I Met at the Ball{ch9_2_s02}"
+    new "Девушка, встреченная на балу{ch9_2_s02}"
+    old "The Girl I Met at the Ball{ch9_2_s03}"
+    new "Девушка, встреченная на балу{ch9_2_s03}"
+
+# part 9_3 (canonical JA lines 968-1313, scenes 0106-0107)
+translate russian strings:
+    old "The Girl I Met at the Ball{#ch9_3_s01}"
+    new "Девушка, встреченная на балу"
+
+
+# part 9_4 (canonical JA lines 1314-1706, scenes 0108-0111)
+translate russian strings:
+    old "The Girl I Met at the Ball{#ch9_4_s01}"
+    new "Девушка, встреченная на балу"
+    old "The Girl I Met at the Ball{#ch9_4_s02}"
+    new "Девушка, встреченная на балу"
+    old "The Girl I Met at the Ball{#ch9_4_s03}"
+    new "Девушка, встреченная на балу"
+    old "The Girl I Met at the Ball{#ch9_4_s04}"
+    new "Девушка, встреченная на балу"

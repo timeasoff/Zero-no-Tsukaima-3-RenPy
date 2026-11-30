@@ -497,3 +497,60 @@ translate russian strings:
     new "Мы не то чтобы ссорились"
     old "We're lovey-dovey{#ch8_4_c12}"
     new "Мы влюблены друг в друга"
+
+# part 9_1 (canonical JA lines 1-578, scenes 0098-0103)
+translate russian strings:
+    old "Nice to meet you. I'm Saito.{ch9_1_c01}"
+    new "Приятно познакомиться. Я Сайто.{ch9_1_c01}"
+    old "Nice to meet you. Saito—the nobleman.{ch9_1_c02}"
+    new "Приятно познакомиться. Сайто — дворянин.{ch9_1_c02}"
+    old "Nice to meet you. Saito—the commoner.{ch9_1_c03}"
+    new "Приятно познакомиться. Сайто — простолюдин.{ch9_1_c03}"
+    old "Ballroom{ch9_1_m01}"
+    new "Бальный зал{ch9_1_m01}"
+    old "Lounge{ch9_1_m02}"
+    new "Гостиная{ch9_1_m02}"
+    old "Lounge{ch9_1_m03}"
+    new "Гостиная{ch9_1_m03}"
+    old "Corridor{ch9_1_m04}"
+    new "Коридор{ch9_1_m04}"
+
+
+
+
+# part 9_2 (canonical JA lines 579-967, scenes 0104-0106)
+translate russian strings:
+    old "Do you like me?{ch9_2_c01}"
+    new "Ты любишь меня?{ch9_2_c01}"
+    old "Do you hate me?{ch9_2_c02}"
+    new "Ты ненавидишь меня?{ch9_2_c02}"
+    old "Is there someone else you like?{ch9_2_c03}"
+    new "Есть кто-то другой, кого ты любишь?{ch9_2_c03}"
+
+
+# part 9_4 (canonical JA lines 1314-1706, scenes 0108-0111)
+translate russian strings:
+    old "Where did you hear that?{#ch9_4_c01}"
+    new "Где вы это слышали?"
+    old "It's no big deal.{#ch9_4_c02}"
+    new "Это пустяки."
+    old "It was a fixed match.{#ch9_4_c03}"
+    new "Это был договорной матч."
+    old "Why are you hugging me!?{#ch9_4_c04}"
+    new "Почему ты меня обнимаешь?!"
+    old "Quit joking around!{#ch9_4_c05}"
+    new "Прекрати шутить!"
+    old "Hug me some more!{#ch9_4_c06}"
+    new "Обними меня ещё!"
+    old "I'm sorry.{#ch9_4_c07}"
+    new "Простите."
+    old "May I stare at you some more?{#ch9_4_c08}"
+    new "Можно я буду смотреть на тебя ещё?"
+    old "I was entranced.{#ch9_4_c09}"
+    new "Я не мог отвести взгляд."
+    old "Are you just being mean?{#ch9_4_c10}"
+    new "Ты просто злой?"
+    old "Could Guiche be the one who likes her?{#ch9_4_c11}"
+    new "Может, Гиш её любит?"
+    old "Do you have a fiancée or something?{#ch9_4_c12}"
+    new "У тебя есть невеста или кто?"

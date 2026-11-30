@@ -497,3 +497,60 @@ translate japanese strings:
     new "別にケンカというわけじゃ"
     old "We're lovey-dovey{#ch8_4_c12}"
     new "ラブラブだよ"
+
+# part 9_1 (canonical JA lines 1-578, scenes 0098-0103)
+translate japanese strings:
+    old "Nice to meet you. I'm Saito.{ch9_1_c01}"
+    new "初めまして、サイトです"
+    old "Nice to meet you. Saito—the nobleman.{ch9_1_c02}"
+    new "初めまして、貴族のサイトです"
+    old "Nice to meet you. Saito—the commoner.{ch9_1_c03}"
+    new "初めまして、平民のサイトです"
+    old "Ballroom{ch9_1_m01}"
+    new "ダンスホール"
+    old "Lounge{ch9_1_m02}"
+    new "休憩室"
+    old "Lounge{ch9_1_m03}"
+    new "休憩室"
+    old "Corridor{ch9_1_m04}"
+    new "廊下"
+
+
+
+
+# part 9_2 (canonical JA lines 579-967, scenes 0104-0106)
+translate japanese strings:
+    old "Do you like me?{ch9_2_c01}"
+    new "俺のことが好きか？"
+    old "Do you hate me?{ch9_2_c02}"
+    new "俺のことが嫌いか？"
+    old "Is there someone else you like?{ch9_2_c03}"
+    new "他に好きな人がいるのか？"
+
+
+# part 9_4 (canonical JA lines 1314-1706, scenes 0108-0111)
+translate japanese strings:
+    old "Where did you hear that?{#ch9_4_c01}"
+    new "その話はどこで聞いたんですか？"
+    old "It's no big deal.{#ch9_4_c02}"
+    new "たいしたことないですよ"
+    old "It was a fixed match.{#ch9_4_c03}"
+    new "八百長でした"
+    old "Why are you hugging me!?{#ch9_4_c04}"
+    new "なんで抱きつくんだ！？"
+    old "Quit joking around!{#ch9_4_c05}"
+    new "冗談はやめてくれ！"
+    old "Hug me some more!{#ch9_4_c06}"
+    new "もっと抱きしめてくれ！"
+    old "I'm sorry.{#ch9_4_c07}"
+    new "すみません"
+    old "May I stare at you some more?{#ch9_4_c08}"
+    new "もっと、見つめていいですか？"
+    old "I was entranced.{#ch9_4_c09}"
+    new "見惚れてしまいました"
+    old "Are you just being mean?{#ch9_4_c10}"
+    new "性格が悪いのか？"
+    old "Could Guiche be the one who likes her?{#ch9_4_c11}"
+    new "ギーシュが好きなのか？"
+    old "Do you have a fiancée or something?{#ch9_4_c12}"
+    new "婚約者でもいるのか？"
