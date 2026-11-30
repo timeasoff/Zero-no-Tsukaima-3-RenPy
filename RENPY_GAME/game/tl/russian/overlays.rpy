@@ -412,3 +412,13 @@ translate russian strings:
     new "Кровь Луны и замок{#ch12_1_s004}"
     old "The Moon's Blood and the Castle{#ch12_1_s005}"
     new "Кровь Луны и замок{#ch12_1_s005}"
+translate russian strings:
+
+    old "The Moon's Blood and the Castle{#ch12_2_s001}"
+    new "Кровь Луны и замок{#ch12_2_s001}"
+
+    old "The Moon's Blood and the Castle{#ch12_2_s002}"
+    new "Кровь Луны и замок{#ch12_2_s002}"
+
+    old "The Moon's Blood and the Castle{#ch12_2_s003}"
+    new "Кровь Луны и замок{#ch12_2_s003}"

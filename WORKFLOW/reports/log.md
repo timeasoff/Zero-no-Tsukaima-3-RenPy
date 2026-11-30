@@ -2813,3 +2813,110 @@ PRESERVED — FUNCTIONAL. OPEN-вопросы (PROVISIONAL-ассеты, `-са�
 `ACCEPTABLE ADAPTATION`. **EDIT/RECHECK.** Профиль, план, задача
 `T20261130-171433-1040` (10 подзадач), заглушка `ch13` созданы.
 **RECORD.** Порт сразу по эталону; конец → `jump ch13`.
+
+## 2026-11-30 — глава 12, часть 12_1: закрытие (S1, только артефакты)
+
+**DETECT.** Порт `12_1` выполнен предыдущим субагентом
+(`script-ch12_1.rpy`, 98 голосов, `tl/*`, голоса, проверки зелёные); субагент
+оборвался перед записью закрытия; нет `WORKFLOW/reports/ch12/1.md`, нет
+маркера `S1.result.md`, `12_1` в плане не отмечена. **CLASSIFY.** `CANDIDATE`.
+**INVESTIGATE.** Чтение `sma/ch12/1/precheck/*.md`, `script-ch12_1.rpy`,
+`tl/{japanese,russian}/{dialogs,thoughts,choices,overlays}`, `voice_*`,
+`check_*` ch12, `chapter_12_scenes0138-0151.txt` (1–578, сцены 138..142),
+`events_full`, `voice_id_map.csv`, `git diff/status/log/show` по главе 12;
+независимые read-only подсчёты; `check_project --chapter 12 --no-report`.
+**COMPARE.** Факты сверены с JA canonical + `events_full` + записанными
+отчётами; расхождения — ниже. **CLASSIFY→DISPOSITION.**
+
+- `omission_precheck` `full_omissions=98` при `covered=98`,`ru_missing=0`,
+  `en_not_in_source=0`,`voices_without_manifest=0`; 98 кандидатов
+  `MISSING_TRANSLATION/FULL`, `ja_in_scope=196`; примечание «нет
+  `SCENE`-маркеров; охват усечён»; ссылка на `JA SOURCE/decoded_resourses/
+  text/chapters/chapter_12_bk5a.txt`; независимый счёт по canonical
+  `chapter_12_scenes0138-0151.txt` 98/98 (порядок+set) → **FALSE POSITIVE**,
+  **PRESERVED — JA** (прецедент ch11). `decoded_resourses`-опечатка в
+  precheck-выводе, не правится. **canonical=scenes-файл**; `chapter_12_bk5a.txt`
+  — параллельный рендер тех же 433 голосов; **PRESERVED**, отклонение записано.
+- `seb29` (scene138) / `seb37`×3 (scene142): символические SE, `audio/sfx/`
+  пуст, алиас не заведён; `# PROVISIONAL` в rpy; static-проверки зелёные;
+  runtime не проверялся → **WARNING / PROVISIONAL**.
+- символические BGM `bgmb08`,`bgmb24`,`bgm18`,`bgma17`,`bgmb09`,`BGMB03`,
+  `[BGM stop]`→`stop music fadeout 2.0`, `new_music`; нет `tK`/`t{K-1}`; `tK`
+  не выдумывался → **PROVISIONAL**. BG `flblack`,`stage` hide; `BOOKTITLE_*`;
+  `[LAYER]/[EVENT_CG]/[BG…]/[SE stop]` системное → **не портировано**.
+- PROVISIONAL-теги спрайтов (`show_sprites` 133=110+23; флаги из `[SPRITE]`;
+  без `出/消去/左/右/中/中央`); `image_id_map.csv` 2596/2596 `filename` пусто;
+  `id(K)` не использован → **PROVISIONAL**.
+- `unk`/`l`/`th`/`tf`/`e`/`g`/`k`/`s` уже `define`; новых говорящих нет;
+  `???→unk`, `ルイズ→l`. `speakers=20`.
+- K=138..142 уникальны; max=142,next_free=143. лейблы уникальны (E1/E2=0).
+- `【選択肢】`→`menu`+`sel_join_0140_ch12_1`; c1 jump, c2 `tndl(80)`, c3
+  `tndl(-80)` `else`; `if/if-else`,`if`≠`elif`,c1-jump→else==c3 **PASS**.
+- `【好感度】`: scene138 `tef+10`/`ere+5`(`=255` cap→`update_sympathy(10,...)`/
+  `(5,...)`,`tef→tiffania`,`ere→eleonore`,шкала −100..100); `tundere±80→tndl`;
+  **схема-справочник и канон-таблица симпатий отсутствуют** (`references/`),
+  значения из JA+`events_full` → **`???`**, не переаудировано.
+- `【移動】`→`sprite_choice`; `renpy.call(target)`+return→fallthrough;
+  `scene0148_ch12_3`,`scene0149_ch12_4`,`scene0150_ch12_4`,`scene0151_ch12_4`
+  **не определены** (части 12_3/12_4 не портированы); не `jump`,E7=0;
+  `BGMB03`/`TCG*`/`back` не перенесены; `ch12_move_state` init/None, потребитель
+  не виден → **PROVISIONAL / ???**. `→ next scene 143`→`jump ch12_2`; `ch12_2`
+  **STUB**; scene141 без `→ next scene 142`. `→ next scene 143` line 578,
+  scene143 line 579.
+- `jump ch13` в append-only записи «глава 12: соответствие и резка» (конец
+  главы) vs факт части `jump ch12_2`, глава→`jump ch13` после 12_4 →
+  **WARNING; не правится; зафиксировано**.
+- `null：・`-паузы scene142 ×3→`th "　・　・　・"` +
+  `th "…"`,24 `（…）`+3=27 `th`; ничего не удалено; JA `new` сохраняет `……`/`…`,
+  `......`→`…` не навязывается → **PRESERVED —
+  FUNCTIONAL**.
+- `【移動】`/`【選択肢】`-меню — не реплики (AGENTS §11.4); `extra scenes: none`;
+  `【デート】` нет; `movie/coffee/item/battle*/wait*/sync/create/setZoom/
+  setRotate/setAffineOrigin/swapLayers/screenShow/msgon-msgoff/beginSkip/
+  endSkip`,`wact/wait`,`savepoint`,`msgon`,`【好感度】`-см.выше,`【移動】`-см.выше:
+  `movie/coffee/item/battle*` **в границах нет**, **не портировано**.
+- голоса: 98/98 `.ogg`, манифест 5259→5357; `convert --apply`98/0; `check`
+  5357/5357 `RESULT OK`,2 неблок.предупреждения(глобальные); `W2 0`; `W5 83`
+  (вне chapters); `transcriptions_ja_ru.csv` отсутствует (INFO). **нет аудио/
+  нет пары/нет voice без ogg.**
+- tl: 137/137 `old/new` на язык, `old` дословно,`{#ch12_1_*}`,JA `new` дословно;
+  EN-база из JA; `common.rpy` read-only; E4/E5/E6/E8=0; типографика
+  en/ru/ja OK; UTF-8,`U+FFFD`=0; канон имён по `dictionary.md`, обращения по
+  `addresses.md`; модальность/актанты сохранены.
+- проверки: `check_project RESULT:OK`(errors=0,warnings=3,info=5;`--chapter 12
+  --no-report`→OK); `check_renpy_syntax` OK; `check_placeholders` OK;
+  `check_assets` ch12 OK; `audio_converter` OK; `check_typography` OK.
+  **SDK `renpy compile`/`renpy_gui_smoke`,`renpy-qa`,A/B/C+Analyzer для 12_1
+  этим проходом НЕ перезапускались**; `sma/ch12/1/`=только `precheck/`;
+  `check_renpy_syntax`(свой парсер) зелёный; по AGENTS §6 формальное закрытие
+  без SDK-компиляции не засчитано молча — отмечено. `russian-*` этим проходом
+  не перезапускались (текст не менялся).
+- `git diff` по `chapters/12` + `tl` пусто; `4cab61f` содержит порт 12_1.
+
+**DECIDE/DISPOSITION.** `ACCEPTABLE ADAPTATION` + `PROVISIONAL`(выше) +
+`FALSE POSITIVE`(precheck) + `PRESERVED`; блокирующих вопросов нет; `???` —
+в отчёте части. **EDIT.** Только артефакты закрытия:
+`WORKFLOW/reports/ch12/1.md`,
+`WORKFLOW/reports/tasks/T20261130-171433-1040/S1.result.md`,
+`12_1`→`[x]` в `WORKFLOW/reports/translation_plan.md`, запись здесь.
+Сценарий/`tl`/голоса/JA/доска **не изменены**. **RECHECK.** `check_project`
+(read-only `--no-report`) `RESULT:OK`; перечитаны записанные файлы; UTF-8;
+подсчёты. **RECORD.** Отчёт `ch12/1.md`, маркер `S1.result.md`, план, журнал.
+**Коммит не выполнен; удаления не выполнялись; правки JA/сценария/`tl`/
+голосов/доски не делались; интернет не использовался.**
+
+## 2026-11-30 — глава 12, часть 12_2: порт (S2)
+
+**DETECT.** Задача `T20261130-171433-1040`, субагент S2; STUB `script-ch12_2.rpy`; границы JA **строки 579–921**, **93 голоса**, `→ next scene 146`; `overlay K max=142→143`. **CLASSIFY.** `CANDIDATE`. **INVESTIGATE.** AGENTS §3–§9, §6 PROVISIONAL-тег; `PORT_ETALON_RETROFIT.md`; скилл `renpy-examples` (SKILL+ВСЕ references+full_port/ZnT1); `ps2-source`, `renpy-remaster-api`, `tl-en-ru`, `voice-workflow`, `assets`, `project-checks`, `self-review`; `TRANSLATION/{dictionary,addresses,PROMTS}.md`; профиль; `WORKFLOW/reports/ch12/1.md` (не перезаписан); canonical `chapter_12_scenes0138-0151.txt` + `events_full`. **COMPARE.** 93/93 voice-id, 93/93 порядок, 118/118; `【選択肢】→*sel1_*+*sel_join`; `【好感度】riz±/tundere±80`. **CLASSIFY→DISPOSITION.**
+
+- `【好感度】riz +`→`update_sympathy(10,char_key="louise")`, `riz -?`→`update_sympathy(-10,…)`; `tundere ±80`→`tndl(±80)`; `f.like_riz` `=255`/`=0`+`好感度`+`ツンデレパラメータ` → `update_sympathy`+`tndl`; `riz`→`louise`,`tundere`→`tndl`; `=255`/`=0`→−100..100 **PROVISIONAL**. c1 no sympathy; c2/c3 sympathy on branch. **PRESERVED; схема/канон-справочник отсутствуют `???`.**
+- `【選択肢】`→short `s`+`menu:`+`choice_result`+`if/if/else`; `*sel1_1`→c1 `jump sel_join`, `*sel1_2`→c2 `jump`, `*sel1_3`→c3 `else` fall-through; `*sel_join`→`sel_join_0143_ch12_2`; `GOTO goto *sel_join`. **PASS.**
+- `[BGM play=bgmb22/bgmb26/bgmb20]`→`new_music` in `fade_fx`; `stop=2000`→`stop music fadeout 2.0`; `stop=0`; `[SE stop]`→system; `[SE play]` none; `[VIBRATE]`/`[LAYER white]` none; `hit_fx/blow_fx/shake_fx/flash_fx` none. `tK` not invented. **PROVISIONAL.**
+- `[EVENT_CG event image=ev43]`→`fade_fx("ev43",type="cg")`; `[EVENT_CG hide]`; `[BG stage hide]`→`fade_fx("flblack")`; `[BG stage image=…]` none; `SET 城内２(夜)`/`SET ダンスホール(夜)`→PROVISIONAL-symbol; `[LAYER blackbase…]` system. `ev43`,`城内２`,`ダンスホール`,`flblack`,`夜` symbolic no file. **PROVISIONAL/`???`.**
+- `[SPRITE ルイズ/サイト…]`→`show_sprites` PROVISIONAL tag (tagname+true flags, no `出/消去/左/右/中/中央/hide/nosync/tagname`, 0 latin-first, 0 service); `allchar hide`→`show_sprites(None)`. Order fx→sprites→voice→replica. **ACCEPTABLE ADAPTATION/PROVISIONAL.**
+- `[TITLE『月の血と城』]`×3→`overlay_screen` K=143,144,145; not per-BG; title `『月の血と城』`→EN/RU **PROVISIONAL** (not in dictionary; matches ch12_1). `next_free=146`. **PASS.**
+- `…………。`-unvoiced `s "…………。"`→`s "…"` (not `（…）`, no voice) + JA `new` keeps `…………。`. **PRESERVED — FUNCTIONAL.** `……`→`…`. **no `...`.**
+- `→ next scene 144/145/146`→`jump`; `→ next scene 143`(JA-flatten)→`goto *sel_join`; end `jump ch12_3` + `return`; `label ch12_2`; `scene0143/144/145_ch12_2`; `sel_join_0143_ch12_2`; `label ch12_3` STUB `script-ch12_3.rpy`. **E7=0.** `jump ch12_3`→STUB **PROVISIONAL.**
+- Voices `ch12.2_<spk>_<NNN>`, `s`50/`l`43, 93; manifest 5357→5450; `.STV→wav→ogg`; `audio_converter convert --apply` 93/0; `check` 5450/5450; `tl` +118/118 +3+3 per lang; `old` verbatim + `{#ch12_2_*}`; `tl/.../common` read-only. **PASS.**
+- `【好感度】riz -?`. `吸血鬼`→vampire/вампир; `君`→you/ты; `ご先祖様`/`女王`/`騎士`/`ハンター`/`復讐`; `テファ`/`キュルケ`; names per `dictionary.md`; `-сан` none; not invented. `null：…` none here. **no silent removal.**
+- `check_project` OK errors=0 warnings=3; `check_renpy_syntax` OK; `check_typography ru/en/ja` OK; `check_placeholders` OK; `check_assets` OK; `renpy compile` rc=0; `check_assets`. `ps2_to_renpy.csv`/`transcriptions_ja_ru.csv` absent. JA read-only; no commit; no deletions; board untouched. **RECORD.** Отчёт `WORKFLOW/reports/ch12/2.md`; `translation_plan.md` `12_2`.

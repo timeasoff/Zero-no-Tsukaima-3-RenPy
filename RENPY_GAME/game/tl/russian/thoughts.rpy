@@ -2144,3 +2144,76 @@ translate russian strings:
     new "Н-Не может быть…?! В бесконечном коридоре она вдруг появилась у меня за спиной…{#ch12_1_t026}"
     old "Could it be that Louise lives in this castle… that she's the princess-turned-vampire from the legend Guiche told us…!?{#ch12_1_t027}"
     new "Неужели Луиза живёт в этом замке… и она — та принцесса, ставшая вампиром, из легенды, которую рассказывал Гиш…?!{#ch12_1_t027}"
+translate russian strings:
+
+    old "Wait, but… if I ask that and she actually says it's true, what am I supposed to do!?{#ch12_2_t001}"
+    new "Подожди, но… если я спрошу, а она признается, что это правда, что мне делать!?{#ch12_2_t001}"
+
+    old "But I can't just leave it unclear…{#ch12_2_t002}"
+    new "Но я не могу оставить всё неясным…{#ch12_2_t002}"
+
+    old "No… I have to ask!{#ch12_2_t003}"
+    new "Всё… я должен спросить!{#ch12_2_t003}"
+
+    old "N-No, that's not what matters now…!{#ch12_2_t004}"
+    new "Н-нет, сейчас не об этом…!{#ch12_2_t004}"
+
+    old "The sight of Louise standing in the center of the hall…{#ch12_2_t005}"
+    new "Луиза стоит посреди зала…{#ch12_2_t005}"
+
+    old "For a moment, in the moonlight, her outline seemed to glow softly and beautifully…!{#ch12_2_t006}"
+    new "На мгновение в лунном свете её силуэт тихо, красиво засиял…!{#ch12_2_t006}"
+
+    old "She extends her hand toward me… what… what is this?{#ch12_2_t007}"
+    new "Она протягивает мне руку… ч-что это?{#ch12_2_t007}"
+
+    old "I stare at Louise's hand, offered out… then my gaze shifts to her face{#ch12_2_t008}"
+    new "Я смотрю на протянутую руку Луизы… и перевожу взгляд на её лицо{#ch12_2_t008}"
+
+    old "Her face in the moonlight is so cute… My heart races. My face grows hot{#ch12_2_t009}"
+    new "Лицо под луной такое милое… Сердце колотится. От жара горят щеки{#ch12_2_t009}"
+
+    old "Of course, I still want to find out whether she's a vampire{#ch12_2_t010}"
+    new "Конечно, я всё ещё хочу узнать, вампир она или нет{#ch12_2_t010}"
+
+    old "But… more than that— I just wanted to take her hand{#ch12_2_t011}"
+    new "Но… больше того — я просто хотел взять её руку{#ch12_2_t011}"
+
+    old "I take her small hand— but rather than that soft feeling…{#ch12_2_t012}"
+    new "Я беру её маленькую руку— но больше, чем это мягкое прикосновение…{#ch12_2_t012}"
+
+    old "…Louise's happy smile steals my heart…{#ch12_2_t013}"
+    new "…меня пленяет её радостная улыбка…{#ch12_2_t013}"
+
+    old "And so, we kept dancing{#ch12_2_t014}"
+    new "И мы продолжали танцевать{#ch12_2_t014}"
+
+    old "Holding hands, in the middle of the ruined hall, round and round, round and round…{#ch12_2_t015}"
+    new "Держась за руки, посреди развалин, круг за кругом…{#ch12_2_t015}"
+
+    old "back then, by you…{#ch12_2_t016}"
+    new "тогда-то и ты…{#ch12_2_t016}"
+
+    old "But it's strange… when I dance like this with Louise, music comes into my ears—{#ch12_2_t017}"
+    new "Но странно… когда так танцую с Луизой, до меня доносится музыка—{#ch12_2_t017}"
+
+    old "this empty hall, too, starts to seem like a lively ballroom…{#ch12_2_t018}"
+    new "даже пустой зал кажется оживлённым залом бала…{#ch12_2_t018}"
+
+    old "Could Louise really be…? No no, wait, calm down… her hand is just cold, I can't jump to that conclusion{#ch12_2_t019}"
+    new "Что если Луиза вправду…? Нет-нет, стой, успокойся… рука просто холодная, нельзя так подумать{#ch12_2_t019}"
+
+    old "Louise, keeping her happy smile, spins once under my arm…{#ch12_2_t020}"
+    new "Луиза, сохраняя радостную улыбку, полный оборот под моей рукой…{#ch12_2_t020}"
+
+    old "my momentarily frozen heart loosens in an instant, filled with a happy feeling…{#ch12_2_t021}"
+    new "моё на мгновение застывшее сердце мгновенно расслабляется, наполняясь радостью…{#ch12_2_t021}"
+
+    old "Louise is so cute… I have a feeling I want to keep dancing like this, forever and ever{#ch12_2_t022}"
+    new "Луиза такая милая… так и хочется танцевать так всегда, вечно{#ch12_2_t022}"
+
+    old "Saying it's just because that's how it is set up… isn't romantic… maybe it's made up…{#ch12_2_t023}"
+    new "Сказать, что так просто устроено… не романтично… может, выдумка…{#ch12_2_t023}"
+
+    old "Louise stops dancing with a sudden halt{#ch12_2_t024}"
+    new "Луиза резко останавливает танец{#ch12_2_t024}"

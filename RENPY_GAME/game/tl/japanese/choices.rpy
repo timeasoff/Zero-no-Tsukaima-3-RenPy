@@ -704,3 +704,13 @@ translate japanese strings:
     new "部屋"
     old "Great Hall{#ch12_1_c007}"
     new "大ホール"
+translate japanese strings:
+
+    old "Vampire?{#ch12_2_c001}"
+    new "吸血鬼？"
+
+    old "You're cute.{#ch12_2_c002}"
+    new "可愛いね"
+
+    old "Flat…{#ch12_2_c003}"
+    new "平らだ……"

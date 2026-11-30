@@ -11513,3 +11513,286 @@ translate japanese strings:
     new "……ふうん……。"
     old "U-Um… that is…?{#ch12_1_n098}"
     new "あ、あの……その……？"
+translate japanese strings:
+
+    old "C-Could it be… you're…{#ch12_2_n001}"
+    new "も、もしかして、君は……。"
+
+    old "Hm? What about me?{#ch12_2_n002}"
+    new "ん？　わたしが、何？"
+
+    old "You're…{#ch12_2_n003}"
+    new "君は……。"
+
+    old "Kyu…{#ch12_2_n004}"
+    new "きゅ……。"
+
+    old "You're… really… cute.{#ch12_2_n005}"
+    new "その……すごく……可愛い。"
+
+    old "Huh!?{#ch12_2_n006}"
+    new "え！？"
+
+    old "W-W-What are you saying, all of a sudden…!{#ch12_2_n007}"
+    new "ななな、なによ、いきなり……！"
+
+    old "It's… just the truth.{#ch12_2_n008}"
+    new "だって、本当のことだから。"
+
+    old "N-No, what are you saying, Saito!{#ch12_2_n009}"
+    new "や、やだもう、何言ってんのよサイトったら！"
+
+    old "Wait, did I introduce myself?{#ch12_2_n010}"
+    new "あれ、俺、名乗った？"
+
+    old "Huh?{#ch12_2_n011}"
+    new "あれ？"
+
+    old "…there isn't, is there.{#ch12_2_n012}"
+    new "……ない、よな。"
+
+    old "No… in this case, maybe the question is whether there is…{#ch12_2_n013}"
+    new "いや、この場合、あるのか、　と訊くべきか……。"
+
+    old "What are you talking about?{#ch12_2_n014}"
+    new "何の話？"
+
+    old "If I were to compare… hills and plains… Tefa is the strongest mountain range.{#ch12_2_n015}"
+    new "たとえるなら、丘と平原……。　テファは最強の山脈。"
+
+    old "Kirche, too, is a beguiling range of hills hard to cross. Even this sister is gently sloped, but quite hilly…{#ch12_2_n016}"
+    new "キュルケも越えがたい魅惑の丘陵。　お姉さんだって、なだらかだけど、　なかなかの起伏……。"
+
+    old "And compared to that… plains… a vast plain… a wilderness where the wind howls with nothing to stop it…{#ch12_2_n017}"
+    new "それに比べると……平野……大平原……　遮るものなく風が吹きすさぶ荒野……。"
+
+    old "…{#ch12_2_n018}"
+    new "…………。"
+
+    old "I don't know what you mean, but it's kind of… making me really angry! I don't care!{#ch12_2_n019}"
+    new "意味はわからないけど、なんかこう、　ものすごーく腹が立ってきたわ！　知らないっ！"
+
+    old "Ah, wait, sorry! That's not it, what I want to ask is!{#ch12_2_n020}"
+    new "ああ、待って、ごめん！　そうじゃないんだ、訊きたいのは！"
+
+    old "Louise, you're…{#ch12_2_n021}"
+    new "ルイズ、君は……。"
+
+    old "…me?{#ch12_2_n022}"
+    new "……わたしは？"
+
+    old "The vampire that lives in this castle… is it you?{#ch12_2_n023}"
+    new "この城に住むという、吸血鬼なのか？"
+
+    old "…{#ch12_2_n024}"
+    new "…………。"
+
+    old "So… which is it?{#ch12_2_n025}"
+    new "どうなんだよ？"
+
+    old "Haha… you want to know?{#ch12_2_n026}"
+    new "ふふ……知りたい？"
+
+    old "Yeah, I want to know.{#ch12_2_n027}"
+    new "ああ、知りたい。"
+
+    old "What are you going to do if you know?{#ch12_2_n028}"
+    new "知ってどうするの？"
+
+    old "If you're a vampire, sorry, but I'll have to kill you.{#ch12_2_n029}"
+    new "吸血鬼だったら、悪いけど、退治しないと。"
+
+    old "Hehe. …Can you really kill me?{#ch12_2_n030}"
+    new "うふふ。　退治……できるのかしら？"
+
+    old "What did you say?{#ch12_2_n031}"
+    new "なんだと？"
+
+    old "Welcome.{#ch12_2_n032}"
+    new "いらっしゃい。"
+
+    old "Huh… hey! Wait!{#ch12_2_n033}"
+    new "え……おい！　待ってくれ！"
+
+    old "If you don't follow, I'll leave you behind.{#ch12_2_n034}"
+    new "ついてこないと、置いてくわよ。"
+
+    old "Wait, hey, wait, Louise…!{#ch12_2_n035}"
+    new "待ってくれ、おい、待って、ルイズ……！"
+
+    old "Huh, what's this place… Did it have a place like this?{#ch12_2_n036}"
+    new "あれ、ここは……。　こんな所があったのか。"
+
+    old "It's my favorite place.{#ch12_2_n037}"
+    new "わたしの、お気に入りの場所。"
+
+    old "Ah…{#ch12_2_n038}"
+    new "あ……。"
+
+    old "Haha… hey, what do you think?{#ch12_2_n039}"
+    new "ふふっ……ね、どう？"
+
+    old "Huh…?{#ch12_2_n040}"
+    new "え……？"
+
+    old "Won't you dance?{#ch12_2_n041}"
+    new "踊らない？"
+
+    old "Dance… you mean, dancing?{#ch12_2_n042}"
+    new "踊るって……ダンス？"
+
+    old "Of course. What else would it be?{#ch12_2_n043}"
+    new "もちろんよ。　他に何があるの？"
+
+    old "But I… want to see whether you're a vampire or not…{#ch12_2_n044}"
+    new "でも、俺は……君が吸血鬼かどうかを……。"
+
+    old "Hehe. That too, I'll tell you if you dance for me.{#ch12_2_n045}"
+    new "うふふ。　それも、踊ってくれたら教えてあげる。"
+
+    old "…{#ch12_2_n046}"
+    new "…………。"
+
+    old "S-…sure…{#ch12_2_n047}"
+    new "い……いいよ……。"
+
+    old "Shall we dance…?{#ch12_2_n048}"
+    new "踊ろうか……。"
+
+    old "Yeah!{#ch12_2_n049}"
+    new "うん！"
+
+    old "Haha, hehe!{#ch12_2_n050}"
+    new "ふふっ、うふふっ！"
+
+    old "You're not bad at this.{#ch12_2_n051}"
+    new "なかなか上手じゃない。"
+
+    old "I've had my foot stepped on and gotten really angry before!{#ch12_2_n052}"
+    new "前に、足を踏んでめちゃくちゃ怒られたことが　あったからな！"
+
+    old "Haha, you, you're doing well. I don't usually like men all that much, but…{#ch12_2_n053}"
+    new "ふふっ、あなた、いい感じよ。　わたし、あんまり男の人って気に入ること　ないんだけど……。"
+
+    old "Your hand, it's warm.{#ch12_2_n054}"
+    new "あなたの手、温かいわね。"
+
+    old "Louise is… a little cold, maybe.{#ch12_2_n055}"
+    new "ルイズは……少し、冷たいかな。"
+
+    old "…Does it bother you that my hand is cold?{#ch12_2_n056}"
+    new "……わたしの手が冷たいのが、気になる？"
+
+    old "H-How do you know!?{#ch12_2_n057}"
+    new "な、なんでわかる！？"
+
+    old "It shows on your face. Clearly.{#ch12_2_n058}"
+    new "顔に出てるわ。　はっきりと。"
+
+    old "And… a girl with hands this cold, you figured she might be a vampire, right?{#ch12_2_n059}"
+    new "それに……こんなに冷たい手の子は、　吸血鬼かもしれないって思ったでしょ。"
+
+    old "…!{#ch12_2_n060}"
+    new "……！"
+
+    old "Hey, Saito. Do you mind if I ask you something?{#ch12_2_n061}"
+    new "ね、サイト。　聞かせてもらっていいかしら。"
+
+    old "What is it?{#ch12_2_n062}"
+    new "なんだい？"
+
+    old "Why do you want to kill a vampire?{#ch12_2_n063}"
+    new "どうして、吸血鬼を退治しようなんて？"
+
+    old "Unless someone was attacked, but… to come looking for one yourself…{#ch12_2_n064}"
+    new "誰かが襲われた、っていうならともかく、　自分から探しに来てまで……。"
+
+    old "…{#ch12_2_n065}"
+    new "…………。"
+
+    old "It's an old story, same as the ones about this castle.{#ch12_2_n066}"
+    new "この城にまつわる話と同じくらい、　古い話だけどさ。"
+
+    old "Once, there was a country. That country was destroyed by a vampire.{#ch12_2_n067}"
+    new "昔、ある国があったんだ。　その国は、吸血鬼に滅ぼされてしまった。"
+
+    old "Well… by just one person?{#ch12_2_n068}"
+    new "まあ……たった一人に？"
+
+    old "The one who ruled it was a queen, but that queen had her blood sucked by a vampire and got taken in.{#ch12_2_n069}"
+    new "国を治めていたのは女王だったんだけど、　その女王が吸血鬼に血を吸われて、　とりこにされちゃって。"
+
+    old "The country fell into chaos, rebellions broke out, and finally it perished…{#ch12_2_n070}"
+    new "国は乱れて、反乱なんかも起きて。　そしてとうとう、滅んでしまった……。"
+
+    old "But in that country there were knights who joined forces to try to save the queen.{#ch12_2_n071}"
+    new "ただ、その国には、女王を救おうと力を　合わせた騎士たちがいた。"
+
+    old "And having failed to save it, the country perished, so they decided the vampire would be their lifelong enemy.{#ch12_2_n072}"
+    new "彼らは、力及ばず国が滅んでしまった　ことで、吸血鬼を生涯の敵と思い定めた。"
+
+    old "So, serving no country at all, they traveled the lands hunting vampires, becoming hunters…{#ch12_2_n073}"
+    new "それで、どこの国に仕えることもせず、　各地を回って吸血鬼を狩る、　ハンターとなって……。"
+
+    old "That's who our ancestors were.{#ch12_2_n074}"
+    new "それが、俺たちのご先祖様なのさ。"
+
+    old "So, that's how it is… the vampire itself is first and foremost an enemy to hate.{#ch12_2_n075}"
+    new "と、いうわけで……。　吸血鬼そのものが、まず憎むべき敵で。"
+
+    old "Finding the vampire that attacked the queen and taking revenge is our top priority.{#ch12_2_n076}"
+    new "女王を襲った吸血鬼を見つけ出し、　復讐することが、俺たちの一番の目的ってわけ。"
+
+    old "Hmm… I see.{#ch12_2_n077}"
+    new "ふうん……そうなんだ。"
+
+    old "You don't even know the story yourselves, yet you keep inheriting your ancestors' will… that must be hard.{#ch12_2_n078}"
+    new "あなたたち自身が知らない話なのに、　ご先祖様の意志を継いで、　っていうのも大変よね。"
+
+    old "Is that alright?{#ch12_2_n079}"
+    new "それでいいの？"
+
+    old "Being told it's alright… but we've always done it this way, can't change our way of life now.{#ch12_2_n080}"
+    new "いいの、と言われても……。　俺たちは、ずっとそうやってきたんだし、　今更、生き方は変えられないよ。"
+
+    old "I see…{#ch12_2_n081}"
+    new "そう……。"
+
+    old "…What's wrong?{#ch12_2_n082}"
+    new "……どうしたの？"
+
+    old "So, um, you plan to keep hunting vampires until your ancestors' revenge is fulfilled, right?{#ch12_2_n083}"
+    new "じゃあ、その、ご先祖様の復讐を果たすまで、　吸血鬼狩りを続けるつもりなのね？"
+
+    old "Yeah. That's who we are.{#ch12_2_n084}"
+    new "ああ。　それが俺たちだ。"
+
+    old "Once revenge is done, what after that?{#ch12_2_n085}"
+    new "復讐を果たしたら、その後はどうするの？"
+
+    old "After that… I'll think once it's done.{#ch12_2_n086}"
+    new "その後って……。　やってみてから考えるよ。"
+
+    old "I see… then, by any means, you just have to accomplish the revenge, don't you.{#ch12_2_n087}"
+    new "そう……じゃあ、是が非でも復讐を　成し遂げるしかないわけね。"
+
+    old "That's how it is.{#ch12_2_n088}"
+    new "そうなるね。"
+
+    old "Haha… this is getting interesting.{#ch12_2_n089}"
+    new "ふふ……面白くなってきたわ。"
+
+    old "Louise…?{#ch12_2_n090}"
+    new "ルイズ……？"
+
+    old "Then, as promised.{#ch12_2_n091}"
+    new "それじゃ、約束通りにしてあげる。"
+
+    old "Promise?{#ch12_2_n092}"
+    new "約束？"
+
+    old "You heard me just now. I said, if you dance, I'll tell you.{#ch12_2_n093}"
+    new "さっき言ったでしょ。　踊ってくれたら、教えてあげるって。"
+
+    old "…That's right. Just as you thought. I'm a vampire.{#ch12_2_n094}"
+    new "……そうよ。　あなたの思った通り。　わたしが、吸血鬼よ。"

@@ -2144,3 +2144,76 @@ translate japanese strings:
     new "（まっ……まさか！？　終わりのない廊下、いきなり背後に出現……）"
     old "Could it be that Louise lives in this castle… that she's the princess-turned-vampire from the legend Guiche told us…!?{#ch12_1_t027}"
     new "（まさか、ルイズがこの城に住むという……　ギーシュが言っていた、あの伝説の、　吸血鬼になった姫君ってこと……！？）"
+translate japanese strings:
+
+    old "Wait, but… if I ask that and she actually says it's true, what am I supposed to do!?{#ch12_2_t001}"
+    new "（待て、でも、そんなこと訊いて、　本当だって言われたら、　どうすりゃいいんだ！？）"
+
+    old "But I can't just leave it unclear…{#ch12_2_t002}"
+    new "（だけど、はっきりさせないわけには　いかないし……）"
+
+    old "No… I have to ask!{#ch12_2_t003}"
+    new "（やっぱり、訊こう……！）"
+
+    old "N-No, that's not what matters now…!{#ch12_2_t004}"
+    new "（い、いや、今はそれよりも……！）"
+
+    old "The sight of Louise standing in the center of the hall…{#ch12_2_t005}"
+    new "（広間の、中央に立つルイズの姿が……）"
+
+    old "For a moment, in the moonlight, her outline seemed to glow softly and beautifully…!{#ch12_2_t006}"
+    new "（一瞬、月光を浴びて、輪郭が淡く、　美しく輝いたように見えた……！）"
+
+    old "She extends her hand toward me… what… what is this?{#ch12_2_t007}"
+    new "（俺の方に手をさしのべて……な、何だ？）"
+
+    old "I stare at Louise's hand, offered out… then my gaze shifts to her face{#ch12_2_t008}"
+    new "（俺は、さしのべられた　ルイズの手を見つめ……、　それから、ルイズの顔へと目を移した）"
+
+    old "Her face in the moonlight is so cute… My heart races. My face grows hot{#ch12_2_t009}"
+    new "（月夜に写った顔が可愛い……。　動悸が激しくなる。　顔が熱くなる）"
+
+    old "Of course, I still want to find out whether she's a vampire{#ch12_2_t010}"
+    new "（吸血鬼かどうかを確かめたい、　という思いはもちろんある）"
+
+    old "But… more than that— I just wanted to take her hand{#ch12_2_t011}"
+    new "（だけど、それより――　その手を、取りたかった）"
+
+    old "I take her small hand— but rather than that soft feeling…{#ch12_2_t012}"
+    new "（俺は、彼女の小さな手を取り――。　だけど、そのやわらかな感触よりも……）"
+
+    old "…Louise's happy smile steals my heart…{#ch12_2_t013}"
+    new "（ルイズの、嬉しそうな笑顔に、　心を奪われた……）"
+
+    old "And so, we kept dancing{#ch12_2_t014}"
+    new "（そして、俺たちは、踊り続けた）"
+
+    old "Holding hands, in the middle of the ruined hall, round and round, round and round…{#ch12_2_t015}"
+    new "（手に手を取って、廃墟の広間の真ん中で、　くるくる、くるくると……）"
+
+    old "back then, by you…{#ch12_2_t016}"
+    new "（過去にお前にな……）"
+
+    old "But it's strange… when I dance like this with Louise, music comes into my ears—{#ch12_2_t017}"
+    new "（だけど、不思議だ……。　こうしてルイズと踊っていると、　耳には音楽が聞こえてくるし――）"
+
+    old "this empty hall, too, starts to seem like a lively ballroom…{#ch12_2_t018}"
+    new "（このがらんとしたホールも、　にぎやかな舞踏会の会場みたいに　思えてくる……）"
+
+    old "Could Louise really be…? No no, wait, calm down… her hand is just cold, I can't jump to that conclusion{#ch12_2_t019}"
+    new "（もしかして、ルイズは本当に……？　いやいや、待て、落ちつけ……手が冷たい　だけで、そんな風に決めつけちゃいけない）"
+
+    old "Louise, keeping her happy smile, spins once under my arm…{#ch12_2_t020}"
+    new "（ルイズは、楽しそうな笑顔のまま、　俺の腕の下でくるりと一回転……）"
+
+    old "my momentarily frozen heart loosens in an instant, filled with a happy feeling…{#ch12_2_t021}"
+    new "（俺の、一瞬凍りついた心も、見る間に　ゆるんで、楽しい気分で満ちてくる……）"
+
+    old "Louise is so cute… I have a feeling I want to keep dancing like this, forever and ever{#ch12_2_t022}"
+    new "（可愛いよなあ、ルイズ……。　ずっと、いつまでも　こうして踊っていたい気分だ）"
+
+    old "Saying it's just because that's how it is set up… isn't romantic… maybe it's made up…{#ch12_2_t023}"
+    new "（そういう設定だからって言うのは　ロマンがないよな……。　ここは作り話でも……）"
+
+    old "Louise stops dancing with a sudden halt{#ch12_2_t024}"
+    new "（ぴたり、とルイズは踊りをやめた）"

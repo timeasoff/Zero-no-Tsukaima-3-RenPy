@@ -11513,3 +11513,286 @@ translate russian strings:
     new "…Хм…{#ch12_1_n097}"
     old "U-Um… that is…?{#ch12_1_n098}"
     new "Э-Э… то есть…?{#ch12_1_n098}"
+translate russian strings:
+
+    old "C-Could it be… you're…{#ch12_2_n001}"
+    new "М-может… ты…{#ch12_2_n001}"
+
+    old "Hm? What about me?{#ch12_2_n002}"
+    new "А? Я что?{#ch12_2_n002}"
+
+    old "You're…{#ch12_2_n003}"
+    new "Ты…{#ch12_2_n003}"
+
+    old "Kyu…{#ch12_2_n004}"
+    new "Кю…{#ch12_2_n004}"
+
+    old "You're… really… cute.{#ch12_2_n005}"
+    new "Ты… очень… милая.{#ch12_2_n005}"
+
+    old "Huh!?{#ch12_2_n006}"
+    new "Что!?{#ch12_2_n006}"
+
+    old "W-W-What are you saying, all of a sudden…!{#ch12_2_n007}"
+    new "Ч-ч-что ты вдруг…!{#ch12_2_n007}"
+
+    old "It's… just the truth.{#ch12_2_n008}"
+    new "Но это… правда.{#ch12_2_n008}"
+
+    old "N-No, what are you saying, Saito!{#ch12_2_n009}"
+    new "Н-не надо, что ты говоришь, Сайто!{#ch12_2_n009}"
+
+    old "Wait, did I introduce myself?{#ch12_2_n010}"
+    new "А я разве сказал своё имя?{#ch12_2_n010}"
+
+    old "Huh?{#ch12_2_n011}"
+    new "А?{#ch12_2_n011}"
+
+    old "…there isn't, is there.{#ch12_2_n012}"
+    new "…нету, ведь так.{#ch12_2_n012}"
+
+    old "No… in this case, maybe the question is whether there is…{#ch12_2_n013}"
+    new "Нет… в таком случае вопрос, наверное, в другом…{#ch12_2_n013}"
+
+    old "What are you talking about?{#ch12_2_n014}"
+    new "О чём это ты?{#ch12_2_n014}"
+
+    old "If I were to compare… hills and plains… Tefa is the strongest mountain range.{#ch12_2_n015}"
+    new "Скажем так: холмы и равнины… Тефа — сильнейший горный хребет.{#ch12_2_n015}"
+
+    old "Kirche, too, is a beguiling range of hills hard to cross. Even this sister is gently sloped, but quite hilly…{#ch12_2_n016}"
+    new "Кирхе тоже неприступные захватывающие холмы. И у этой старшей сестры уклон пологий, но зато рельеф…{#ch12_2_n016}"
+
+    old "And compared to that… plains… a vast plain… a wilderness where the wind howls with nothing to stop it…{#ch12_2_n017}"
+    new "А в сравнении с этим… равнины… великие просторы… пустошь, где бушует ветер, ничто не помеха…{#ch12_2_n017}"
+
+    old "…{#ch12_2_n018}"
+    new "…{#ch12_2_n018}"
+
+    old "I don't know what you mean, but it's kind of… making me really angry! I don't care!{#ch12_2_n019}"
+    new "Не пойму, о чём ты, но что-то… дико злит! Не знаю!{#ch12_2_n019}"
+
+    old "Ah, wait, sorry! That's not it, what I want to ask is!{#ch12_2_n020}"
+    new "А, подожди, извини! Не то хотел спросить!{#ch12_2_n020}"
+
+    old "Louise, you're…{#ch12_2_n021}"
+    new "Луиза, ты…{#ch12_2_n021}"
+
+    old "…me?{#ch12_2_n022}"
+    new "…я?{#ch12_2_n022}"
+
+    old "The vampire that lives in this castle… is it you?{#ch12_2_n023}"
+    new "Вампир, что живёт в этом замке… это ты?{#ch12_2_n023}"
+
+    old "…{#ch12_2_n024}"
+    new "…{#ch12_2_n024}"
+
+    old "So… which is it?{#ch12_2_n025}"
+    new "Так какой ответ?{#ch12_2_n025}"
+
+    old "Haha… you want to know?{#ch12_2_n026}"
+    new "Хи-хи… хочешь узнать?{#ch12_2_n026}"
+
+    old "Yeah, I want to know.{#ch12_2_n027}"
+    new "Да, хочу.{#ch12_2_n027}"
+
+    old "What are you going to do if you know?{#ch12_2_n028}"
+    new "И что ты будешь делать, если узнаешь?{#ch12_2_n028}"
+
+    old "If you're a vampire, sorry, but I'll have to kill you.{#ch12_2_n029}"
+    new "Если ты вампир, извини, но тебя придётся истребить.{#ch12_2_n029}"
+
+    old "Hehe. …Can you really kill me?{#ch12_2_n030}"
+    new "Хи-хи. …Сумеешь ли ты истребить меня?{#ch12_2_n030}"
+
+    old "What did you say?{#ch12_2_n031}"
+    new "Что ты сказала?{#ch12_2_n031}"
+
+    old "Welcome.{#ch12_2_n032}"
+    new "Добро пожаловать.{#ch12_2_n032}"
+
+    old "Huh… hey! Wait!{#ch12_2_n033}"
+    new "Эй… подожди! Держись!{#ch12_2_n033}"
+
+    old "If you don't follow, I'll leave you behind.{#ch12_2_n034}"
+    new "Не поспеешь — брошу!{#ch12_2_n034}"
+
+    old "Wait, hey, wait, Louise…!{#ch12_2_n035}"
+    new "Подожди, эй, подожди, Луиза…!{#ch12_2_n035}"
+
+    old "Huh, what's this place… Did it have a place like this?{#ch12_2_n036}"
+    new "А, здесь… Не знал, что здесь такое есть.{#ch12_2_n036}"
+
+    old "It's my favorite place.{#ch12_2_n037}"
+    new "Это моё любимое место.{#ch12_2_n037}"
+
+    old "Ah…{#ch12_2_n038}"
+    new "А…{#ch12_2_n038}"
+
+    old "Haha… hey, what do you think?{#ch12_2_n039}"
+    new "Хи-хи… ну как?{#ch12_2_n039}"
+
+    old "Huh…?{#ch12_2_n040}"
+    new "Э…?{#ch12_2_n040}"
+
+    old "Won't you dance?{#ch12_2_n041}"
+    new "Не станцуем?{#ch12_2_n041}"
+
+    old "Dance… you mean, dancing?{#ch12_2_n042}"
+    new "Станцевать… то есть танцевать?{#ch12_2_n042}"
+
+    old "Of course. What else would it be?{#ch12_2_n043}"
+    new "Разумеется. А что ещё?{#ch12_2_n043}"
+
+    old "But I… want to see whether you're a vampire or not…{#ch12_2_n044}"
+    new "Но я… хочу узнать, вампир ты или нет…{#ch12_2_n044}"
+
+    old "Hehe. That too, I'll tell you if you dance for me.{#ch12_2_n045}"
+    new "Хи-хи. И об этом расскажу, если станцуешь для меня.{#ch12_2_n045}"
+
+    old "…{#ch12_2_n046}"
+    new "…{#ch12_2_n046}"
+
+    old "S-…sure…{#ch12_2_n047}"
+    new "Х-…хорошо…{#ch12_2_n047}"
+
+    old "Shall we dance…?{#ch12_2_n048}"
+    new "Ну что, потанцуем…{#ch12_2_n048}"
+
+    old "Yeah!{#ch12_2_n049}"
+    new "Да!{#ch12_2_n049}"
+
+    old "Haha, hehe!{#ch12_2_n050}"
+    new "Хи-хи, хи-хи!{#ch12_2_n050}"
+
+    old "You're not bad at this.{#ch12_2_n051}"
+    new "Неплохо получается.{#ch12_2_n051}"
+
+    old "I've had my foot stepped on and gotten really angry before!{#ch12_2_n052}"
+    new "А то уже было — мне на ногу наступили, и я дико разозлился!{#ch12_2_n052}"
+
+    old "Haha, you, you're doing well. I don't usually like men all that much, but…{#ch12_2_n053}"
+    new "Хи-хи, ты хорошо танцуешь. Я нечасто кого-то мужчин ценю, но…{#ch12_2_n053}"
+
+    old "Your hand, it's warm.{#ch12_2_n054}"
+    new "Твоя рука тёплая.{#ch12_2_n054}"
+
+    old "Louise is… a little cold, maybe.{#ch12_2_n055}"
+    new "Луиза… может, немного холодная.{#ch12_2_n055}"
+
+    old "…Does it bother you that my hand is cold?{#ch12_2_n056}"
+    new "…Ты обращаешь внимание, что моя рука холодная?{#ch12_2_n056}"
+
+    old "H-How do you know!?{#ch12_2_n057}"
+    new "Откуда ты знаешь!?{#ch12_2_n057}"
+
+    old "It shows on your face. Clearly.{#ch12_2_n058}"
+    new "На лице видно. Чётко.{#ch12_2_n058}"
+
+    old "And… a girl with hands this cold, you figured she might be a vampire, right?{#ch12_2_n059}"
+    new "И ещё… у кого руки так холодны, тот, наверное, вампир, подумал ты же?{#ch12_2_n059}"
+
+    old "…!{#ch12_2_n060}"
+    new "…!{#ch12_2_n060}"
+
+    old "Hey, Saito. Do you mind if I ask you something?{#ch12_2_n061}"
+    new "Слушай, Сайто. Можно спросить?{#ch12_2_n061}"
+
+    old "What is it?{#ch12_2_n062}"
+    new "Что?{#ch12_2_n062}"
+
+    old "Why do you want to kill a vampire?{#ch12_2_n063}"
+    new "Зачем ты хочешь истребить вампира?{#ch12_2_n063}"
+
+    old "Unless someone was attacked, but… to come looking for one yourself…{#ch12_2_n064}"
+    new "Если бы на кого-то напали, ещё понятно, но… сам искать…{#ch12_2_n064}"
+
+    old "…{#ch12_2_n065}"
+    new "…{#ch12_2_n065}"
+
+    old "It's an old story, same as the ones about this castle.{#ch12_2_n066}"
+    new "Старая история, ничуть не новее легенд об этом замке.{#ch12_2_n066}"
+
+    old "Once, there was a country. That country was destroyed by a vampire.{#ch12_2_n067}"
+    new "Давным-давно была страна. И вампир её уничтожил.{#ch12_2_n067}"
+
+    old "Well… by just one person?{#ch12_2_n068}"
+    new "Всего-то… одним человеком?{#ch12_2_n068}"
+
+    old "The one who ruled it was a queen, but that queen had her blood sucked by a vampire and got taken in.{#ch12_2_n069}"
+    new "Правила там королева, но вампир высосал ей кровь, и она стала его пленницей.{#ch12_2_n069}"
+
+    old "The country fell into chaos, rebellions broke out, and finally it perished…{#ch12_2_n070}"
+    new "Страна пришла в беспорядок, вспыхнули бунты, и наконец погибла…{#ch12_2_n070}"
+
+    old "But in that country there were knights who joined forces to try to save the queen.{#ch12_2_n071}"
+    new "Но в той стране были рыцари, что объединились, чтобы спасти королеву.{#ch12_2_n071}"
+
+    old "And having failed to save it, the country perished, so they decided the vampire would be their lifelong enemy.{#ch12_2_n072}"
+    new "Не сумев спасти её, из-за чего страна погибла, они поклялись считать вампира заклятым врагом.{#ch12_2_n072}"
+
+    old "So, serving no country at all, they traveled the lands hunting vampires, becoming hunters…{#ch12_2_n073}"
+    new "И они, не служа ни одной стране, странствовали, охотясь на вампиров, и стали охотниками…{#ch12_2_n073}"
+
+    old "That's who our ancestors were.{#ch12_2_n074}"
+    new "Это наши предки.{#ch12_2_n074}"
+
+    old "So, that's how it is… the vampire itself is first and foremost an enemy to hate.{#ch12_2_n075}"
+    new "В общем… сам вампир — самый ненавистный враг.{#ch12_2_n075}"
+
+    old "Finding the vampire that attacked the queen and taking revenge is our top priority.{#ch12_2_n076}"
+    new "Найти вампира, что напал на королеву, и отомстить — вот наша главная цель.{#ch12_2_n076}"
+
+    old "Hmm… I see.{#ch12_2_n077}"
+    new "Хм… понятно.{#ch12_2_n077}"
+
+    old "You don't even know the story yourselves, yet you keep inheriting your ancestors' will… that must be hard.{#ch12_2_n078}"
+    new "Сами истории не знаете, а волю предков исполняете… непросто.{#ch12_2_n078}"
+
+    old "Is that alright?{#ch12_2_n079}"
+    new "И тебя это устраивает?{#ch12_2_n079}"
+
+    old "Being told it's alright… but we've always done it this way, can't change our way of life now.{#ch12_2_n080}"
+    new "Сказать, что устраивает… но мы всегда так жили, уже не переделать.{#ch12_2_n080}"
+
+    old "I see…{#ch12_2_n081}"
+    new "Вот как…{#ch12_2_n081}"
+
+    old "…What's wrong?{#ch12_2_n082}"
+    new "…Что такое?{#ch12_2_n082}"
+
+    old "So, um, you plan to keep hunting vampires until your ancestors' revenge is fulfilled, right?{#ch12_2_n083}"
+    new "Значит, ты намерен продолжать охоту на вампиров, пока не отомстишь за предков?{#ch12_2_n083}"
+
+    old "Yeah. That's who we are.{#ch12_2_n084}"
+    new "Да. Мы такие.{#ch12_2_n084}"
+
+    old "Once revenge is done, what after that?{#ch12_2_n085}"
+    new "А что потом, когда месть будет свершена?{#ch12_2_n085}"
+
+    old "After that… I'll think once it's done.{#ch12_2_n086}"
+    new "А потом… увидим, когда придёт время.{#ch12_2_n086}"
+
+    old "I see… then, by any means, you just have to accomplish the revenge, don't you.{#ch12_2_n087}"
+    new "Понятно… значит, чего бы ни стоило, месть надо осуществить.{#ch12_2_n087}"
+
+    old "That's how it is.{#ch12_2_n088}"
+    new "Так и выходит.{#ch12_2_n088}"
+
+    old "Haha… this is getting interesting.{#ch12_2_n089}"
+    new "Хи-хи… становится интересно.{#ch12_2_n089}"
+
+    old "Louise…?{#ch12_2_n090}"
+    new "Луиза…?{#ch12_2_n090}"
+
+    old "Then, as promised.{#ch12_2_n091}"
+    new "Ну что ж, как обещала.{#ch12_2_n091}"
+
+    old "Promise?{#ch12_2_n092}"
+    new "Обещание?{#ch12_2_n092}"
+
+    old "You heard me just now. I said, if you dance, I'll tell you.{#ch12_2_n093}"
+    new "Я же говорила. Сказала: если станцуешь, расскажу.{#ch12_2_n093}"
+
+    old "…That's right. Just as you thought. I'm a vampire.{#ch12_2_n094}"
+    new "…Да. Как ты и думал. Я вампир.{#ch12_2_n094}"

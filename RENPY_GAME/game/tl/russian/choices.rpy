@@ -704,3 +704,13 @@ translate russian strings:
     new "Комната{#ch12_1_c006}"
     old "Great Hall{#ch12_1_c007}"
     new "Большой зал{#ch12_1_c007}"
+translate russian strings:
+
+    old "Vampire?{#ch12_2_c001}"
+    new "Вампир?{#ch12_2_c001}"
+
+    old "You're cute.{#ch12_2_c002}"
+    new "Ты милая.{#ch12_2_c002}"
+
+    old "Flat…{#ch12_2_c003}"
+    new "Плоская…{#ch12_2_c003}"
