@@ -2028,3 +2028,149 @@ OPTIONAL / FALSE_POSITIVE без новых доказательств не пе
 **RECHECK.** `check_project` → `RESULT: OK` (errors=0 warnings=3 info=5);
 `check_renpy_syntax --chapter 7` → OK; `check_typography --chapter 7 --lang ru`
 → OK (591 строка); `--lang en` → OK. Git-коммит, удаления, интернет — нет.
+
+## 2026-11-30 — глава 8: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Порт дошёл до главы 8; в `chapters/8/` была только заглушка
+`label ch8:`, перенесённая из главы 7. **CLASSIFY.** `CANDIDATE`.
+**INVESTIGATE.** `chapter_08_scenes0082-0097.txt`: 16 сцен (0082..0097),
+2199 физических строк, 506 `[voice N]`, уникальный `title()`.
+**DECIDE.** `PROVISIONAL` глава `8` ↔ `chapter_08`; резка: `8_1`=1–520
+(100 голосов, `→ next scene 86`), `8_2`=521–988 (132, `→ next scene 88`),
+`8_3`=989–1569 (134, `→ next scene 92`), `8_4`=1570–2199 (140, до конца
+главы). **DISPOSITION.** `ACCEPTABLE ADAPTATION` (PROVISIONAL).
+**EDIT/RECHECK.** Профиль, план, задача `T20261130-052831-a560` (10
+подзадач), заглушка `ch9` созданы. **RECORD.** Порт сразу по эталону
+`renpy-examples` + `AGENTS.md` §6; конец главы → `jump ch9`.
+
+## 2026-11-30 — часть 8_1: порт по эталону (S1, T20261130-052831-a560)
+
+**DETECT.** Строки 1–520 канона `chapter_08_scenes0082-0097.txt` (сцены 0082–0085,
+100 `[voice N]`); заглушка `script-ch8_1.rpy` требовала полной замены.
+**CLASSIFY.** `CANDIDATE`: символические имена BGM/SE/CG и теги спрайтов не имеют
+доказательства соответствия файлам; двухтомность `null：`-блока и раздвоение
+местоимений требуют сверки по JA. **INVESTIGATE.** `events_full`: `SET` флаги для
+`サイト`/`ルイズ`, `好感度(action=up/down, name=riz)` с `eval f.like_riz±10` и
+`ツンデレパラメータ(param=±80)`, `seladd → *sel1_1..3` + `*sel_join`.
+**COMPARE.** Порядок операторов сверен с `renpy-examples` (`fx → sprites → voice →
+реплика → menu → jump`) и эталонной частью 7_1; числа/имена из своего канона, не из
+примера. **DECIDE.** `PROVISIONAL`: тег `tagname` + true-флаги `SET` без служебных,
+символические BGM/SE/CG/BG, титры K=83..86, заголовок «Classmates»/«Одноклассники»;
+голоса без `.ogg` (расширение добавляет `config.voice_filename_format`).
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` / `PRESERVED — JA`.
+**EDIT.** Скрипт + оба `tl/` + 100 пар в манифест (3590→3690), 100 `.STV→.wav→.ogg`,
+заглушка `ch8_2` явно помечена, отчёт `ch8/1.md`, план обновлён.
+**RECHECK.** JA-`new` 133/133 дословно, `old` 140/140 уникальны, voice 100/100 по
+порядку и id, 65 `show_sprites` без латинских/служебных токенов, K уникальны;
+`check_project` OK, `check_renpy_syntax --chapter 8` OK, typography ru|en|ja OK,
+`check_placeholders`/`check_assets` OK, `audio_converter check` 3690/3690,
+SDK compile rc=0. Найденные в ходе работы дефекты генератора (пропущенный
+`label ch8:`, 3 пропущенных `[SPRITE]`, `...` вместо `…`) отнесены к `ERROR` →
+`FIXED` и перепроверены. `omission_precheck 8_1` (100 FULL из 200) —
+`FALSE POSITIVE` / `PRESERVED — FUNCTIONAL`: утилита читает два JA-файла главы 8
+и удваивает счёт. **RECORD.** Отчёт части и этот журнал; OPEN/DEFERRED —
+заполнение `filename`, реальные SE-алиасы, аудиты A/B/C + Analyzer. Git-коммит,
+удаления, интернет не использовались.
+
+## 2026-11-30 — часть 8_2: порт по эталону (S2, T20261130-052831-a560)
+
+**DETECT.** Физические строки 521–988 канона `chapter_08_scenes0082-0097.txt`
+(сцены 0086–0087, 132 `[voice N]`, 148 реплик/мысли, 2 титра); заглушка
+`script-ch8_2.rpy` требовала полной замены, конец части → `jump ch8_3`.
+**CLASSIFY.** `CANDIDATE`: символические имена BGM/SE/BG и теги спрайтов не имеют
+доказательства соответствия файлам; раздвоение `俺`/`わたし` после обмена телами
+требует сверки рода в RU; `カトレアさん`/`ツェルプストー` — форма обращений.
+**INVESTIGATE.** `events_full`: `SET`-флаги для шести `tagname`, `like_ere+=5`
+(2286) и `like_cat+=5` (2363) без `ツンデレパラメータ`, `[BGM play=bgma20]` в
+середине сцены 0087. **COMPARE.** Порядок операторов сверен с `renpy-examples`
+(`fx → sprites → voice → реплика → menu → jump`) и частью 8_1; числа/имена —
+из своего канона, не из примера. **DECIDE.** `PROVISIONAL`: тег `tagname` +
+true-флаги `[SPRITE]` без служебных, символические BGM/SE/BG, титры K=87/88,
+заголовок «Classmates»/«Одноклассники», фамилия Zerbst/Цербст по `addresses.md`,
+имена `ch8.2_<spk>_<NNN>` без расширения в `voice`, заглушка `ch8_3`.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` / `PRESERVED — JA`.
+**EDIT.** Скрипт + оба `tl/` + 132 пар в манифест (3690→3822), 132
+`.STV→.wav→.ogg`, заглушка `ch8_3` явно помечена, отчёт `ch8/2.md`, план обновлён.
+**RECHECK.** JA-`new` 148/148 дословно, `old` 150/150 уникальны с inline-тегами,
+voice 132/132 по порядку и id, 180 `show_sprites` без латинских/служебных
+первых токенов, K уникальны; `check_project` OK (errors=0 warnings=3 info=5),
+`check_renpy_syntax --chapter 8` OK, typography ru|en|ja OK,
+`check_placeholders`/`check_assets --chapter 8` OK, `audio_converter check`
+3822/3822 RESULT: OK, SDK compile rc=0. `omission_precheck 8_2` (132 FULL из
+264) — `FALSE POSITIVE` / `PRESERVED — FUNCTIONAL`: утилита читает два JA-файла
+главы 8 и удваивает счёт. Ложный `bad_first_token` на катакане — `PASS` /
+`PRESERVED — JA` (верификатор расширен до `\u30a0-\u30ff`). **RECORD.** Отчёт
+части и этот журнал; OPEN/DEFERRED — заполнение `filename`, реальные SE-алиасы,
+аудиты A/B/C + Analyzer. Git-коммит, удаления, JA-правки и интернет по заданию
+субагента не использовались.
+
+## 2026-11-30 — часть 8_3 (T20261130-052831-a560, S3)
+
+**DETECT.** Физические строки 989–1569 канона `chapter_08_scenes0082-0097.txt`
+(сцены 0088–0091, 134 `[voice N]`, 185 реплик/мысли, 4 титра, 6 `【選択肢】`,
+4 `【移動】`); заглушка `script-ch8_3.rpy` требовала полной замены, конец части →
+`jump ch8_4`. **CLASSIFY.** `CANDIDATE`: символические имена BGM/SE и теги
+спрайтов не имеют доказательства соответствия файлам; раздвоение `俺`/`わたし`
+после обмена телами требует сверки рода в RU; два `goto *sel_join` требуют
+явных лейблов слияния; `【移動】` ведёт за границу части.
+**INVESTIGATE.** `events_full` 3516–5663: `SET`-флаги для четырёх `tagname`,
+`like_riz-=10`/`like_riz+=10` с `ツンデレパラメータ ±80` (1088/1092, 1189/1193,
+2005/2009, 2060/2064), `seladd` + `goto *sel_join` (1049–1076, 1157/1189,
+1990–2048), `moveadd` (870–873). **COMPARE.** Порядок операторов сверен с
+`renpy-examples` (`fx → sprites → voice → реплика → menu → jump`) и частями
+8_1/8_2; числа/имена — из своего канона, не из примера. **DECIDE.**
+`PROVISIONAL`: тег `tagname` + true-флаги `[SPRITE]` без служебных, символические
+BGM/SE, титры K=89..92, заголовок «Classmates»/«Одноклассники», имена
+`ch8.3_<spk>_<NNN>` без расширения в `voice`, заглушка `ch8_4`, return-обёртки
+для четырёх целей `【移動】`. **DISPOSITION.** `ACCEPTABLE ADAPTATION` /
+`PRESERVED — JA`. **EDIT.** Скрипт + оба `tl/` + 134 пар в манифест
+(3822→3956), 134 `.STV→.wav→.ogg`, заглушка `ch8_4` явно помечена, отчёт
+`ch8/3.md`, план обновлён. **RECHECK.** JA-`new` 185/185 дословно, `old`
+199/199 уникальны с inline-тегами, voice 134/134 по порядку и id, 145
+`show_sprites` без латинских/служебных первых токенов, K уникальны;
+`check_project` OK (errors=0 warnings=3 info=5),
+`check_renpy_syntax --chapter 8` OK, typography ru|en|ja OK,
+`check_placeholders`/`check_assets --chapter 8` OK, `audio_converter check`
+3956/3956 RESULT: OK, SDK compile rc=0. Две ошибки первой генерации
+(склейка мыслей с `\n` и пропуск `jump` в ветках 2 меню) закрыты как `ERROR`
+→ `FIXED` с повторной сверкой 185/185 и 4 `jump`. `omission_precheck 8_3`
+(134 FULL из 268) — `FALSE POSITIVE` / `PRESERVED — FUNCTIONAL`: утилита
+читает два JA-файла главы 8 и удваивает счёт. **RECORD.** Отчёт части и этот
+журнал; OPEN/DEFERRED — заполнение `filename`, реальные SE-алиасы, аудиты
+A/B/C + Analyzer. Git-коммит, удаления, JA-правки и интернет по заданию
+субагента не использовались.
+
+## 2026-11-30 — часть 8_4 (T20261130-052831-a560, S4), завершение главы 8
+
+**DETECT.** Физические строки 1570–2199 канона `chapter_08_scenes0082-0097.txt`
+(сцены 0092–0097 до конца файла; 140 `[voice N]`, 187 реплик/мысли, 6 титров,
+12 `【選択肢】`); заглушка `script-ch8_4.rpy` требовала полной замены, конец
+главы → `jump ch9` (дубль `label ch9:` создавать запрещено). **CLASSIFY.**
+`CANDIDATE`: символические имена BGM/SE/BG/CG и PROVISIONAL-теги спрайтов не
+имеют доказательства соответствия файлам; 14 операций `好感度`/ツンデレ требуют
+точных значений из `eval()`; четыре `goto *sel_join` требуют лейблов слияния;
+возврат тел в сцене 0093 меняет род реплик в RU. **INVESTIGATE.** `events_full`
+5664–7962: `seladd`/`goto *sel_join` (879–882/911/947, 1220–1223/1280/1364,
+1561–1564/1645/1720, 1990–1993/2015/2047), `like_ere+=5/+10/-10`,
+`like_cat+=5/+10`, `ツンデレパラメータ ±60/±80` (1112–1114, 1292–1296,
+1376–1380, 1462–1464, 1683–1687, 1749–1753, 2026, 2062), CG-серия `ev37→ev37a→
+ev38→ev38a`, `bgm23` отдельным `play music`. **COMPARE.** Порядок операторов
+сверен с `renpy-examples` (`fx → sprites → voice → реплика → menu → jump`) и
+частями 8_1–8_3; числа/имена — из своего канона, не из эталона другой игры.
+**DECIDE.** `PROVISIONAL`: тег `tagname` + true-флаги `[SPRITE]` без служебных,
+символические BGM/SE/BG/CG, титры K=93..98, заголовок
+«Classmates»/«Одноклассники», гоноративные формы «мадемуазель», имена
+`ch8.4_<spk>_<NNN>` без расширения в `voice`, локальный перевод строки 1857.
+**DISPOSITION.** `ACCEPTABLE ADAPTATION` / `PRESERVED — JA`. **EDIT.** Скрипт
+`script-ch8_4.rpy` + оба `tl/` (205 пар), 140 пар в манифест (3956→4096), 140
+`.STV→.wav→.ogg`, translation_plan; purge-правки RU после генерации (`ERROR` →
+`FIXED`). **RECHECK.** JA-`new` 187/187 дословно, `old` 205/205 уникальны с
+inline-тегами, voice 140/140 по порядку и id, 139 `show_sprites` без
+латинских/служебных токенов, 8 `jump` + 4 лейбла слияния, K уникальны;
+`check_project` OK (errors=0 warnings=3 info=5), `check_renpy_syntax --chapter 8`
+OK, typography ru|en|ja OK, `check_placeholders`/`check_assets --chapter 8` OK,
+`audio_converter check` 4096/4096 `RESULT: OK`, сквозная reachability главы 8
+506/506, SDK compile rc=0. **RECORD.** Отчёт `ch8/4.md` с итоговой сводкой по
+главе 8; OPEN/DEFERRED — заполнение `filename`, реальные SE-алиасы, аудиты
+A/B/C + Analyzer. Git-коммит, удаления, JA-правки и интернет по заданию
+субагента не использовались.

@@ -232,3 +232,43 @@ translate japanese strings:
     new "『流れ星を探して』"
     old "Looking for a Shooting Star{#ch7_4_s02}"
     new "『流れ星を探して』"
+
+# part 8_1 (canonical JA lines 1-520, scenes 0082-0085)
+    old "Classmates{#ch8_1_s01}"
+    new "『同級生』"
+    old "Classmates{#ch8_1_s02}"
+    new "『同級生』"
+    old "Classmates{#ch8_1_s03}"
+    new "『同級生』"
+    old "Classmates{#ch8_1_s04}"
+    new "『同級生』"
+
+# part 8_2 (canonical JA lines 521-988, scenes 0086-0087)
+    old "Classmates{#ch8_2_s01}"
+    new "『同級生』"
+    old "Classmates{#ch8_2_s02}"
+    new "『同級生』"
+
+# part 8_3 (canonical JA lines 989-1569, scenes 0088-0091)
+    old "Classmates{#ch8_3_s01}"
+    new "『同級生』"
+    old "Classmates{#ch8_3_s02}"
+    new "『同級生』"
+    old "Classmates{#ch8_3_s03}"
+    new "『同級生』"
+    old "Classmates{#ch8_3_s04}"
+    new "『同級生』"
+
+# part 8_4 (canonical JA lines 1570-2199, scenes 0092-0097)
+    old "Classmates{#ch8_4_s01}"
+    new "『同級生』"
+    old "Classmates{#ch8_4_s02}"
+    new "『同級生』"
+    old "Classmates{#ch8_4_s03}"
+    new "『同級生』"
+    old "Classmates{#ch8_4_s04}"
+    new "『同級生』"
+    old "Classmates{#ch8_4_s05}"
+    new "『同級生』"
+    old "Classmates{#ch8_4_s06}"
+    new "『同級生』"

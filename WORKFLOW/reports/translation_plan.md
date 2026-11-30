@@ -232,6 +232,41 @@ check_project / syntax / typography ru|en|ja / placeholders / assets / compile
 SE-алиасы, аудиты A/B/C + Analyzer по главе 7 — по решению оркестратора.
 Git-коммит/удаления по запрету задания не выполнялись.
 
+### Глава 8 (`PROVISIONAL` ↔ источник `chapter_08`, сцены 82..97)
+
+- [x] `8_1` ✅ EN/JA/RU · 100/100 голосов + ogg (манифест 3690) · 140 пар `old/new`
+      на язык · отчёт `ch8/1.md` · check/syntax/typography ru|en|ja/placeholders/assets/compile
+      зелёные; PROVISIONAL: теги спрайтов из `SET`, символические BGM `bgma03/bgma20/bgma12/bgmb06`,
+      SE `seb25`, CG `ev37/ev37a/ev37A/BGA30A`, титры K=83..86, заголовок
+      «Classmates»/«Одноклассники», заглушка `8_2`; `【選択肢】`×3 → menu + 3 ветки
+      с `update_sympathy(±10, louise)`/`tndl(±80)`, слияние `sel1_join_ch8_1`
+- [x] `8_2` ✅ EN/JA/RU · 132/132 голосов + ogg (манифест 3822) · 150 пар
+      `old/new` на язык · отчёт `ch8/2.md` · check/syntax/typography ru|en|ja/placeholders/assets/compile
+      зелёные; PROVISIONAL: PROVISIONAL-теги спрайтов (180 вызовов, 6 tagname),
+      символические BGM `bgma11/bgma12/bgma20` и SE `seb35/seb15/seb07`, BG `stage`,
+      титры K=87/88, имена `ch8.2_<spk>_<NNN>`, заглушка `8_3`; `【好感度】`×2 →
+      `update_sympathy(5, eleonore/cattleya)`; заглушка заменена целиком
+- [x] `8_3` ✅ EN/JA/RU · 134/134 голосов + ogg (манифест 3956) · 199 пар
+      `old/new` на язык · отчёт `ch8/3.md` · check/syntax/typography ru|en|ja/placeholders/assets/compile
+      зелёные; PROVISIONAL: PROVISIONAL-теги спрайтов (145 вызовов, 4 tagname),
+      символические BGM `bgma19/bgma17/bgma11/bgmb14/bgma03` и SE `seb07`,
+      титры K=89..92, имена `ch8.3_<spk>_<NNN>`, заглушка `8_4`; `【選択肢】`×2 →
+      2 menu + 6 веток + `sel1_join_ch8_3_{1,2}`, `【移動】`×4 → sprite_choice
+      с return-обёртками, `【好感度】`×4 → `update_sympathy(±10, louise)` + `tndl(±80)`;
+      заглушка заменена целиком
+- [x] `8_4` ✅ EN/JA/RU · 140/140 голосов + ogg (манифест 4096) · 205 пар
+      `old/new` на язык · отчёт `ch8/4.md` · check/syntax/typography ru|en|ja/placeholders/assets/compile
+      зелёные; PROVISIONAL: PROVISIONAL-теги спрайтов (139 вызовов, 6 tagname),
+      символические BGM `bgma18/bgma20/bgm23/bgm09/bgmb11/bgmb10/bgm06`, SE `seb17/seb24/seb05`,
+      CG `ev37/ev37a/ev38/ev38a`, BG `stage`, титры K=93..98, имена
+      `ch8.4_<spk>_<NNN>`; 4 menu + 12 веток + `sel1_join_ch8_4_{1..4}`,
+      `【好感度】`×14 → `update_sympathy(±5/±10, eleonore/cattleya)` + `tndl(±60/±80)`;
+      заглушка заменена целиком, конец главы → `jump ch9`
+- [x] **Глава 8 целиком** ✅ все 4 части (100+132+134+140 = 506/506 голосов,
+      694 пары `old/new` на язык), цепочка `ch8 → ch8_2 → ch8_3 → ch8_4 → ch9`,
+      overlay K=83..98; reachability 506/506, `audio_converter check` 4096/4096;
+      PROVISIONAL/DEFERRED — как в отчётах частей
+
 ### Остальные
 
 - [ ] глава N: EN / JA / RU / голоса / TL-пары / аудиты / отчёт
