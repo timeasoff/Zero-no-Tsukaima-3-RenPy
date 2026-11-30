@@ -72,7 +72,7 @@ label ch6_3:
     s "What's wrong, lost in thought?{#ch6_3_n017}"
     $ show_sprites(("サイト 学生服 ポーズＡ 悲しみ", "ルイズ 学生服 ポーズＢ 悲しみ"))
     voice "ch6.3_l_005"
-    l "Mm… I've been thinking about a lot of things.{#ch6_3_n018}"
+    l "Mm… I've been reflecting on a lot of things.{#ch6_3_n018}"
     voice "ch6.3_l_006"
     l "I didn't know what any of you wanted, and I just decided on my own that this would make you happy.{#ch6_3_n019}"
     $ show_sprites(("サイト 学生服 ポーズＡ 悲しみ", "ルイズ 学生服 ポーズＡ 悲しみ"))
@@ -237,10 +237,10 @@ label ch6_3:
         g "Uu… Please don't say that…{#ch6_3_n060}"
         $ show_sprites(("ギーシュ ポーズＢ 笑い", "サイト 平常 ポーズＡ"))
         voice "ch6.3_s_021"
-        s "Well, don't take it so hard — just do a decent job and that's fine.{#ch6_3_n061}"
+        s "Well, don't take it so hard — just do it casually and that's fine.{#ch6_3_n061}"
         $ show_sprites(("ギーシュ ポーズＡ 呆れ", "サイト 平常 ポーズＡ"))
         voice "ch6.3_g_013"
-        g "I guess so… 'Just do a decent job,' huh…{#ch6_3_n062}"
+        g "I guess so… 'Just do it casually,' huh…{#ch6_3_n062}"
     elif choice_result == "delegate":
         $ show_sprites(("ギーシュ ポーズＡ 呆れ", "サイト 呆れ ポーズＢ"))
         voice "ch6.3_s_022"

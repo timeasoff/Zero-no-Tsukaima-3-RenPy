@@ -378,7 +378,7 @@ label ch6_4:
     t "Secret.{#ch6_4_n099}"
     $ show_sprites(("タバサ ポーズＢ 笑い", "サイト ポーズＡ 笑い"))
     voice "ch6.4_t_017"
-    t "If you hear it, you'll be an accomplice too. Are you sure?{#ch6_4_n100}"
+    t "If you hear it, you'll be an accomplice too. Is that all right?{#ch6_4_n100}"
     $ show_sprites(("タバサ ポーズＢ 笑い", "サイト 呆れ ポーズＢ"))
     voice "ch6.4_s_059"
     s "…Not okay! Well then.{#ch6_4_n101}"

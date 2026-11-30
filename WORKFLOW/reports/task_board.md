@@ -106,24 +106,25 @@
 | S9 | [x] done | `analyzer-phase2` | `5` | Аудит: analyzer-phase2 |
 | S10 | [-] skipped | `full-audit` | `5` | Аудит: full-audit |
 
-## T20261129-193914-20d7 — [open] (закрыто 0 из 10)
+## T20261129-193914-20d7 — [closed] (закрыто 10 из 10)
 
 * Запрос: Портировать главу 6: 4 части с EN/RU, голосами и аудитами
 * Цель: `6`
 * Создана: 2026-11-29 19:39:14
+* Закрыта: 2026-11-30 03:14:46
 
 | # | статус | режим | цель | заголовок |
 |---|---|---|---|---|
-| S1 | [ ] pending | `port-part` | `6_1` | Порт части 6_1 |
-| S2 | [ ] pending | `port-part` | `6_2` | Порт части 6_2 |
-| S3 | [ ] pending | `port-part` | `6_3` | Порт части 6_3 |
-| S4 | [ ] pending | `port-part` | `6_4` | Порт части 6_4 |
-| S5 | [ ] pending | `semantic-audit-a` | `6` | Аудит: semantic-audit-a |
-| S6 | [ ] pending | `semantic-audit-b` | `6` | Аудит: semantic-audit-b |
-| S7 | [ ] pending | `pragmatic-c` | `6` | Аудит: pragmatic-c |
-| S8 | [ ] pending | `analyzer-phase1` | `6` | Аудит: analyzer-phase1 |
-| S9 | [ ] pending | `analyzer-phase2` | `6` | Аудит: analyzer-phase2 |
-| S10 | [ ] pending | `full-audit` | `6` | Аудит: full-audit |
+| S1 | [x] done | `port-part` | `6_1` | Порт части 6_1 |
+| S2 | [x] done | `port-part` | `6_2` | Порт части 6_2 |
+| S3 | [x] done | `port-part` | `6_3` | Порт части 6_3 |
+| S4 | [x] done | `port-part` | `6_4` | Порт части 6_4 |
+| S5 | [x] done | `semantic-audit-a` | `6` | Аудит: semantic-audit-a |
+| S6 | [x] done | `semantic-audit-b` | `6` | Аудит: semantic-audit-b |
+| S7 | [x] done | `pragmatic-c` | `6` | Аудит: pragmatic-c |
+| S8 | [x] done | `analyzer-phase1` | `6` | Аудит: analyzer-phase1 |
+| S9 | [x] done | `analyzer-phase2` | `6` | Аудит: analyzer-phase2 |
+| S10 | [x] done | `full-audit` | `6` | Аудит: full-audit |
 
 ## T20261129-215422-8db5 — [closed] (закрыто 6 из 6)
 

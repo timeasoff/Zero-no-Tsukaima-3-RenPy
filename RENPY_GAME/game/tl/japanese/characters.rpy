@@ -45,3 +45,7 @@ translate japanese strings:
 # part 3_3: new speaking role (disp of イルククゥ in dragon form)
     old "Dragon"
     new "ドラゴン"
+
+# part 6_1: dispname 校内放送 (PROVISIONAL code `pa`)
+    old "PA Announcement"
+    new "校内放送"

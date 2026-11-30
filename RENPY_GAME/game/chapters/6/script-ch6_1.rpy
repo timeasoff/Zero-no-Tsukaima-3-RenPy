@@ -232,7 +232,7 @@ label ch6:
     voice "ch6_l_004"
     l "Fine. I didn't gather you here for anything else.{#ch6_1_n48}"
     voice "ch6_l_005"
-    l "I'm sure every class has been working hard toward the coming festival.{#ch6_1_n49}"
+    l "I believe every class has been working hard toward the coming festival.{#ch6_1_n49}"
     voice "ch6_l_006"
     l "And yet the preparations don't seem to be going very well.{#ch6_1_n50}"
     voice "ch6_l_007"
@@ -284,7 +284,7 @@ label ch6:
     s "Come on, now.{#ch6_1_n65}"
     th "I understand Guiche's irritation. The truth is, the students in this book barely have any motivation at all.{#ch6_1_t19}"
     $ show_sprites(("サイト 呆れ ポーズＢ", "ギーシュ 学生服 ポーズＡ 怒り"))
-    th "You'd think they'd thank us for dragging ourselves all the way here…{#ch6_1_t20}"
+    th "You'd think they'd praise us for dragging ourselves all the way here…{#ch6_1_t20}"
     $ show_sprites(None)
     $ show_sprites(("シルフィード 学生服 ポーズＢ 笑い",))
     $ show_sprites(("シルフィード 学生服 ポーズＢ 笑い", "ティファニア 学生服 平常 ポーズＢ"))

@@ -45,3 +45,7 @@ translate russian strings:
 # part 3_3: new speaking role (disp of il in dragon form)
     old "Dragon"
     new "Дракон"
+
+# part 6_1: dispname 校内放送 (PROVISIONAL code `pa`)
+    old "PA Announcement"
+    new "Объявление по школьному радио"
