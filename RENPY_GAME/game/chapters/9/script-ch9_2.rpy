@@ -343,7 +343,7 @@ label ch9_2:
     th "I need to buy some time…{ch9_2_t038}"
     $ show_sprites("サイト 平常")
     voice "ch9.2_s_041"
-    s "If you won't listen to me, then you tell me something, Louise.{ch9_2_n094}"
+    s "If you can't listen to me, then you tell me something, Louise.{ch9_2_n094}"
     $ choice_result = None
     menu:
         "Do you like me?{ch9_2_c01}":

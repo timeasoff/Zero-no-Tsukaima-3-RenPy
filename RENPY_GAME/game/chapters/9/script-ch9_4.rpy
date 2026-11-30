@@ -5,10 +5,16 @@
 # PROVISIONAL by AGENTS 6: sprite tags from source SET tokens (tagname +
 # true flags except 出/消去/左/右/中/中央/tagname/nosync), symbolic BGM/SE
 # names, no invented tK. Menu branches follow *sel1_1/*sel1_2/*sel1_3 and
-# *sel_join of events_full; return labels of scene-0102 sprite_choice stay
-# in part 9_1 (empty pass-through, no duplicate scene).
+# *sel_join of events_full; the 【移動】 return labels stay in part 9_1. S11:
+# ch9_move_* wrappers play scenes 108-111 by call; the played scene is skipped
+# on the main line, so no voice is heard twice.
 
 label ch9_4:
+# S11: scene 0108 (ダンスホール) starts here (first voice ch9.4_h_001). Also the
+# 【移動】 side-trip target from part 9_1; the main line skips it when already played.
+label scene108_ch9_4:
+    if ch9_move_state == "done0":
+        jump scene109_ch9_4
     call overlay_screen("title", "The Girl I Met at the Ball{#ch9_4_s01}") from _call_overlay_screen_108
     $ fade_fx("flblack")
     $ fade_fx("flblack", new_music="bgm08")
@@ -108,6 +114,14 @@ label sel_join_0108_ch9_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
 # ---- SCENE 0109 ----
+# S11: scene 0109 (休憩室) starts here (first voice ch9.4_si_001).
+label scene109_ch9_4:
+    # Scene 0108 end: side trip returns before scene 0109.
+    if ch9_move_state == 0:
+        return
+    # Main line: skip scene 0109 if it was already played as a side trip.
+    if ch9_move_state == "done1":
+        jump scene110_ch9_4
     call overlay_screen("title", "The Girl I Met at the Ball{#ch9_4_s02}") from _call_overlay_screen_109
     $ fade_fx("flblack")
     $ fade_fx("flblack", new_music="bgm05")
@@ -212,6 +226,14 @@ label sel_join_0109_ch9_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
 # ---- SCENE 0110 ----
+# S11: scene 0110 (休憩室) starts here (first voice ch9.4_s_024).
+label scene110_ch9_4:
+    # Scene 0109 end: side trip returns before scene 0110.
+    if ch9_move_state == 1:
+        return
+    # Main line: skip scene 0110 if it was already played as a side trip.
+    if ch9_move_state == "done2":
+        jump scene111_ch9_4
     call overlay_screen("title", "The Girl I Met at the Ball{#ch9_4_s03}") from _call_overlay_screen_110
     $ fade_fx("flblack")
     $ fade_fx("flblack", new_music="bgmb10")
@@ -316,6 +338,14 @@ label sel_join_0110_ch9_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
 # ---- SCENE 0111 ----
+# S11: scene 0111 (廊下) starts here (first voice ch9.4_g_001).
+label scene111_ch9_4:
+    # Scene 0110 end: side trip returns before scene 0111.
+    if ch9_move_state == 2:
+        return
+    # Main line: skip scene 0111 if it was already played as a side trip.
+    if ch9_move_state == "done3":
+        jump scene111_end_ch9_4
     call overlay_screen("title", "The Girl I Met at the Ball{#ch9_4_s04}") from _call_overlay_screen_111
     $ fade_fx("flblack")
     $ fade_fx("flblack", new_music="bgm09")
@@ -405,6 +435,10 @@ label sel_join_0111_ch9_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
 
+# S11: scene 0111 end. Side trip returns to part 9_1; main line continues to ch10.
+label scene111_end_ch9_4:
+    if ch9_move_state == 3:
+        return
     jump ch10
 
     return

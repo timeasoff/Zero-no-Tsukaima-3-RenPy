@@ -1348,7 +1348,7 @@ translate russian strings:
     old "I think guarding is a noble duty—protecting Her Majesty and all—but…{ch9_1_t009}"
     new "Я считаю, что охрана — почётная обязанность, защита жизни Её Величества… но…{ch9_1_t009}"
     old "The Royal Guard doesn't do routine patrols. Today must be special.{ch9_1_t010}"
-    new "Гвардия не совершает плановых обходов. Значит, сегодня что-то особенное.{ch9_1_t010}"
+    new "Гвардия не совершает плановых обходов. Вероятно, сегодня что-то особенное.{ch9_1_t010}"
     old "Even if nothing happens, I walk my legs off on patrol every day. He's got no right to complain. Besides, a ball is just a nobleman's pastime—why should I care about every little detail?{ch9_1_t011}"
     new "Пусть ничего и не происходит, но я каждый день гоняю ноги на обходе. Он не имеет права жаловаться. Да и потом, бал — это просто забава дворян. Нечего мне из-за этого переживать!{ch9_1_t011}"
     old "That's right. The princess is a princess in this world, too.{ch9_1_t012}"
@@ -1483,7 +1483,7 @@ translate russian strings:
 # part 9_3 (canonical JA lines 968-1313, scenes 0106-0107)
 translate russian strings:
     old "Even though Guiche told me about this, hearing her say 'like' right to my face… I'm still happy.{#ch9_3_t001}"
-    new "Хотя Гиш мне об этом рассказывал, когда она говорит «люблю» прямо в лицо… всё равно радостно."
+    new "Хотя Гиш мне об этом рассказывал, когда она говорит «нравишься» прямо в лицо… всё равно радостно."
     old "…Don't say anything?{#ch9_3_t002}"
     new "…Не говорить ничего?"
     old "Then I'll tell her how I feel without saying a word!{#ch9_3_t003}"

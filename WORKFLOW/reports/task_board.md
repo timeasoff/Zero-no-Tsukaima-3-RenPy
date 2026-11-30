@@ -251,3 +251,23 @@
 | S9 | [x] done | `analyzer-phase2` | `8` | Аудит: analyzer-phase2 |
 | S10 | [x] done | `full-audit` | `8` | Аудит: full-audit |
 
+## T20261130-075049-7d13 — [closed] (закрыто 10 из 10)
+
+* Запрос: Портировать главу 9: 4 части с EN/RU по эталону + аудиты
+* Цель: `9`
+* Создана: 2026-11-30 07:50:49
+* Закрыта: 2026-11-30 10:09:07
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `port-part` | `9_1` | Порт части 9_1 |
+| S2 | [x] done | `port-part` | `9_2` | Порт части 9_2 |
+| S3 | [x] done | `port-part` | `9_3` | Порт части 9_3 |
+| S4 | [x] done | `port-part` | `9_4` | Порт части 9_4 |
+| S5 | [x] done | `semantic-audit-a` | `9` | Аудит: semantic-audit-a |
+| S6 | [x] done | `semantic-audit-b` | `9` | Аудит: semantic-audit-b |
+| S7 | [x] done | `pragmatic-c` | `9` | Аудит: pragmatic-c |
+| S8 | [x] done | `analyzer-phase1` | `9` | Аудит: analyzer-phase1 |
+| S9 | [x] done | `analyzer-phase2` | `9` | Аудит: analyzer-phase2 |
+| S10 | [x] done | `full-audit` | `9` | Аудит: full-audit |
+

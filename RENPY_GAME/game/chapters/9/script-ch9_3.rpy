@@ -23,7 +23,7 @@ label ch9_3:
         $ update_sympathy(-10, char_key="louise")
         $ tndl(-80)
         voice "ch9.3_l_002"
-        l "N-no, there's no one! I… I like Saito…{#ch9_3_n004}"
+        l "N-no, there's no one! As for me… Saito…{#ch9_3_n004}"
     $ show_sprites("ルイズ 悲しみ")
     voice "ch9.3_l_003"
     l "…{#ch9_3_n005}"

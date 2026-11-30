@@ -387,6 +387,10 @@ label sel_join_ch9_1:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack")
+    # S11: the map is a side trip to one of scenes 108-111 (part 9_4). The chosen
+    # scene is played by call and then skipped on the continuation main line,
+    # so it is heard exactly once per playthrough.
+    $ ch9_move_state = None
     $ sprite_choice([
         {"char": "saito", "text": "Ballroom{ch9_1_m01}", "target": "dance_hall_ch9_1"},
         {"char": "saito", "text": "Lounge{ch9_1_m02}", "target": "lounge_a_ch9_1"},
@@ -426,23 +430,51 @@ label sel_join_ch9_1:
 
     return
 
-# 【移動】ダンスホール → scene 108 (destination scene ported in a later part).
+# S11: 【移動】 destinations (scenes 108-111) live in part 9_4. Each sprite_choice
+# target sets the state, calls a wrapper that plays the real scene, and returns.
+# The wrapper marks the scene done ("doneN"); scene starts in 9_4 skip the
+# already-played scene on the main line, so no voice is heard twice.
 label dance_hall_ch9_1:
-    $ fade_fx("flblack")
+    # 【移動】ダンスホール → scene 108 (scene108_ch9_4, first voice ch9.4_h_001)
+    $ ch9_move_state = 0
+    call ch9_move_00 from _call_ch9_1_move_00
     return
 
-# 【移動】休憩室 → scene 109 (destination scene ported in a later part).
 label lounge_a_ch9_1:
-    $ fade_fx("flblack")
+    # 【移動】休憩室 → scene 109 (scene109_ch9_4, first voice ch9.4_si_001)
+    $ ch9_move_state = 1
+    call ch9_move_01 from _call_ch9_1_move_01
     return
 
-# 【移動】休憩室 → scene 110 (destination scene ported in a later part).
 label lounge_b_ch9_1:
-    $ fade_fx("flblack")
+    # 【移動】休憩室 → scene 110 (scene110_ch9_4, first voice ch9.4_s_024)
+    $ ch9_move_state = 2
+    call ch9_move_02 from _call_ch9_1_move_02
     return
 
-# 【移動】廊下 → scene 111 (destination scene ported in a later part).
 label corridor_ch9_1:
-    $ fade_fx("flblack")
+    # 【移動】廊下 → scene 111 (scene111_ch9_4, first voice ch9.4_g_001)
+    $ ch9_move_state = 3
+    call ch9_move_03 from _call_ch9_1_move_03
+    return
+
+label ch9_move_00:
+    call scene108_ch9_4 from _call_ch9_1_move_00_scene
+    $ ch9_move_state = "done0"
+    return
+
+label ch9_move_01:
+    call scene109_ch9_4 from _call_ch9_1_move_01_scene
+    $ ch9_move_state = "done1"
+    return
+
+label ch9_move_02:
+    call scene110_ch9_4 from _call_ch9_1_move_02_scene
+    $ ch9_move_state = "done2"
+    return
+
+label ch9_move_03:
+    call scene111_ch9_4 from _call_ch9_1_move_03_scene
+    $ ch9_move_state = "done3"
     return
 

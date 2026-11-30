@@ -2384,3 +2384,52 @@ typography ru|en|ja OK, placeholders/assets OK, `audio_converter check`
 заполнение `filename`, реальные алиасы SE, аудиты A/B/C + Analyzer по главе 9 —
 по решению оркестратора. Git-коммит, удаления, правки JA и интернет не
 использовались.
+
+## 2026-11-30 — Analyzer, фаза 2 (ch9, вся глава)
+
+Задача `T20261130-075049-7d13`, субагент S9. **ANALYSIS**: ревью evidence A/B/C
+и blind-Фазы 1; 34 кандидата (8 CF, 8 DS, 13 OP, 5 FP), каждый проверен по
+JA → RU без majority vote. **CLASSIFICATION/DECISION**: 7 `CONFIRMED_ERROR` →
+`FIXED`; structural finding B (`sprite_choice` → сцены 108–111) подтверждён по
+JA `chapter_09_scenes0098-0111.txt:521–524` и `events_full:1731–1734`, но
+вынесен `REPORT_ONLY` + `LEAD FIX REQUIRED` (правка маршрутизации — не за
+Analyzer); pre-check ×381 `FULL` → единый `FALSE_POSITIVE` (`PRESERVED`) —
+`omission_precheck.parse_ja_all()` читает оба файла главы (канон и `bk4a`, по
+367 `[voice]`), дублируя voice-id; BGM/теги спрайтов — `PROVISIONAL` по §6;
+`{ch9_*}` в RU `new` — дизамбигуаторы E11, `PRESERVED`. **FIXED (before → after)**:
+(1) `ch9_1_t010` «Значит» → «Вероятно» (おそらく…だろう); (2) `ch9_1_n025`
+добавлено «безответственные» (無責任); (3) `ch9_1_n083` «Сам бы шёл» →
+«Ты бы сам шёл» (きみこそ); (4) `ch9_2_n094` EN `won't` → `can't`, RU
+«не хочешь» → «не можешь» (聞けないなら), синхронизированы `old` в обоих `tl`;
+(5) `ch9_3_t001` цитата «люблю» → «нравишься» (JA 『好き』); (6) `ch9_3_n004` EN
+«I like Saito» → «As for me… Saito», RU «я люблю Сайто» → «Что до меня… Сайто»
+( JA обрывается до сказуемого), синхронизированы `old`; (7) `ch9_4_n053`
+«на тебя» → «на меня» (見つめられる). JA `new`, голоса, теги и BGM не трогались.
+**RECHECK**: `check_project` `RESULT: OK` (errors=0, warnings=3 — все ранее известные),
+`check_renpy_syntax --chapter 9` OK, JSON output распарсен (34 результата).
+Отчёт: `WORKFLOW/reports/sma/ch9/chapter/analysis/20261130-090750-8a45.md`.
+Git-коммит, удаления и интернет не использовались. OPEN/DEFERRED: structural
+finding B — за ведущим; исправление `omission_precheck.py` — отдельная задача.
+
+## 2026-11-30 — Полный аудит главы 9 (S10)
+
+Задача `T20261130-075049-7d13`, субагент S10: полный аудит всех четырёх частей
+(`script-ch9_1..4.rpy` + парные `old/new` в обоих `tl/`). Слои по порядку:
+смысловая сверка JA → EN/RU → prose → humanizer → grammar → style →
+self-review → проверки. **DETECT/INVESTIGATE/COMPARE/CLASSIFY/DECIDE**: проверены
+все 509 пар `old/new` и все 367 голосов; исследованы кандидаты, где RU расходился
+с EN (n048, n052, n068, n088, t008, n073, n036, n021, n026, t027, n050, t031).
+По JA каждый такой случай оказался либо точнее EN (RU следует канону), либо
+допустимой адаптацией/голосом персонажа. **DISPOSITION**: все — `PRESERVED — JA`
+/ `PRESERVED — JA/EN` / `PRESERVED — CHARACTER VOICE`; ни одного `ERROR`, ни
+одной новой правки. Итог S10: **0 правок** — «ноль правок допустимый итог аудита».
+Правки S9 (7 `CONFIRMED_ERROR`) и структурная правка S11 (`ch9_move_state`,
+обёртки, сцены 108–111, 367/367 голосов, 0 дублей) приняты в силе и НЕ
+переоткрываются; DISPUTED/OPTIONAL/FALSE_POSITIVE Analyzer не пересматриваются.
+Inline-теги `{#ch9_*}` в RU — допустимые дизамбигуаторы E11, `PRESERVED — FUNCTIONAL`.
+**RECHECK**: `check_project` → `RESULT: OK` (errors=0, warnings=3 — известные
+W5/W2), `check_renpy_syntax --chapter 9` OK, `check_typography --chapter 9
+--lang ru` OK (474 строки), `check_placeholders` / `check_assets --chapter 9`
+OK, SDK `renpy … compile` rc=0. OPEN/DEFERRED без изменений: PROVISIONAL-ассеты
+и BGM/теги, `-сан`, цундэрэ, режим после `ch10`. Git-коммит, удаления и интернет
+не использовались. Отчёты: `WORKFLOW/reports/ch9/{1,2,3,4}.md` (раздел 11).
