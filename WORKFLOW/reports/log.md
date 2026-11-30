@@ -2740,3 +2740,63 @@ check` 5259/5259, reachability 388/388 (4 варианта), 0 дублей `old
 статус в `translation_plan.md`. Git-коммит, удаления, правки JA и
 интернет не использовались.
 
+2026-11-30 — **S9 / Analyzer, фаза 2 (ch11, вся глава)**. DECIDE → EDIT.
+Собраны все запуски A `20261130-153718-8399`, B `20261130-153718-da64`,
+C `20261130-153718-044a`, 4 pre-check и слепой вывод Фазы 1; независимо по JA → RU
+сгруппировано 25 кандидатов (без majority vote). **ПРАВКА** (10 CONFIRMED_ERROR,
+только RU `new`; EN и `old` корректны, JA/голоса/теги/BGM не тронуты):
+`ch11_1_n073` «Не вопрос даже» → «Исключено» (問題外 — отказ, не согласие);
+`ch11_2_n014` «Дамам не пристало ждать» → «Женщин не заставляют ждать»
+(каузатив 待たせる); `ch11_2_n040` «Э-Эй, простите» → «А, э-э» (добавление);
+`ch11_3_n050` «ты счастлива» → «я и была счастлива» (кореференция с n051);
+`ch11_4_c001..c003` градация 激熱/熱い/微熱 — PRESERVED как допустимая адаптация;
+`ch11_2_t029` «поиграю с ней» → «составлю ей компанию» (少し付き合う);
+`ch11_3_t014` «Если хочешь… надо» → «Надо её подбодрить, чтобы она и дальше
+старалась» (〜ように — цель, 〜べきだよな — 1-е лицо);
+`ch11_3_n068` «станет ложью» → «покажется мне ложью» (気がする);
+`ch11_4_t013` «всё будет хорошо» → «наверное, всё будет хорошо» (だろう);
+`ch11_4_t014` «значит, ладно» → «ладно, наверное» (大丈夫か);
+`ch11_4_t010` «Надо заставить» → «Хотелось бы добиться» (〜たいな).
+**DISPOSITION**: 10 FIXED; 4 CONFIRMED→REPORT_ONLY (打ち首/гильотина —
+DISPUTED, гипотеза 落ち込んじまうか — DISPUTED, なんなの — DISPUTED,
+もしかして — DISPUTED); 7 OPTIONAL PRESERVED (нюанс/голос); 3 FALSE_POSITIVE
+PRESERVED (はぁ, PROVISIONAL-теги, символический BGM); **366 pre-check FULL =
+FALSE_POSITIVE, PRESERVED — дефект `parse_ja_all()`: двойной счёт
+`chapter_11_scenes0126-0137.txt` + `chapter_11_bk4c.txt` (одинаковые 377
+voice-id); все 377 JA-id покрыты манифестом и EN — передано orchestrator как
+находка инструмента.** RECHECK: `git diff` ровно 10 строк; `check_project
+RESULT: OK`; `check_renpy_syntax --chapter 11` OK. Отчёт
+`WORKFLOW/reports/sma/ch11/chapter/analysis/20261130-153719-265d.md`.
+Коммит, удаления, интернет не использовались.
+
+2026-11-30 — **S10 / полный аудит главы 11 (все 4 части)**. DETECT → INVESTIGATE →
+COMPARE → CLASSIFY → DECIDE → RECHECK → RECORD. Прочитаны AGENTS §5/§8/§9,
+профиль, словари, `PROMTS.md`, скиллы `project-checks`, `russian-prose-rules`,
+`russian-humanizer` (+ `false-positives.md`), `russian-grammar-control`,
+`russian-style-audit`, `self-review`. Охват: **524 пары `old/new`** (116/138/146/124
+по частям) сплошь в порядке сценария, все 4 EN-скрипта и JA-источник
+`chapter_11_scenes0126-0137.txt` целиком. Слои пройдены в обязательном порядке:
+смысловая JA→EN/RU → prose → humanizer → grammar → style → self-review → проверки.
+Решения Analyzer S9 не переоткрывались (по заданию); 10 его правок в RU `new`
+перечитаны и подтверждены, остаточных «до-правки» формулировок нет.
+**DECIDE:** подтверждённых новых ошибок не найдено → **правок 0** (допустимый
+итог аудита по AGENTS §5, Leave-Unchanged Accuracy). Кандидаты, получившие
+classification + disposition: `ch11_1_n040` «причина» ↔ «problem» — CANDIDATE →
+PRESERVED — ACCEPTABLE ADAPTATION; `ch11_1_t005` «непристойная грудь» — CANDIDATE →
+PRESERVED — CHARACTER VOICE; `ch11_1_n093` «займёмся врагом» — CANDIDATE →
+PRESERVED — ACCEPTABLE ADAPTATION; `ch11_2_t021/t022` «плоской как доска» —
+CANDIDATE → PRESERVED — CHARACTER VOICE; `ch11_3_t001` повтор «мелочи» и
+`n044–n046` смех — CANDIDATE → PRESERVED — FUNCTIONAL; `ch11_4_n063/n065`
+«прижимать руками» ↔ JA `押し洗い` — CANDIDATE → PRESERVED — ACCEPTABLE
+ADAPTATION (руки подразумеваются техникой, ядро смысла сохранено); `ch11_4_n024/
+n040/n044/n047` «зал для аудиенций» ↔ «зал аудиенций» — CANDIDATE → PRESERVED —
+ACCEPTABLE ADAPTATION; `ch11_4_n083/n087/n090` «лещинная трава» ×3 — CANDIDATE →
+PRESERVED — JA/EN (`ハシバミ草`); грамматический предфильтр дал 3 ложных
+срабатывания (`ch11_1_n062`, `ch11_2_n065`, `ch11_3_n085`) — FALSE_POSITIVE →
+PRESERVED — FUNCTIONAL. OPEN-вопросы (PROVISIONAL-ассеты, `-сан`, цундэрэ,
+режим после `ch12`) не переоткрывались. **RECHECK:** `check_project RESULT: OK`
+(errors=0, warnings=3, info=5); `check_renpy_syntax --chapter 11` OK;
+`check_typography --chapter 11 --lang ru|en|ja` OK; U+FFFD=0. Итоги — в отчётах
+`WORKFLOW/reports/ch11/{1,2,3,4}.md` и маркере
+`WORKFLOW/reports/tasks/T20261130-131423-686a/S10.result.md`. Коммит, удаления,
+правки JA и интернет не использовались.
