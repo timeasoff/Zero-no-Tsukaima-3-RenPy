@@ -612,3 +612,79 @@ translate russian strings:
     new "Ты ничего не видела"
     old "I'm not Louise{ch10_3_c12}"
     new "Я не Луиза"
+
+# part 11_1 (canonical JA lines 1-454, scenes 0126-0127)
+translate russian strings:
+    old "Ask my sister{#ch11_1_c01}"
+    new "Спросить у сестры"
+    old "Ask Kirche{#ch11_1_c02}"
+    new "Спросить у Кирхе"
+    old "Ask Tabitha{#ch11_1_c03}"
+    new "Спросить у Табиты"
+
+# part 11_2 (canonical JA lines 455-896, scenes 0128-0130)
+translate russian strings:
+    old "Corridor{#ch11_2_c01}"
+    new "Коридор"
+    old "Waiting Room{#ch11_2_c02}"
+    new "Комната ожидания"
+    old "Corridor{#ch11_2_c03}"
+    new "Коридор"
+    old "Dining Hall{#ch11_2_c04}"
+    new "Столовая"
+    old "Talk to her amicably{#ch11_2_c05}"
+    new "Поговорить по-дружески"
+    old "Just ask what I need{#ch11_2_c06}"
+    new "Спросить только о деле"
+    old "Run away{#ch11_2_c07}"
+    new "Сбежать"
+
+
+
+
+
+
+
+# part 11_3 (canonical JA lines 897-1395, scenes 0131-0133)
+translate russian strings:
+    old "Apologize{#ch11_3_c01}"
+    new "Извиниться"
+    old "Encourage her{#ch11_3_c02}"
+    new "Подбодрить её"
+    old "Say nothing{#ch11_3_c03}"
+    new "Ничего не говорить"
+
+
+
+
+
+
+
+
+
+# part 11_4 (canonical JA lines 1396-1812, scenes 0134-0137)
+translate russian strings:
+    old "A blazing-hot romance?{#ch11_4_c001}"
+    new "Горячая романтика?"
+    old "A hot romance?{#ch11_4_c002}"
+    new "Жаркая романтика?"
+    old "A mild-fever romance?{#ch11_4_c003}"
+    new "Романтика с лёгким жаром?"
+    old "Let's go to the audience hall instead{#ch11_4_c004}"
+    new "Лучше пойдём в зал для аудиенций"
+    old "Isn't there anything else?{#ch11_4_c005}"
+    new "Нет чего-нибудь ещё?"
+    old "It's funny{#ch11_4_c006}"
+    new "Смешно"
+    old "The jacket?{#ch11_4_c007}"
+    new "Верхняя одежда?"
+    old "The underwear?{#ch11_4_c008}"
+    new "Бельё?"
+    old "Everything?{#ch11_4_c009}"
+    new "Всё?"
+    old "Are you really not hungry?{#ch11_4_c010}"
+    new "Ты правда не голодна?"
+    old "Is there something you want to eat?{#ch11_4_c011}"
+    new "Тебе чего-то хочется съесть?"
+    old "Why did you come here?{#ch11_4_c012}"
+    new "Зачем ты сюда пришла?"

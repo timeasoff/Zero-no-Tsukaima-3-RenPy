@@ -2600,3 +2600,143 @@ OK; `check_typography --lang ru|en|ja` OK; SDK compile rc=0; строгий UTF-
 U+FFFD. **RECORD.** Сводки в `WORKFLOW/reports/ch10/{1,2,3}.md`, маркер S9.
 Git-коммит, удаления и интернет не использовались. OPEN/DEFERRED: PROVISIONAL-
 ассеты, `-сан`, цундэрэ, режим после ch11 (не переоткрывались по заданию).
+
+## 2026-11-30 — глава 11: соответствие и резка (PROVISIONAL)
+
+**DETECT.** Порт дошёл до главы 11; в `chapters/11/` была только заглушка
+`label ch11:`. **CLASSIFY.** `CANDIDATE`. **INVESTIGATE.**
+`chapter_11_scenes0126-0137.txt`: 12 сцен (0126..0137), 1812 физических
+строк, 388 `[voice N]`; дубли id 8105–8110 / 16138–16142 — повтор хвоста
+сцены 131 в сцене 132 (отдельные реплики-кью, не ошибка). **DECIDE.**
+`PROVISIONAL` глава `11` ↔ `chapter_11`; резка по `.tmp/ch11_plan.md`:
+`11_1`=1–454 (94 голоса, конец сцены 0127), `11_2`=455–896 (93, конец
+сцены 0130), `11_3`=897–1395 (109, конец сцены 0133), `11_4`=1396–1812
+(92, сцены 0134–0137 до конца). **DISPOSITION.** `ACCEPTABLE ADAPTATION`.
+**EDIT/RECHECK.** Профиль, план, задача `T20261130-131423-686a` (10
+подзадач), заглушка `ch12` созданы. **RECORD.** Порт сразу по эталону;
+`【移動】` сцены 0129 → сцены 0134–0137 в части 4; конец → `jump ch12`.
+
+## 2026-11-30 — часть 11_1: порт, развилки, сущности и перевод
+
+**DETECT.** Границы 1–454 канонического `chapter_11_scenes0126-0137.txt`
+(94 `[voice N]`), заглушка `label ch11:` под полной заменой; нет справочника
+канона симпатий и схемы развилок (только описание в `WORKFLOW/references/README.md`).
+**CLASSIFY.** CANDIDATE (символические ассеты, ветки, обращения).
+**INVESTIGATE.** `events_full` строки 163/793/1043/1047/1180/1184 дают
+точные дельты `f.like_ere+=5`, `f.like_tav+=10`, `f.like_ere+=10`,
+`ツンデレパラメータ=-80`, `f.like_tav+=10`, `-80`; `CHOICE` 1021–1024 и
+`GOTO *sel_join` 1067/1161, метка `*sel_join` 1259 (третья ветка втекает
+по потоку). **DECIDE.** 1) `update_sympathy(5/10/…, char_key="eleonore"/
+"tabitha")` + `$ tndl(-80)`; char_key — из `char_data`. 2) `menu` → c1/c2
+с `jump sel_join_0127_ch11_1`, c3 — сквозной поток до `sel_join`.
+3) `show_sprites` — PROVISIONAL-тег из токенов `[SPRITE]` (`tagname` + флаги
+без `出/消去/左/右/中/中央`), `show_sprites(None)` для hide. 4) BGM
+`bgma03`/`bgma11` → `new_music` (числового `K` нет, `tK` НЕ выдуман);
+SE `seb24` → `$ hit_fx()`, `seb15` → `play sound seb15` (PROVISIONAL);
+BG `flblack`/`stage` — символические имена JA. 5) `overlay K=126/127`
+(максимум до части — 125). 6) `ミス・エレオノール` → EN «Mademoiselle
+Éléonore», RU «мадемуазель Элеонора» (ОБРАЩЕНИЕ: англо-артефакт JA по
+норме говорящего, `addresses.md`), `ダーリン` → RU «Дорогой» (канон
+`dictionary.md`). 7) Четыре безголосовых реплики-многоточия с именем
+сохранены как диалог без `voice` (в эталоне они пропускались); `null：`
+точки — `th "　・　・　・"` с JA `new "・　・　・"` (пробельный паддинг
+свёрнут, ACCEPTABLE ADAPTATION). 8) Все 116 EN-строк получили уникальный
+inline-тег `{#ch11_1_*}`, `old` дословно, JA `new` из канона.
+**DISPOSITION.** `PROVISIONAL` (ассеты, теги, K, обращения, mime-символы);
+`ACCEPTABLE ADAPTATION` (ветки, точки); `FALSE POSITIVE` — `omission_precheck`
+(94 «FULL»: pre-check читает побочный `chapter_11_bk4c.txt`, 188 фрагментов
+вместо 94 канонических реплик; сверка по канону — 94/94).
+**EDIT/RECHECK.** 94 id → STV → wav → 94 `.ogg`; манифест 4871→4965;
+`check_project OK`, `check_renpy_syntax`, типографика ru/en/ja, `check_assets`,
+`check_placeholders`, SDK compile rc=0. **RECORD.** Отчёт
+`WORKFLOW/reports/ch11/1.md`; STUB `ch11_2` явно помечен под замену.
+Git-коммит, удаления и интернет не использовались.
+
+## 2026-11-30 — часть 11_2 (субагент S2, задача T20261130-131423-686a)
+
+**DETECT.** Порт JA-строк 455–896 (`chapter_11_scenes0126-0137.txt`, сцены
+0128–0130, 93 голоса) вместо STUB; `→ next scene 131` на строке 896 — граница,
+строка 897 не взята. **INVESTIGATE/COMPARE.** JA-канон сверен с `events_full`
+(SET спрайтов, `LIKE`/`ツンデレパラメータ`, `CHOICE`, `GOTO`, `MAPDEST`);
+93 voice-id ↔ 93 имени в манифесте; 126 JA-строк ↔ `new` в `tl/japanese`.
+**CLASSIFY/DECIDE.** 1) `【好感度】riz -?` (784) — CANDIDATE: `eval` даёт
+`f.like_riz-=10`, floor 0 → FIXED как −10, JA не правился; комментарий
+сохранён в коде. 2) `？？？` с голосом Луизы (`dispname name=ルイズ,
+disp=？？？`) — PRESERVED — CHARACTER VOICE: говорилка `unk` по образцу
+`ch10_unk_*`, код PROVISIONAL. 3) `omission_precheck` — 93 «FULL»:
+FALSE POSITIVE (читает побочный `chapter_11_bk4c.txt`), PRESERVED — JA;
+проверка по канону 93/93 и JA-строк 126/126. 4) Inline-теги вне кавычек —
+ERROR → FIXED (256 W1 до правки, 0 после). 5) 29 `BRACKET_THOUGHT` в RU —
+ERROR → FIXED (PROMTS.md п. 8: EN/RU-мысли без скобок, JA оставляет `（ ）`).
+6) `ミス・エレオノール` → «Mademoiselle Éléonore» / «мадемуазель Элеонора»
+(ОБРАЩЕНИЕ по `addresses.md`); `ダーリン` → «Darling» / «Дорогой».
+7) `返事は『はい』か『イエス』` → «''hai'' or ''yes''» / ««хай» или «йес»»,
+`お父様` → «Father» / «папа» — PROVISIONAL (канона в словаре нет).
+**PROVISIONAL.** Теги спрайтов из исходных SET-флагов (101 тег, 8 `None`,
+0 латинских/служебных), BGM `bgm29`/`bgmb07`, SE `seb24`, BG `flblack`/`stage`,
+титры K=128/129/130, код `unk`, заглушка `ch11_3` (создана явно),
+real-лейблы `move0134..0137_ch11_2` для `【移動】` (заполнит/перенацелит 11_4).
+**???** Реальные файлы/алиасы символических ассетов; точный вход в маршрут
+0130–0133 из карты `bk4c_04` (план главы, п. 5.3). **EDIT/RECHECK.**
+93 id → STV → wav → 93 `.ogg`; манифест 4965→5058; 138 пар `old/new` в обоих
+`tl/`; `check_project RESULT: OK`, `check_renpy_syntax`, типографика ru/en/ja,
+`check_assets`, `check_placeholders`, SDK compile rc=0, `audio_converter check`
+5058/5058. **RECORD.** Отчёт `WORKFLOW/reports/ch11/2.md`; статус в
+`translation_plan.md`. Git-коммит, удаления и интернет не использовались.
+
+## 2026-11-30 — задача T20261130-131423-686a, субагент S3: часть 11_3
+
+**DETECT → CLASSIFY.** Строки 897–1395 канона (сцены 0131–0133, 109 голосов);
+дубли voice id 8105–8110 / 16138–16142 — повтор хвоста сцены 131 в сцене 132,
+не ошибка; `omission_precheck` — 87 «FULL» из-за event-level источника с дублями
+`ch`/`talk`. **INVESTIGATE → COMPARE.** Прямая сверка voice-id 109/109 и
+JA-строк 146/146 по каноническому файлу; `events_full`: `f.like_riz-=10`
+(3789), `f.like_riz+=10` (3827), `ツンデレ ±80` (3793/3831),
+`stop=500` (3848), при `*sel_join` (3847). **DECIDE → EDIT.** 1) STUB
+`ch11_3` заменён целиком, лейблы `scene0131/0132/0133_ch11_3`,
+`sel_join_0133_ch11_3`, конец `jump ch11_4` (заглушка помечена).
+2) 109 голосов `ch11.3_<spk>_<NNN>` → 109 `.ogg`, манифест 5058→5167.
+3) 146 пар `old/new` в обоих `tl/`. 4) `【選択肢】`×3 → menu + 3 ветки,
+`【好感度】riz -?` → −10 (JA не правился), `tundere ±80`, BGM/CG по JA.
+**DISPOSITION.** `omission_precheck` 87 FULL — FALSE POSITIVE,
+PRESERVED — JA; дубли id — WARNING, PRESERVED — JA (PROVISIONAL);
+111 PROVISIONAL-тег спрайта (0 латинских/служебных) — ACCEPTABLE ADAPTATION;
+символические BGM/CG/BG и `play music bgma03` — PROVISIONAL.
+**RECHECK → RECORD.** `check_project RESULT: OK`, `check_renpy_syntax`,
+типографика ru/en/ja, `check_placeholders`/`check_assets`, SDK compile rc=0,
+`audio_converter check` 5167/5167. Отчёт `WORKFLOW/reports/ch11/3.md`;
+статус в `translation_plan.md`. Git-коммит, удаления и интернет не использовались.
+
+## 2026-11-30 — задача T20261130-131423-686a, субагент S4: часть 11_4 и закрытие главы 11
+
+**DETECT → CLASSIFY.** Строки 1396–1812 канона (сцены 0134–0137, 92 голоса);
+`omission_precheck` — 92 «FULL» из-за побочного `chapter_11_bk4c.txt` с
+дублирующимися фрагментами; пустые цели `move0134..0137_ch11_2` из 11_2;
+заглушка `label ch11_4: return` в конце `script-ch11_3.rpy`.
+**INVESTIGATE → COMPARE.** Прямая сверка voice-id 92/92 и JA-строк 124/124
+по каноническому файлу; `events_full`: 3× `ツンデレ -60` (4948/4975/5002),
+`tav +10/-10/+10`, `ere +5/-10/+10`, `tundere ±80`, `GOTO *sel_join`
+(4964/4989/5712/5743/6079/6111), `MAPDEST moveadd` 2092–2095. Образцы
+закрытия `【移動】`: `WORKFLOW/reports/ch9/move_fix.md` и
+`ch10/move_guard_fix.md`. **DECIDE → EDIT.** 1) STUB `ch11_4` заменён
+целиком, лейблы `scene0134..0137_ch11_4`, `sel_join_0134..0137_ch11_4`,
+`scene0137_end_ch11_4`, конец `jump ch12` (дубля `ch12` нет). 2) 92 голоса
+`ch11.4_<spk>_<NNN>` → 92 `.ogg`, манифест 5167→5259. 3) 124 пары
+`old/new` в обоих `tl/`. 4) `【選択肢】`×12 → 4 `menu` + 12 веток; 9
+`update_sympathy` + 9 `tndl` (знаки `?` в JA не правились). 5) Четыре цели
+`【移動】` из 11_2 закрыты `$ ch11_move_state` + `call` обёрток + guards на
+границах сцен; CFG 388/388 и 0 дублей при каждом из 4 вариантов.
+6) Символические BGM/SE/BG и PROVISIONAL-теги спрайтов — без выдуманных
+`filename`/`tK`; `ハシバミ草` → «hazelnut grass»/«лещинная трава» —
+PROVISIONAL. **DISPOSITION.** `omission_precheck` 92 FULL — FALSE POSITIVE,
+PRESERVED — JA; пустые цели — ERROR, FIXED; первая компиляция выявила
+однострочные `if cond: jump/return` — ERROR, FIXED (многострочные guard'ы);
+98 PROVISIONAL-тегов спрайта — ACCEPTABLE ADAPTATION; 2 безголосовых
+многоточия — ACCEPTABLE ADAPTATION. **RECHECK → RECORD.**
+`check_project RESULT: OK`, `check_renpy_syntax`, типографика ru/en/ja,
+`check_placeholders`/`check_assets`, SDK compile rc=0, `audio_converter
+check` 5259/5259, reachability 388/388 (4 варианта), 0 дублей `old`/labels.
+Отчёт `WORKFLOW/reports/ch11/4.md` с итоговой сводкой по главе 11;
+статус в `translation_plan.md`. Git-коммит, удаления, правки JA и
+интернет не использовались.
+

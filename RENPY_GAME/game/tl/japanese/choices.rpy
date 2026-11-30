@@ -612,3 +612,79 @@ translate japanese strings:
     new "お義姉さまは何も見ていないわ"
     old "I'm not Louise{ch10_3_c12}"
     new "わたしはルイズじゃないわ"
+
+# part 11_1 (canonical JA lines 1-454, scenes 0126-0127)
+translate japanese strings:
+    old "Ask my sister{#ch11_1_c01}"
+    new "お姉さんに振る"
+    old "Ask Kirche{#ch11_1_c02}"
+    new "キュルケに振る"
+    old "Ask Tabitha{#ch11_1_c03}"
+    new "タバサに振る"
+
+# part 11_2 (canonical JA lines 455-896, scenes 0128-0130)
+translate japanese strings:
+    old "Corridor{#ch11_2_c01}"
+    new "廊下"
+    old "Waiting Room{#ch11_2_c02}"
+    new "控え室"
+    old "Corridor{#ch11_2_c03}"
+    new "廊下"
+    old "Dining Hall{#ch11_2_c04}"
+    new "食堂"
+    old "Talk to her amicably{#ch11_2_c05}"
+    new "友好的に話しかける"
+    old "Just ask what I need{#ch11_2_c06}"
+    new "用件だけ聞く"
+    old "Run away{#ch11_2_c07}"
+    new "逃げる"
+
+
+
+
+
+
+
+# part 11_3 (canonical JA lines 897-1395, scenes 0131-0133)
+translate japanese strings:
+    old "Apologize{#ch11_3_c01}"
+    new "謝る"
+    old "Encourage her{#ch11_3_c02}"
+    new "励ます"
+    old "Say nothing{#ch11_3_c03}"
+    new "何も言わない"
+
+
+
+
+
+
+
+
+
+# part 11_4 (canonical JA lines 1396-1812, scenes 0134-0137)
+translate japanese strings:
+    old "A blazing-hot romance?{#ch11_4_c001}"
+    new "激熱のラブラブかな"
+    old "A hot romance?{#ch11_4_c002}"
+    new "熱いラブラブかな"
+    old "A mild-fever romance?{#ch11_4_c003}"
+    new "微熱のラブラブかな"
+    old "Let's go to the audience hall instead{#ch11_4_c004}"
+    new "それより、謁見場に行こう"
+    old "Isn't there anything else?{#ch11_4_c005}"
+    new "他に何かないか？"
+    old "It's funny{#ch11_4_c006}"
+    new "面白いよ"
+    old "The jacket?{#ch11_4_c007}"
+    new "上着？"
+    old "The underwear?{#ch11_4_c008}"
+    new "下着？"
+    old "Everything?{#ch11_4_c009}"
+    new "全部？"
+    old "Are you really not hungry?{#ch11_4_c010}"
+    new "本当にお腹がすいてないのか？"
+    old "Is there something you want to eat?{#ch11_4_c011}"
+    new "食べたいものがあるのか？"
+    old "Why did you come here?{#ch11_4_c012}"
+    new "なんでここに来たんだ？"

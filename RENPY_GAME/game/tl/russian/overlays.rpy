@@ -350,3 +350,53 @@ translate russian strings:
     new "Даже без магии…"
     old "Even Without Magic…{ch10_3_s05}"
     new "Даже без магии…"
+
+# part 11_1 (canonical JA lines 1-454, scenes 0126-0127)
+translate russian strings:
+    old "The Princess Who Never Laughs{#ch11_1_s01}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_1_s02}"
+    new "Принцесса, которая никогда не смеётся"
+
+# part 11_2 (canonical JA lines 455-896, scenes 0128-0130)
+translate russian strings:
+    old "The Princess Who Never Laughs{#ch11_2_s01}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_2_s02}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_2_s03}"
+    new "Принцесса, которая никогда не смеётся"
+
+
+
+
+
+
+
+# part 11_3 (canonical JA lines 897-1395, scenes 0131-0133)
+translate russian strings:
+    old "The Princess Who Never Laughs{#ch11_3_s01}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_3_s02}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_3_s03}"
+    new "Принцесса, которая никогда не смеётся"
+
+
+
+
+
+
+
+
+
+# part 11_4 (canonical JA lines 1396-1812, scenes 0134-0137)
+translate russian strings:
+    old "The Princess Who Never Laughs{#ch11_4_s001}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_4_s002}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_4_s003}"
+    new "Принцесса, которая никогда не смеётся"
+    old "The Princess Who Never Laughs{#ch11_4_s004}"
+    new "Принцесса, которая никогда не смеётся"
