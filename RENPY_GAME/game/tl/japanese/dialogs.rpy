@@ -7149,7 +7149,7 @@ translate japanese strings:
     new "そりゃ、ごもっともで……。"
 
 # part 7_2 (canonical JA lines 586-1087, scenes 0073 branches-0076)
-    old "Let's chase her down, make everyone grovel, and show her we're sincere from the bottom of our hearts!{ch7_2_n001}"
+    old "Let's chase her down, let's all prostrate ourselves, and show her we're sincere from the bottom of our hearts!{ch7_2_n001}"
     new "追いかけていって、全員土下座をして、心からの誠意を見せる！"
     old "W-Why do we have to do something like that?! There's no reason to go that far!{ch7_2_n002}"
     new "な、な、なんで、そんなことしなくちゃいけないのよ！そこまで卑屈になる理由なんてないわ！"
@@ -7559,7 +7559,7 @@ translate japanese strings:
     new "いや、だって、隠れてろって言った本人が、こんなに堂々としていたら……！"
     old "If you're going to be found, you'll be found. Sneaking around looks more suspicious, anyway.{ch7_3_n074}"
     new "見つかる時は見つかるものよ。逆にこそこそしていたほうが怪しまれるわ。"
-    old "It's not like they'll take our heads off. I'm just behaving normally.{ch7_3_n075}"
+    old "It's not like they'll take our heads off. I'm just behaving openly, that's all.{ch7_3_n075}"
     new "命まで取られるわけじゃないんだし、どうどうとしているだけよ。"
     old "Hah… that's some confidence.{ch7_3_n076}"
     new "はあ……すごい自信だな。"

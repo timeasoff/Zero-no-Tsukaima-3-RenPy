@@ -210,3 +210,24 @@
 |---|---|---|---|---|
 | S1 | [x] done | `manual` | `5` | Теги ch5: латинский первый токен |
 
+## T20261130-031642-1c41 — [closed] (закрыто 11 из 11)
+
+* Запрос: Портировать главу 7: 4 части с EN/RU по эталону + аудиты
+* Цель: `7`
+* Создана: 2026-11-30 03:16:42
+* Закрыта: 2026-11-30 05:26:50
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `port-part` | `7_1` | Порт части 7_1 |
+| S2 | [x] done | `port-part` | `7_2` | Порт части 7_2 |
+| S3 | [x] done | `port-part` | `7_3` | Порт части 7_3 |
+| S4 | [x] done | `port-part` | `7_4` | Порт части 7_4 |
+| S5 | [x] done | `semantic-audit-a` | `7` | Аудит: semantic-audit-a |
+| S6 | [x] done | `semantic-audit-b` | `7` | Аудит: semantic-audit-b |
+| S7 | [x] done | `pragmatic-c` | `7` | Аудит: pragmatic-c |
+| S8 | [x] done | `analyzer-phase1` | `7` | Аудит: analyzer-phase1 |
+| S9 | [x] done | `analyzer-phase2` | `7` | Аудит: analyzer-phase2 |
+| S10 | [x] done | `full-audit` | `7` | Аудит: full-audit |
+| S11 | [x] done | `manual` | `7` | Фикс веток ch7_2 |
+

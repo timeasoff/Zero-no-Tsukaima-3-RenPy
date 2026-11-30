@@ -392,7 +392,7 @@ translate russian strings:
     old "An ambush?{ch7_1_c04}"
     new "Засада?"
     old "Groveling?{ch7_1_c05}"
-    new "Поклон?"
+    new "Пасть ниц?"
     old "Seduction?{ch7_1_c06}"
     new "Соблазнение?"
 

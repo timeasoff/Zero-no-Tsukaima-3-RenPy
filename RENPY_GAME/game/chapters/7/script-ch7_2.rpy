@@ -13,7 +13,7 @@ label ch7_2:
     if choice_result == "prostrate":
         $ show_sprites(("サイト 学生服 ポーズＡ 怒り"))
         voice "ch7.2_s_001"
-        s "Let's chase her down, make everyone grovel, and show her we're sincere from the bottom of our hearts!{ch7_2_n001}"
+        s "Let's chase her down, let's all prostrate ourselves, and show her we're sincere from the bottom of our hearts!{ch7_2_n001}"
         $ show_sprites(("サイト 学生服 ポーズＡ 怒り", "ルイズ 学生服 怒り ポーズＢ"))
         voice "ch7.2_l_001"
         l "W-Why do we have to do something like that?! There's no reason to go that far!{ch7_2_n002}"
@@ -470,7 +470,7 @@ label ch7_2_s76:
         $ show_sprites(("ルイズ 学生服 ポーズＡ 悲しみ", "サイト 学生服 ポーズＡ 呆れ"))
         voice "ch7.2_s_049"
         s "Ugh…{ch7_2_n119}"
-        jump ch7_3
+        jump ch7_3_s77_join
     elif choice76_result == "persuade":
         $ show_sprites(("サイト 学生服 ポーズＢ"))
         voice "ch7.2_s_050"
@@ -508,7 +508,7 @@ label ch7_2_s76:
         $ show_sprites(("ルイズ 学生服 ポーズＡ 怒り", "サイト 学生服 呆れ ポーズＢ"))
         voice "ch7.2_s_053"
         s "Louise, calm down.{ch7_2_n130}"
-        jump ch7_3
+        jump ch7_3_s77_join
 
     # Dance branch (choice 3, source lines 1088+) lives in part 7_3.
     jump ch7_3

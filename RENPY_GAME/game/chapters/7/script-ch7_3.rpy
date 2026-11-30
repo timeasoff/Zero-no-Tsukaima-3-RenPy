@@ -108,6 +108,7 @@ label ch7_3:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     # → next scene 77: merge (*sel_join) of the scene 0076 branches
+label ch7_3_s77_join:
     call overlay_screen("title", "Looking for a Shooting Star{ch7_3_s01}") from _call_overlay_screen_78
     $ fade_fx("flblack", new_music="bgmb25")
     $ show_sprites(("サイト 学生服 平常 ポーズＡ 疑念", "エレオノール 学生服 呆れ ポーズＢ"))
@@ -284,7 +285,7 @@ label ch7_3:
     voice "ch7.3_l_023"
     l "If you're going to be found, you'll be found. Sneaking around looks more suspicious, anyway.{ch7_3_n074}"
     voice "ch7.3_l_024"
-    l "It's not like they'll take our heads off. I'm just behaving normally.{ch7_3_n075}"
+    l "It's not like they'll take our heads off. I'm just behaving openly, that's all.{ch7_3_n075}"
     $ show_sprites(("ルイズ ポーズＢ", "サイト ポーズＡ 呆れ"))
     voice "ch7.3_s_024"
     s "Hah… that's some confidence.{ch7_3_n076}"
