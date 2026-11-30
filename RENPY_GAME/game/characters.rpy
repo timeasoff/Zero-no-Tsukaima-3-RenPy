@@ -24,6 +24,9 @@ define il = Character(_("Irukukuu"),      color="#9ad0a0")
 define mk = Character(_("Monkey"),        color="#b0a080")
 # Part 3_3: disp="dragon" (events_full 4417/4456/4615/4720) — Irukukuu in dragon form; code/color PROVISIONAL
 define dr = Character(_("Dragon"),        color="#a0b070")
+# Part 6_1: dispname "校内放送" (school PA announcement) with Tiffania's voice track;
+# code/color PROVISIONAL, registered per voice-workflow §4.3.
+define pa = Character(_("PA Announcement"), color="#a0b0b0")
 
 # Мысли — не DISPNAME: определяются по форме строки (в скобках / без name box).
 define th = Character(None,
