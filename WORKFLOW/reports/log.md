@@ -2542,3 +2542,61 @@ return-лейблов), `FIXED` (STUB, 12 fades, compile, ogg, флаг move),
 план обновлён. Git-коммит, удаления и интернет не использовались.
 OPEN/DEFERRED: реальные ассеты, подтверждение соответствия главы в профиле,
 канонические имена четырёх `*_ch10_3`-лейблов, аудиты A/B/C + Analyzer.
+
+## 2026-11-30 — Analyzer, фаза 2 (evidence review), ch10 (S8, T20261130-101032-3335): правка RU
+
+**DETECT.** Анализатор (`20261130-121735-10ad`) собрал blind-Фазу 1
+(`...-f5b1`), A `20261130-121734-ca56` (23), B `20261130-121735-925a` (10),
+C `20261130-121735-435a` (3) и два pre-check (157 + 118 `FULL`). Каждый
+candidate проверен по JA → RU независимо, без majority vote; `sources` не голосуют.
+**CLASSIFY.** 36 кандидатов: CONFIRMED_ERROR 13, OPTIONAL 18, FALSE_POSITIVE 5,
+DISPUTED 0. В `ch10_1_n130` версия Фазы 1 о подмене субъекта
+(«[ты] страшная») отвергнута: по JA `怖いんだ` / `怖くなんてないわよ！` / мысли
+«не дать ей смотреть свысока» речь о состоянии «бояться»; подтверждён только
+прагматический сдвиг (утверждение → вопрос). EN не источник истины.
+**DECIDE/EDIT.** Исправлено 10 ясных CONFIRMED_ERROR — только RU `new` в
+`tl/russian/dialogs.rpy` и `tl/russian/choices.rpy`: `n045`, `n046`, `n110`,
+`n130`, `n091`, `ch10_3_n002`, `ch10_3_n030`, `ch10_3_n085`, `ch10_3_n100`, `c03`.
+EN-база не менялась (во всех случаях она уже по JA); `old` в обоих `tl/`, JA `new`,
+голоса, теги спрайтов и BGM-символы не трогались. **REPORT_ONLY + LEAD FIX REQUIRED**
+(3): (1) структурный guard `script-ch10_3.rpy:551` — по JA `713–716` и
+`events_full:2613–2616` четыре `【移動】` → scene 122..125; мёртвый `== 2` без
+проверки `"done2"/"done3"` проигрывает scene 0125 повторно в 3-й и 4-й ветках
+(уточнение B: задеты обе, а не только 4-я); код Analyzer не правил;
+(2) `tl/japanese/choices.rpy:568–587` — русские `new` для c01..c10 части 10_2
+(подтверждённый E8/неверный язык); (3) `tl/japanese/overlays.rpy:330–339` — русские
+титры `ch10_2_sNN` в JA-бакете. **FALSE POSITIVE / PRESERVED** (5): BGM/теги
+PROVISIONAL по §6, субъект `n130`, все 275 `FULL` pre-check — двойной парс
+`chapter_10_scenes0112-0125.txt` + `chapter_10_bk4b.txt` (одинаковые 408 voice-id).
+**RECHECK.** self-review + russian-grammar-control (0 грамматических кандидатов),
+`check_project` → RESULT: OK, `check_renpy_syntax --chapter 10` OK, UTF-8 без
+U+FFFD, diff 2 файла / 10+10 строк. **RECORD.**
+`WORKFLOW/reports/sma/ch10/chapter/analysis/20261130-121735-10ad.md`, сводки в
+отчётах `WORKFLOW/reports/ch10/{1,2,3}.md`, маркер S8. Git-коммит, удаления и
+интернет не использовались. OPEN/LEAD: три REPORT_ONLY-пункта выше.
+
+## 2026-11-30 — S9, полный аудит главы 10 (задача T20261130-101032-3335): 3 RU-правки
+
+**DETECT.** Сплошная сверка всех 611 пар `old/new` (157+118+133 реплик,
+33+62+68 мыслей, 3+10+12 пунктов выбора, 4+5+5 титров) по JA → EN/RU и слои
+prose → humanizer → grammar → style; механический предфильтр
+(`.tmp/opencode/s9_prefix.py`, evidence) дал 46 `DASH_HYPHEN` (дефисы/междометия),
+`оно`×5 и `почуствует`×1. **INVESTIGATE/COMPARE.** По JA и контексту: `n142`
+(JA `嗅いだ人`, EN `who smells`) — некорректная форма глагола; `n106` (`n105`
+«грудь» жен. рода, JA `大きくなります`, EN `It'll grow`) и `t062`
+(антецедент `большая грудь` из `t058`/`t060`, JA `持っている人`) — род
+местоимения не согласован. **CLASSIFY.** ERROR 3 (орфография 1, RGC-3 род 2),
+CANDIDATE 6 (`t024`, `t055`, `t061`, `n086`, повторы `n013`/`n058`/`t032`,
+`n082`/`n084`), FALSE_POSITIVE 2 группы (дефисы, «Надо бы»). **DECIDE/EDIT.**
+Исправлено 3 RU `new`: `n142` «почуствует» → «почувствует»; `n106` «оно
+вырастет» → «она вырастет»; `t062` «у кого оно есть» → «у кого она есть».
+Файлы: `tl/russian/dialogs.rpy` (2) и `tl/russian/thoughts.rpy` (1). EN-база,
+`old` в обоих `tl/`, JA `new`, голоса, теги, BGM-символы не трогались.
+DISPOSITION: `FIXED` 3; `PRESERVED — JA/EN` 4; `PRESERVED — FUNCTIONAL` 4;
+`FALSE POSITIVE` 2 группы. Решения S8/S10/S11 и OPEN-вопросы не переоткрывались.
+**RECHECK.** self-review + повторный russian-grammar-control после каждой правки
+(0 замечаний); `check_project` → `RESULT: OK`; `check_renpy_syntax --chapter 10`
+OK; `check_typography --lang ru|en|ja` OK; SDK compile rc=0; строгий UTF-8 без
+U+FFFD. **RECORD.** Сводки в `WORKFLOW/reports/ch10/{1,2,3}.md`, маркер S9.
+Git-коммит, удаления и интернет не использовались. OPEN/DEFERRED: PROVISIONAL-
+ассеты, `-сан`, цундэрэ, режим после ch11 (не переоткрывались по заданию).

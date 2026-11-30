@@ -548,8 +548,13 @@ label sel_join_0124_ch10_3:
     stop music fadeout 2.0
     $ fade_fx("flblack")
 label scene0125_ch10_3:
+    # int 2 is the live side-trip state of waiting_room: stop after scene 0124,
+    # so 0125 has not played yet and must still play on the main line.
     if ch10_move_state == 2:
         return
+    # "done3" means dance_hall_2 already played 0125 as a side trip.
+    if ch10_move_state == "done3":
+        jump scene0125_end_ch10_3
     call overlay_screen("title", "Even Without Magic…{ch10_3_s05}") from _call_overlay_screen_125
     $ fade_fx("flblack", new_music="bgmb13")
     $ show_sprites("ルイズ 平常 ポーズＡ 貴族服")

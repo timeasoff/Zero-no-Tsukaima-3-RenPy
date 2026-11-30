@@ -328,15 +328,15 @@ translate japanese strings:
 
 # part 10_2 (canonical JA lines 639-1304)
     old "Even Without Magic…{ch10_2_s01}"
-    new "Даже без магии…{ch10_2_s01}"
+    new "『魔法の力がなくなっても…』"
     old "Even Without Magic…{ch10_2_s02}"
-    new "Даже без магии…{ch10_2_s02}"
+    new "『魔法の力がなくなっても…』"
     old "Even Without Magic…{ch10_2_s03}"
-    new "Даже без магии…{ch10_2_s03}"
+    new "『魔法の力がなくなっても…』"
     old "Even Without Magic…{ch10_2_s04}"
-    new "Даже без магии…{ch10_2_s04}"
+    new "『魔法の力がなくなっても…』"
     old "Even Without Magic…{ch10_2_s05}"
-    new "Даже без магии…{ch10_2_s05}"
+    new "『魔法の力がなくなっても…』"
 
 # part 10_3 (canonical JA lines 1305-1968, scenes 0121-0125)
 translate japanese strings:

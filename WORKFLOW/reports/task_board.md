@@ -271,3 +271,24 @@
 | S9 | [x] done | `analyzer-phase2` | `9` | Аудит: analyzer-phase2 |
 | S10 | [x] done | `full-audit` | `9` | Аудит: full-audit |
 
+## T20261130-101032-3335 — [closed] (закрыто 11 из 11)
+
+* Запрос: Портировать главу 10: 3 части с EN/RU по эталону + аудиты
+* Цель: `10`
+* Создана: 2026-11-30 10:10:32
+* Закрыта: 2026-11-30 13:12:55
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `port-part` | `10_1` | Порт части 10_1 |
+| S2 | [x] done | `port-part` | `10_2` | Порт части 10_2 |
+| S3 | [x] done | `port-part` | `10_3` | Порт части 10_3 |
+| S4 | [x] done | `semantic-audit-a` | `10` | Аудит: semantic-audit-a |
+| S5 | [x] done | `semantic-audit-b` | `10` | Аудит: semantic-audit-b |
+| S6 | [x] done | `pragmatic-c` | `10` | Аудит: pragmatic-c |
+| S7 | [x] done | `analyzer-phase1` | `10` | Аудит: analyzer-phase1 |
+| S8 | [x] done | `analyzer-phase2` | `10` | Аудит: analyzer-phase2 |
+| S9 | [x] done | `full-audit` | `10` | Аудит: full-audit |
+| S10 | [x] done | `manual` | `10` | Фикс E8 ch10 |
+| S11 | [x] done | `manual` | `10` | Фикс guard ch10_3 |
+

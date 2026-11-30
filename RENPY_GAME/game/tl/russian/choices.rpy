@@ -570,7 +570,7 @@ translate russian strings:
     old "Ballroom{c02}"
     new "Бальный зал"
     old "Antechamber{c03}"
-    new "Гардеробная"
+    new "Передняя"
     old "Ballroom{c04}"
     new "Бальный зал"
     old "Walk around.{c05}"

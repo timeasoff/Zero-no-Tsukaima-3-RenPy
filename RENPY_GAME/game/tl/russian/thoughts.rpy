@@ -1869,7 +1869,7 @@ translate russian strings:
     old "Some comfort that is…{ch10_3_t061}"
     new "Вот утешение…"
     old "People who have it never understand how those who don't feel…{ch10_3_t062}"
-    new "Тем, у кого оно есть, не понять тех, у кого нет…"
+    new "Тем, у кого она есть, не понять тех, у кого нет…"
     old "I forgot to disguise my voice! I have to run!{ch10_3_t063}"
     new "Я забыла изменить голос! Нужно убегать!"
     old "…It hasn't started yet.{ch10_3_t064}"
