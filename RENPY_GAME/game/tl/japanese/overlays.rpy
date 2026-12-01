@@ -422,3 +422,16 @@ translate japanese strings:
 
     old "The Moon's Blood and the Castle{#ch12_2_s003}"
     new "『月の血と城』"
+
+    old "The Moon's Blood and the Castle{#ch12_3_s001}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_3_s002}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_3_s003}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_4_s001}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_4_s002}"
+    new "『月の血と城』"
+    old "The Moon's Blood and the Castle{#ch12_4_s003}"
+    new "『月の血と城』"

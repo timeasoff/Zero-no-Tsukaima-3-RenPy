@@ -353,8 +353,10 @@ Git-коммит/удаления по запрету задания не вып
 
 - [x] `12_1` ✅ EN/JA/RU · 98 голосов + 98 ogg · 137 old/new в tl (dialogs 98 + thoughts 27 + choices 7 + overlays 5) · 2 симпатии + 2 tndl · menu×1 + sprite_choice×1 + sel_join · K=138..142 · `jump ch12_2`→STUB · отчёт `ch12/1.md` (строки 1–578, 98 голосов)
 - [x] `12_2` ✅ EN/JA/RU · 93 голоса + 93 ogg · 118 old/new в tl + menu 3 + overlays 3 · update_sympathy+tndl (c2/c3) · menu+sel_join · K=143..145 · `jump ch12_3`→STUB · отчёт `ch12/2.md` (строки 579–921, 93 голоса)
-- [ ] `12_3` ⚠️ не начата (строки 922–1506, 125 голосов)
-- [ ] `12_4` ⚠️ не начата (строки 1507–1963, 117 голосов)
+- [x] `12_3` ✅ EN/JA/RU · 125 голосов + 125 ogg · 172 old/new в tl (dialogs 128 + thoughts 35 + choices 6 + overlays 3) · 2 симпатии + 4 tndl · menu×2 + sel_join×2 + sprite_choice-return · K=146..148 · `jump ch12_4`→STUB · отчёт `ch12/3.md` (строки 922–1505, 125 голосов; 1506 = метка SCENE 0149)
+- [x] `12_4` ✅ EN/JA/RU · 117/117 голосов + ogg (манифест 5575→5692) · 156 old/new на язык (dialogs 117 + thoughts 27 + choices 9 + overlays 3) · menu×3 + sel_join×3 + 6 update_sympathy + 6 tndl · K=149..151 · `【移動】`-цели 0149–0151 закрыты guard+return · `jump ch13` (заглушка уже есть) · отчёт `ch12/4.md` (строки 1506–1963, 117 голосов)
+
+**Итог главы 12:** 433/433 голосов с `.ogg` (98+93+125+117), 4 отчёта (`ch12/{1,2,3,4}.md`), 589 пар `old/new` на язык (137+124+172+156), цепочка `ch12 → ch12_2 → ch12_3 → ch12_4 → ch13`; overlay K=138..151; reachability 433/433, `audio_converter check` 5692/5692; заглушек в главе 12 не осталось. OPEN/DEFERRED: ассеты, канон-таблица симпатий/схема развилок, `-сан`/`-кун`, цундэрэ, независимые аудиты A/B/C + Analyzer — в журнале и отчётах частей
 
 ### Остальные
 

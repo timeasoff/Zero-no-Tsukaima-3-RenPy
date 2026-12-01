@@ -12,13 +12,13 @@
 
 - W5 83 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W5 83 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
-- W2 0 ogg not referenced by any script
+- W2 2 ogg not referenced by any script
 
 ## INFO (5)
 
 - speakers defined: 20
-- overlay K: max=145 used=145 next_free=146
-- voices: refs=5450 ogg=5450 missing=0
+- overlay K: max=151 used=151 next_free=152
+- voices: refs=5692 ogg=5694 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=345 rpy=78 strings(strict=7012) tl_old=japanese:7031,russian:7031
+- labels=357 rpy=79 strings(strict=7340) tl_old=japanese:7359,russian:7359
 
