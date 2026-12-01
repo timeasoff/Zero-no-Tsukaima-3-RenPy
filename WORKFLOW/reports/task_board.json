@@ -2589,7 +2589,7 @@
       "created": "2026-11-30 17:14:33",
       "request": "Портировать главу 12: 4 части с EN/RU по эталону + аудиты",
       "target": "12",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -2662,13 +2662,16 @@
           "target": "12",
           "scope": "chapter",
           "title": "Аудит: semantic-audit-a",
-          "status": "pending",
+          "status": "done",
           "created": "2026-11-30 17:14:33",
-          "started": null,
-          "finished": null,
-          "session": null,
+          "started": "2026-12-02 00:19:25",
+          "finished": "2026-12-02 00:24:14",
+          "session": "ses_dcc87a375ffeDmiyxWrfgQ4gVt",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/sma/ch12/chapter/a/20261202-001544-7d73.md",
+            "WORKFLOW/reports/tasks/T20261130-171433-1040/S5.result.md"
+          ],
           "manual": ""
         },
         {
@@ -2678,12 +2681,12 @@
           "target": "12",
           "scope": "chapter",
           "title": "Аудит: semantic-audit-b",
-          "status": "pending",
+          "status": "skipped",
           "created": "2026-11-30 17:14:33",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-01 18:38:16",
           "session": null,
-          "note": "",
+          "note": "Скилл semantic-audit-b недоступен в этой сессии (решение пользователя): компенсируется A/C + Analyzer (A+B+C→A+C)",
           "evidence": [],
           "manual": ""
         },
@@ -2694,13 +2697,16 @@
           "target": "12",
           "scope": "chapter",
           "title": "Аудит: pragmatic-c",
-          "status": "pending",
+          "status": "done",
           "created": "2026-11-30 17:14:34",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-02 00:32:35",
           "session": null,
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/sma/ch12/chapter/c/20261201-183821-d4ec.md",
+            "WORKFLOW/reports/tasks/T20261130-171433-1040/S7.result.md"
+          ],
           "manual": ""
         },
         {
@@ -2710,13 +2716,16 @@
           "target": "12",
           "scope": "chapter",
           "title": "Аудит: analyzer-phase1",
-          "status": "pending",
+          "status": "done",
           "created": "2026-11-30 17:14:34",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-02 00:32:35",
           "session": null,
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/sma/ch12/chapter/analysis/20261201-183821-599d.phase1.md",
+            "WORKFLOW/reports/tasks/T20261130-171433-1040/S8.result.md"
+          ],
           "manual": ""
         },
         {
@@ -2726,13 +2735,16 @@
           "target": "12",
           "scope": "chapter",
           "title": "Аудит: analyzer-phase2",
-          "status": "pending",
+          "status": "done",
           "created": "2026-11-30 17:14:34",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-02 00:42:54",
           "session": null,
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/sma/ch12/chapter/analysis/20261202-003237-5231.md",
+            "WORKFLOW/reports/tasks/T20261130-171433-1040/S9.result.md"
+          ],
           "manual": ""
         },
         {
@@ -2742,16 +2754,19 @@
           "target": "12",
           "scope": "chapter",
           "title": "Аудит: full-audit",
-          "status": "pending",
+          "status": "done",
           "created": "2026-11-30 17:14:34",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-02 00:43:00",
           "session": null,
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/check_project.md"
+          ],
           "manual": ""
         }
-      ]
+      ],
+      "closed": "2026-12-02 00:43:08"
     }
   ]
 }

@@ -312,3 +312,23 @@
 | S9 | [x] done | `analyzer-phase2` | `11` | Аудит: analyzer-phase2 |
 | S10 | [x] done | `full-audit` | `11` | Аудит: full-audit |
 
+## T20261130-171433-1040 — [closed] (закрыто 10 из 10)
+
+* Запрос: Портировать главу 12: 4 части с EN/RU по эталону + аудиты
+* Цель: `12`
+* Создана: 2026-11-30 17:14:33
+* Закрыта: 2026-12-02 00:43:08
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `port-part` | `12_1` | Порт части 12_1 |
+| S2 | [x] done | `port-part` | `12_2` | Порт части 12_2 |
+| S3 | [x] done | `port-part` | `12_3` | Порт части 12_3 |
+| S4 | [x] done | `port-part` | `12_4` | Порт части 12_4 |
+| S5 | [x] done | `semantic-audit-a` | `12` | Аудит: semantic-audit-a |
+| S6 | [-] skipped | `semantic-audit-b` | `12` | Аудит: semantic-audit-b |
+| S7 | [x] done | `pragmatic-c` | `12` | Аудит: pragmatic-c |
+| S8 | [x] done | `analyzer-phase1` | `12` | Аудит: analyzer-phase1 |
+| S9 | [x] done | `analyzer-phase2` | `12` | Аудит: analyzer-phase2 |
+| S10 | [x] done | `full-audit` | `12` | Аудит: full-audit |
+
