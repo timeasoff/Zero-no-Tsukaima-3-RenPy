@@ -435,3 +435,8 @@ translate japanese strings:
     new "『月の血と城』"
     old "The Moon's Blood and the Castle{#ch12_4_s003}"
     new "『月の血と城』"
+
+# ch13_1 part 1 (canonical JA source chapter_13 scenes 0152-0156)
+translate japanese strings:
+    old "The Mystery Thief and the Officer"
+    new "『怪盗と警官』"

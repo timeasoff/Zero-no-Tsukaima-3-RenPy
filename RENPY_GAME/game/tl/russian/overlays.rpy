@@ -435,3 +435,8 @@ translate russian strings:
     new "Кровь Луны и замок{#ch12_4_s002}"
     old "The Moon's Blood and the Castle{#ch12_4_s003}"
     new "Кровь Луны и замок{#ch12_4_s003}"
+
+# ch13_1 part 1 (canonical JA source chapter_13 scenes 0152-0156)
+translate russian strings:
+    old "The Mystery Thief and the Officer"
+    new "Тайный вор и полицейский"

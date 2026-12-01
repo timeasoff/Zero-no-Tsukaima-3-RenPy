@@ -745,3 +745,14 @@ translate russian strings:
     new "Ах, у тебя за спиной!{#ch12_4_c008}"
     old "You're rather timid for Guiche{#ch12_4_c009}"
     new "Для Гиша ты слишком робкий{#ch12_4_c009}"
+
+# ch13_1 part 1 (canonical JA source chapter_13 scenes 0152-0156)
+translate russian strings:
+    old "It's jewels!"
+    new "Это драгоценности!"
+    old "It's art!"
+    new "Это произведения искусства!"
+    old "It's historic artifacts!"
+    new "Это историческое наследие!"
+    old "Inside the museum"
+    new "Внутри музея"

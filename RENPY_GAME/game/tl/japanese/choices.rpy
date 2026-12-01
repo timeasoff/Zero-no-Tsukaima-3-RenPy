@@ -745,3 +745,14 @@ translate japanese strings:
     new "あっ、後ろに！"
     old "You're rather timid for Guiche{#ch12_4_c009}"
     new "ギーシュにしては弱気だな"
+
+# ch13_1 part 1 (canonical JA source chapter_13 scenes 0152-0156)
+translate japanese strings:
+    old "It's jewels!"
+    new "宝石だ！"
+    old "It's art!"
+    new "美術品だ！"
+    old "It's historic artifacts!"
+    new "歴史的遺産だ！"
+    old "Inside the museum"
+    new "館内"
