@@ -756,3 +756,10 @@ translate russian strings:
     new "Это историческое наследие!"
     old "Inside the museum"
     new "Внутри музея"
+
+    old "It's her atmosphere!"
+    new "Дело в атмосфере!"
+    old "It's her chest!"
+    new "Дело в груди!"
+    old "It's her scent!"
+    new "Дело в запахе!"

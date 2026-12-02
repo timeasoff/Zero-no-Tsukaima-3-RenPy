@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-12-02 02:08`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch13_ --apply`
+Запуск: `2026-12-02 03:02`
+Команда: `python TOOLS/media/audio_converter.py convert --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,65 +9,65 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 97 |
-| уже есть .ogg | 0 |
-| к конвертации | 97 |
-| сконвертировано сейчас | 97 |
+| проверено имён | 5916 |
+| уже есть .ogg | 5789 |
+| к конвертации | 127 |
+| сконвертировано сейчас | 127 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 287 |
+| wav в wav_source | 414 |
 
 ## Сконвертировано
 
-- `ch13_c_001.ogg`
-- `ch13_c_002.ogg`
-- `ch13_c_003.ogg`
-- `ch13_c_004.ogg`
-- `ch13_c_005.ogg`
-- `ch13_c_006.ogg`
-- `ch13_c_007.ogg`
-- `ch13_c_008.ogg`
-- `ch13_h_001.ogg`
-- `ch13_h_002.ogg`
-- `ch13_h_003.ogg`
-- `ch13_h_004.ogg`
-- `ch13_h_005.ogg`
-- `ch13_h_006.ogg`
-- `ch13_h_007.ogg`
-- `ch13_h_008.ogg`
-- `ch13_h_009.ogg`
-- `ch13_h_010.ogg`
-- `ch13_h_011.ogg`
-- `ch13_h_012.ogg`
-- `ch13_h_013.ogg`
-- `ch13_h_014.ogg`
-- `ch13_h_015.ogg`
-- `ch13_h_016.ogg`
-- `ch13_h_017.ogg`
-- `ch13_h_018.ogg`
-- `ch13_h_019.ogg`
-- `ch13_h_020.ogg`
-- `ch13_h_021.ogg`
-- `ch13_il_001.ogg`
-- `ch13_il_002.ogg`
-- `ch13_il_003.ogg`
-- `ch13_il_004.ogg`
-- `ch13_il_005.ogg`
-- `ch13_il_006.ogg`
-- `ch13_il_007.ogg`
-- `ch13_il_008.ogg`
-- `ch13_il_009.ogg`
-- `ch13_s_001.ogg`
-- `ch13_s_002.ogg`
-- `ch13_s_003.ogg`
-- `ch13_s_004.ogg`
-- `ch13_s_005.ogg`
-- `ch13_s_006.ogg`
-- `ch13_s_007.ogg`
-- `ch13_s_008.ogg`
-- `ch13_s_009.ogg`
-- `ch13_s_010.ogg`
-- `ch13_s_011.ogg`
-- `ch13_s_012.ogg`
-- … и ещё 47 (итого 97)
+- `ch13.2_c_001.ogg`
+- `ch13.2_c_002.ogg`
+- `ch13.2_c_003.ogg`
+- `ch13.2_c_004.ogg`
+- `ch13.2_c_005.ogg`
+- `ch13.2_h_001.ogg`
+- `ch13.2_il_001.ogg`
+- `ch13.2_il_002.ogg`
+- `ch13.2_il_003.ogg`
+- `ch13.2_il_004.ogg`
+- `ch13.2_l_001.ogg`
+- `ch13.2_l_002.ogg`
+- `ch13.2_l_003.ogg`
+- `ch13.2_l_004.ogg`
+- `ch13.2_l_005.ogg`
+- `ch13.2_l_006.ogg`
+- `ch13.2_l_007.ogg`
+- `ch13.2_l_008.ogg`
+- `ch13.2_l_009.ogg`
+- `ch13.2_l_010.ogg`
+- `ch13.2_l_011.ogg`
+- `ch13.2_l_012.ogg`
+- `ch13.2_l_013.ogg`
+- `ch13.2_l_014.ogg`
+- `ch13.2_l_015.ogg`
+- `ch13.2_l_016.ogg`
+- `ch13.2_l_017.ogg`
+- `ch13.2_l_018.ogg`
+- `ch13.2_l_019.ogg`
+- `ch13.2_l_020.ogg`
+- `ch13.2_l_021.ogg`
+- `ch13.2_l_022.ogg`
+- `ch13.2_l_023.ogg`
+- `ch13.2_l_024.ogg`
+- `ch13.2_l_025.ogg`
+- `ch13.2_l_026.ogg`
+- `ch13.2_l_027.ogg`
+- `ch13.2_l_028.ogg`
+- `ch13.2_l_029.ogg`
+- `ch13.2_l_030.ogg`
+- `ch13.2_l_031.ogg`
+- `ch13.2_l_032.ogg`
+- `ch13.2_l_033.ogg`
+- `ch13.2_l_034.ogg`
+- `ch13.2_l_035.ogg`
+- `ch13.2_l_036.ogg`
+- `ch13.2_l_037.ogg`
+- `ch13.2_l_038.ogg`
+- `ch13.2_l_039.ogg`
+- `ch13.2_l_040.ogg`
+- … и ещё 77 (итого 127)

@@ -370,4 +370,4 @@ Git-коммит/удаления по запрету задания не вып
 ## Глава 13 — 『怪盗と警官』 `chapter_13_scenes0152-0163` (PROVISIONAL гл.13↔chapter_13)
 
 - [x] `script-ch13_1.rpy` `ch13_1` ⚠️ EN/JA/RU · **97/97** голосов (scenes 0152-0156, `→ next scene 157`; total 362 canonical +`entryvoice`???) · 126 old/new на язык · `menu`3 + `sprite_choice`【移動】→`scene016X`(P3/P4) · +4 `update_sympathy` (anl/cat/syl/tav +10) · `overlay K=152` · `jump ch13_2` (**STUB→P2**) · манифест +97 · `.ogg`97 · `ch13_2`-stub `PROVISIONAL` · отчёт `ch13/1.md`
-- [ ] `ch13_2` scenes 0157-0158 (127) · `ch13_3` 159-162 (115) · `ch13_4` 163 (23) — заменить STUB `ch13_2`, сверить `【好感度】tundere/riz`, `sprite_choice`-цели
+> - [x] `script-ch13_2.rpy` `ch13_2` ✅ EN/JA/RU · **127/127** голосов (scenes 0157-0158, `→ next scene 159`; jump `ch13_3`) · N old/new по яз. · `menu`3→`*sel_join` + 2 `update_sympathy(-10/+10,louise)` + 2 `tndl(-80/80)` (scene-0157; scene-0158 нет) · `ev46a/ev46`,`seb28/seb17`,`VIBRATE→shake_fx`,`stage`,`whitework`→flash `PROVISIONAL` · `tundere→tndl`,`riz→louise` `PROVISIONAL` · +127 `ch13.2_*` в манифест +127 `.ogg` · `ch13_3`-stub `PROVISIONAL`→P3 · отчёт `ch13/2.md`

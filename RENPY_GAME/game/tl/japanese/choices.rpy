@@ -756,3 +756,10 @@ translate japanese strings:
     new "歴史的遺産だ！"
     old "Inside the museum"
     new "館内"
+
+    old "It's her atmosphere!"
+    new "雰囲気だ！"
+    old "It's her chest!"
+    new "胸だ！"
+    old "It's her scent!"
+    new "匂いだ！"
