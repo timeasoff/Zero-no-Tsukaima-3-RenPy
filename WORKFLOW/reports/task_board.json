@@ -2939,6 +2939,31 @@
         }
       ],
       "closed": "2026-12-03 01:24:29"
+    },
+    {
+      "id": "T20261203-012548-97b1",
+      "created": "2026-12-03 01:25:48",
+      "request": "Портировать главу 15: ~4 части в EN/RU + аудиты",
+      "target": "15",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "15_1",
+          "scope": "part",
+          "title": "Портировать часть 15_1",
+          "status": "pending",
+          "created": "2026-12-03 01:25:57",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        }
+      ]
     }
   ]
 }
