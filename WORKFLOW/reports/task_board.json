@@ -2812,6 +2812,25 @@
             "WORKFLOW/reports/tasks/T20261202-013232-cdc6/S2.result.md"
           ],
           "manual": ""
+        },
+        {
+          "id": "S3",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "13_3",
+          "scope": "part",
+          "title": "Портировать часть 13_3",
+          "status": "done",
+          "created": "2026-12-02 03:57:28",
+          "started": "2026-12-02 03:57:34",
+          "finished": "2026-12-02 03:57:34",
+          "session": "ses_dcbe80252ffeeihrOBXEpPlpwX",
+          "note": "",
+          "evidence": [
+            "WORKFLOW/reports/ch13/3.md",
+            "WORKFLOW/reports/tasks/T20261202-013232-cdc6/S3.result.md"
+          ],
+          "manual": ""
         }
       ]
     }
