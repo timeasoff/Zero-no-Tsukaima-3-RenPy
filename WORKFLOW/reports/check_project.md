@@ -4,9 +4,9 @@
 
 Строго (ERROR) проверяются строки в `RENPY_GAME/game/chapters/`; остальной игре — предупреждения; `game/remark/` исключён (у него свои файлы на каждый язык).
 
-## ERROR (1)
+## ERROR (0)
 
-- E7 jump 'ch13_4' at RENPY_GAME/game/chapters/13/script-ch13_3.rpy:561 has no label
+- нет
 
 ## WARNING (45)
 
@@ -59,8 +59,8 @@
 ## INFO (5)
 
 - speakers defined: 20
-- overlay K: max=153 used=153 next_free=154
-- voices: refs=6031 ogg=6033 missing=0
+- overlay K: max=154 used=154 next_free=155
+- voices: refs=6054 ogg=6056 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=386 rpy=81 strings(strict=7729) tl_old=japanese:7769,russian:7769
+- labels=392 rpy=82 strings(strict=7767) tl_old=japanese:7807,russian:7807
 
