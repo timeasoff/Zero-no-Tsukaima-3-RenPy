@@ -442,3 +442,8 @@ translate russian strings:
     new "Тайный вор и полицейский"
     old "Toward the Church"
     new "На пути к церкви"
+
+translate russian strings:
+
+    old "Toward the Church{#ch14_2_title}"
+    new "К церкви"

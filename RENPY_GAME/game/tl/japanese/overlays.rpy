@@ -442,3 +442,8 @@ translate japanese strings:
     new "『怪盗と警官』"
     old "Toward the Church"
     new "『教会に向かって』"
+
+translate japanese strings:
+
+    old "Toward the Church{#ch14_2_title}"
+    new "『教会に向かって』"

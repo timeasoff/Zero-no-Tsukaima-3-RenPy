@@ -775,3 +775,14 @@ translate japanese strings:
     new "会議室"
     old "Editing room"
     new "編集室"
+
+translate japanese strings:
+
+    old "It's fine, whatever"
+    new "別に、いいさ"
+
+    old "I'm a single noble myself…"
+    new "俺は独身貴族だしさ……"
+
+    old "It's not good, but…"
+    new "よくはないけど……"

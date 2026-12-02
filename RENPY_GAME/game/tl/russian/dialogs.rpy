@@ -3227,7 +3227,7 @@ translate russian strings:
     old "…You're right, I can hear something.{#ch3_3_108}"
     new "…И правда, я что-то слышу."
     old "Where's this sound coming from… From above? No way…{#ch3_3_109}"
-    new "Откуда этот звук… Сверху?.."
+    new "Не может быть…!"
     old "EEEEEEEEEEEEEE!!!{#ch3_3_110}"
     new "ЭЭЭЭЭЭЭЭЭЭЭЭЭ!!!"
     old "A-A dragon! Why is it here?!{#ch3_3_111}"
@@ -12937,3 +12937,302 @@ translate russian strings:
 
     old "That's true… but…{#ch14_1_n091}"
     new "Это… так, но…"
+
+translate russian strings:
+
+    old "Oh, it's already off hours. Then I'm going home."
+    new "О, уже пора домой. Тогда я иду."
+
+    old "Yeah… good work."
+    new "Ну… спасибо."
+
+    old "Good work. Go ahead."
+    new "Спасибо. Первой."
+
+    old "…………{#ch14_2_dots01}"
+    new "…………"
+
+    old "What's wrong?"
+    new "Что такое?"
+
+    old "It's nothing! Then, farewell!"
+    new "Ничего такого! Тогда!"
+
+    old "After this, your boyfriend… no wait, fiancé… you're going to meet him, right?"
+    new "А потом, твой парень… нет, фиансе… ты ведь идёшь с ним встречаться, да?"
+
+    old "T-That's right! I'll meet him properly…"
+    new "Д-да, точно! Я буду встречаться…"
+
+    old "Good. Have fun."
+    new "Хорошо. Развлекайся."
+
+    old "……!"
+    new "……!"
+
+    old "Yeah, I'll have fun! He's a reaaally wonderful person! A hundred times more wonderful than you!"
+    new "Да, я буду развлекаться! Он такой замечательный человек! В сотню раз замечательнее тебя!"
+
+    old "……Really. Well, good for you! Have a good time!"
+    new "……Вот так. Ну, здорово! Повеселись!"
+
+    old "Yeah! I'll have a blast! So is that okay now?! Idiot!"
+    new "Да! Я весело проведу время! Так ведь нормально?! Идиот!"
+
+    old "……Why are you calling me an idiot. And she's already gone…"
+    new "……Почему ты называешь меня идиотом. Да и она уже ушла…"
+
+    old "She's gone, Miss Vallière."
+    new "Она ушла домой, мадемуазель Вальер."
+
+    old "W-What?!"
+    new "Что?!"
+
+    old "Is something wrong?"
+    new "Что-то случилось?"
+
+    old "No…"
+    new "Нет…"
+
+    old "She went home, Louise. Is it okay?"
+    new "Она ушла домой, Луиза. Так нормально?"
+
+    old "So what do you mean, it's okay?!"
+    new "То есть, что значит «нормально»?!"
+
+    old "Well…{#ch14_2_z01}"
+    new "Ну…"
+
+    old "Hey."
+    new "Эй."
+
+    old "Saito-san.{#ch14_2_y01}"
+    new "Сайто-сан."
+
+    old "Even Cattleya-san…"
+    new "Даже Каттлея-сан…"
+
+    old "Hold on, Saito. Louise…"
+    new "Постойте, Сайто. Луиза…"
+
+    old "Ugh, enough already!"
+    new "А-а, хватит уже!"
+
+    old "Why is everyone surrounding me! If Louise marries, then the book wraps up nicely, and we can all call it a happy ending, right?"
+    new "Зачем вы все меня окружаете! Если Луиза выйдет замуж, то книга завершится благополучно, и можно сказать «жили они долго и счастливо», верно?"
+
+    old "Are you sure?"
+    new "Точно?"
+
+    old "Huh…?"
+    new "А…?"
+
+    old "Everyone is worried."
+    new "Все беспокоятся."
+
+    old "Worried about… Louise?"
+    new "Беспокоятся… о Луизе?"
+
+    old "Of course, but still."
+    new "Конечно, но поэтому и…"
+
+    old "Right.{#ch14_2_004}"
+    new "Так и есть."
+
+    old "You! You!"
+    new "Ты! Ты!"
+
+    old "Honestly… why is your head working so poorly?"
+    new "Совсем уже… почему у тебя так плохо с головой?"
+
+    old "Terrible…"
+    new "Ужас…"
+
+    old "Now, now, Saito-san.{#ch14_2_y02} But what everyone's saying is true."
+    new "Ну же, Сайто-сан. Но всё, что говорят остальные, правда."
+
+    old "Everyone wants to hear."
+    new "Все хотят послушать."
+
+    old "Hear… what?"
+    new "Послушать… что?"
+
+    old "Of course, Saito-san, your feelings!"
+    new "Конечно же, что ты думаешь, Сайто-сан!"
+
+    old "Mine…?"
+    new "Что я…?"
+
+    old "Saito-san, I'll ask straight! Saito-san, are you really okay with Miss Vallière getting married?"
+    new "Сайто-сан, буду честным! Сайто-сан, тебе действительно всё равно, что мадемуазель Вальер выходит замуж?"
+
+    old "Ugh…{#ch14_2_005}"
+    new "У…"
+
+    old "That's… well…"
+    new "Это… ну…"
+
+    old "……It's fine."
+    new "……Мне всё равно."
+
+    old "Hmm, is that so…"
+    new "Хм, вот как…"
+
+    old "Is that really true?"
+    new "Правда?"
+
+    old "Yeah.{#ch14_2_006}"
+    new "Да."
+
+    old "If she decided, then I don't have any say."
+    new "Если она решила, то у меня нет никакого права вмешиваться."
+
+    old "I'm not giving permission. I wasn't even consulted; it's just an after-the-fact report that she decided."
+    new "Я не даю разрешения. Меня даже не спрашивали; это просто сообщение по факту о том, что решено."
+
+    old "I see…{#ch14_2_007}"
+    new "Понятно…"
+
+    old "It's not bad, is it? I'm aiming for being a single noble…"
+    new "Не так уж плохо, правда? Я стремлюсь к тому, чтобы быть холостым дворянином…"
+
+    old "…………{#ch14_2_dots02}"
+    new "…………"
+
+    old "Sigh…"
+    new "Эх…"
+
+    old "…………{#ch14_2_dots03}"
+    new "…………"
+
+    old "Honestly… what a shame. Please think of a better reason, will you?"
+    new "Вы сами что думаете? Надо хотя бы постараться придумать более приличную причину…"
+
+    old "Ugh… you're right… sorry, yes…"
+    new "У… да, вы правы… простите, да…"
+
+    old "It's not really good, but…"
+    new "Да всё уже решено. Так что даже если я что-то скажу сейчас, ничего от этого не изменится…"
+
+    old "It's already decided. So even if I say something now, what's going to change anyway…"
+    new "Ну…"
+
+    old "Well…{#ch14_2_z02}"
+    new "…………"
+
+    old "…………{#ch14_2_dots04}"
+    new "Мне уже всё равно, оставьте меня в покое! У меня ведь ещё работа осталась!"
+
+    old "I'm sorry already, leave me alone! I still have work left!"
+    new "Ну, конечно, внутри книги или нет, Луиза есть Луиза…"
+
+    old "Hmm…{#ch14_2_x01}"
+    new "М-м…"
+
+    old "Saito-san.{#ch14_2_y03}"
+    new "Сайто… сан."
+
+    old "Mmm…"
+    new "……А, хватит уже!"
+
+    old "Saito… san."
+    new "Сайто-сан!"
+
+    old "……Ah, enough already!"
+    new "Что?! Что?! Все разошлись!?"
+
+    old "Saito-san!"
+    new "Все уже разошлись по домам."
+
+    old "W-What?! What? Everyone's gone!"
+    new "Что… когда это случилось."
+
+    old "Everyone's already gone home."
+    new "Потому что ты всё это время смотришь в потолок, углубившись в мысли."
+
+    old "What… when did that happen."
+    new "Вот как?"
+
+    old "Because you've been staring at the ceiling, deep in thought, this whole time."
+    new "Да!"
+
+    old "Is that so?{#ch14_2_015}"
+    new "……Почему ты там смеёшься?"
+
+    old "Yes!{#ch14_2_016}"
+    new "Ну и что же?"
+
+    old "……Why are you laughing there?"
+    new "Если хочешь узнать… что дальше? Если хочешь, поужинаем вместе?"
+
+    old "Say, who knows?"
+    new "……Нет… извини, в другой раз."
+
+    old "If you'd like to know… after this, what will you do? If you'd like, shall we have dinner together?"
+    new "У меня ещё работа, хочу её доделать."
+
+    old "……No… sorry, another time."
+    new "Пока я не хочу думать о лишнем."
+
+    old "I still have work left, I want to finish it."
+    new "Вот как. Тогда с нетерпением жду в другой раз."
+
+    old "Is that so. Then let's look forward to another time."
+    new "……Кстати, Сайто-сан. Ты уже видел приглашение на свадьбу?"
+
+    old "Ah. See you tomorrow then. Good work."
+    new "…………"
+
+    old "……By the way, Saito-san.{#ch14_2_y04} Have you seen the wedding invitation yet?"
+    new "Нет."
+
+    old "…………{#ch14_2_dots05}"
+    new "Оно вон там. Мадемуазель Вальер могла бы просто передать тебе напрямую."
+
+    old "No.{#ch14_2_018}"
+    new "Не знаю, мне всё равно…"
+
+    old "It's right there. Miss Vallière should have just handed it to you directly."
+    new "Завтра. Ну что ж, извините."
+
+    old "Don't know, don't care about her…"
+    new "А, завтра…"
+
+    old "Tomorrow. Well then, excuse me."
+    new "Что-то Сиеста сейчас говорила, как-то странно."
+
+    old "Ah, tomorrow…"
+    new "Ладно, забудь. Я даже не хочу думать о Луизе."
+
+    old "Come on, to work, to work!"
+    new "Ого!"
+
+    old "Whoa?!"
+    new "У-у… всё болит. Всё-таки нужно нормально лечь."
+
+    old "Ah…{#ch14_2_020}"
+    new "……Приглашение, да. На свадьбу Луизы…"
+
+    old "……Invitation, huh. Louise's wedding…"
+    new "Я почти хотел выбросить его в мусор."
+
+    old "…………{#ch14_2_dots06}"
+    new "Но я подумал, ну, можно и просто посмотреть."
+
+    old "Ah, it's fine!"
+    new "Точно, это приглашение на свадьбу. Имя Луизы чётко написано."
+
+    old "Huh?! Wait, no, not that!"
+    new "А…?! Подожди, нет, не то!"
+
+    old "No way…!"
+    new "Сиеста?! Когда это?!"
+
+    old "Today is Miss Vallière's wedding."
+    new "Сегодня свадьба мадемуазель Вальер."
+
+    old "Siesta?! Since when?!"
+    new "Сиеста?! Когда это?!"
+
+    old "Saito-san was worried, so I came out early."
+    new "Сайто-сан, ты был обеспокоен, поэтому я вышла раньше."

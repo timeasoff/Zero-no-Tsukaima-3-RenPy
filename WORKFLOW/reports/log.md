@@ -3074,3 +3074,19 @@ JA канон (readable + events_full); JA не правился. `python TOOLS/
 - **no new speaker.** 
 
 **Жизненный цикл сигнала.** DETECT→INVESTIGATE→COMPARE→CLASSIFY→DECIDE→EDIT→RECHECK→RECORD. 
+
+---
+
+## ch14_2 — порт части 14_2 (scenes 0168-0170, 98 voices), субагент S2
+
+**DETECT→…→RECORD.** JA канон; `events_full`. Часть 2 = scenes 0168+0169+0170 = **98 voices**; сильная граница `→ next scene 171` (конец 0170); не резать <90; не внутри scene-0168 【選択肢】; `jump ch14_3`. Заменён PROVISIONAL-стаб `label ch14_2: return`. Создан `script-ch14_3.rpy` `label ch14_3: return`. Label `ch14_2`. K=156. Voice `ch14.2_<spk>_<NNN>` (часть 2+). **98** manifest + **98** `.ogg`. 
+
+**`t{K-1}` НЕ применён / PROVISIONAL (symbolic BG/BGM; no numeric K in events_full; `t` not guessed; `id(K)` not invented).** BGM `bgma13`,`bgm20`,`bgma12`. BG `事務所 夕`,`日本空 夕`,`日本空 昼`,`事務所 昼`,`stage`,`flblack`. BGM folder empty. **【好感度】tundere→tndl PROVISIONAL.** **sel1_2 scene-0168 no sympathy change** (`俺は独身貴族だしさ……`) — distinct from part-1 scene-0166 sel1_2. **events_full scene-0169 `SET 日本空(夕)`+`SET 事務所(夕)`, scene-0170 `SET 日本空(昼)`+`SET 事務所(昼)` NOT in readable JA — ported from events_full.** **title-card scene-0169/0170 repeat not re-emitted (part-1 convention) ???**. **`transcriptions_ja_ru.csv` отсутствует** pre-existing. 
+
+**Sympathy scene-0168 sel1_1:** `f.like_cat-=10`+clamp0 + `ツンデレパラメータ+80` → `update_sympathy(-10,char_key="cattleya")`+`tndl(80)`. **sel1_3:** `f.like_cat+=10`+clamp255 + `ツンデレパラメータ-80` → `update_sympathy(10,char_key="cattleya")`+`tndl(-80)`. clamp. **`tundere` render PROVISIONAL→tndl.** 
+
+**PROVISIONAL:** symbolic BG/BGM/sprite; EN `Toward the Church` (reused part-1; `{#ch14_2_title}`); `{#ch14_2_*}` uniqueness; `scene_name="title"`. 
+
+**NOT ported:** MOVIE/COFFEE/item/battle*; msgon/msgoff; wait*; sync; create; setZoom; setRotate; setAffineOrigin; swapLayers; screenShow; beginSkip/endSkip; savepoint; er/reset; RESETSEL; nosync; `dellay`; `[LAYER...]` title/fade + opacity/time/level; `[TRANS crossfade]`; `[SPRITE ...x/y/dir/...]`; scene-end 黒/hideall crossfade; `[BG stage hide]`/`[EVENT_CG hide]` handled; `【好感度】` clamp/tundere extra. 
+
+**`dictionary.md`,`addresses.md`,`PROMTS.md`,`characters`,`sympathy`,`task_board.json` not modified. `tl/*/common.rpy` read-only. JA not edited. No git commit. No file deletions.** 

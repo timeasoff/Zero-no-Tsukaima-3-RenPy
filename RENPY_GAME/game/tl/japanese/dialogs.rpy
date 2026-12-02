@@ -12937,3 +12937,302 @@ translate japanese strings:
 
     old "That's true… but…{#ch14_1_n091}"
     new "それは……そうだけど……。"
+
+translate japanese strings:
+
+    old "Oh, it's already off hours. Then I'm going home."
+    new "あら、もう定時ね。それじゃ、帰るわ。"
+
+    old "Yeah… good work."
+    new "おう……お疲れ。"
+
+    old "Good work. Go ahead."
+    new "お疲れ様。お先に。"
+
+    old "…………{#ch14_2_dots01}"
+    new "…………。"
+
+    old "What's wrong?"
+    new "なんだよ？"
+
+    old "It's nothing! Then, farewell!"
+    new "なんでもないわよ！それじゃ！"
+
+    old "After this, your boyfriend… no wait, fiancé… you're going to meet him, right?"
+    new "この後、彼氏……、じゃない、フィアンセと会うんだろ？"
+
+    old "T-That's right! I'll meet him properly…"
+    new "そ、そうよ！ちゃんと会うわよ……。"
+
+    old "Good. Have fun."
+    new "よかったな。楽しんでこいよ。"
+
+    old "……!"
+    new "……！"
+
+    old "Yeah, I'll have fun! He's a reaaally wonderful person! A hundred times more wonderful than you!"
+    new "ええ、楽しんでくるわ！彼って、とーーーっても、素敵な人なんだから！サイトの１００倍くらい素敵なんだから！"
+
+    old "……Really. Well, good for you! Have a good time!"
+    new "……そうかよ。それはよかったな！せいぜい楽しい時間をすごしてきなって。"
+
+    old "Yeah! I'll have a blast! So is that okay now?! Idiot!"
+    new "ええ！思いっきり楽しんでくるわよ！それでいいんでしょ！　バカ！"
+
+    old "……Why are you calling me an idiot. And she's already gone…"
+    new "……なんで、俺がバカ呼ばわりされるんだよ。って、もう行っちまってるし……。"
+
+    old "She's gone, Miss Vallière."
+    new "帰ってしまいましたね、ミス・ヴァリエール。"
+
+    old "W-What?!"
+    new "うわっ！？"
+
+    old "Is something wrong?"
+    new "どうかしましたか？"
+
+    old "No…"
+    new "いや……。"
+
+    old "She went home, Louise. Is it okay?"
+    new "帰っちゃったわよ、ルイズ。いいの？"
+
+    old "So what do you mean, it's okay?!"
+    new "だから、いいのって何だよ！？"
+
+    old "Well…{#ch14_2_z01}"
+    new "そりゃあ……。"
+
+    old "Hey."
+    new "ねえ。"
+
+    old "Saito-san.{#ch14_2_y01}"
+    new "サイトさん。"
+
+    old "Even Cattleya-san…"
+    new "カトレアさんまで……。"
+
+    old "Hold on, Saito. Louise…"
+    new "ちょっと、サイト。ルイズが……。"
+
+    old "Ugh, enough already!"
+    new "ああもう……！"
+
+    old "Why is everyone surrounding me! If Louise marries, then the book wraps up nicely, and we can all call it a happy ending, right?"
+    new "なんだってみんなで俺を取り囲むんだよ！ルイズが結婚すれば無事本が完結するんだし、めでたしめでたしってことでいいだろ？"
+
+    old "Are you sure?"
+    new "本当にそうかしら？"
+
+    old "Huh…?"
+    new "へ……？"
+
+    old "Everyone is worried."
+    new "みんな、心配しているんですよ。"
+
+    old "Worried about… Louise?"
+    new "心配って……ルイズを？"
+
+    old "Of course, but still."
+    new "それは当然だけど、そのためにも。"
+
+    old "Right.{#ch14_2_004}"
+    new "そうですね。"
+
+    old "You! You!"
+    new "あなたよ、あなた！"
+
+    old "Honestly… why is your head working so poorly?"
+    new "まったく……。どうしてこう頭の巡りが悪いのかしら。"
+
+    old "Terrible…"
+    new "ひどい……。"
+
+    old "Now, now, Saito-san.{#ch14_2_y02} But what everyone's saying is true."
+    new "まあまあ、サイトさん。でも、みなさんの言っていることは、本当ですよ。"
+
+    old "Everyone wants to hear."
+    new "みなさん、聞きたがってるんです。"
+
+    old "Hear… what?"
+    new "聞きたいって……何を。"
+
+    old "Of course, Saito-san, your feelings!"
+    new "もちろん、サイトさんの気持ちですよ！"
+
+    old "Mine…?"
+    new "俺の……？"
+
+    old "Saito-san, I'll ask straight! Saito-san, are you really okay with Miss Vallière getting married?"
+    new "サイトさん、ズバリ聞きますけど！サイトさんは、ミス・ヴァリエールが結婚してしまって、本当にそれでいいんですか？"
+
+    old "Ugh…{#ch14_2_005}"
+    new "う……。"
+
+    old "That's… well…"
+    new "それは……まあ……。"
+
+    old "……It's fine."
+    new "……別に、いいさ。"
+
+    old "Hmm, is that so…"
+    new "ふーん、そうなんだ……。"
+
+    old "Is that really true?"
+    new "本当ですか？"
+
+    old "Yeah.{#ch14_2_006}"
+    new "ええ。"
+
+    old "If she decided, then I don't have any say."
+    new "あいつが決めたことなら、俺にどうこういう資格なんてないですよ。"
+
+    old "I'm not giving permission. I wasn't even consulted; it's just an after-the-fact report that she decided."
+    new "俺が許可を出す筋合いのことじゃない。相談受けたわけでも、何でもなくて……決めた、って事後報告だけなんですから。"
+
+    old "I see…{#ch14_2_007}"
+    new "そう……。"
+
+    old "It's not bad, is it? I'm aiming for being a single noble…"
+    new "いいんじゃねえの？俺は独身貴族を目指すし……。"
+
+    old "…………{#ch14_2_dots02}"
+    new "…………。"
+
+    old "Sigh…"
+    new "はあ……。"
+
+    old "…………{#ch14_2_dots03}"
+    new "…………。"
+
+    old "Honestly… what a shame. Please think of a better reason, will you?"
+    new "まったく……あきれたものね。お願いだから、もう少しましな理由考えてよね。"
+
+    old "Ugh… you're right… sorry, yes…"
+    new "う……その通りです……すみません、はい……。"
+
+    old "It's not really good, but…"
+    new "よくは、ないけどさ……。"
+
+    old "It's already decided. So even if I say something now, what's going to change anyway…"
+    new "もう決まったことだろ。それなら、俺が今更言ったって、どうなるもんでもないじゃねえかよ……。"
+
+    old "Well…{#ch14_2_z02}"
+    new "まあ……。"
+
+    old "…………{#ch14_2_dots04}"
+    new "…………。"
+
+    old "I'm sorry already, leave me alone! I still have work left!"
+    new "もういいですから、放っておいてください！俺、まだ仕事残ってるんですから！"
+
+    old "Hmm…{#ch14_2_x01}"
+    new "ううむ……。"
+
+    old "Saito-san.{#ch14_2_y03}"
+    new "サイトさん。"
+
+    old "Mmm…"
+    new "むう……。"
+
+    old "Saito… san."
+    new "サイト、さん。"
+
+    old "……Ah, enough already!"
+    new "……ああ、もう！"
+
+    old "Saito-san!"
+    new "サイトさん！"
+
+    old "W-What?! What? Everyone's gone!"
+    new "うわっ！？あれ？　みんなは？"
+
+    old "Everyone's already gone home."
+    new "もうとっくに帰りましたよ。"
+
+    old "What… when did that happen."
+    new "ありゃ……いつの間に。"
+
+    old "Because you've been staring at the ceiling, deep in thought, this whole time."
+    new "サイトさんが、ずっと天井を見ながら、考えこんでしまったからですよ。"
+
+    old "Is that so?{#ch14_2_015}"
+    new "そうか？"
+
+    old "Yes!{#ch14_2_016}"
+    new "ええ！"
+
+    old "……Why are you laughing there?"
+    new "……なんで、そこで笑うんだよ？"
+
+    old "Say, who knows?"
+    new "さあ？何故でしょう？"
+
+    old "If you'd like to know… after this, what will you do? If you'd like, shall we have dinner together?"
+    new "知りたいのでしたら……。この後、どうします？よろしければ、晩ご飯、ご一緒しません？"
+
+    old "……No… sorry, another time."
+    new "……いや……悪い、また今度に。"
+
+    old "I still have work left, I want to finish it."
+    new "まだ仕事残ってるから、片づけてしまいたいんだ。"
+
+    old "Is that so. Then let's look forward to another time."
+    new "そうですか。では、また今度を楽しみにしますね。"
+
+    old "Ah. See you tomorrow then. Good work."
+    new "ああ。じゃあ、また明日な。お疲れ。"
+
+    old "……By the way, Saito-san.{#ch14_2_y04} Have you seen the wedding invitation yet?"
+    new "……ところで、サイトさん。結婚式の招待状、もう見ました？"
+
+    old "…………{#ch14_2_dots05}"
+    new "…………。"
+
+    old "No.{#ch14_2_018}"
+    new "見てねえよ。"
+
+    old "It's right there. Miss Vallière should have just handed it to you directly."
+    new "そこに置いてありますよ。ミス・ヴァリエール、直接手渡せばよかったのに。"
+
+    old "Don't know, don't care about her…"
+    new "知らねえよ、あいつのことなんか……。"
+
+    old "Tomorrow. Well then, excuse me."
+    new "明日ですね。それじゃ、失礼します。"
+
+    old "Ah, tomorrow…"
+    new "ああ、明日な……。"
+
+    old "Come on, to work, to work!"
+    new "さあ仕事だ、仕事！"
+
+    old "Whoa?!"
+    new "おっ！？"
+
+    old "Ah…{#ch14_2_020}"
+    new "あ……。"
+
+    old "……Invitation, huh. Louise's wedding…"
+    new "招待状……かよ。ルイズの結婚式の……。"
+
+    old "…………{#ch14_2_dots06}"
+    new "…………。"
+
+    old "Ah, it's fine!"
+    new "ああ、平気だとも！"
+
+    old "Huh?! Wait, no, not that!"
+    new "え……！？ちょっと待てよ、おい……そんな！"
+
+    old "No way…!"
+    new "そんな……！"
+
+    old "Today is Miss Vallière's wedding."
+    new "今日ですよ、ミス・ヴァリエールの結婚式。"
+
+    old "Siesta?! Since when?!"
+    new "シエスタ！？いつから！？"
+
+    old "Saito-san was worried, so I came out early."
+    new "サイトさんが気になって、早めに出てきたんです。"

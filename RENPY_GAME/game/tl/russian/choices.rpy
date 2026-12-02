@@ -775,3 +775,14 @@ translate russian strings:
     new "Конференц-зал"
     old "Editing room"
     new "Редакция"
+
+translate russian strings:
+
+    old "It's fine, whatever"
+    new "Да мне всё равно"
+
+    old "I'm a single noble myself…"
+    new "Я холостой дворянин, кстати…"
+
+    old "It's not good, but…"
+    new "Не так уж и хорошо, но…"

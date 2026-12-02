@@ -2456,3 +2456,221 @@ translate japanese strings:
     new "（あー。　注目されすぎて、　仕事にならないよ……）"
     old "Should I go somewhere quiet?"
     new "（少し避難するか）"
+
+translate japanese strings:
+
+    old "And so… for a while, we passed busy hours… The outside was already dyed with the colors of evening."
+    new "（それから……　しばらく、忙しい時間を過ごし……。　窓の外は、すっかり夕方の色合いに染まった）"
+
+    old "Looking around, everyone around me was staring down at me."
+    new "（見回すと、取り巻くみんなが、俺をじっと　見下ろしていた）"
+
+    old "Unpleasant sweat beaded up…"
+    new "（いやな汗がにじんだ……）"
+
+    old "Well, sure, even inside a book, Louise is Louise…"
+    new "（そりゃ、確かに、本の中とは言え、　ルイズはルイズだ……）"
+
+    old "Since coming to this world, we've gone on plenty of assignments together… Sometimes we even wrote articles together."
+    new "（この世界に来てから、　取材はよく一緒に行ったし……。　２人で共同で記事書いたこともあったよな）"
+
+    old "We've fought plenty, too."
+    new "（ケンカだって……沢山した）"
+
+    old "Once she says she'll do something, she absolutely won't back down."
+    new "（あいつ、一度言い出したら絶対に引かない　もんな）"
+
+    old "On our days off, we'd go have fun."
+    new "（休みの日、遊びにも行ったよな）"
+
+    old "A theme park that just opened."
+    new "（オープンしたばかりの遊園地）"
+
+    old "It's because it's for work, she said, you insisted you had to come, and then she said you were cheeky."
+    new "（取材のためだからね、あんたがどうしてもって　言うから来ただけよ、って生意気言ってさ）"
+
+    old "And yet, she was the one being way more excited."
+    new "（そのくせ、自分の方がよっぽど　はしゃいでやがんの）"
+
+    old "She'd wave her hand saying 'Saito, look, look!'"
+    new "（サイトー、見てみてー、なんて手まで振って）"
+
+    old "When leaving, she'd say she had fun and look satisfied."
+    new "（帰る時は、楽しかったーって満足そうに）"
+
+    old "Ah, but right after, she'd shake her head fiercely, turn bright red."
+    new "（あ、でもそのすぐ後に、すごい勢いで　首振って、真っ赤になって）"
+
+    old "She'd shout, 'It's not that, don't misunderstand!'"
+    new "（違うんだから、誤解しないでよねって　怒鳴り散らしてたよな）"
+
+    old "Even though it's so obvious, she could just be honest."
+    new "（見え見えなんだから、　素直にしてりゃいいのに……）"
+
+    old "Honestly, she's not cute, especially with this whole thing."
+    new "（まったく、今回の件といい、可愛くねえの）"
+
+    old "Speaking of which, we've had all-night arguments over work before, too."
+    new "（可愛くねえと言えば、仕事で、　一晩中言い合いしたこともあったっけ）"
+
+    old "Partway through, we didn't even know what we were arguing about anymore, and it turned into talk about life views and ideals and stuff."
+    new "（途中から、何で言い合いしてるのかも　わからなくなって、お互いの人生観とか　理想とか、そういう話になってさ）"
+
+    old "Before long, she was the first to collapse face-down on the desk and fall asleep…"
+    new "（そのうちに、あいつが先に、　机に突っ伏して寝ちまって……）"
+
+    old "Figuring she couldn't be helped, I put a jacket on her, and I ended up dozing off myself…"
+    new "（しょうがねえから上着かけて、　俺も適当にうとうとしてたら……）"
+
+    old "Before I knew it, it was morning."
+    new "（気がついたら朝になってて）"
+
+    old "……And Louise had kicked me awake."
+    new "（……ルイズに、蹴り起こされたんだよな）"
+
+    old "It's so unreasonable, she said, leave me alone, what are you sleeping for! ……completely unfair…"
+    new "（人を放っておいて、なに勝手に寝てるのよ！　って、むちゃくちゃ理不尽に……）"
+
+    old "Honestly, she's unfair."
+    new "（ほんと、理不尽だよ、あいつは）"
+
+    old "And this time, too…"
+    new "（今回のことだって……）"
+
+    old "Marriage! Marriage!"
+    new "（結婚だぞ、結婚！）"
+
+    old "It's not something you can do alone, you need a partner!"
+    new "（１人でできることじゃないんだ、　相手が必要なことなんだ！）"
+
+    old "And she's pushing it forward behind my back, deciding the date on her own!"
+    new "（それを、俺の知らないところで進めて、　勝手に日取りまで決めて！）"
+
+    old "What's with showing off a ring."
+    new "（なんだよ、指輪なんか見せつけやがって）"
+
+    old "And what kind of reaction was she expecting from me."
+    new "（それで、俺にどういう反応を　期待してたんだよ）"
+
+    old "……Phew…"
+    new "（……ふう……）"
+
+    old "Marriage, huh…{#ch14_2_012}"
+    new "（結婚、か……）"
+
+    old "That Louise, huh…"
+    new "（あのルイズがなあ……）"
+
+    old "Marriage… getting married to another man…"
+    new "（結婚……他の男と、結ばれる……）"
+
+    old "Even inside a book, I have to bless her."
+    new "（本の中とは言え、　祝福しなくちゃ、いけないんだよな）"
+
+    old "Of course. Marriage is a happy thing. And the story wraps up safely, too!"
+    new "（当然だよな。　結婚っておめでたいことだもんな。　しかもお話も無事完結！）"
+
+    old "……But."
+    new "（……だけど）"
+
+    old "I can't… bring myself to bless her…"
+    new "（祝福……する気に……なれない……）"
+
+    old "Even though I have to happily applaud Louise walking down the bridal path…"
+    new "（バージンロードを歩くルイズに、　喜んで祝福の拍手をしなくちゃ　ならないのに……）"
+
+    old "I don't even want to think about it…"
+    new "（そんなこと、考えたくもない……）"
+
+    old "Ah, but she decided herself, so I have no right to say anything…"
+    new "（ああ、だけど、　ルイズが自分で決めたんだから、　俺には何を言う権利も資格もないし……）"
+
+    old "For now, I don't want to think about unnecessary things."
+    new "（今は、余計なことを考えたくない）"
+
+    old "Something about Siesta just now, she said it kind of weird."
+    new "（なんか、今のシエスタ、　変な言い方してたな）"
+
+    old "Nah, never mind. I don't even want to think about Louise."
+    new "（いや、いいや。　ルイズのことなんか考えたくもない）"
+
+    old "Hmm…{#ch14_2_x02}"
+    new "（ん……）"
+
+    old "I see… I kept working and fell asleep like that."
+    new "（そうか……あのまま、仕事続けて……　寝ちまったんだ）"
+
+    old "Ugh… my body aches. I really need to lie down properly."
+    new "（うう……体が痛い。　やっぱ、ちゃんと横になって　寝ないとだめだな）"
+
+    old "There's a pure white envelope on the side of the desk, out of place. As Siesta said, it's—"
+    new "（机の脇に、場違いな、純白の封筒がある。　シエスタが言っていた通り、それは――）"
+
+    old "I almost wanted to toss it in the trash."
+    new "（そのまま、くずかごへ放りこもうかとも　思った）"
+
+    old "But I thought, well, it's fine if I just look."
+    new "（だけど……見るだけならいいか、　とも思い直した）"
+
+    old "If I throw it away without looking, it'll feel like I lost."
+    new "（見ないで捨てたら、負けたみたいな気がする）"
+
+    old "I'm not against it, since she's the one who decided to marry someone else herself, anyway."
+    new "（俺は別に、ルイズが自分で、　他の男と結婚するって決めたのなら、　文句を言う気はないんだから）"
+
+    old "So it's fine even if I see it."
+    new "（だから、これを見たって平気さ）"
+
+    old "Opening it with a penknife—"
+    new "（ペンナイフで封を切り――開く）"
+
+    old "Sure enough, it's a wedding invitation. Louise's name is clearly written."
+    new "（確かに、結婚式の招待状だ。ルイズの名前が　しっかり書かれている）"
+
+    old "'Come,' it says, but… Since I'm invited, I guess I should go, but…"
+    new "（来い、なんて言われてもなあ……。　招待されたなら、　行くべきなんだろうけど……）"
+
+    old "I don't feel like it."
+    new "（気が進まない……）"
+
+    old "Oh, I could just say I caught a cold and skip it."
+    new "（そうだ、いっそのこと、風邪引いたとでも　言って欠席しちまおうか）"
+
+    old "But then Louise would hold a grudge. She'd keep nagging me."
+    new "（でも、そうしたら、ルイズが恨むな。　ねちねちと言われ続けるよな）"
+
+    old "No no… since Louise is getting married and the book is supposed to end, maybe I don't have to worry about that…"
+    new "（いやいや……。　ルイズは結婚して、　この本は完結するはずだから……）"
+
+    old "Maybe I don't have to worry…"
+    new "（そこは気にしなくてもいいのか……）"
+
+    old "But there are scenes after, and I can't imagine her just living at home quietly as a housewife either."
+    new "（でも、続きがあって、　家でおとなしく主婦やってる　なんてのも、想像できないけどな）"
+
+    old "'Welcome home, dear!' Would she come out in an apron?! Ugh, just imagining it gives me goosebumps!"
+    new "（『お帰りなさい、あなた♪』なんて言って　エプロン姿で出迎えるのか！？　うわあ想像しただけで鳥肌！）"
+
+    old "She can't cook, can't clean properly… Thinking about it, I've been doing everything."
+    new "（料理できないし、掃除だってろくに　――考えてみれば全部俺がやってたん　じゃないか）"
+
+    old "Mending, laundry, even that…!"
+    new "（繕い物に、洗濯まで……！）"
+
+    old "And Louise in this world is like that too. Just send her own underwear to the cleaners herself!"
+    new "（この世界のルイズだってそうだ。　自分の下着ぐらい自分で　クリーニングに出せよな！）"
+
+    old "Wait. If she marries, would she wash her husband's clothes?"
+    new "（待てよ。　結婚となると、あいつが、旦那の服を　洗濯するのか？）"
+
+    old "Ugh, poor thing. Every piece of clothing he owns would fall apart fast."
+    new "（うわあ、ご愁傷様。　相手の男、持ってる服全部、　すぐボロボロになるぞ）"
+
+    old "No matter how much money he has, it wouldn't be enough, would it?"
+    new "（いくら金あっても足りないんじゃないのか？）"
+
+    old "Come to think of it, what kind of person is he anyway? Was there a photo on the invitation?"
+    new "（そう言えば、どんなやつなんだ？　招待状に、写真ついてたっけ？）"
+
+    old "Today?! The wedding date… is today!"
+    new "（今日だってのか！？　結婚式の日付……今日になってる！）"

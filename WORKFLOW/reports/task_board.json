@@ -2879,6 +2879,25 @@
             "WORKFLOW/reports/tasks/T20261202-044701-f6dc/S1.result.md"
           ],
           "manual": ""
+        },
+        {
+          "id": "S2",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "14_2",
+          "scope": "part",
+          "title": "Портировать часть 14_2",
+          "status": "done",
+          "created": "2026-12-02 05:51:51",
+          "started": "2026-12-02 06:19:02",
+          "finished": "2026-12-02 06:46:29",
+          "session": "ses_dcb55436bffeRk1KNyHpCIEyef",
+          "note": "",
+          "evidence": [
+            "WORKFLOW/reports/ch14/2.md",
+            "WORKFLOW/reports/tasks/T20261202-044701-f6dc/S2.result.md"
+          ],
+          "manual": ""
         }
       ]
     }

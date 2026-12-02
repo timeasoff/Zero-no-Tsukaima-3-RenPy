@@ -2456,3 +2456,221 @@ translate russian strings:
     new "Эх… Слишком на меня смотрят, я не могу работать…"
     old "Should I go somewhere quiet?"
     new "Может, уйти подальше?"
+
+translate russian strings:
+
+    old "And so… for a while, we passed busy hours… The outside was already dyed with the colors of evening."
+    new "И так… какое-то время мы занимались делами… А за окном уже горел вечерний свет."
+
+    old "Looking around, everyone around me was staring down at me."
+    new "Смотрю, все, что меня окружают, смотрят на меня вниз."
+
+    old "Unpleasant sweat beaded up…"
+    new "Неприятный пот выступил…"
+
+    old "Well, sure, even inside a book, Louise is Louise…"
+    new "С тех пор как мы попали в этот мир, мы часто брали интервью вместе… А иногда даже писали статьи вдвоём."
+
+    old "Since coming to this world, we've gone on plenty of assignments together… Sometimes we even wrote articles together."
+    new "И ссорились тоже немало."
+
+    old "We've fought plenty, too."
+    new "Если она однажды что-то скажет, она уже не отступит."
+
+    old "Once she says she'll do something, she absolutely won't back down."
+    new "В выходные мы ходили гулять."
+
+    old "On our days off, we'd go have fun."
+    new "Недавно открывшийся парк развлечений."
+
+    old "A theme park that just opened."
+    new "Ведь ради работы, она сказала, ты настаивал, что пойдёшь, а потом сказала, что ты дерзишь."
+
+    old "It's because it's for work, she said, you insisted you had to come, and then she said you were cheeky."
+    new "И всё же, она самая возбуждённая."
+
+    old "And yet, she was the one being way more excited."
+    new "Она машет рукой, говоря «Сайто, смотри, смотри!»"
+
+    old "She'd wave her hand saying 'Saito, look, look!'"
+    new "Перед уходом она говорит, что ей было весело, и выглядит довольной."
+
+    old "When leaving, she'd say she had fun and look satisfied."
+    new "А, но сразу потом она с яростью отрицает, покраснев, и кричит, что ты неправильно понял, не разболтай!"
+
+    old "Ah, but right after, she'd shake her head fiercely, turn bright red."
+    new "А она она всё очевидно, и всё же не может просто быть честной."
+
+    old "She'd shout, 'It's not that, don't misunderstand!'"
+    new "В общем, она не милая, особенно со всем этим."
+
+    old "Even though it's so obvious, she could just be honest."
+    new "К слову, мы и по работе до утра ссорились."
+
+    old "Honestly, she's not cute, especially with this whole thing."
+    new "С самого начала мы уже не помним, из-за чего спорим, и разговор заходит о жизненных взглядах и идеалах, всякое такое."
+
+    old "Speaking of which, we've had all-night arguments over work before, too."
+    new "Потом она первой сваливается на стол лицом и засыпает…"
+
+    old "Partway through, we didn't even know what we were arguing about anymore, and it turned into talk about life views and ideals and stuff."
+    new "Я же ей пальто накидываю, а сам тоже задремываю…"
+
+    old "Before long, she was the first to collapse face-down on the desk and fall asleep…"
+    new "Когда просыпаюсь, уже утро."
+
+    old "Figuring she couldn't be helped, I put a jacket on her, and I ended up dozing off myself…"
+    new "……И Луиза меня расталкивает ногой."
+
+    old "Before I knew it, it was morning."
+    new "Она говорит, что зачем я сплю, оставь меня в покое! ……совсем несправедливо…"
+
+    old "……And Louise had kicked me awake."
+    new "Правда, несправедлива."
+
+    old "It's so unreasonable, she said, leave me alone, what are you sleeping for! ……completely unfair…"
+    new "И в этот раз тоже…"
+
+    old "Honestly, she's unfair."
+    new "Свадьба! Свадьба!"
+
+    old "And this time, too…"
+    new "Одним не справиться, нужен кто-то другой!"
+
+    old "Marriage! Marriage!"
+    new "И она продвигает всё за моей спиной, сама устраивает дату!"
+
+    old "It's not something you can do alone, you need a partner!"
+    new "И что это, кольцо показывает."
+
+    old "And she's pushing it forward behind my back, deciding the date on her own!"
+    new "И какой же отклик она от меня ожидает."
+
+    old "What's with showing off a ring."
+    new "……Фу…"
+
+    old "And what kind of reaction was she expecting from me."
+    new "Свадьба, да…"
+
+    old "……Phew…"
+    new "Эта Луиза…"
+
+    old "Marriage, huh…{#ch14_2_012}"
+    new "Свадьба… замуж за другим мужчиной…"
+
+    old "That Louise, huh…"
+    new "Даже в книге надо благословить."
+
+    old "Marriage… getting married to another man…"
+    new "Конечно. Свадьба — это радостное событие. И история завершается благополучно!"
+
+    old "Even inside a book, I have to bless her."
+    new "……Но."
+
+    old "Of course. Marriage is a happy thing. And the story wraps up safely, too!"
+    new "Я… не могу заставить себя благословить…"
+
+    old "……But."
+    new "Хотя я должен с радостью хлопать Луизе в ладоши, когда она идёт по брачной дорожке…"
+
+    old "I can't… bring myself to bless her…"
+    new "Даже об этом думать не хочу…"
+
+    old "Even though I have to happily applaud Louise walking down the bridal path…"
+    new "Но она сама решила, поэтому у меня нет права ничего сказать…"
+
+    old "I don't even want to think about it…"
+    new "Хм…"
+
+    old "Ah, but she decided herself, so I have no right to say anything…"
+    new "Сайто-сан."
+
+    old "For now, I don't want to think about unnecessary things."
+    new "А. Тогда до завтра. Спасибо."
+
+    old "Something about Siesta just now, she said it kind of weird."
+    new "Давай, к работе, к работе!"
+
+    old "Nah, never mind. I don't even want to think about Louise."
+    new "Хм…"
+
+    old "Hmm…{#ch14_2_x02}"
+    new "Понял… я продолжил работать и заснул так."
+
+    old "I see… I kept working and fell asleep like that."
+    new "А…"
+
+    old "Ugh… my body aches. I really need to lie down properly."
+    new "Рядом на столе лежит чистый белый конверт, не к месту. Как и сказала Сиеста, это…"
+
+    old "There's a pure white envelope on the side of the desk, out of place. As Siesta said, it's—"
+    new "…………"
+
+    old "I almost wanted to toss it in the trash."
+    new "Если выбросить, не глянув, будет как-то обидно."
+
+    old "But I thought, well, it's fine if I just look."
+    new "Я не против, раз она сама решила выйти замуж за другого."
+
+    old "If I throw it away without looking, it'll feel like I lost."
+    new "Так что нормально, даже если я посмотрю."
+
+    old "I'm not against it, since she's the one who decided to marry someone else herself, anyway."
+    new "А, нормально!"
+
+    old "So it's fine even if I see it."
+    new "Вскрываю ножиком…"
+
+    old "Opening it with a penknife—"
+    new "«Приходи», сказано, но… Раз меня приглашают, наверное, стоит пойти, но…"
+
+    old "Sure enough, it's a wedding invitation. Louise's name is clearly written."
+    new "Не хочется."
+
+    old "'Come,' it says, but… Since I'm invited, I guess I should go, but…"
+    new "Можно сказать, что заболел, и не пойти."
+
+    old "I don't feel like it."
+    new "Тогда Луиза обидится. Будет приставать."
+
+    old "Oh, I could just say I caught a cold and skip it."
+    new "Нет-нет… раз Луиза выходит замуж и книга завершается, может, и не стоит беспокоиться…"
+
+    old "But then Louise would hold a grudge. She'd keep nagging me."
+    new "Может, и не стоит…"
+
+    old "No no… since Louise is getting married and the book is supposed to end, maybe I don't have to worry about that…"
+    new "Но после есть сцены, и я тоже не могу представить, что она просто тихо домохозяйка."
+
+    old "Maybe I don't have to worry…"
+    new "«С возвращением, милый!» Выйдет в фартуке?! У-у, от одной мысли мурашки!"
+
+    old "But there are scenes after, and I can't imagine her just living at home quietly as a housewife either."
+    new "Она не умеет готовить, и убираться толком… Вообще-то, всё делал я."
+
+    old "'Welcome home, dear!' Would she come out in an apron?! Ugh, just imagining it gives me goosebumps!"
+    new "Починку, стирку, всё!"
+
+    old "She can't cook, can't clean properly… Thinking about it, I've been doing everything."
+    new "И в этом мире Луиза такая же. Пусть своё бельё сама отнесёт в химчистку!"
+
+    old "Mending, laundry, even that…!"
+    new "Подожди. А если она выйдет замуж, будет ли она стирать мужу?"
+
+    old "And Louise in this world is like that too. Just send her own underwear to the cleaners herself!"
+    new "У-у, бедняжка. Вся одежда, что у него есть, быстро изорвётся."
+
+    old "Wait. If she marries, would she wash her husband's clothes?"
+    new "Сколько бы денег ни было, не хватит, да?"
+
+    old "Ugh, poor thing. Every piece of clothing he owns would fall apart fast."
+    new "Кстати, кто он вообще такой? А в приглашении фото было?"
+
+    old "No matter how much money he has, it wouldn't be enough, would it?"
+    new "А…?! Подожди, нет, не то!"
+
+    old "Come to think of it, what kind of person is he anyway? Was there a photo on the invitation?"
+    new "Сегодня?! Дата свадьбы… сегодня!"
+
+    old "Today?! The wedding date… is today!"
+    new "Сегодня свадьба мадемуазель Вальер."
