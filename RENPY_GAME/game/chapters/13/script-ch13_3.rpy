@@ -36,7 +36,7 @@ label scene0159_ch13_3:
     $ show_sprites(None)  # [SPRITE カトレア hide]
     $ show_sprites("アンリエッタ スーツ ポーズＢ 悲しみ 右")  # [SPRITE アンリエッタ image=スーツ,出,ポーズＢ,悲しみ,右]
     voice "ch13.3_h_001"
-    h "I'm so sorry... I let myself get caught..."
+    h "I'm so sorry… I let myself get caught…"
     $ show_sprites("タバサ ポーズＢ")  # [SPRITE タバサ image=ポーズＢ]
     voice "ch13.3_t_001"
     t "It's not your fault."
@@ -45,7 +45,7 @@ label scene0159_ch13_3:
     th "Phew, so the case is solved... But..."  # （ふぅ、これで事件は解決か……。 でも……）
     $ show_sprites("サイト 悲しみ")  # [SPRITE サイト image=悲しみ]
     voice "ch13.3_s_001"
-    s "But... Tabitha. I have one important question..."
+    s "But… Tabitha. I have one important question…"
     $ show_sprites("タバサ ポーズＡ")  # [SPRITE タバサ image=ポーズＡ]
     voice "ch13.3_t_002"
     t "What is it."
@@ -79,14 +79,14 @@ label sel1_1_ch13_3:
 label sel1_2_ch13_3:
     $ show_sprites("サイト 平常 ポーズＢ")  # [SPRITE サイト image=平常,ポーズＢ]
     voice "ch13.3_s_005"
-    s "So I should take it that you believed in me... that's good, right?"
+    s "So I should take it that you believed in me… that's good, right?"
     voice "ch13.3_s_006"
-    s "That you believed I'd manage... that you believed I could escape Louise on my own power, for sure."
+    s "That you believed I'd manage… that you believed I could escape Louise on my own power, for sure."
     voice "ch13.3_t_004"
     t "Half, that's true."
     $ show_sprites("サイト ポーズＡ 笑い")  # [SPRITE サイト image=ポーズＡ,笑い]
     voice "ch13.3_s_007"
-    s "Half, huh... But I trust you 100%, Tabitha."
+    s "Half, huh… But I trust you 100%, Tabitha."
     $ show_sprites("タバサ 照れ ポーズＢ")  # [SPRITE タバサ image=照れ,ポーズＢ]
     # 【好感度】tav +→+10 (events_full f.like_tav+=10, clamp 255); tundere -80
     $ update_sympathy(10, char_key="tabitha")
@@ -113,10 +113,10 @@ label sel_join_ch13_3:
     t "Louise doesn't kill people. That was true outside the book too, and Louise herself said so inside it."
     $ show_sprites("サイト ポーズＢ 悲しみ")  # [SPRITE サイト image=ポーズＢ,悲しみ]
     voice "ch13.3_s_010"
-    s "Hah... I see."
+    s "Hah… I see."
     $ show_sprites("サイト ポーズＡ 呆れ")  # [SPRITE サイト image=ポーズＡ,呆れ]
     voice "ch13.3_s_011"
-    s "If that's how it is, then it means I didn't trust Louise. But I was so scared..."
+    s "If that's how it is, then it means I didn't trust Louise. But I was so scared…"
     $ show_sprites("タバサ ポーズＢ")  # [SPRITE タバサ image=ポーズＢ]
     voice "ch13.3_t_008"
     t "You mustn't let your guard down."
@@ -135,18 +135,18 @@ label sel_join_ch13_3:
     voice "ch13.3_c_002"
     c "What's wrong!?"
     voice "ch13.3_il_002"
-    il "This is... a time bomb, after all."
+    il "This is… a time bomb, after all."
     $ show_sprites(None)  # [SPRITE カトレア hide]
     $ show_sprites("タバサ 呆れ左 ポーズＡ")  # [SPRITE タバサ image=出,呆れ左,ポーズＡ]
     voice "ch13.3_t_009"
     t "Louise doesn't kill people, I said that, but I didn't say she won't hurt anyone."
     voice "ch13.3_s_014"
-    s "No way... haf..."
+    s "No way… haf…"
     $ show_sprites("シルフィード 笑い")  # [SPRITE シルフィード image=笑い]
     voice "ch13.3_il_003"
     il "Ahaha, Saito, your hair is all messy! Kyuikyui!"
     voice "ch13.3_s_015"
-    s "Awful..."
+    s "Awful…"
     # scene-0159 ends `bookdone`+scene-end fade+[BGM stop=2000]+hideall+crossfade not ported; `MAPDEST`-n/a.
     stop sound
     stop music fadeout 2.0
@@ -164,7 +164,7 @@ label scene0160_ch13_3:
     $ show_sprites("サイト スーツ 平常 ポーズＡ 中央")  # [SPRITE サイト image=スーツ,出,平常,ポーズＡ,中央]
     th "What about around here?"  # （この辺なんかどうかな）
     voice "ch13.3_s_016"
-    s "Huh? Tabitha's here..."
+    s "Huh? Tabitha's here…"
     $ show_sprites(None)  # [SPRITE allchar image=hide]
     $ show_sprites("タバサ スーツ 平常 ポーズＡ 左")  # [SPRITE タバサ image=スーツ,出,平常,ポーズＡ,左]
     $ show_sprites("サイト 右")  # [SPRITE サイト image=出,右]
@@ -179,13 +179,13 @@ label scene0160_ch13_3:
     t "Understood."
     $ show_sprites("サイト 悲しみ")  # [SPRITE サイト image=悲しみ]
     voice "ch13.3_s_018"
-    s "Um..."
+    s "Um…"
     $ show_sprites("タバサ ポーズＢ")  # [SPRITE タバサ image=ポーズＢ]
     voice "ch13.3_t_012"
     t "What?"
     $ show_sprites("サイト ポーズＡ 呆れ")  # [SPRITE サイト image=ポーズＡ,呆れ]
     voice "ch13.3_s_019"
-    s "Do we know what we're supposed to protect? Even a hint would do, just tell us a little..."
+    s "Do we know what we're supposed to protect? Even a hint would do, just tell us a little…"
     $ show_sprites("タバサ 怒り")  # [SPRITE タバサ image=怒り]
     voice "ch13.3_t_013"
     t "No."
@@ -205,7 +205,7 @@ label scene0160_ch13_3:
 label sel1_1_ch13_3_s160:
     $ show_sprites("サイト 呆れ ポーズＢ")  # [SPRITE サイト image=呆れ,ポーズＢ]
     voice "ch13.3_s_021"
-    s "Surely you're not being mean just to me...!? You're telling everyone else, leaving just me not knowing, right?"
+    s "Surely you're not being mean just to me…!? You're telling everyone else, leaving just me not knowing, right?"
     $ show_sprites("タバサ 平常 ポーズＡ")  # [SPRITE タバサ image=平常,ポーズＡ]
     # 【好感度】tav -?→-10 (events_full f.like_tav-=10, clamp 0); tundere 80
     $ update_sympathy(-10, char_key="tabitha")
@@ -217,7 +217,7 @@ label sel1_1_ch13_3_s160:
 label sel1_2_ch13_3_s160:
     $ show_sprites("サイト 呆れ ポーズＢ")  # [SPRITE サイト image=呆れ,ポーズＢ]
     voice "ch13.3_s_022"
-    s "Surely it's not something that can't be said..."
+    s "Surely it's not something that can't be said…"
     $ show_sprites("サイト ポーズＡ 怒り")  # [SPRITE サイト image=ポーズＡ,怒り]
     voice "ch13.3_s_023"
     s "Something forbidden that would cause an international incident if revealed, or top-secret documents that would reveal a dignitary's secret!"
@@ -232,7 +232,7 @@ label sel1_2_ch13_3_s160:
 label sel1_3_ch13_3_s160:
     $ show_sprites("サイト 呆れ ポーズＢ")  # [SPRITE サイト image=呆れ,ポーズＢ]
     voice "ch13.3_s_025"
-    s "Don't you trust me? No, I'm a dog, or a mole, or a microbe or something..."
+    s "Don't you trust me? No, I'm a dog, or a mole, or a microbe or something…"
     $ show_sprites("タバサ 平常 ポーズＡ")  # [SPRITE タバサ image=平常,ポーズＡ]
     # 【好感度】tav +→+10 (events_full f.like_tav+=10, clamp 255); tundere -80
     $ update_sympathy(10, char_key="tabitha")
@@ -245,7 +245,7 @@ label sel_join_ch13_3_s160:
     # `→ next scene 160`=goto *sel_join; `*sel1_2` no sympathy; scene-0160 no riz/tundere in part3; verified events_full.
     $ show_sprites("サイト ポーズＢ 悲しみ")  # [SPRITE サイト image=ポーズＢ,悲しみ]
     voice "ch13.3_s_026"
-    s "Is that so..."
+    s "Is that so…"
     $ show_sprites("タバサ ポーズＢ 悲しみ")  # [SPRITE タバサ image=ポーズＢ,悲しみ]
     voice "ch13.3_t_017"
     t "Just one hint. An intruder isn't always from outside."
@@ -261,7 +261,7 @@ label sel_join_ch13_3_s160:
     $ show_sprites(None)  # [SPRITE allchar image=hide]
     $ show_sprites("サイト ポーズＡ 中央 悲しみ")  # [SPRITE サイト image=出,ポーズＡ,中央,悲しみ]
     voice "ch13.3_s_028"
-    s "Yes..."
+    s "Yes…{#ch13_3_s028}"
     th "That's what it means to have no safe footing. No helping it, guess I'll keep on with my mission..."  # （とりつく島もない、というやつだ。 仕方ない、任務を続けるか……）
     # scene-end [SE stop]+[BGM stop=2000]+[LAYER blackbase...]/hideall/crossfade not ported; scene-0160 `MAPDEST move` non-ported.
     stop sound
@@ -276,7 +276,7 @@ label scene0161_ch13_3:
     $ fade_fx("美術館内２ 夕", new_music="bgm08")
     $ show_sprites("サイト スーツ 平常 中央 ポーズＢ")  # [SPRITE サイト image=スーツ,出,平常,中央,ポーズＢ]
     voice "ch13.3_s_029"
-    s "Let's see, this way is..."
+    s "Let's see, this way is…"
     $ show_sprites(None)  # [SPRITE allchar image=hide]
     $ show_sprites("アンリエッタ スーツ 平常 ポーズＢ 左")  # [SPRITE アンリエッタ image=スーツ,出,平常,ポーズＢ,左]
     $ show_sprites("サイト スーツ 平常 ポーズＢ 右")  # [SPRITE サイト image=スーツ,出,平常,ポーズＢ,右]
@@ -285,7 +285,7 @@ label scene0161_ch13_3:
     voice "ch13.3_h_002"
     h "Ah, my familiar."
     voice "ch13.3_s_030"
-    s "My princess... What's on display here?"
+    s "My princess… What's on display here?"
     $ show_sprites("アンリエッタ ポーズＡ 笑い")  # [SPRITE アンリエッタ image=ポーズＡ,笑い]
     voice "ch13.3_h_003"
     h "Here, they say the diamond said to be the world's best is on display."
@@ -297,7 +297,7 @@ label scene0161_ch13_3:
     h "It's outside display hours now, so you can't see it because it's covered by a special cover."
     $ show_sprites("サイト 平常 ポーズＡ")  # [SPRITE サイト image=平常,ポーズＡ]
     voice "ch13.3_s_032"
-    s "Huh..."
+    s "Huh…"
     $ show_sprites("アンリエッタ ポーズＡ 怒り")  # [SPRITE アンリエッタ image=ポーズＡ,怒り]
     voice "ch13.3_h_005"
     h "Ah, my familiar, don't touch the cover!"
@@ -306,7 +306,7 @@ label scene0161_ch13_3:
     h "Just moving the cover a little sets off alarms across the whole museum."
     $ show_sprites("サイト 怒り ポーズＢ")  # [SPRITE サイト image=怒り,ポーズＢ]
     voice "ch13.3_s_033"
-    s "Whoa, really!? Close call...!"
+    s "Whoa, really!? Close call…!"
     $ show_sprites("アンリエッタ 平常 ポーズＢ")  # [SPRITE アンリエッタ image=平常,ポーズＢ]
     voice "ch13.3_h_007"
     h "Let's be careful. You'll get Tabitha-san angry."
@@ -332,19 +332,19 @@ label sel1_1_ch13_3_s161:
     s "Must cost a fortune."
     $ show_sprites("アンリエッタ ポーズＢ 笑い")  # [SPRITE アンリエッタ image=ポーズＢ,笑い]
     voice "ch13.3_h_008"
-    h "No. Not at all... You could buy a whole small country."
+    h "No. Not at all… You could buy a whole small country."
     $ show_sprites("サイト 怒り ポーズＢ")  # [SPRITE サイト image=怒り,ポーズＢ]
     voice "ch13.3_s_035"
     s "What, that much!"
     $ show_sprites("サイト 呆れ")  # [SPRITE サイト image=呆れ]
     voice "ch13.3_s_036"
-    s "That's a problem... At that price, you couldn't sell it even if you got it."
+    s "That's a problem… At that price, you couldn't sell it even if you got it."
     $ show_sprites("アンリエッタ ポーズＡ 呆れ")  # [SPRITE アンリエッタ image=ポーズＡ,呆れ]
     voice "ch13.3_h_009"
-    h "Ah... maybe that's true too."
+    h "Ah… maybe that's true too."
     $ show_sprites("サイト ポーズＡ 呆れ")  # [SPRITE サイト image=ポーズＡ,呆れ]
     voice "ch13.3_s_037"
-    s "Hm? Princess, just now, your voice sounded like..."
+    s "Hm? Princess, just now, your voice sounded like…"
     $ show_sprites("アンリエッタ ポーズＢ 笑い")  # [SPRITE アンリエッタ image=ポーズＢ,笑い]
     voice "ch13.3_h_010"
     h "A-Ahem. Oh? What's wrong?"
@@ -364,7 +364,7 @@ label sel1_2_ch13_3_s161:
     $ update_sympathy(-10, char_key="henrietta")
     $ tndl(80)
     voice "ch13.3_h_011"
-    h "Well, that's true, but... don't you think it lacks dreams?"
+    h "Well, that's true, but… don't you think it lacks dreams?"
     $ show_sprites("サイト ポーズＢ 悲しみ")  # [SPRITE サイト image=ポーズＢ,悲しみ]
     voice "ch13.3_s_040"
     s "Y-You're right. Sorry. That's just how I am."
@@ -376,7 +376,7 @@ label sel1_3_ch13_3_s161:
     s "Diamonds, no matter how small, are sparkling and pretty, right?"
     $ show_sprites("サイト ポーズＢ 笑い")  # [SPRITE サイト image=ポーズＢ,笑い]
     voice "ch13.3_s_042"
-    s "Then, if the world's best diamond is hundreds, thousands of times that... wouldn't it be thousands of times prettier?"
+    s "Then, if the world's best diamond is hundreds, thousands of times that… wouldn't it be thousands of times prettier?"
     $ show_sprites("アンリエッタ ポーズＢ 笑い")  # [SPRITE アンリエッタ image=ポーズＢ,笑い]
     # 【好感度】anl +→+10 (events_full f.like_anl+=10, clamp 255); tundere -80
     $ update_sympathy(10, char_key="henrietta")
@@ -422,7 +422,7 @@ label scene0162_ch13_3:
     $ fade_fx("美術館内２ 夕", new_music="bgmb10")
     $ show_sprites("サイト スーツ 平常 中央 ポーズＢ")  # [SPRITE サイト image=スーツ,出,平常,中央,ポーズＢ]
     voice "ch13.3_s_046"
-    s "Now then, this side is..."
+    s "Now then, this side is…"
     $ show_sprites("カトレア スーツ 平常 ポーズＡ 左")  # [SPRITE カトレア image=スーツ,出,平常,ポーズＡ,左]
     $ show_sprites("サイト 出 右")  # [SPRITE サイト image=出,右]; `出` PROVISIONAL flag noted
     # 【好感度】cat +→+5 (events_full f.like_cat+=5, clamp 255); cat->cattleya PROVISIONAL
@@ -436,7 +436,7 @@ label scene0162_ch13_3:
     c "Paintings."
     $ show_sprites("サイト ポーズＡ 笑い")  # [SPRITE サイト image=ポーズＡ,笑い]
     voice "ch13.3_s_048"
-    s "Whoa... it's a big painting."
+    s "Whoa… it's a big painting."
     $ show_sprites("サイト 呆れ ポーズＢ")  # [SPRITE サイト image=呆れ,ポーズＢ]
     th "That's all I can say."  # （それぐらいしか言えない）
     th "Abstract art, I guess. Not that nothing can be seen as a shape... lines and shapes all tangled together."  # （抽象画、ってやつだな。 何かの形に見えないこともない、 線や図形が複雑に絡み合ってるやつ）
@@ -449,7 +449,7 @@ label scene0162_ch13_3:
     c "But there are plenty of people worldwide who'd pay even more than that."
     $ show_sprites("サイト ポーズＡ 呆れ")  # [SPRITE サイト image=ポーズＡ,呆れ]
     voice "ch13.3_s_049"
-    s "Hah... it's that amazing a painting, huh."
+    s "Hah… it's that amazing a painting, huh."
     $ show_sprites("サイト 平常 ポーズＢ")  # [SPRITE サイト image=平常,ポーズＢ]
     voice "ch13.3_s_050"
     s "But then, surely a mystery thief named Louise would go after it."
@@ -457,15 +457,15 @@ label scene0162_ch13_3:
     voice "ch13.3_c_007"
     c "Yes. That's why I'm here, thinking so too."
     voice "ch13.3_c_008"
-    c "And..."
+    c "And…"
     voice "ch13.3_s_051"
     s "And?"
     $ show_sprites("カトレア 照れ ポーズＡ")  # [SPRITE カトレア image=照れ,ポーズＡ]
     voice "ch13.3_c_009"
-    c "Even without that, I wanted to see this painting... Ufufu."
+    c "Even without that, I wanted to see this painting… Ufufu."
     $ show_sprites("サイト 呆れ ポーズＢ")  # [SPRITE サイト image=呆れ,ポーズＢ]
     voice "ch13.3_s_052"
-    s "Hah..."
+    s "Hah…"
     $ show_sprites("カトレア 平常 ポーズＢ")  # [SPRITE カトレア image=平常,ポーズＢ]
     voice "ch13.3_c_010"
     c "Hey, Saito-san. Do you know what this painting depicts?"
@@ -484,7 +484,7 @@ label scene0162_ch13_3:
 label sel1_1_ch13_3_s162:
     $ show_sprites("サイト ポーズＡ 呆れ")  # [SPRITE サイト image=ポーズＡ,呆れ]
     voice "ch13.3_s_053"
-    s "Lots of... people, all making a racket?"
+    s "Lots of… people, all making a racket?"
     $ show_sprites("カトレア 平常 ポーズＡ")  # [SPRITE カトレア image=平常,ポーズＡ]
     # 【好感度】cat -?→-10 (events_full f.like_cat-=10, clamp 0); tundere 80
     $ update_sympathy(-10, char_key="cattleya")
@@ -496,10 +496,10 @@ label sel1_1_ch13_3_s162:
 label sel1_2_ch13_3_s162:
     $ show_sprites("サイト ポーズＡ 呆れ")  # [SPRITE サイト image=ポーズＡ,呆れ]
     voice "ch13.3_s_054"
-    s "Lots of... things, all sorts laid out...?"
+    s "Lots of… things, all sorts laid out…?"
     $ show_sprites("カトレア 平常 ポーズＡ")  # [SPRITE カトレア image=平常,ポーズＡ]
     voice "ch13.3_c_012"
-    c "Close. It's certainly things, but..."
+    c "Close. It's certainly things, but…"
     jump sel_join_ch13_3_s162
 
 label sel1_3_ch13_3_s162:
@@ -511,7 +511,7 @@ label sel1_3_ch13_3_s162:
     $ update_sympathy(10, char_key="cattleya")
     $ tndl(-80)
     voice "ch13.3_c_013"
-    c "Well, Saito-san, if that were true, I'd be happy... Ufufu, too bad."
+    c "Well, Saito-san, if that were true, I'd be happy… Ufufu, too bad."
     jump sel_join_ch13_3_s162
 
 label sel_join_ch13_3_s162:
@@ -521,7 +521,7 @@ label sel_join_ch13_3_s162:
     c "This is motivated by the birth and growth of the world."
     $ show_sprites("サイト 平常 ポーズＢ")  # [SPRITE サイト image=平常,ポーズＢ]
     voice "ch13.3_s_056"
-    s "Huh..."
+    s "Huh…"
     th "Even said that, I don't understand at all..."  # （そう言われても、 さっぱりわからないな……）
     th "Art's art. Deep."  # （さすが、芸術だ。 奥が深い）
     $ show_sprites("カトレア 平常 ポーズＢ")  # [SPRITE カトレア image=平常,ポーズＢ]
@@ -538,7 +538,7 @@ label sel_join_ch13_3_s162:
     c "But it's also true that there are many who think this kind of painting is wonderful."
     $ show_sprites("カトレア 照れ ポーズＢ")  # [SPRITE カトレア image=照れ,ポーズＢ]
     voice "ch13.3_c_018"
-    c "Surely, a painting that makes many people think many things... is a good painting, isn't it?"
+    c "Surely, a painting that makes many people think many things… is a good painting, isn't it?"
     $ show_sprites("サイト 照れ ポーズＢ")  # [SPRITE サイト image=照れ,ポーズＢ]
     th "No, it's you who's inflaming many people's hearts... Cattleya-san..."  # （いえ、たくさんの人を想い焦がせて いるのはあなたです、 カトレアさん……）
     $ show_sprites("サイト 呆れ ポーズＢ")  # [SPRITE サイト image=呆れ,ポーズＢ]
