@@ -1,4 +1,4 @@
 # Формат мыслей
 
-checked=16032 errors=0 fixed=0
+checked=15987 errors=0 fixed=0
 

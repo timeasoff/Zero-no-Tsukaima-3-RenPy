@@ -2853,6 +2853,34 @@
         }
       ],
       "closed": "2026-12-02 04:45:23"
+    },
+    {
+      "id": "T20261202-044701-f6dc",
+      "created": "2026-12-02 04:47:01",
+      "request": "Портировать главу 14: ~4 части в EN/RU + аудиты",
+      "target": "14",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "14_1",
+          "scope": "part",
+          "title": "Портировать часть 14_1",
+          "status": "done",
+          "created": "2026-12-02 04:47:07",
+          "started": "2026-12-02 05:51:40",
+          "finished": "2026-12-02 05:51:40",
+          "session": "ses_dcb901498ffe9olPBvY2QOiQoT",
+          "note": "",
+          "evidence": [
+            "WORKFLOW/reports/ch14/1.md",
+            "WORKFLOW/reports/tasks/T20261202-044701-f6dc/S1.result.md"
+          ],
+          "manual": ""
+        }
+      ]
     }
   ]
 }

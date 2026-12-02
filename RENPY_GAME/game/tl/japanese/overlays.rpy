@@ -440,3 +440,5 @@ translate japanese strings:
 translate japanese strings:
     old "The Mystery Thief and the Officer"
     new "『怪盗と警官』"
+    old "Toward the Church"
+    new "『教会に向かって』"

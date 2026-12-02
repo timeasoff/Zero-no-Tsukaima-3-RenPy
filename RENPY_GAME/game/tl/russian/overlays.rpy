@@ -440,3 +440,5 @@ translate russian strings:
 translate russian strings:
     old "The Mystery Thief and the Officer"
     new "Тайный вор и полицейский"
+    old "Toward the Church"
+    new "На пути к церкви"

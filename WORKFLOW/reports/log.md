@@ -3001,3 +3001,76 @@ PRESERVED — FUNCTIONAL. OPEN-вопросы (PROVISIONAL-ассеты, `-са�
 - **END OF CHAPTER 13 scene-0163 → next mode `PROVISIONAL` + log:** canonical scene-0163 **no explicit next target** (chapter-13 ends scenes 0152-0163; scene-end `MAPDEST move`+crossfade **not ported**; no `→ next scene`; no `【移動】` readable); intended next chapter source `chapter_14 scenes 0164+`→project `label ch14` (**not yet ported**; convention `jump ch<N>`; task says `jump ch14`/next mode, fallback `PROVISIONAL+log`); **`jump ch14` breaks E7 (`no label ch14`)**→ **`return` `PROVISIONAL` placeholder** (ch12_4 `return` precedent; `stop sound`+`stop music fadeout 2.0`+`show_sprites(None)` first); baseline `E7 jump ch13_4` (from ch13_3) **cleared by creating `label ch13_4`**; no `label ch14` created (no E1; no other chapter touched); `jump scene0163_ch13_4`+`jump ch13_4` from `script-ch13_3`; scene-0163 in part4; `MAPDEST move` not ported; **UNCERTAINTY≠STOP**. **`???`, logged.**
 - **UNREGISTERED/PROVISIONAL:** sprites symbolic `PROVISIONAL`,`id(K)` **not added**,`出/消去` drop,`image id→name` unproven; no `[BG image]`/`[EVENT_CG image]`,`美術館内２`,`黒`,`blackbase`,`flblack`,`hideall`,`crossfade`; `bgmb13` symbolic `PROVISIONAL`,`t{K-1}` no K,BGM file none; `bgm-stop→stop music`,`fadeout2.0`; `SE` none/`stop sound`,SE file none; `sylphid`,`tndl`,`zero_tundele`,`syl→sylphid`,`tundere→tndl`,`+→+10`,`-?→-10`,`tundere±80`,`syl-?`; `『怪盗と警官』`/`The Mystery Thief and the Officer`;`K=154`; `どうぞ` `PROVISIONAL`,`なの` not rendered,`Kyuikyui`,`ぶー`,`いいもん`,`うーん`,`おう`,`はいはい→Sure, sure.`,`立派で大きくて偉そうで立派`,`二束三文`,`世界一`,`展示品`,`彫刻`,`銅像`,`大変だ`,`失礼`,`ずっと`,`任せて`,`丸ごと`,`無理`,`って、何だよ`,`……っと`. `transcriptions_ja_ru.csv` absent. `return`+`jump ch14`. pre-existing `PROVISIONAL` unchanged. **dictionary.md/addresses.md NOT edited** (no new canon; `sylphid`/`tndl`/`どうぞ`/`怪盗` not added; `common.rpy` read-only; `characters.rpy`/`PROMTS.md`/`sympathy.rpy`/`task_board.json` untouched; **JA not edited**; **nothing silently removed**; **no git commit**).
 - **CHECKS (re-run AFTER writes incl. voice convert BEFORE check_project; `DETECT→INVESTIGATE→COMPARE→CLASSIFY→DECIDE→EDIT→RECHECK→RECORD`):** `python TOOLS/check_project.py`→**RESULT:OK errors=0**; `warnings=45`(=pre-existing baseline; `W1 mine=0`,`E11=0`,`E7=0`,`E4=E5=E6=E8=0`,`E3=0`,`W2 mine=0`); `labels=392`,`overlayK=154`,`strings=7916`,`voices=6054`,`next_free=155`. `check_renpy_syntax --chapter 13`OK. `check_tl_pair_integrity`OK;`check_old_sync`OK;`check_language_bucket`OK;`check_duplicate_translations`errors=0;`check_thought_format`errors=0;`check_thought_pairing`OK;`check_typography --chapter 13_4 --lang ru`OK;`check_untranslated_filtered`OK; `omission_precheck`→`reports/sma/ch13/4/precheck`. baseline `errors=1 E7 ch13_4`→`errors=0`; baseline `warnings=45`. **Ren'Py SDK compile/lint unavailable on this Windows host (no renpy/RENPY_SDK; not devcontainer); `check_renpy_syntax` + `check_project` used; ???**. **`reports/ch13/4.md`, `reports/translation_plan.md` +13_4, `WORKFLOW/reports/log.md`, `reports/sma/ch13/4/precheck/`, `voice_id_map.csv` +23, `WORKFLOW/reports/tasks/T20261202-013232-cdc6/S4.result.md`. no git commit.**
+
+
+## 2026-12-02 — ch13_2 port (subtask S2, T20261202-013232-cdc6)
+
+- **PORT ch13_2 scenes 0157-0158 (127 voices):** `script-ch13_2.rpy` PROVISIONAL stub→full port; `label ch13_2`+`scene0157_ch13_2`+`scene0158_ch13_2`; `*_fx`→`voice`→line→`menu`→`jump`. Canonical `chapter_13_scenes0152-0163` + `events_full`. `jump scene0158_ch13_2`,`jump ch13_3`. `PROVISIONAL` `ch13_3` stub `label ch13_3:return`→`script-ch13_3.rpy` (E7; replaced part13_3/S3). scene-0157 `[TITLE]`,scene-0158 `[TITLE]` not re-emitted (K=152 part1; `next_free=153`). 
+- **scene-0157:** `美術館内２ 夜` `bgm26`,`タバサ`+`アンリエッタ`→`ルイズ`,`美人怪盗ルイズ`,`h`→`l`(dispname switch). `[LAYER flashbase flwhite]`→`flash_fx("flwhite",duration=1)`. `【選択肢】雰囲気だ！/胸だ！/匂いだ！→scene157`→`menu`+`choice_result`+`if/elif/else`,`*sel1_1/2/3`→join. 
+- **scene-0158:** `美術館内２ 夜` `bgma18`,`ev46a`→fade/`ev46`/`ev46a`/`ev46`→dissolve (type="cg"),`[BG stage image=stage]`+`[VIBRATE vibrate(2)]`→`fade_fx("stage")`+`shake_fx(strength=2)` ×2,`stop sound`,`play sound seb28`,`play sound seb17`,`[LAYER whitebase flwhite]`+`[白]`→`flash_fx("flwhite",duration=1)`,`[BGM bgm stop=500]→stop music fadeout 0.5`,`[BGM bgm play=bgma02]→play music bgma02`. `whitework`=`[LAYER whitebase image=flwhite]`/`[白]` `PROVISIONAL`. `【好感度】` scene-0158 **none**. `scene-end`sets/`[黒]/[白]`/`[TRANS]`/`hideall`/`msgon/msgoff`/`savepoint`/`wact`/`beginskip/endskip` not ported. `t "…………"`×3 unvoiced `{#scene0158_ch13_2_t*}` + unvoiced `th`. `scene-0158` `アンリエッタ巡査` inside `t v20091`. 
+- **SYMPATHY (scene-0157 only):** `【好感度】riz -?`→`update_sympathy(-10,char_key="louise")`(`eval f.like_riz-=10`+clamp0); `riz +`→`update_sympathy(10,char_key="louise")`(`f.like_riz+=10`+clamp255); `tundere -80`→`tndl(-80)`; `tundere 80`→`tndl(80)`. `tundere→tndl`,`riz→louise`,`-?→-10`,`+→+10`,`±80`,`sympathy_characters` no `tundere`,kanon-table-not-file `PROVISIONAL`. `tav`scene159→part3. (task `【好感度】tav…`/`scene0158` reconciled: canonical scene-0158 no sympathy; tav in 0159.) 
+- **FX/EVENTS `PROVISIONAL`:** symbolic BG `美術館内２ 夜`(`SET 美術館内２(夜=true)`),`stage`,CG`ev46a/ev46`,`flblack/flwhite`,BGM`bgm26/bgma18/bgma02`,SE`seb28/seb17`,`stage-shaking`→`shake_fx`,`stage`+`fade_fx`. no `K`,no `t{K-1}`,no `id(K)`. `[LAYER]`/`[TRANS]`/`hideall`/`msgon/msgoff`/`savepoint`/`wact`/`beginskip/endskip`/`[ev trans]`/`[stage]`/`[ev]`/`[黒]/[白]`/`scene-end SET` not ported; `[VIBRATE]→shake_fx` ported; `[LAYER white]→flash_fx` ported. `MOVIE/COFFEE/item/battle*` not in part. `waitTime/wact` not ported. 
+- **VOICES 127 `ch13.2_<spk>_<NNN>`:** `ch13.2_` + `s`=Saito,`t`=Tabitha,`l`=Louise,`h`=Henrietta,`c`=Cattleya,`il`=Irukukuu; `null→th`. contiguous `001..`. `voice_id_map.csv`+127 canonical `[voice N]`↔`VOICE_ID.BIN_%08X.STV`. STV→wav `stv_decode`→`.tmp/wav_source`,`audio_converter convert --apply --chapter 13 --wav-dir`. **127 `.ogg`,errors=0**; `check`(only ch13.2)`RESULT:OK`. `omission_precheck`FULL=127,order,id,RU-missing=0. unvoiced`t…………`+`th` not counted. `transcriptions_ja_ru.csv` absent `???`. `.ogg` no git. 
+- **TL +143 pairs/lang +4 = +147?** `check_project strings=7749`. `old` verbatim; `new` JA canonical + `RU`; `（…）`→`th`; `……`; `…`. `menu`→choices. `{#tag}` unique `old` no-dup: `{#scene0158_ch13_2_t1/2/3}`,`{#scene0158_ch13_2_no2}`,`{#scene0158_ch13_2_not3}`,`{#scene0157_ch13_2_atmos}`; existing `old`(`Ah…!/Huh?/Is that so?/Ugh…/Ugh…!`)not re-added; `No.`+`No.{#}`. `E11=0`. buckets `dialogs/thoughts/choices`. 
+- **TERMINOLOGY/ADDRESSES `PROVISIONAL` (not canonical edit):** `美人怪盗ルイズ`→`Mystery Thief Louise`/«видная воровка Луиза»;**`美人怪盗`→«видная воровка»**;`義賊`→`noble thief`/«нравственная воровка»(`Robin Hood` part1 `PROVISIONAL`);`怪盗`→mystery thief/воровка;`タバサ警部`→`Chief Tabitha`/`начальник Табита`;`サイト巡査`→`Officer Saito`/`офицер Сайто`;`アンリエッタ巡査`→`Officer Henrietta`/`офицер Генриетта`;`巡査→офицер`,`警部→начальник/Chief`;`タバサさん`→`Tabitha-san`,`アンリエッタさん`,`お姉さま`→`старшая сестра`,`姫さま→princess`,`お姫さま`. `riz→louise`,`tundere→tndl`. `dictionary.md`/`addresses.md` not edited. 
+- **RECONCILE `???`:** my `美人怪盗`«видная воровка» vs part1 S1 `красавицу-вора`/`Тайный вор`/`Робин Гуд`; `義賊`→`нравственная воровка` vs S1 `нравственный разбойник`; `il→Irukukuu` name vs S1 `sylphid` sympathy; scene-0158 `【好感度】?`(task) vs canonical no sympathy; `tav`scene159→part3. part1 strings unchanged. 
+- **RUSSIAN-LAYERS FIXED(2):** «Б-Быть то, как и ожидалось»→«Н-Но, как и ожидалось»;`…Как бывает.`→`…Какая жестокость.`. 
+- **RECHECK:** `check_project`RESULT:OK errors=0 warnings=3(baseline W5×2+W2);`check_renpy_syntax`OK;`check_tl_pair_integrity`OK;`check_old_sync`OK;`check_language_bucket`OK;`check_untranslated_filtered`OK;`check_duplicate_translations`0;`check_typography ru`OK;`check_thought_format/pairing`OK;`check_ellipsis_consistency`OK;`check_punctuation_tail`OK;`fix_*`0;`check_placeholders`OK;`check_assets`OK;`omission_precheck`OK;`audio_converter`OK;`renpy_gui_smoke precheck`0;`omission`. **Ren'Py SDK compile not run (SDK unavailable) `???`.** JA not edited;`dictionary/addresses`not edited;no silent delete;no `git commit`;no `git clean`;no task_board. 
+- **RECORD:** `WORKFLOW/reports/ch13/2.md`,`WORKFLOW/reports/tasks/T20261202-013232-cdc6/S2.result.md`. 
+
+## 2026-12-02 — ch14_1 (S1 port-part) — PROVISIONAL / ???
+
+**Порт ch14_1.** `RENPY_GAME/game/chapters/14/script-ch14_1.rpy` (`label ch14`), `tl/japanese/*` + `tl/russian/*`, отчёт `WORKFLOW/reports/ch14/1.md`.
+Глава 14 = `chapter_14`, сцены `0164..0176`, 469 voices total (`chapter_stats "14"`); часть 1 = сцены `0164+0165+0166+0167` = **107 voices**; `jump ch14_2`.
+JA канон (readable + events_full); JA не правился. `python TOOLS/check_project.py` → `RESULT: OK`, `errors=0`, `warnings=45` (baseline=45); E11=0; I1=107.
+`audio_converter convert --apply --only ch14 --wav-dir .tmp/wav_ch14` → `RESULT: OK` (107 .ogg); `audio_converter check` → `RESULT: OK`; `WORKFLOW/references/voice_id_map.csv` +107; `.STV→wav→.ogg` через `TOOLS/media/stv_decode.py`; source read-only.
+`check_renpy_syntax`→OK; `check_tl_pair_integrity`→OK; `check_old_sync`→OK; `check_language_bucket`→OK; `check_untranslated_filtered`→OK; `check_typography ru`→OK; `check_thought_format`→OK; `check_thought_pairing`→OK; `check_placeholders`→OK; `check_assets`→OK; `check_duplicate_translations`→OK.
+**Ren'Py SDK compile/lint NOT run** (нет `renpy` в среде); compile отложен; `check_renpy_syntax`+`check_project`. **git commit не выполняется.**
+
+**PROVISIONAL (эта часть):**
+1. **глава14↔chapter_14.** (задание; профиль `<PROJECT>` явно не фиксирует; PROVISIONAL.)
+2. **EN chapter title `Toward the Church`.** (JA `『教会に向かって』`; нет канона EN.) `scene_name="title"`.
+3. **symbolic BG** `喫茶店 昼`,`日本空 昼`,`stage`,`flblack`,`title`,`黒`. (нет mapping в `image_id_map.csv`; `id(K)` не выдуман.) 
+   **scene-0165 `SET 日本空（昼=true)`** из events_full; readable JA опускает `[BG]`. 
+4. **symbolic BGM** `bgma19`,`bgma15`,`bgmb08`; **`t{K-1}` НЕ применён** (numeric K в events_full нет; BGM-каталог пуст); `[BGM bgm stop=N]`. 
+5. **sprite tags** tagname+true-поля, `出/左/右/中/中央` убраны; tag→file не доказано; Latin/позиции не выдуманы. 
+6. **SE `seb17`.** `play sound seb17` PROVISIONAL; нет файла sfx. 
+7. **`tndl`.** `tndl(±80)`, `Тンデレパラメータ`, `【好感度】tundere`. 
+8. **`sprite_choice` `char:"s"`.** 
+9. **`PROVISIONAL-stub ch14_2`.** `script-ch14_2.rpy label ch14_2: return` (E7); заменяется part 14_2. 
+10. **`{#ch14_1_nXXX}`** uniqueness-теги для `old`-коллизий. 
+
+**??? (решение человека):**
+- **`tundere` vs `tndl`.** задание/`【好感度】tundere` + `SYMPATHY/tndl`; используем `tndl`. `tundere` **PROVISIONAL**. 
+- **`【好感度】riz -?`.** `f.like_riz-=10` + clamp 0. 
+- **scene-0166 `→ next scene 166` = `goto *sel1_*`/`*sel_join`, НЕ `next(166)`.** (events_full). 
+- **scene-0167 【移動】 targets `0173/0174/0175/0176`.** `sprite_choice`→`scene17*_ch14_4` (part 14_4); convergence scene 0168 (14_2). 
+  `moveinit(count=2 back=BGC13A storage=BK5C_04 bgm=BGMB03)`,`moveadd pose=TCG*`, move-back bookkeeping **not ported**; точная `move`-семантика/один-раз — **???**; `moveadd text ??/???` (console dump) vs canonical `【移動】...`. 
+- **scene-end convergence** scene 0167 `→ next scene 168` + `move`→scene 0168 vs sprite_choice call+return; reference-style. **???** deep. 
+- **`【移動】` labels `scene173_ch14_4`...`scene176_ch14_4` not yet created** (part 14_4); `jump ch14_2` stub. Ren'Py compile not run. 
+- **`transcriptions_ja_ru.csv`** `WORKFLOW/references/transcriptions_ja_ru.csv` **отсутствует**; `check_voice_transcriptions`→NO_FILE; can't mark used; id из events_full. 
+- **`choice_result` `else:"ERR"`.** not ported (no source else). 
+- **`PROMTS pt13`.** пометки. 
+
+**Classification/disposition (основные кандидаты; каждый получил оба):**
+- `[TITLE]`→`overlay_screen` **FIXED**; title-card internals **not ported / PRESERVED — FUNCTIONAL** (CANDIDATE→not ERROR). 
+- `→ next scene 166`→**PRESERVED — FUNCTIONAL** `goto *sel...`. 
+- `【選択肢】→scene166`. `→scene166`. **PRESERVED — FUNCTIONAL.** 
+- `f.like_*`. **FIXED** `update_sympathy`. `Тンж`... `Тンピ`. `ツンデレパラメータ`. `tndl`. 
+- `scene-0165` BG. **CANDIDATE→FIXED** (events_full vs readable omission). 
+- `fix_en_ellipsis`. **FIXED** `...`→`…`. `Mm...`/`Yeah...`/`Um...`/`That's true… but…`. **duplicate `old` → FIXED** (dedup + `{#tag}`; not silent). 
+- `Um…` ch13 collision. **reverted my `Um…`→`Um...`** to not shadow ch13_3. 
+- pre-existing `W1/W2/W5`,`E11`-pre-existing `???`. **FALSE POSITIVE (not my part) / PRESERVED.** 
+- `t{K-1}` `[BGM play=+K]`. **CANDIDATE→not applied** numeric K absent; PROVISIONAL. 
+- `id(K)`. **not invented.** `id(K)`. 
+- `seb17`. **PROVISIONAL** no file. 
+- `MOVIE/COFFEE/item/battle*`. none in part; noted. 
+- `TNDL`. **tndl.** 
+- `JA-th`. `（…）`. `th`. 
+- `（モンモン，強く生きるんだぞ）`→`Momon, stay strong.`/`Монмон, будь сильной.`. 
+- `わたくし`. preserved. `ミス・ヴァリエール`. `ミス・モンモランシー`. `サイトさん`. 
+- **JA `…………。`→`…………`.** `？？？`. `？？`. `――`. 
+- **`scene 0167 `stage`.** `[BG stage image=stage]`. 
+- **no new speaker.** 
+
+**Жизненный цикл сигнала.** DETECT→INVESTIGATE→COMPARE→CLASSIFY→DECIDE→EDIT→RECHECK→RECORD. 
