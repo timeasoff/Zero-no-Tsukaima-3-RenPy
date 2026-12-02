@@ -451,3 +451,6 @@ translate russian strings:
 
     old "Toward the Church{#ch14_3_title}"
     new "К церкви"
+
+    old "Toward the Church{#ch14_4_title}"
+    new "К церкви"

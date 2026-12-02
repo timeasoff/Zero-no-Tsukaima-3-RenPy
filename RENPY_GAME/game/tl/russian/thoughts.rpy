@@ -2699,3 +2699,81 @@ translate russian strings:
 
     old "Maybe… this was the happy ending."
     new "А вдруг… это и был хэппи-энд?"
+
+    old "It would be pointless if you came along! …But I can't say that."
+    new "Нет смысла, если ты идёшь со мной! …Хотя так сказать не получится…"
+
+    old "It's your fault! …If I could say that to your face, things would be simpler, but…"
+    new "Это твоя вина! …Если бы я мог сказать тебе в лицо, всё было бы проще, но…"
+
+    old "It's because you said you're going to marry!"
+    new "Потому что ты сказал, что собираешься выходить замуж!"
+
+    old "…Saying that, it's meaningless."
+    new "…Ну, сказать это — бессмысленно."
+
+    old "Trying to stay away from that talk, and yet… I left work."
+    new "Стараюсь отодвинуть эту тему, и так ушёл с работы…"
+
+    old "…Phew… is it over…? Geez, not even a change of pace. Let's change location."
+    new "…Фу… отделался…? Боже, что за «передышка». Сменим место."
+
+    old "Ah, picking through the characters one by one with her index finger."
+    new "Ага, указательным пальцем по одной букве находит и стучит."
+
+    old "W-What…? It's like Siesta's body is slowly getting closer…?"
+    new "Ч-Что…? Тело Сиесты, кажется, всё ближе и ближе…?"
+
+    old "Not a coincidence! She's really leaning in, close enough to breathe on me…!"
+    new "Это не галлюцинация! Она правда наклоняется, почти дыхание ко мне…!"
+
+    old "My body, my… this soft, squishy feeling, could it be…!?"
+    new "Тело моё, о-о… это мягкое, пухлое ощущение, неужели…!?"
+
+    old "Not good!"
+    new "Ой-ёй!"
+
+    old "Not good, if I stay here any longer I'll cross the line, I'm definitely going to cross it!"
+    new "Ой-ёй, если я останусь дольше, перейду черту, точно перейду!"
+
+    old "Now that I think about it, it's just the two of us here… this flow…"
+    new "Если подумать, мы здесь одни… какая-то атмосфера…"
+
+    old "What in the world!!"
+    new "Какое дело!!"
+
+    old "Phew… well, I think it served as at least a bit of a change of pace."
+    new "Фу… ну, кажется, хоть немного сбился с темпа."
+
+    old "Eh… what does that mean?"
+    new "Э… это что значит?"
+
+    old "Told me that, huh…"
+    new "Мне-то что с того, говоришь такое…"
+
+    old "This person's always messing me up… can't help it, let's change location."
+    new "Этот человек всегда сбивает… ничего не поделаешь, сменим место."
+
+    old "Coming here… would it be a change of pace?"
+    new "Идти сюда… это же будет передышка?"
+
+    old "…Hm?"
+    new "…Хм?"
+
+    old "W-What, what are they even talking about, Momon!?"
+    new "Ч-Что, о чём они вообще говорят, Момон!?"
+
+    old "Damn, found out!"
+    new "Чёрт, раскрылись!"
+
+    old "Hm.{#ch14_4_hm}"
+    new "Хм."
+
+    old "…You're serious, huh… what do I do."
+    new "…Ты серьёзно… что же делать."
+
+    old "・　・　・"
+    new "・　・　・"
+
+    old "Geez, what was Momon even talking about… somewhere else… let's run away…"
+    new "Боже, что вообще Момон говорила… В другое место… убежим…"

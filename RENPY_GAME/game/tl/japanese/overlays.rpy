@@ -451,3 +451,6 @@ translate japanese strings:
 
     old "Toward the Church{#ch14_3_title}"
     new "『教会に向かって』"
+
+    old "Toward the Church{#ch14_4_title}"
+    new "『教会に向かって』"

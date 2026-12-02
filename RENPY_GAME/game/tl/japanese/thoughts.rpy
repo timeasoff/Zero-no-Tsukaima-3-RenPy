@@ -2699,3 +2699,81 @@ translate japanese strings:
 
     old "Maybe… this was the happy ending."
     new "（もしかしたら、これがハッピーエンド　だったのかな？）"
+
+    old "It would be pointless if you came along! …But I can't say that."
+    new "（お前がついて来るんじゃ意味がないんだよ！　……とは、言えないからなあ……）"
+
+    old "It's your fault! …If I could say that to your face, things would be simpler, but…"
+    new "（お前のせいだよ！　……と、面と向かって言えれば、　話は早いんだけどなあ……）"
+
+    old "It's because you said you're going to marry!"
+    new "（お前が、結婚するなんて言うからだよ！）"
+
+    old "…Saying that, it's meaningless."
+    new "（……というのは……言ったら、　意味がないよな）"
+
+    old "Trying to stay away from that talk, and yet… I left work."
+    new "（その話から遠ざかろうと、　仕事場を離れたってのに……）"
+
+    old "…Phew… is it over…? Geez, not even a change of pace. Let's change location."
+    new "（……ふう……行ったか……。　まったく、気分転換どころじゃないや。　場所を変えるか）"
+
+    old "Ah, picking through the characters one by one with her index finger."
+    new "（ああ、人差し指で、ひとつひとつ文字を　探しながら叩いてる）"
+
+    old "W-What…? It's like Siesta's body is slowly getting closer…?"
+    new "（な、なんか……。　だんだん、シエスタの体が　接近してきているような……？）"
+
+    old "Not a coincidence! She's really leaning in, close enough to breathe on me…!"
+    new "（錯覚じゃない！　本当に、身を寄せてきて、　息がかかるくらいに……！）"
+
+    old "My body, my… this soft, squishy feeling, could it be…!?"
+    new "（体も、お、お……　このふにっと柔らかな感触は、　も、もしや……！？）"
+
+    old "Not good!"
+    new "（ま、まずいっ！）"
+
+    old "Not good, if I stay here any longer I'll cross the line, I'm definitely going to cross it!"
+    new "（まずい、これ以上この場所にいたら　一線を越える、絶対に越えてしまう　自信があるっ！）"
+
+    old "Now that I think about it, it's just the two of us here… this flow…"
+    new "（考えてみたら、　ここには二人っきりなんだよな……。　この流れは……）"
+
+    old "What in the world!!"
+    new "（なんてことに！！）"
+
+    old "Phew… well, I think it served as at least a bit of a change of pace."
+    new "（ふう……まあ、少しは気分転換になったかな）"
+
+    old "Eh… what does that mean?"
+    new "（え……それって……どういう意味？）"
+
+    old "Told me that, huh…"
+    new "（そんなこと言われてもなあ……）"
+
+    old "This person's always messing me up… can't help it, let's change location."
+    new "（どうもこの人は調子狂うなあ……。　しょうがない場所、変えるか）"
+
+    old "Coming here… would it be a change of pace?"
+    new "（ここに来たって、　気分転換になるのかな……）"
+
+    old "…Hm?"
+    new "（……ん？）"
+
+    old "W-What, what are they even talking about, Momon!?"
+    new "（な、なんだ、　なにを話してやがる、モンモン！）"
+
+    old "Damn, found out!"
+    new "（しまった、見つかった！）"
+
+    old "Hm.{#ch14_4_hm}"
+    new "（きりっ）"
+
+    old "…You're serious, huh… what do I do."
+    new "（って、本気にしてるな……。　ど、どうしよう）"
+
+    old "・　・　・"
+    new "・　・　・"
+
+    old "Geez, what was Momon even talking about… somewhere else… let's run away…"
+    new "（まったく、モンモンは何を話したんだ……。　他の場所へ……逃げよう……）"

@@ -796,3 +796,39 @@ translate russian strings:
 
     old "Let me wear your dress."
     new "Надень на меня это платье."
+
+    old "I'm curious about your marriage!"
+    new "Мне интересно насчёт твоей свадьбы!"
+
+    old "My stomach hurts!"
+    new "У меня живот болит!"
+
+    old "You don't have enough chest, and it worries me!"
+    new "У тебя слишком маленькая грудь, это меня беспокоит!"
+
+    old "Yeah, do your best."
+    new "Да, старайся."
+
+    old "Sure, I'll help.{#ch14_4_help_menu}"
+    new "Ладно, помогу."
+
+    old "Just the two of us, huh…"
+    new "Только мы двое, да…"
+
+    old "So you mean I want to marry you?"
+    new "Значит, вы хотите выйти за меня?"
+
+    old "So you mean I would've been the right match for Louise?"
+    new "Значит, я был бы подходящей парой для Луизы?"
+
+    old "So you mean I don't need to worry?"
+    new "Значит, мне не о чем беспокоиться?"
+
+    old "What do you mean, indecent!?"
+    new "Что значит непристойности!?"
+
+    old "I wouldn't do enough to make it worth it!"
+    new "Не стоит и утруждаться!"
+
+    old "Actually, I'm curious about you"
+    new "На самом деле, мне интересно, кто вы."

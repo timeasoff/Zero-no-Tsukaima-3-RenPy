@@ -796,3 +796,39 @@ translate japanese strings:
 
     old "Let me wear your dress."
     new "俺にもその服着せてくれ"
+
+    old "I'm curious about your marriage!"
+    new "お前の結婚話が気になるんだよ！"
+
+    old "My stomach hurts!"
+    new "腹が痛いんだよ！"
+
+    old "You don't have enough chest, and it worries me!"
+    new "お前の胸がなさすぎて心配なんだよ！"
+
+    old "Yeah, do your best."
+    new "そうか、頑張れよ"
+
+    old "Sure, I'll help.{#ch14_4_help_menu}"
+    new "じゃあ、手伝うよ"
+
+    old "Just the two of us, huh…"
+    new "二人っきりだよね……"
+
+    old "So you mean I want to marry you?"
+    new "俺と結婚したいってこと？"
+
+    old "So you mean I would've been the right match for Louise?"
+    new "俺が相手だったらよかったってこと？"
+
+    old "So you mean I don't need to worry?"
+    new "俺は心配ないってこと？"
+
+    old "What do you mean, indecent!?"
+    new "ハレンチって何だよ！"
+
+    old "I wouldn't do enough to make it worth it!"
+    new "やるほどの相手じゃねえよ！"
+
+    old "Actually, I'm curious about you"
+    new "実は、あなたのことが気になる"

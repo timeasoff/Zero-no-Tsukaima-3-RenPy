@@ -1,4 +1,4 @@
-﻿# Журнал решений порта
+# Журнал решений порта
 
 Записи ведутся под обезличенным кодом `<PROJECT>` из
 `WORKFLOW/reports/project_profile.md`.
@@ -3121,3 +3121,40 @@ JA канон (readable + events_full); JA не правился. `python TOOLS/
 **`dictionary.md`,`addresses.md`,`PROMTS.md`,`characters`,`sympathy`,`task_board.json` not modified. `tl/*/common.rpy` read-only. JA not edited. No git commit. No file deletions.**
 
 **Report:** `WORKFLOW/reports/ch14/3.md`.
+
+
+---
+
+## 2026-12-02 — часть 14_4 port (S4, task T20261202-044701-f6dc)
+
+**DETECT.** `script-ch14_4.rpy` was PROVISIONAL stub `label ch14_4: return`. Part 4 = scenes 0173-0176. Source canon `SOURCE/decoded_resourses/text/chapters/chapter_14_scenes0164-0176.txt` (+ `chapter_14_bk5c.txt`; NOT `decoded_resources`); events_full `.../events_full/chapter_14_scenes0164-0176.txt`.
+
+**CLASSIFY / INVESTIGATE.** chapter_14 scenes 0164..0176 (13), `chapter_stats` key 14, 469 voices total; parts 1=107/2=98/3=116 NOT rewritten; part4 = scenes 0173+0174+0175+0176 = **148** (scene 0173=35,0174=33,0175=30,0176=50; task ~90-140 + last part no strong boundary inside; RECONCILE). scene-0173/4/5/6 canonical verified events_full + JA, NOT trusting prompt. NOT scene-0177. `→ next scene 173/4/5/6` inside scenes = `goto *sel1_*`/`goto *sel_join`, NOT `next(scene)`, NOT extra boundaries. scene-0173 NO `【移動】`. 【移動】 scene-0167 (part1) targets scenes 0173-0176. NOT `→next scene` between 0173/4/5/6; scene-0173 after scene-0172 `bookdone` end. 4 `【選択肢】`→menu+*sel_join.
+
+**RECONCILE / PROVISIONAL.** task `scene0173_ch14_4` + `scene-0173→scene017X` vs `scene173_ch14_4` + `scene-0173→scene017X`; part1 approved `scene173_ch14_4`. → `scene173_ch14_4`...; RECONCILE. task `scene0173→scene017X`. location names `scene173_ch14_4`/`scene174_ch14_4`/`scene175_ch14_4`/`scene176_ch14_4`. `scene-0173 no readable [BG stage image]`; events `SET 学校廊下(昼=true)`. `scene-0174 sel1_3 SET 萌え(昼=true)`+`SET 生徒会室(昼=true)`; readable does NOT render; events_full. scene `生徒会室 昼` vs earlier 学校廊下.
+- `MAPDEST move(tagname=move)` each scene end; `moveinit/move` NOT ported; convergence part1 scene-0167 `sprite_choice` `renpy.call`+`return` + `jump ch14_2`. **PROVISIONAL; once-only semantics `???`.** `moveadd` not ported. `MAPDEST move` not re-emitted.
+- scene-0173 `（...）` thoughts speaker `name=サイト` vs `null` events rendered no-name `th`. `null：・・・` no `talk` (LINEBREAK+PAGE)→`th "・　・　・"`. PROVISIONAL `???`. `（きりっ）`. 
+- `（……ふう……行ったか……。　まったく、気分転換どころじゃないや。　場所を変えるか）` placement vs `*sel_join` s_006 in scene-0173; RECONCILE `???`; `check_project`+`scan` green. 
+- `*sel_join` ordering vs source-linear inside `menu`; `menu`+`*sel_join`. NOT extra boundary. 
+- `scene-0173` `（お前が...`, my `*sel_join` structure. 
+- `scene-0173 s`/`l` `…………。` + `U…!` + `Ufufu.` + `Ah!`+`Ah…`+`But…`+`Hah…`+`Hm.`+`Oh, Saito-san.`+`Yes!`+`???`+`…What did you say?` + `Sure, I'll help.`(menu vs dialog) + `No objections! Be prepared!` duplicates → `{#ch14_4_*}` uniqueness tags. PROVISIONAL. 
+
+**EDIT.** `script-ch14_4.rpy` written; `label ch14_4`→call scene173..176→`return`; `scene17X_ch14_4` `return`. title `call overlay_screen("title","Toward the Church{#ch14_4_title}") from _call_overlay_screen_158`. sprites symbolic; `（…）`→`th`. `menu`. sympathy + `tndl`. `stop sound`/`stop music fadeout`/`shake_fx`/`play sound sebX`. `$ fade_fx`. NOT ported list (§6). tl appended `dialogs/thoughts/choices/overlays` both langs; `old` verbatim; JA `new` verbatim `（...）`; RU. 
+
+**【好感度】 exact events_full.** scene-0173 riz+10(+scene)/+10(sel1_1)/-10(sel1_3) `louise`; tndl+80/-80. scene-0174 sie+10(+scene)/-10(sel1_1)/+10(sel1_2) `siesta`; tndl+80/-80; sel1_3 none. scene-0175 cat**+5**(scene)/-10(sel1_1)/+10(sel1_3) `cattleya`; tndl+80/-80; sel1_2 none. scene-0176 ere**+5**(scene)/-10(sel1_2)/+20-then-10(sel1_3) `eleonore`; tndl+80(sel1_2)/-100+60(sel1_3); sel1_1 none. clamps NOT separate. `ツンデレパラメータ`→tndl. PROVISIONAL. NOT editing sympathy. `eleonore` fallback. 
+
+**END CHAPTER 14.** no scene-0177; `MAPDEST move`+black+`SET 学校廊下`+`hideall`+crossfade+`bookdone` NOT ported; no GOTO out of ch14. `jump ch15 if next chapter exists else return`. **`label ch15` NOT present → `return`. PROVISIONAL + ???.** `bookdone`. 
+
+**VOICES.** `[voice N]`→id→`VOICE_ID.BIN_%08X.STV`→wav→`ch14.4_<spk>_<NNN>.ogg`. spk `s/l/si/c/m/e`. **s=66,l=20,si=18,c=16,m=4,e=24 (148)**. speakers already `define`. 148 manifest `voice_name,voice_id` appended `WORKFLOW/references/voice_id_map.csv`. `.STV→wav` `TOOLS/media/stv_decode.py`. `audio_converter convert --apply`→148 OK; `check`→RESULT OK; `scan` 469=469 DRAFT. no transcriptions_ja_ru (not in project). NOT ASR. `m/e` registered. no `unk`. no `.ogg` invented. no JA-new edits.
+
+**Unregistered entities (PROVISIONAL; NOT editing `image_id_map.csv`/`definitions`/`dictionary`/`addresses`/`characters`/`sympathy`).** symbolic BG `学校廊下 昼`/`生徒会室 昼`/`萌え 昼`/`stage`/`flblack`/`黒`/`学校廊下`; symbolic BGM `bgm04`/`bgm05`/`bgm15`/`bgmb10`/`bgmb11`; **`t{K-1}` NOT applied; numeric K absent**; symbolic sprite tags PROVISIONAL; SE `seb20`/`seb36`/`seb17` no file. NOT id(K)-guessed. NOT `t{K-1}`-guessed.
+
+**SE.** `[SE se stop=true]`→`stop sound`; `[SE se play=seb20/seb36/seb17]`→`play sound sebX` PROVISIONAL no file; `[VIBRATE vibrate(1/2)]`→`$ shake_fx(...)`; `[BG stage image=stage]`+again NOT re-applied. 
+
+**Not ported** (AGENTS §6): MOVIE none; COFFEE none; item/battle none; `wait*`/`wact`/`waitAction`/`waitSEStop`/`waitLoad`/`sync`/`create`/`setZoom`/`setRotate`/`setAffineOrigin`/`swapLayers`/`screenShow`/`msgon/msgoff`/`beginSkip/endSkip`/`RESETSEL`/`begintrans`/`endtrans`/`dellay`/`stopaction`/`nosync`/`savepoint`/`er`/`RESET`/`hideall`/`SET 黒`/`SET <loc>`/`bookdone`/`moveinit`/`move`/`MAPDEST`/`moveadd`/`dir`/`origin`/`x`/`y`/`LEVEL`; title internals; `[LAYER...]`; `[TRANS]`; `voice(...)`;`waitVoice`;`endSkip`;`if(isJump())`. [BGM stop=0]+play final-state. 
+
+**EN/RU.** EN from JA; PROMTS; `old`==EN verbatim; `new` JA verbatim concatenated no loss; `th` no parens EN/RU + JA `new` `（...）`; `-сан`→`Saito-san`; `…`; `«»`/`''`; modality; no additions; dictionary/addresses NOT re-canonicalized; `Miss Éléonore`;`Miss Montmorency`;`Momon`;`Onee-san`;`Saito-san`;`Cattleya-san`;`Hiraga Saito`;`editor-in-chief`;`life insurance`;`indecent`;`vermillion correction`. `tl/*/common.rpy` read-only. 
+
+**RECHECK.** `check_project`→RESULT OK errors=0 warnings=45 labels=400 overlayK=158 strings=8540 voices=6523. `check_tl_pair_integrity`/`check_old_sync`/`check_language_bucket`/`check_untranslated_filtered`/`check_duplicate_translations`/`check_thought_format`/`check_thought_pairing`/`check_renpy_syntax`/`check_typography(ru/en)`/`renpy_gui_smoke precheck`→OK. `check_typography en` 1 pre-existing ch14_1 `Um...`. `omission_precheck 14_4`. `audio_converter`. `check_renpy_syntax`. **Ren'Py SDK compile/lint NOT run (no renpy.exe); NOT claiming.** `check_ellipsis_consistency`/`check_punctuation_tail` evidence. 
+
+**RECORD.** report `WORKFLOW/reports/ch14/4.md`. `dictionary.md`,`addresses.md`,`PROMTS.md`,`characters.rpy`,`sympathy.rpy`,`tl/*/common.rpy` NOT edited; `task_board.json` NOT touched; JA NOT edited; **no git commit**; no file deletions; no intermediate output/translates/merged; `.tmp` scratch. `WORKFLOW/reports/translation_plan.md` NOT edited by subagent (orchestrator). PROVISIONAL + `???` above.

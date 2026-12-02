@@ -2859,7 +2859,7 @@
       "created": "2026-12-02 04:47:01",
       "request": "Портировать главу 14: ~4 части в EN/RU + аудиты",
       "target": "14",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -2917,8 +2917,28 @@
             "WORKFLOW/reports/tasks/T20261202-044701-f6dc/S3.result.md"
           ],
           "manual": ""
+        },
+        {
+          "id": "S4",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "14_4",
+          "scope": "part",
+          "title": "Портировать часть 14_4",
+          "status": "done",
+          "created": "2026-12-02 07:42:10",
+          "started": "2026-12-03 01:24:29",
+          "finished": "2026-12-03 01:24:29",
+          "session": "ses_dcaf033ffffekaJlmqgawToVHQ",
+          "note": "",
+          "evidence": [
+            "WORKFLOW/reports/ch14/4.md",
+            "WORKFLOW/reports/tasks/T20261202-044701-f6dc/S4.result.md"
+          ],
+          "manual": ""
         }
-      ]
+      ],
+      "closed": "2026-12-03 01:24:29"
     }
   ]
 }

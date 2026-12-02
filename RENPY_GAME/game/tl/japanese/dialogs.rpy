@@ -12764,8 +12764,8 @@ translate japanese strings:
     new "うん……。"
     old "Come on, again."
     new "ほら、また。"
-    old "Um..."
-    new "あのね……。"
+    old "Um…"{#ch14_1_um}
+    new "あのね……。{#ch14_1_um}"
     old "What is it. Say it already."
     new "なんだよ。早く言えよ。"
     old "With that person…"
@@ -13588,3 +13588,447 @@ translate japanese strings:
 
     old "…Come on. Idiot."
     new "……もう。バカ。"
+
+    old "Well then, a change of pace…"
+    new "さてと、気分転換に……。"
+
+    old "Wait, Saito."
+    new "待ってよ、サイト。"
+
+    old "Wha…!?"
+    new "わっ！？"
+
+    old "Hey, Saito. You've been acting weird lately. You're restless, and not your usual self…"
+    new "ねえ、サイト。さっきからあなた、変よ。落ちつきないし、元気も……。"
+
+    old "Hey, are you really okay?"
+    new "ねえ、本当に、大丈夫？"
+
+    old "What, you're noisy."
+    new "なんだよ、うるさいな。"
+
+    old "What's that supposed to mean! You were being so thoughtful, and now…!"
+    new "何よそれ！せっかく人が心配してやってるってのに！"
+
+    old "Sitting at the desk next to me with that gloomy face, it's rubbing off on me!"
+    new "隣の机で、辛気くさい顔されてたら、こっちまでやる気がなくなっちゃうのよ！"
+
+    old "…Anyway, if there's something on your mind, spit it all out! Holding it in won't do you any good!"
+    new "……とりあえず、気がかりなことがあるなら、全部吐き出しちゃいなさい！ためこんでたって、ろくなことはないわ！"
+
+    old "But…{#ch14_4_but}"
+    new "でもなあ……。"
+
+    old "Come on. Even the reason for your gloomy face, you can tell me!"
+    new "いいから。暗い顔の理由ぐらい、言ってもいいでしょ！"
+
+    old "Or is it some dangerous incident you can't tell me about!?"
+    new "それとも何か、わたしに言えないような危ない事件でもかかえてるわけ？"
+
+    old "Ugh, seriously…"
+    new "ああもう……。"
+
+    old "Knock it off! What are you even saying!?"
+    new "いい加減、察してくれ！"
+
+    old "Knock it off, knock it off, what do you mean!?"
+    new "察するって、何をよ！"
+
+    old "…My stomach, it hurts."
+    new "……腹が、痛いんだよ。"
+
+    old "Your stomach?"
+    new "お腹？"
+
+    old "It's been hurting since a while ago. It's bad! Dangerous! Right on the edge of bursting! You get it!?"
+    new "さっきからきてるんだ。まずいの！　危険なの！決壊寸前！　わかったか！"
+
+    old "Y-You say something like that to a girl!? The lowest!"
+    new "そ、そんなこと、女の子に言うこと！？最低！"
+
+    old "You're the one who came along!"
+    new "ついてきたのはそっちだろ！"
+
+    old "Come on, just go somewhere already! Idiot!"
+    new "いいから早くどこでも行きなさいよ！バカ！"
+
+    old "I… I'm worried."
+    new "俺……心配なんだよ。"
+
+    old "W-What… worried, you say… could it be…"
+    new "し、心配って……もしかして、"
+
+    old "Saito, you… about me…"
+    new "サイト、あなた、わたしのこと……。"
+
+    old "Your petite, plains-and-prairie chest…"
+    new "お前のぺったんこで平原でプレーリーな胸が……。"
+
+    old "Petite… plains…"
+    new "ぺったんこ……平原……。"
+
+    old "…………。{#ch14_4_dots8}"
+    new "…………。"
+
+    old "Saaaiii~t~ooo~!!!"
+    new "サ～イ～～ト～～～～～！！"
+
+    old "Hi…!?"
+    new "ひっ……！？"
+
+    old "You idiot! Idiot! Idiot dog! Idiot dog idiot dog idiooooot!!"
+    new "このバカ！　バカ！　バカ犬！バカ犬バカ犬バカ犬ぅぅぅっ！！"
+
+    old "Gwaaaaaah!"
+    new "うぎゃあああああっ！"
+
+    old "I don't care anymore!"
+    new "もう、知らないんだから！"
+
+    old "Whether it's past the horizon or in the Andromeda Nebula, go anywhere you like!"
+    new "地平線の向こうでも、アンドロメダ星雲でもどこでも行っちゃえばいいのよ！"
+
+    old "Men have their own share of troublesome things. Come on, go back already. The editor's gonna blow a fuse."
+    new "男には男の、面倒くさいことが色々あるんだよ。いいからもう戻ってろ。編集長の雷が落ちるぞ。"
+
+    old "What, acting all high and mighty. Fine, whatever."
+    new "なによ、偉そうに。いいわよ、もう。"
+
+    old "This should be fine… let's see."
+    new "ここならいいかな……っと。"
+
+    old "Hyee~n! Ah, I made another mistake…!"
+    new "ひえ～ん！ああ、また間違えた……！"
+
+    old "Siesta? What are you doing?"
+    new "シエスタ？何してるんだ？"
+
+    old "Proofreading. I'm fixing typos."
+    new "校正ですよ。文字の間違いを直してるんです。"
+
+    old "But I can't type well… I'm not good with machines."
+    new "でも、わたし、タイプ打ちが上手くできなくて……。機械は苦手なんです。"
+
+    old "Sounds rough."
+    new "大変だなあ。"
+
+    old "But I have to do it properly, or Miss Éléonore will get angry! I'll do my best!"
+    new "でも、しっかりやらないと、ミス・エレオノールに怒られちゃいますから、頑張ります！"
+
+    old "Indeed. That woman's checking is no joke."
+    new "確かに。あの人のチェックはシャレにならないからな。"
+
+    old "But it's just one mistake after another—"
+    new "でも、さっきから打ち間違いばかりで――。"
+
+    old "Yeah. Do your best."
+    new "そうか。頑張れよ。"
+
+    old "Aww, you're not going to help me? You know I'd really improve if you taught me, Saito-san!"
+    new "ああん、手伝ってくださらないんですか？わたし、サイトさんに教えてもらえたら、すごく上達しそうな気がしてるんですけど！"
+
+    old "I'd really love to, but… my own work is piling up too… sorry."
+    new "そうしてあげたいのはやまやまなんだけど……。俺も俺の仕事、山積みなんで……ごめん。"
+
+    old "Well, there's no helping it. Please do your best."
+    new "それじゃあ仕方ありませんね。頑張ってください。"
+
+    old "Sure, I'll help."
+    new "じゃあ、手伝うよ。"
+
+    old "I'll do the typing, and have you swap out the vermillion-corrected manuscripts and gather the typed ones."
+    new "タイプの方は俺がやるから、朱入れした原稿を入れ替えたり、打ったやつまとめる方を頼む。"
+
+    old "Yes!{#ch14_4_yes}"
+    new "はい！"
+
+    old "Hoi, hoi, hoi, hoi!"
+    new "ほい、ほい、ほい、ほいっと。"
+
+    old "Wow, as expected of you, Saito-san, amazing!"
+    new "うわあ、さすがサイトさん、すごいです！"
+
+    old "Nah, not really."
+    new "いやいや、それほどでも。"
+
+    old "You're amazing, really! The work is clearing away in no time~!"
+    new "すごいですよ、本当です！仕事がみるみる片づいていきます～！"
+
+    old "Ufu, it's kind of nice, working together with you, Saito-san… hehe."
+    new "うふ、なんかいいな、サイトさんと一緒の仕事……ふふっ。"
+
+    old "Saito…san…"
+    new "サイト……さん……。"
+
+    old "U…!"
+    new "う……！"
+
+    old "I think this is enough! Well then!"
+    new "こ、こんなもんでいいだろ！それじゃっ！"
+
+    old "Aww, Saito-san…!"
+    new "ああん、サイトさん……！！"
+
+    old "Saito-san… Actually, I… change when I get dressed, you know?"
+    new "サイトさん……。実はわたし、着やせするんですよ？"
+
+    old "Is that true? I mean, even without that… you're amazing already…"
+    new "本当なのか？ただでさえ、その……。すごいのに……。"
+
+    old "No one comes into this room. Will you only look at my secret, just for you, Saito-san…?"
+    new "この部屋には誰も入ってきません。サイトさんだけにわたしの秘密、見てもらえませんか……。"
+
+    old "W-What's wrong? Saito-san. You're grinning all by yourself."
+    new "ど、どうしたんですか？サイトさん。一人でニヤニヤして。"
+
+    old "Eh, eh, eh?"
+    new "え、え、え？"
+
+    old "I have to finish before the time, or Miss Éléonore will get angry."
+    new "時間までに終わらせないと、ミス・エレオノールに怒られちゃいます。"
+
+    old "If Saito-san won't help, I'll just do my best on my own…"
+    new "サイトさんが手伝ってくれないなら、わたし一人でがんばりますから……。"
+
+    old "U…!{#ch14_4_s030}"
+    new "う……！"
+
+    old "Ah…{#ch14_4_s031}"
+    new "あ……。"
+
+    old "Oh, Saito-san.{#ch14_4_c001}"
+    new "あら、サイトさん。"
+
+    old "Good timing."
+    new "ちょうど良かった。"
+
+    old "Hm? Something you need from me?"
+    new "ん？俺に、何か？"
+
+    old "Of course, it's about Louise. She's seemed troubled for a long time… but this time, she's finally going to get married."
+    new "もちろん、ルイズのことです。もうずっと前から悩んでたみたいだけど……今度、とうとう結婚でしょう。"
+
+    old "In the book she's a stranger, but still my sister. So worried, so worried…"
+    new "本の中では他人ですけど、やはり妹。心配で心配で……。"
+
+    old "Probably so."
+    new "そうでしょうね。"
+
+    old "She's like that, and you too, Saito-san."
+    new "あの子もそうだし、サイトさん、あなたのことも。"
+
+    old "Me…?"
+    new "俺……？"
+
+    old "If it's you, I'd be at ease… but."
+    new "あなたなら、安心なんですけどね……。"
+
+    old "So you mean, Cattleya wants to marry me!?"
+    new "それはつまり、カトレアさんが、俺と結婚したいということですね？"
+
+    old "Oh, that's fine."
+    new "あら、いいですよ。"
+
+    old "Wha!?"
+    new "えっ！？"
+
+    old "If you can say that in front of everyone. Especially from your own mouth to Louise."
+    new "あなたがそれを、みんなの前で言えるのでしたらね。特に、ルイズに、あなた自身の口から。"
+
+    old "W-Well, that's…"
+    new "そ、それは……。"
+
+    old "Ufufu."
+    new "うふふ。"
+
+    old "You mean… it'd be reassuring if I were Louise's partner, or something!?"
+    new "それは……。俺がルイズの相手なら安心だった、ってことですか？"
+
+    old "Shh."
+    new "しっ。"
+
+    old "???{#ch14_4_qmarks}"
+    new "？？？"
+
+    old "Things like that aren't something to say so loudly. My feelings are the same as everyone's."
+    new "そういうことは、あまり大きな声で言うものではありませんよ。わたしの気持ちも、みんなと同じです。"
+
+    old "It'll be reassuring when things become as they should be."
+    new "あるべきようになるのが、一番安心できるのですよ。"
+
+    old "…Louise, I ask you."
+    new "……ルイズを、お願いしますね。"
+
+    old "Hah…{#ch14_4_s040}"
+    new "はあ……。"
+
+    old "You mean it's fine even without worrying, I'm at ease. I get it. It's fine."
+    new "俺は、心配しなくても安心だってことですよね。わかってます。大丈夫ですよ。"
+
+    old "It's not like I need you to say it, either…"
+    new "別に、わざわざ言われなくても、俺だったらどうってことは……。"
+
+    old "Ufufu.{#ch14_4_c014}"
+    new "うふふ。"
+
+    old "What's this. Not a place to laugh."
+    new "なんですか。ここ笑うところじゃないでしょう。"
+
+    old "Well, with that look, it seems you won't need worrying."
+    new "そうね、その様子なら、心配しなくてよさそうね。"
+
+    old "Ufufu. I have expectations."
+    new "うふふ。期待していますよ。"
+
+    old "What is it, seriously…"
+    new "なんなんですか、まったく……。"
+
+    old "So, Saito, you're terrible."
+    new "だから、サイトったら、ひどいんですよ。"
+
+    old "Well… that much too!"
+    new "まあ……そんなことまで！"
+
+    old "And then Saito… whisper whisper."
+    new "そしたら、サイトが……ひそひそひそ。"
+
+    old "W-W-What did you say!?"
+    new "な、な、なんですって！"
+
+    old "Ah!{#ch14_4_m003}"
+    new "あっ！"
+
+    old "…You've come at a good time."
+    new "……いいところへ来ましたね。"
+
+    old "Excuse me!"
+    new "失礼しますっ！"
+
+    old "Gwah!"
+    new "ぐぎゃあっ！"
+
+    old "Come over here. Or it'll be terrible."
+    new "こっちへ来なさい。でないとひどいわよ。"
+
+    old "Already terrible…"
+    new "とっくにひどい……。"
+
+    old "Noisy."
+    new "うるさいわね。"
+
+    old "Miss Montmorency, close that door."
+    new "ミス・モンモランシー、そのドア閉めておいてね。"
+
+    old "Y-Yes!!"
+    new "は、はい！！"
+
+    old "H-Hii!? Onee-san, no way!?"
+    new "ひ、ひいっ！？お姉さん、まさか！？"
+
+    old "That's no way, indeed."
+    new "その、そのまさかよ。"
+
+    old "Stop it! I haven't done anything yet!"
+    new "やめてください！俺は、まだ何もしていませんよ！"
+
+    old "Noisy! No objections!"
+    new "やかましい！問答無用です！"
+
+    old "Gwaaaah!"
+    new "うぎゃああああっ！"
+
+    old "I heard you. That you were doing indecent things at work…"
+    new "聞きましたわよ。あなた、ハレンチな真似を職場でしていたなんて……。"
+
+    old "I was sure you wouldn't… but, really…!"
+    new "まさかとは思っていましたが、よもやそんなことまでしようとは……。"
+
+    old "W-Wait, Momon, what did you even say…? And you're gone!"
+    new "ま、待て、モンモン、お前一体なに言った……って、もういねえし！"
+
+    old "I myself am not a devil. I'll give you one chance to make your case."
+    new "わたくしも悪魔ではないわ。一度だけ、弁解の機会をあげる。"
+
+    old "However, depending on the content, I'll burn you to the marrow! Be prepared!"
+    new "ただし、内容次第では、骨の髄まで焼き尽くしてやるから覚悟しなさい！"
+
+    old "That's not fair!"
+    new "そんな、理不尽な！"
+
+    old "No excuses."
+    new "言い訳無用。"
+
+    old "Come on, hurry up and tell my Louise about the indecent things you did, and repent!"
+    new "いいからさっさと、わたくしのルイズにあなたがやった、ハレンチな行いについて、反省を述べなさい！"
+
+    old "First!"
+    new "その前に！"
+
+    old "What do you mean, indecent!? Momon made it all up!"
+    new "ハレンチってなんなんですか！モンモンがあることないことでっちあげたんですよ！"
+
+    old "What did you say!? You're trying to weasel out of it now!"
+    new "なんですって！ここに来て言い逃れしようだなんて！"
+
+    old "No, no, no, no!"
+    new "違うううううっ！！"
+
+    old "No objections! Be prepared!"
+    new "問答無用！覚悟なさい！"
+
+    old "Waaaaait!"
+    new "待ってくださいいいいっ！"
+
+    old "Whether it's indecent or whatever, you wouldn't be a match for Louise in my book."
+    new "ハレンチだか何だか知りませんけど、ルイズにそんな気なんて、起こりませんよ。"
+
+    old "…What did you say!? My Louise, and you… like that…!"
+    new "……なんですって！？わたくしのルイズに、あなたは……そのような……！"
+
+    old "I won't forgive you!"
+    new "許しませんわ！"
+
+    old "Waaaaaaaaait! You were the one angry about touching…! It's insane!"
+    new "待てええっ！手ぇ出したって怒ってたんじゃないですか！無茶苦茶だ！"
+
+    old "No objections! Be prepared!{#ch14_4_e019}"
+    new "問答無用！覚悟なさい！"
+
+    old "Gwaaaaaaaaaaaaah!"
+    new "うわあああああああっ！"
+
+    old "Actually… let's tell the truth."
+    new "実は……本当のことを言いましょう。"
+
+    old "W-What!?"
+    new "な、何よ？"
+
+    old "Everything you heard, it's really… to catch the attention of the one I'm truly after…"
+    new "あなたが聞いたすべてのことは、実は、本当に求めている人の気を引くため……。"
+
+    old "Yes, me, Hiraga Saito… the one truly after the single most beautiful woman… you."
+    new "そう、この俺、ヒラガサイトが真に求めている麗しき女性はただ１人……あなた。"
+
+    old "Eh… eeh!?"
+    new "え……ええっ！？"
+
+    old "I fell for you the moment we first met."
+    new "初めて会った瞬間に、心奪われました。"
+
+    old "Wait, but… that's… sudden like that, my heart isn't ready…!"
+    new "待って、でも……そんな……いきなり言われても、心の準備が……！"
+
+    old "…What did you say?{#ch14_4_ewd}"
+    new "……なんですって？"
+
+    old "Damn, you heard!"
+    new "しまった、聞こえてた！"
+
+    old "…You, are you already insured for life insurance?"
+    new "……あなた、生命保険には加入済みよね？"
+
+    old "Hi…hiiiiiiii!?"
+    new "ひ……ひえええええええっ！？"
+
+    old "U… uaah…"
+    new "う……うああ……。"

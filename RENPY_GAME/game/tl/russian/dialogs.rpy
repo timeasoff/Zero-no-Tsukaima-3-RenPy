@@ -12764,8 +12764,8 @@ translate russian strings:
     new "Мм…"
     old "Come on, again."
     new "Вот опять."
-    old "Um..."
-    new "Это…"
+    old "Um…"{#ch14_1_um}
+    new "Это…{#ch14_1_um}"
     old "What is it. Say it already."
     new "Ну что. Выкладывай."
     old "With that person…"
@@ -13588,3 +13588,447 @@ translate russian strings:
 
     old "…Come on. Idiot."
     new "…Ладно. Идиот."
+
+    old "Well then, a change of pace…"
+    new "Ну что, передохнём…"
+
+    old "Wait, Saito."
+    new "Постой, Сайто."
+
+    old "Wha…!?"
+    new "Ой…!?"
+
+    old "Hey, Saito. You've been acting weird lately. You're restless, and not your usual self…"
+    new "Слушай, Сайто. Ты сегодня странный. Ты неугомонный, и тебе не хватает бодрости…"
+
+    old "Hey, are you really okay?"
+    new "Слушай, ты правда в порядке?"
+
+    old "What, you're noisy."
+    new "Чего, надоедаешь."
+
+    old "What's that supposed to mean! You were being so thoughtful, and now…!"
+    new "Что это значит! А я тебя стараюсь успокоить!"
+
+    old "Sitting at the desk next to me with that gloomy face, it's rubbing off on me!"
+    new "Сидишь за соседним столом с таким угрюмым видом — и сама мотивация пропадает!"
+
+    old "…Anyway, if there's something on your mind, spit it all out! Holding it in won't do you any good!"
+    new "…В общем, если что-то тебя тревожит, выплюнь всё! Держать всё в себе тебе не к чему!"
+
+    old "But…{#ch14_4_but}"
+    new "Но…"
+
+    old "Come on. Even the reason for your gloomy face, you can tell me!"
+    new "Ну же. Можешь сказать хотя бы причину своей хмурой рожи!"
+
+    old "Or is it some dangerous incident you can't tell me about!?"
+    new "Или, может, случилось что-то опасное, о чём ты мне не скажешь!?"
+
+    old "Ugh, seriously…"
+    new "Ах, чёрт…"
+
+    old "Knock it off! What are you even saying!?"
+    new "Хватит уже! Догадайся!"
+
+    old "Knock it off, knock it off, what do you mean!?"
+    new "Догадайся, догадайся, что это значит!?"
+
+    old "…My stomach, it hurts."
+    new "…У меня живот болит."
+
+    old "Your stomach?"
+    new "Живот?"
+
+    old "It's been hurting since a while ago. It's bad! Dangerous! Right on the edge of bursting! You get it!?"
+    new "Болит уже давно. Плохо! Опасно! Готово взорваться! Понял!?"
+
+    old "Y-You say something like that to a girl!? The lowest!"
+    new "Т-Ты такое девушке говоришь!? Низший!"
+
+    old "You're the one who came along!"
+    new "Это ты приходишь со мной!"
+
+    old "Come on, just go somewhere already! Idiot!"
+    new "Ну иди уже куда-нибудь! Идиот!"
+
+    old "I… I'm worried."
+    new "Я… мне тревожно."
+
+    old "W-What… worried, you say… could it be…"
+    new "Ч-Что… мне тревожно, говоришь… может быть…"
+
+    old "Saito, you… about me…"
+    new "Сайто, ты… обо мне…"
+
+    old "Your petite, plains-and-prairie chest…"
+    new "Твоя малюсенькая, как степь и прерия, грудь…"
+
+    old "Petite… plains…"
+    new "Малюсенькая… степь…"
+
+    old "…………。{#ch14_4_dots8}"
+    new "…………."
+
+    old "Saaaiii~t~ooo~!!!"
+    new "Са-а-а-а-а-и-и-и-и-и-то-о-о-о-о!!!"
+
+    old "Hi…!?"
+    new "Ий…!?"
+
+    old "You idiot! Idiot! Idiot dog! Idiot dog idiot dog idiooooot!!"
+    new "Идиот! Идиот! Идиот-пёс! Идиот-пёс идиот-пёс идиот-пё-ё-ё-ёс!!"
+
+    old "Gwaaaaaah!"
+    new "Гвааааа!"
+
+    old "I don't care anymore!"
+    new "Мне уже всё равно!"
+
+    old "Whether it's past the horizon or in the Andromeda Nebula, go anywhere you like!"
+    new "За горизонтом или в туманности Андромеды — куда хочешь, туда и пропадай!"
+
+    old "Men have their own share of troublesome things. Come on, go back already. The editor's gonna blow a fuse."
+    new "У мужчин свои хлопоты. Давай уже, возвращайся. Главный редактор взорвётся."
+
+    old "What, acting all high and mighty. Fine, whatever."
+    new "Чего ты кичишься. Ну и ладно."
+
+    old "This should be fine… let's see."
+    new "Здесь, наверное, нормально… давай посмотрим."
+
+    old "Hyee~n! Ah, I made another mistake…!"
+    new "Хиииии~! Ах, я опять ошиблась…!"
+
+    old "Siesta? What are you doing?"
+    new "Сиеста? Что ты делаешь?"
+
+    old "Proofreading. I'm fixing typos."
+    new "Корректирую. Исправляю опечатки."
+
+    old "But I can't type well… I'm not good with machines."
+    new "Но я не умею хорошо печатать… Я не люблю машины."
+
+    old "Sounds rough."
+    new "Нелегко."
+
+    old "But I have to do it properly, or Miss Éléonore will get angry! I'll do my best!"
+    new "Но если я не буду делать это как следует, мисс Элеонора рассердится! Постараюсь!"
+
+    old "Indeed. That woman's checking is no joke."
+    new "Верно. Эта женщина проверяет без шуток."
+
+    old "But it's just one mistake after another—"
+    new "Но у меня одни ошибки подряд—"
+
+    old "Yeah. Do your best."
+    new "Да. Старайся."
+
+    old "Aww, you're not going to help me? You know I'd really improve if you taught me, Saito-san!"
+    new "Ах, вы не будете мне помогать? Ведь если меня научите, Сайто-сан, я так сильно улучшусь!"
+
+    old "I'd really love to, but… my own work is piling up too… sorry."
+    new "Я бы с удовольствием, но… у меня и самого гора работы… извини."
+
+    old "Well, there's no helping it. Please do your best."
+    new "Ну что ж, ничего не поделаешь. Постарайтесь."
+
+    old "Sure, I'll help."
+    new "Ладно, помогу."
+
+    old "I'll do the typing, and have you swap out the vermillion-corrected manuscripts and gather the typed ones."
+    new "Печатать буду я, а ты меняй рукописи с киноварными правками и собирай уже напечатанные."
+
+    old "Yes!{#ch14_4_yes}"
+    new "Да!"
+
+    old "Hoi, hoi, hoi, hoi!"
+    new "Вот, вот, вот, вот!"
+
+    old "Wow, as expected of you, Saito-san, amazing!"
+    new "Ого, Сайто-сан, как и ожидалось, вы потрясающий!"
+
+    old "Nah, not really."
+    new "Да ну, не так уж."
+
+    old "You're amazing, really! The work is clearing away in no time~!"
+    new "Вы потрясающий, правда! Работа убывает на глазах!"
+
+    old "Ufu, it's kind of nice, working together with you, Saito-san… hehe."
+    new "Уфу, как-то приятно работать вместе с вами, Сайто-сан… хе-хе."
+
+    old "Saito…san…"
+    new "Сайто…сан…"
+
+    old "U…!"
+    new "У…!"
+
+    old "I think this is enough! Well then!"
+    new "Думаю, хватит! Ну всё!"
+
+    old "Aww, Saito-san…!"
+    new "Ах, Сайто-сан…!"
+
+    old "Saito-san… Actually, I… change when I get dressed, you know?"
+    new "Сайто-сан… На самом деле я… выгляжу лучше, когда одета, понимаете?"
+
+    old "Is that true? I mean, even without that… you're amazing already…"
+    new "Это правда? Так-то ведь… ты и так потрясающая…"
+
+    old "No one comes into this room. Will you only look at my secret, just for you, Saito-san…?"
+    new "В эту комнату никто не зайдёт. Посмотрите только вы мою тайну, только для вас, Сайто-сан…?"
+
+    old "W-What's wrong? Saito-san. You're grinning all by yourself."
+    new "Ч-Что с вами? Сайто-сан. Вы один там хитро улыбаетесь."
+
+    old "Eh, eh, eh?"
+    new "А, а, а?"
+
+    old "I have to finish before the time, or Miss Éléonore will get angry."
+    new "Надо закончить вовремя, иначе мисс Элеонора рассердится."
+
+    old "If Saito-san won't help, I'll just do my best on my own…"
+    new "Если Сайто-сан не будет помогать, я постараюсь сама…"
+
+    old "U…!{#ch14_4_s030}"
+    new "У…!"
+
+    old "Ah…{#ch14_4_s031}"
+    new "Ах…"
+
+    old "Oh, Saito-san.{#ch14_4_c001}"
+    new "О, Сайто-сан."
+
+    old "Good timing."
+    new "Как раз вовремя."
+
+    old "Hm? Something you need from me?"
+    new "Хм? Вам что-то нужно от меня?"
+
+    old "Of course, it's about Louise. She's seemed troubled for a long time… but this time, she's finally going to get married."
+    new "Конечно, о Луизе. Похоже, она давно беспокоится… но в этот раз наконец выходит замуж."
+
+    old "In the book she's a stranger, but still my sister. So worried, so worried…"
+    new "В книге она посторонняя, но всё же сестра. Тревожно, тревожно…"
+
+    old "Probably so."
+    new "Наверное."
+
+    old "She's like that, and you too, Saito-san."
+    new "Она такая, и вы тоже, Сайто-сан."
+
+    old "Me…?"
+    new "Я…?"
+
+    old "If it's you, I'd be at ease… but."
+    new "С вами, впрочем, спокойнее… но."
+
+    old "So you mean, Cattleya wants to marry me!?"
+    new "Значит, вы хотите сказать, что Каттлея хочет выйти за меня!?"
+
+    old "Oh, that's fine."
+    new "О, ну хорошо."
+
+    old "Wha!?"
+    new "А?!"
+
+    old "If you can say that in front of everyone. Especially from your own mouth to Louise."
+    new "Если сможете сказать это всем в лицо. Особенно Луизе — своими словами."
+
+    old "W-Well, that's…"
+    new "Н-Ну, это…"
+
+    old "Ufufu."
+    new "Уфуфу."
+
+    old "You mean… it'd be reassuring if I were Louise's partner, or something!?"
+    new "Вы хотите сказать… спокойнее было бы, если бы я был парой Луизы, что ли!?"
+
+    old "Shh."
+    new "Тсс."
+
+    old "???{#ch14_4_qmarks}"
+    new "???"
+
+    old "Things like that aren't something to say so loudly. My feelings are the same as everyone's."
+    new "Такое не стоит говорить вслух. Я чувствую то же, что и все."
+
+    old "It'll be reassuring when things become as they should be."
+    new "Когда всё станет как надо, спокойнее всего."
+
+    old "…Louise, I ask you."
+    new "…Луизу, прошу."
+
+    old "Hah…{#ch14_4_s040}"
+    new "Ха…"
+
+    old "You mean it's fine even without worrying, I'm at ease. I get it. It's fine."
+    new "Вы хотите сказать, что мне не о чем беспокоиться, всё спокойно. Я понимаю. Всё в порядке."
+
+    old "It's not like I need you to say it, either…"
+    new "Не то чтобы мне нужно было, чтобы вы это говорили…"
+
+    old "Ufufu.{#ch14_4_c014}"
+    new "Уфуфу."
+
+    old "What's this. Not a place to laugh."
+    new "Что это. Здесь не место для смеха."
+
+    old "Well, with that look, it seems you won't need worrying."
+    new "Ну, судя по виду, не о чем беспокоиться."
+
+    old "Ufufu. I have expectations."
+    new "Уфуфу. Я надеюсь."
+
+    old "What is it, seriously…"
+    new "Что вы такое…"
+
+    old "So, Saito, you're terrible."
+    new "Так вот, Сайто, ты ужасен."
+
+    old "Well… that much too!"
+    new "Ну… и такое!"
+
+    old "And then Saito… whisper whisper."
+    new "А потом Сайто… шёпотом-шёпотом."
+
+    old "W-W-What did you say!?"
+    new "Ч-Ч-Что вы сказали!?"
+
+    old "Ah!{#ch14_4_m003}"
+    new "А!"
+
+    old "…You've come at a good time."
+    new "…Вы как нельзя вовремя."
+
+    old "Excuse me!"
+    new "Прошу прощения!"
+
+    old "Gwah!"
+    new "Гва!"
+
+    old "Come over here. Or it'll be terrible."
+    new "Иди сюда. А то будет хуже."
+
+    old "Already terrible…"
+    new "Уже хуже…"
+
+    old "Noisy."
+    new "Шумишь."
+
+    old "Miss Montmorency, close that door."
+    new "Мисс Монморанси, закрой дверь."
+
+    old "Y-Yes!!"
+    new "Д-Да!!"
+
+    old "H-Hii!? Onee-san, no way!?"
+    new "И-Иии!? Сестрица, неужели!?"
+
+    old "That's no way, indeed."
+    new "Да, именно."
+
+    old "Stop it! I haven't done anything yet!"
+    new "Прекратите! Я ещё ничего не сделал!"
+
+    old "Noisy! No objections!"
+    new "Замолчи! Без возражений!"
+
+    old "Gwaaaah!"
+    new "Гваааа!"
+
+    old "I heard you. That you were doing indecent things at work…"
+    new "Я слышала. Что вы делали непристойности на работе…"
+
+    old "I was sure you wouldn't… but, really…!"
+    new "Я и не думала, что… но вот до чего дошло…!"
+
+    old "W-Wait, Momon, what did you even say…? And you're gone!"
+    new "П-Погоди, Момон, что ты вообще сказала…? А её уже нет!"
+
+    old "I myself am not a devil. I'll give you one chance to make your case."
+    new "Я не дьявол. Даю тебе один шанс оправдаться."
+
+    old "However, depending on the content, I'll burn you to the marrow! Be prepared!"
+    new "Но, в зависимости от содержания, сожгу до мозга костей! Будь готов!"
+
+    old "That's not fair!"
+    new "Это нечестно!"
+
+    old "No excuses."
+    new "Оправданий не надо."
+
+    old "Come on, hurry up and tell my Louise about the indecent things you did, and repent!"
+    new "Давай, быстро расскажи моей Луизе о своих непристойных поступках и раскайся!"
+
+    old "First!"
+    new "Сначала!"
+
+    old "What do you mean, indecent!? Momon made it all up!"
+    new "Что значит непристойности!? Момон всё выдумала!"
+
+    old "What did you say!? You're trying to weasel out of it now!"
+    new "Что ты сказала!? А сейчас собираешься отпираться!"
+
+    old "No, no, no, no!"
+    new "Нет-нет-нет-нет!"
+
+    old "No objections! Be prepared!"
+    new "Без возражений! Будь готов!"
+
+    old "Waaaaait!"
+    new "Пого-о-о-о-ди!"
+
+    old "Whether it's indecent or whatever, you wouldn't be a match for Louise in my book."
+    new "Непристойности или что там, я не знаю, но Луиза такого не позволит."
+
+    old "…What did you say!? My Louise, and you… like that…!"
+    new "…Что ты сказал!? Моя Луиза, а ты… такое…!"
+
+    old "I won't forgive you!"
+    new "Я не прощу!"
+
+    old "Waaaaaaaaait! You were the one angry about touching…! It's insane!"
+    new "Подождиии! Это вы злились на прикосновения! Это безумие!"
+
+    old "No objections! Be prepared!{#ch14_4_e019}"
+    new "Без возражений! Будь готов!"
+
+    old "Gwaaaaaaaaaaaaah!"
+    new "Гвааааааааа!"
+
+    old "Actually… let's tell the truth."
+    new "На самом деле… скажем правду."
+
+    old "W-What!?"
+    new "Ч-Что!?"
+
+    old "Everything you heard, it's really… to catch the attention of the one I'm truly after…"
+    new "Всё, что вы слышали, на самом деле… чтобы привлечь внимание того, кто мне нужен…"
+
+    old "Yes, me, Hiraga Saito… the one truly after the single most beautiful woman… you."
+    new "Да, это я, Хирага Сайто… истинно ищущий единственную прекрасную женщину… вас."
+
+    old "Eh… eeh!?"
+    new "Э… ээ?!"
+
+    old "I fell for you the moment we first met."
+    new "Я влюбился в момент нашей первой встречи."
+
+    old "Wait, but… that's… sudden like that, my heart isn't ready…!"
+    new "Погоди, но… такое… даже если вдруг сказать, сердце не готово…!"
+
+    old "…What did you say?{#ch14_4_ewd}"
+    new "…Что ты сказал?"
+
+    old "Damn, you heard!"
+    new "Чёрт, ты слышала!"
+
+    old "…You, are you already insured for life insurance?"
+    new "…А ты ведь уже застраховался на жизнь?"
+
+    old "Hi…hiiiiiiii!?"
+    new "И-и-иииииииии?!"
+
+    old "U… uaah…"
+    new "У… уааа…"
