@@ -786,3 +786,13 @@ translate japanese strings:
 
     old "It's not good, but…"
     new "よくはないけど……"
+
+
+    old "Marry me."
+    new "俺と結婚してくれ"
+
+    old "Run away with me."
+    new "俺と一緒に逃げてくれ"
+
+    old "Let me wear your dress."
+    new "俺にもその服着せてくれ"

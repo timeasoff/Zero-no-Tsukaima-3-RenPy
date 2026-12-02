@@ -1,19 +1,21 @@
 # Дубли строк перевода
 
-pairs=584 errors=0
+pairs=834 errors=0
 
-japanese: pairs=292 duplicate_pairs=0 repeated_new=2
-  japanese new='…………。' x6
+japanese: pairs=417 duplicate_pairs=0 repeated_new=4
+  japanese new='…………。' x10
   japanese new='サイトさん。' x3
-russian: pairs=292 duplicate_pairs=0 repeated_new=10
+  japanese new='うん……。' x2
+  japanese new='……は？' x2
+russian: pairs=417 duplicate_pairs=0 repeated_new=13
   russian new='…………' x6
+  russian new='………….' x4
+  russian new='Понятно…' x3
   russian new='Ну…' x3
   russian new='Сайто-сан.' x3
-  russian new='Понятно…' x2
+  russian new='А…' x3
+  russian new='…Что?' x2
   russian new='Так и есть.' x2
-  russian new='А…' x2
+  russian new='Да.' x2
   russian new='А…?! Подожди, нет, не то!' x2
-  russian new='Сиеста?! Когда это?!' x2
-  russian new='Сегодня свадьба мадемуазель Вальер.' x2
-  russian new='Хм…' x2
 

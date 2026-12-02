@@ -2674,3 +2674,28 @@ translate russian strings:
 
     old "Today?! The wedding date… is today!"
     new "Сегодня свадьба мадемуазель Вальер."
+
+
+    old "But… I don't feel hungry…"
+    new "Но… аппетита нет…"
+
+    old "No… it's worse than that."
+    new "Нет… это ещё не всё."
+
+    old "I…{#ch14_3_th_i}"
+    new "Я…"
+
+    old "I stood up and picked up my hat."
+    new "Я встал и взял шляпу в руки."
+
+    old "…Ah!!"
+    new "…А!"
+
+    old "There she is! Louise!"
+    new "Вот она! Луиза!"
+
+    old "And so, I who had completely wrecked the wedding… for some reason, the book ended right there."
+    new "Так и закончился тот, кто устроил хаос на свадьбе… почему-то именно на этом книга завершилась."
+
+    old "Maybe… this was the happy ending."
+    new "А вдруг… это и был хэппи-энд?"

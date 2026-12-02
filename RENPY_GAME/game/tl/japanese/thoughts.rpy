@@ -2674,3 +2674,28 @@ translate japanese strings:
 
     old "Today?! The wedding date… is today!"
     new "（今日だってのか！？　結婚式の日付……今日になってる！）"
+
+
+    old "But… I don't feel hungry…"
+    new "（だけど……食欲がない……）"
+
+    old "No… it's worse than that."
+    new "（いや、それどころか）"
+
+    old "I…{#ch14_3_th_i}"
+    new "（俺は……）"
+
+    old "I stood up and picked up my hat."
+    new "（立ち上がり、帽子を手に取った）"
+
+    old "…Ah!!"
+    new "（……あっ！！）"
+
+    old "There she is! Louise!"
+    new "（いた！　ルイズ！）"
+
+    old "And so, I who had completely wrecked the wedding… for some reason, the book ended right there."
+    new "（こうして、結婚式をむちゃくちゃにした　俺だったが、なぜかそこで本は　完結してしまった）"
+
+    old "Maybe… this was the happy ending."
+    new "（もしかしたら、これがハッピーエンド　だったのかな？）"

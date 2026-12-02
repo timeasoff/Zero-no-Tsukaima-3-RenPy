@@ -13236,3 +13236,355 @@ translate japanese strings:
 
     old "Saito-san was worried, so I came out early."
     new "サイトさんが気になって、早めに出てきたんです。"
+
+
+    old "I've prepared breakfast. It's nothing fancy, but please help yourself."
+    new "朝ご飯、用意してきましたよ。簡単なものですけど、召し上がってくださいな。"
+
+    old "Thanks…"
+    new "ありがとう……。"
+
+    old "…………{#ch14_3_dots01}"
+    new "…………。"
+
+    old "Are you curious about Miss Vallière?"
+    new "ミス・ヴァリエールが、気になります？"
+
+    old "That's…!"
+    new "それは……！"
+
+    old "The wedding's about to begin."
+    new "結婚式、もうすぐ始まりますよ。"
+
+    old "Ugh… no… nothing to do with me…"
+    new "う……か、関係ねえよ……。"
+
+    old "…Saito-san. May I… tell you something important?"
+    new "……ねえ、サイトさん。ひとつ、大事なお話をさせてもらっていいですか？"
+
+    old "Important…? Sure… what is it?"
+    new "大事な……？いいけど……なんだよ。"
+
+    old "I… like you, Saito-san."
+    new "わたし、サイトさんのこと、好きなんですよ。"
+
+    old "Eh…"
+    new "え……。"
+
+    old "I'm serious. Hadn't you noticed?"
+    new "本気です。気づいてませんでした？"
+
+    old "No… I mean… I kind of suspected…"
+    new "いや……その……うすうすは……。"
+
+    old "Maybe… I was wondering if that might be it… and if so, I'd be happy, but… what would I even do…?"
+    new "もしかして、そうかなって……そうだったら嬉しいけど、どうしようって……。"
+
+    old "I really love you, Saito-san."
+    new "サイトさんが、大好きです。"
+
+    old "If we're alone like this… I'd be fine with anything…"
+    new "こんな風に二人っきりになったなら、何をされてもいいと思うくらいに……。"
+
+    old "Wh-what do you mean… anything…!?"
+    new "なっ、何をっ……されてもっ……！？"
+
+    old "If it's you, Saito-san… even if you're forceful…"
+    new "サイトさんになら、強引にされても……。"
+
+    old "Forceful…!"
+    new "強引にっ……！"
+
+    old "—But."
+    new "――でも。"
+
+    old "Not now."
+    new "今は、だめです。"
+
+    old "Do you understand why?"
+    new "どうしてか、わかります？"
+
+    old "…………{#ch14_3_dots02}"
+    new "…………。"
+
+    old "Because Miss Vallière is going to get married."
+    new "ミス・ヴァリエールが、結婚してしまうから。"
+
+    old "Huh{#ch14_3_s011}?"
+    new "え？"
+
+    old "Miss Vallière in this book. She's actually in love with you, Saito-san. Did you know that?"
+    new "この本の中のミス・ヴァリエール。本当はサイトさんのこと、好きなんですよ。ご存じでした？"
+
+    old "Well… if that's… true, then… I'd be happy…"
+    new "や……それも……そうだったら幸せだなって……。"
+
+    old "Miss Vallière and I are rivals. Romantic rivals."
+    new "わたしとミス・ヴァリエールは、ライバル同士なんです。恋敵。"
+
+    old "We've even… had grappling fights over you, Saito-san. You wouldn't know, would you?"
+    new "サイトさんを巡って、つかみ合いのケンカしたこともあったんですよ。知らないでしょう？"
+
+    old "Ugh… no way…"
+    new "げ……全然……。"
+
+    old "But that Louise… she's going to get married, you know."
+    new "だけど、ルイズのやつ……結婚しちまうじゃねえかよ。"
+
+    old "Yes… with a partner her parents chose on their own. My romantic rival has just walked off the stage of her own accord."
+    new "ええ、ご両親が勝手に決めた相手と、です。恋のライバルが、勝手に退場してしまいました。"
+
+    old "So even if I end up with you, Saito-san… I'm not happy at all."
+    new "それでサイトさんと結ばれても、わたし、全然嬉しくありません。"
+
+    old "I want Miss Vallière to stand and fight, not run away."
+    new "ミス・ヴァリエールには、逃げずに、堂々と戦ってほしいんです。"
+
+    old "And if she doesn't win your love that way, I…"
+    new "その上でサイトさんの愛を勝ち取るのでないと、わたし……。"
+
+    old "…I don't think I'll ever have confidence that you love me, Saito-san."
+    new "サイトさんに愛されているって自信が、いつまでも持てないと思います。"
+
+    old "Siesta{#ch14_3_s015}…"
+    new "シエスタ……。"
+
+    old "So… please, go."
+    new "ですから、行ってあげてください。"
+
+    old "There's still time. Please go and fetch Miss Vallière."
+    new "まだ間に合います。ミス・ヴァリエールを、迎えに行ってあげてください。"
+
+    old "Surely she's waiting for you too, Saito-san. That invitation… that's what it means, I'm sure. It's saying 'take her from me…' …'save her.'"
+    new "きっと、彼女もサイトさんを待っています。その招待状は、そういうことですよ、きっと。奪ってくれって……自分を助けてくれって。"
+
+    old "I… see…"
+    new "そう……か……。"
+
+    old "Please go, Saito-san."
+    new "行ってください、サイトさん。"
+
+    old "Thank you, Siesta."
+    new "ありがとう、シエスタ。"
+
+    old "I'll go."
+    new "行ってくる。"
+
+    old "Have a good trip."
+    new "行ってらっしゃい。"
+
+    old "…………{#ch14_3_dots03}"
+    new "…………。"
+
+    old "Hah… what am I even doing…"
+    new "はあ……わたし、何やってんだろ……。"
+
+    old "Oh well. Even if Saito-san chooses Miss Vallière!"
+    new "まあいいわ。もしサイトさんがミス・ヴァリエールを選んでも！"
+
+    old "For now, that's only inside this book. In the real world, the contest is still wide open. I'll work hard!"
+    new "まだ、本の中だけですもの。元の世界の勝負はまだまだですわ。わたし、頑張っちゃうんだから！"
+
+    old "Hah, hah, hah… There it is! Make it in time, Louise… don't go rushing the ring exchange…!"
+    new "はぁ、はぁ、はぁ……見えた、あそこだ！間に合えよ、ルイズ、早まって指輪の交換なんかするんじゃないぞ……！"
+
+    old "Louiseeeeee!!"
+    new "ルイズーーーーーーーッ！！"
+
+    old "Saito!? Y-you idiot! What are you doing here now!"
+    new "サイト！？ば、馬鹿っ！　何しに来たのよ、今頃！"
+
+    old "I came to pick you up."
+    new "迎えに来た。"
+
+    old "Pick me up? What's that even mean. And why are you at someone's wedding in those worn-out, off-work clothes?"
+    new "迎えって何よ。大体、人の結婚式に、その仕事帰りみたいなヨレヨレの服は何よ。"
+
+    old "Sorry. Didn't have time to change."
+    new "悪い。着替えてるヒマなくてさ。"
+
+    old "More than that, Louise. I have a request."
+    new "それより、ルイズ。頼みがある。"
+
+    old "A request? What's that supposed to mean! Don't be ridiculous!"
+    new "頼み？何よそれ！ふざけんじゃないわよ！"
+
+    old "Barging in like that and asking a favor? What do you think this sacred wedding is?! How shameless can you get!"
+    new "いきなり駆けこんできて、お願い？神聖なる結婚式を何だと思ってるの！図々しいったらありゃしない！"
+
+    old "Yeah, I'll apologize for all of that. I mean it…"
+    new "うん、その辺は全部謝る。謝るからさ……。"
+
+    old "Say nothing! Just marry me!"
+    new "ここは何も言わず、俺と結婚してくれ！"
+
+    old "Wh…!"
+    new "な……！"
+
+    old "Let's get married, Louise!"
+    new "結婚しよう、ルイズ！"
+
+    old "Wh-wh-what are you saying, all of a sudden!"
+    new "ななな何言ってるのよいきなり！"
+
+    old "Do you even know where we are?! Do you know what's going on?! What are you even thinking, you idiot, you dimwit, you blockhead, you clueless…!"
+    new "ここがどこかわかってんのどういう状況かわかってんの何考えてんのよ信じらんないこのバカ鈍ちんあんぽんたんの朴念仁……！"
+
+    old "I'll let you say all the incantations you want later, come on!"
+    new "呪文は後でいくらでも受けてやるから、さあ！"
+
+    old "I already have someone, and people have come to attend too. Of course not!"
+    new "相手もいるし、来てくれた人たちだっているのよ。できるわけないでしょ！"
+
+    old "Don't you want to marry me?"
+    new "俺と結婚するのは、いやか？"
+
+    old "I-idiot, idiot, idiot! No way I could say that in a place like this!"
+    new "ば、ばかばかばかっ！そんなこと、こんな場所で言えるわけないでしょ！"
+
+    old "Ah… that's true."
+    new "あ……それもそうか。"
+
+    old "Yeah. Sorry. I got ahead of myself."
+    new "そうだな、ごめん。ちょっと先走った。"
+
+    old "Let's run away."
+    new "逃げよう。"
+
+    old "…Huh?{#ch14_3_l010}"
+    new "……は？"
+
+    old "Run away with me. Right now. From here."
+    new "俺と、逃げよう。今すぐ。ここから。"
+
+    old "H-huh, um, that is… that's…"
+    new "え、え、あの、その……それは……。"
+
+    old "Even if you say no, I'll take you!"
+    new "嫌だと言っても、連れ出す！"
+
+    old "Eh!? Wait, no, wait, right now?! I mean, I'm in a dress, people came to attend, wait, please, no!"
+    new "ええっ！？　待って、ねえ、待って、今すぐなんて、そんな、わたしドレスだし来てくれた人もいるんだしねえねえねえって！"
+
+    old "Don't you want to be kidnapped by me?"
+    new "俺にさらわれるの、いやか？"
+
+    old "…I can't say."
+    new "……言えない。"
+
+    old "There's no way I'd ever say that to someone who's already this late!"
+    new "こんなに来るの遅れてきた人になんか、ぜ～ったいに言わない！"
+
+    old "That's… sorry. I apologize."
+    new "それは……ごめん。謝る。"
+
+    old "Let me wear that dress too."
+    new "その服、俺にも着させてくれ。"
+
+    old "…………?{#ch14_3_dots04}"
+    new "…………は？"
+
+    old "You… what are you saying?"
+    new "あんた……何言ってんの？"
+
+    old "Huh, missed? It was my ultimate Tristain joke to lighten the mood, though."
+    new "あれ、外した？場を和ませる必殺のトリステインジョークだったんだけどなあ。"
+
+    old "…You idiot! Idiot! You stupid dog!"
+    new "……このバカっ！バカっ！バカ犬っ！"
+
+    old "Eeeeek!{#ch14_3_s038}"
+    new "ひええええええ！"
+
+    old "Well, um, once more."
+    new "では、ええと、あらためて。"
+
+    old "…What?{#ch14_3_l018}"
+    new "……何よ。"
+
+    old "I want you to wait on that wedding."
+    new "その結婚、待ってほしい。"
+
+    old "I'm not saying to stop. But not right now… just wait a little."
+    new "やめろとは言わない。でも、今すぐじゃなくて、少しでいいんだ、待ってくれ。"
+
+    old "Give me time."
+    new "俺に、時間をくれ。"
+
+    old "Time? What time?"
+    new "時間？何の時間よ？"
+
+    old "Because I… I'm going to run for your partner too. Give me time to choose… an election period."
+    new "俺が……俺も、ルイズの相手に立候補するから。選ぶ時間を……選挙期間を、くれ。"
+
+    old "Huh… You… do you even know what you're saying?"
+    new "え……。あんた……自分が何言ってるのか、わかってんの？"
+
+    old "Yeah.{#ch14_3_s044}"
+    new "ああ。"
+
+    old "If after considering it, you still decide to go ahead with the wedding as planned, I won't say anything."
+    new "ルイズが検討した結果、やっぱり今の通りに結婚するって決めたなら、もう何も言わない。"
+
+    old "But if you're willing to at least consider me a little…"
+    new "でも、もし俺のことも、少しくらいは検討してくれる気があるなら……。"
+
+    old "…I want you to add me to the list of your marriage candidates."
+    new "俺も、お前の結婚相手候補の一人に加えてほしい。"
+
+    old "…no… could it be{#ch14_3_s048}?"
+    new "……だめ……かな？"
+
+    old "…………{#ch14_3_dots05}"
+    new "…………。"
+
+    old "There's no 'no'… and nothing."
+    new "だめも、なにも……。"
+
+    old "I guess it's no after all… it's too late now that things have come this far…"
+    new "やっぱり、だめか……話がここまで進んでからじゃ、遅いよな……。"
+
+    old "Yes, it's late! Too late! Why are you taking this long!?"
+    new "そうよ、遅いわよ。遅すぎる！なんでこんなに時間かけるの！？"
+
+    old "Yes…?{#ch14_3_s050}"
+    new "はい……？"
+
+    old "I… {i}sniff{/i} I… how long do you think I've been waiting to hear those words!?"
+    new "わたしが……。ぐすっ、わたしが、その言葉、どれだけ待っていたと思うの！？"
+
+    old "I've been waiting forever for you to say that…!"
+    new "ずっと、そう言ってくれるの、待ってたのに……！"
+
+    old "Waiting? You've never once said anything like that!"
+    new "待ってたって、お前、そんなことこれまで一言も！"
+
+    old "Figure it out, you idiot… you stupid dog…!"
+    new "察しなさいよ、バカぁ……バカ犬……！"
+
+    old "…then, you'll hold off on this wedding, right?"
+    new "……それじゃ、この結婚、待ってくれるな？"
+
+    old "…Yeah.{#ch14_3_l027}"
+    new "……うん。"
+
+    old "Will you make me one of the candidates?"
+    new "俺も、候補の一人にしてくれる？"
+
+    old "Yeah…{#ch14_3_l028}"
+    new "うん……。"
+
+    old "Will you choose me?"
+    new "俺のこと、選んでくれる？"
+
+    old "Uh… what!"
+    new "う……って！"
+
+    old "What are you trying to make me say in all this confusion!"
+    new "どさくさまぎれに、何言わせようとしてんのよ！"
+
+    old "So close!"
+    new "惜しい！"
+
+    old "…Come on. Idiot."
+    new "……もう。バカ。"

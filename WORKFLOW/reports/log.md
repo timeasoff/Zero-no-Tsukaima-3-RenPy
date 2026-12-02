@@ -1,4 +1,4 @@
-# Журнал решений порта
+﻿# Журнал решений порта
 
 Записи ведутся под обезличенным кодом `<PROJECT>` из
 `WORKFLOW/reports/project_profile.md`.
@@ -3090,3 +3090,34 @@ JA канон (readable + events_full); JA не правился. `python TOOLS/
 **NOT ported:** MOVIE/COFFEE/item/battle*; msgon/msgoff; wait*; sync; create; setZoom; setRotate; setAffineOrigin; swapLayers; screenShow; beginSkip/endSkip; savepoint; er/reset; RESETSEL; nosync; `dellay`; `[LAYER...]` title/fade + opacity/time/level; `[TRANS crossfade]`; `[SPRITE ...x/y/dir/...]`; scene-end 黒/hideall crossfade; `[BG stage hide]`/`[EVENT_CG hide]` handled; `【好感度】` clamp/tundere extra. 
 
 **`dictionary.md`,`addresses.md`,`PROMTS.md`,`characters`,`sympathy`,`task_board.json` not modified. `tl/*/common.rpy` read-only. JA not edited. No git commit. No file deletions.** 
+
+
+## ch14_3 S3 (port-part 14_3, scenes 0171+0172, 116 voices, task T20261202-044701-f6dc)
+
+**Part 14_3 = scenes 0171 + 0172 = 116 voices** (scene0171=48, scene0172=68; window 90..140; strong boundary; cut NOT inside scene-0172 【選択肢】). `label ch14_3` replaces PROVISIONAL `label ch14_3: return` (not duplicate). End `jump ch14_4`. Created `script-ch14_4.rpy` PROVISIONAL stub `label ch14_4: return`. scenes 0173-0176 → part 14_4 `scene17*_ch14_4`. Not crossing boundaries; parts 1-2 not rewritten.
+
+**Boundary proof (events_full):** part 2 scene-0170 `next(storage="bk5c_07.ks")`→scene-0171; scene-0171 `next(storage="bk5c_08.ks")`→scene-0172; scene-0172 `→ next scene 172`×3 = `goto *sel1_*`/`goto *sel_join` NOT next(172); scene-0172 `bookdone`. scene-0167 【移動】→scene173-176 in part1 targets part 14_4.
+
+**scene-0172 【選択肢】 (sel1_1/2/3→*sel_join):** choices 俺と結婚してくれ / 俺と一緒に逃げてくれ / 俺にもその服着せてくれ; sel1_1 no sympathy; **sel1_2 `f.like_riz+=10`+clamp255 + `ツンデレパラメータ+80` → `update_sympathy(10,char_key="louise")`+`tndl(80)`**; **sel1_3 `f.like_riz-=10`+clamp0 + `ツンデレパラメータ-80` → `update_sympathy(-10,char_key="louise")`+`tndl(-80)`**; sel1_3 falls through; `menu:` not glued; `riz→louise`. `f.like_riz=255/=0 clamp` extra not separately ported. `【好感度】riz +` vs `-?`.
+
+**Scenes/bg/CG/BGM PROVISIONAL (symbolic, no proven mapping; no numeric K; NOT id(K); NOT t{K-1}):** scene-0171 BG `生徒会室 昼` (events_full SET; readable `[BG stage hide]` then bg); scene-0172 BG `教会 昼`; `[BG stage image=stage,level=200]`→`stage` not re-applied (vibrate on current); BGM `bgm11`/`bgmb22`; `[BGM stop=2000]→stop music fadeout 2.0`, `[BGM stop=0]`, `bgm(stop=0)`; CG `ev45`,`ev45a`,`ev45b`,`ev45c`,`BGA30A`; scene-0172 `[LAYER lay01 image=ev45][LAYER lay02 image=ev45a]`→two `dissolve_fx`+hide (layered overlay PROVISIONAL); `[LAYER blackbase...]`/`SET 黒`/`hideall`/`[TRANS crossfade]` scene-end black not fully ported. sprites `シエスタ スーツ …`,`サイト …`; service flags removed; scene-0171 `[SPRITE サイト image=...]` w/o スーツ; `[SPRITE allchar image=hide]→show_sprites(None)`.
+
+**SE:** `[SE se stop=true]→stop sound`; scene-0172 sel1_3 `[SE se play=seb20,buf=0]→play sound seb20` PROVISIONAL (no file); `[VIBRATE vibrate(1)]→$ shake_fx(duration=0.7)`; `[BG stage image=stage]×2` not re-applied. scene-0171 `[SE se stop=true]`.
+
+**TITLE:** scene-0171 `[TITLE title("『教会に向かって』")]` `call overlay_screen("title","Toward the Church{#ch14_3_title}")` K=157; scene-0172 repeat not re-emitted; EN `Toward the Church` PROVISIONAL; `{#}`; title-card internals not ported. K=157 (max was 156; next_free=157).
+
+**NOT ported:** MOVIE/COFFEE/item/battle*; msgon/msgoff; wait*; waitAction; waitSEStop; waitLoad; sync; create; setZoom; setRotate; setAffineOrigin; swapLayers; screenShow; beginSkip/endSkip; savepoint; er/reset; RESETSEL; nosync; `dellay`; `[LAYER...]` title/fade+opacity/time/level; `[TRANS crossfade]`; `[SPRITE x/y/dir/...]`; scene-end 黒/hideall crossfade; `bookdone`; `SET 黒`.
+
+**Voices:** `[voice N]`=id→`VOICE_ID.BIN_%08X.STV`→scratch wav `.tmp/wav_ch14_3` (stv_decode ffmpeg VAG 22050)→`.ogg`. names `ch14.3_s_*`(55)/`ch14.3_l_*`(31)/`ch14.3_si_*`(30). +116 `WORKFLOW/references/voice_id_map.csv`. `audio_converter convert --apply --only ch14.3 --wav-dir .tmp/wav_ch14_3`→116 `.ogg`. `audio_converter check`→RESULT:OK. `scan`-invariant. NOT scan `transcriptions_ja_ru.csv`.
+
+**tl:** +129/+129 (117 dialogs+8 thoughts+3 choices+1 overlays each lang). `old` verbatim; JA-new verbatim + `（…）` + `　`; `{#ch14_3_*}` uniqueness. `check_*` all OK; `check_project`→RESULT:OK errors=0 warnings=45.
+
+**PROVISIONAL:** symbolic BG/CG/BGM/SE/sprite; `bookdone`; EN `Toward the Church`; `riz→louise`; `tundere→tndl`; `seb20`; `stage`; `lay01/lay02`; `transcriptions_ja_ru.csv` absent `???`; `chapter-14↔chapter_14` profile `???`; `WORKFLOW/reports/sma/ch14/3` auditors (A/B/C + analyzer) NOT run from subagent `???`.
+
+**RECONCILE:** none EN↔RU. **no JA edit.** **UNREGISTERED (no define/id mapping/file):** see ch14/3.md §6.
+
+**Ren'Py SDK compile/lint NOT run — SDK unavailable in this environment (`renpy_gui_smoke compile`→FileNotFoundError; check_renpy_syntax→OK; check_project→OK).**
+
+**`dictionary.md`,`addresses.md`,`PROMTS.md`,`characters`,`sympathy`,`task_board.json` not modified. `tl/*/common.rpy` read-only. JA not edited. No git commit. No file deletions.**
+
+**Report:** `WORKFLOW/reports/ch14/3.md`.

@@ -786,3 +786,13 @@ translate russian strings:
 
     old "It's not good, but…"
     new "Не так уж и хорошо, но…"
+
+
+    old "Marry me."
+    new "Выйди за меня."
+
+    old "Run away with me."
+    new "Сбеги со мной."
+
+    old "Let me wear your dress."
+    new "Надень на меня это платье."

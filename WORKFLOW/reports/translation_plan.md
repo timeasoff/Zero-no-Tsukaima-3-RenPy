@@ -1,4 +1,4 @@
-# Статус перевода
+﻿# Статус перевода
 
 Статус ведётся под кодом `<PROJECT>` (см. `WORKFLOW/reports/project_profile.md`);
 конкретные главы и части — из профиля проекта.
@@ -376,3 +376,4 @@ Git-коммит/удаления по запрету задания не вып
 
 ## Глава 14 `chapter_14` (scenes 0164-0176, 469 voices)
 - [x] `script-ch14_1.rpy` `ch14` ⚠️ EN/JA/RU · **107/107** голосов (scenes 0164+0165+0166+0167; `→ next scene 168`; `jump ch14_2`) · 107 old/new на яз. (dialogs+thoughts+choices+overlays) · `menu`3→`*sel_join` (scene-0166) + `sprite_choice`【移動】→scene0173-0176(P4) (scene-0167) · `update_sympathy` +10 riz→louise +tndl80 / -10 riz→louise +tndl-80 (sel1_2/sel1_3) + `update_sympathy` sie+10→siesta,cat+5→cattleya,ere+5→eleonore · `overlay K=155` · `jump ch14_2` (**STUB→P2** `label ch14_2`) · манифест +107 `ch14_*` · `.ogg`107 · `.STV→wav→ogg` · symbolic BG `喫茶店 昼`/`日本空 昼`/`stage`, BGM `bgma19/bgma15/bgmb08`, `t{K-1}` not applied, sprite PROVISIONAL, `seb17`, `tundere`→`tndl`, EN `Toward the Church`, ch14_2-stub, scenes-0173-0176→P4 `PROVISIONAL` · `check_project`→OK `errors=0 warnings=45` · `audio_converter check`→OK · `transcriptions_ja_ru.csv` absent `???` · Ren'Py SDK compile not run · отчёт `ch14/1.md` · журнал `log.md`
+- [x] `script-ch14_3.rpy` `ch14_3` ✅ EN/JA/RU · **116/116** голосов (scenes 0171+0172; `→ next scene 172`; `jump ch14_4`) · 129 old/new на яз. (dialogs+thoughts+choices+overlays) · `menu`3→`*sel_join` (scene-0172) + `update_sympathy` +10 riz→louise +tndl80 / -10 riz→louise +tndl-80 (sel1_2/sel1_3) · `overlay K=157` · `jump ch14_4` (**STUB→P4** `label ch14_4`) · манифест +116 `ch14.3_*` · `.ogg`116 · `.STV→wav→ogg` · symbolic BG `生徒会室 昼`/`教会 昼`/`stage`, CG `ev45/ev45a/ev45b/ev45c/BGA30A`, BGM `bgm11/bgmb22`, `t{K-1}` not applied, sprite PROVISIONAL, `seb20`, `tundere`→`tndl`, EN `Toward the Church`, scene-0171/0172 `bookdone`-skip, scenes-0173-0176→P4 `scene17*_ch14_4` PROVISIONAL · `check_project`→OK `errors=0 warnings=45` · `audio_converter check`→OK · `transcriptions_ja_ru.csv` absent `???` · Ren'Py SDK compile not run · отчёт `ch14/3.md` · журнал `log.md`

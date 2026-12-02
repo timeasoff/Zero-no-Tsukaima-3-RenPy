@@ -13236,3 +13236,355 @@ translate russian strings:
 
     old "Saito-san was worried, so I came out early."
     new "Сайто-сан, ты был обеспокоен, поэтому я вышла раньше."
+
+
+    old "I've prepared breakfast. It's nothing fancy, but please help yourself."
+    new "Я приготовила завтрак. Ничего особенного, но прошу, подкрепитесь."
+
+    old "Thanks…"
+    new "Спасибо…"
+
+    old "…………{#ch14_3_dots01}"
+    new "…………."
+
+    old "Are you curious about Miss Vallière?"
+    new "Мадемуазель Вальер вас занимает?"
+
+    old "That's…!"
+    new "Это…!"
+
+    old "The wedding's about to begin."
+    new "Свадьба скоро начнётся."
+
+    old "Ugh… no… nothing to do with me…"
+    new "Угх… н-нет… ко мне это не относится…"
+
+    old "…Saito-san. May I… tell you something important?"
+    new "…Сайто-сан. Можно я… расскажу вам кое-что важное?"
+
+    old "Important…? Sure… what is it?"
+    new "Важное…? Ну… что такое?"
+
+    old "I… like you, Saito-san."
+    new "Я… вас люблю, Сайто-сан."
+
+    old "Eh…"
+    new "А…"
+
+    old "I'm serious. Hadn't you noticed?"
+    new "Я серьёзна. Вы разве не заметили?"
+
+    old "No… I mean… I kind of suspected…"
+    new "Нет… ну… я что-то подозревал…"
+
+    old "Maybe… I was wondering if that might be it… and if so, I'd be happy, but… what would I even do…?"
+    new "Вдруг… я подумал, что так оно и есть… и если это так, я был бы рад, но… что же мне делать…?"
+
+    old "I really love you, Saito-san."
+    new "Я вас очень люблю, Сайто-сан."
+
+    old "If we're alone like this… I'd be fine with anything…"
+    new "Если мы так останемся наедине… я готова на всё…"
+
+    old "Wh-what do you mean… anything…!?"
+    new "Ч-что это значит… на всё…!?"
+
+    old "If it's you, Saito-san… even if you're forceful…"
+    new "Если это вы, Сайто-сан… даже если вы будете настойчивы…"
+
+    old "Forceful…!"
+    new "Настойчивы…!"
+
+    old "—But."
+    new "Но…"
+
+    old "Not now."
+    new "Сейчас нельзя."
+
+    old "Do you understand why?"
+    new "Вы понимаете, почему?"
+
+    old "…………{#ch14_3_dots02}"
+    new "…………."
+
+    old "Because Miss Vallière is going to get married."
+    new "Потому что мадемуазель Вальер выходит замуж."
+
+    old "Huh{#ch14_3_s011}?"
+    new "А?"
+
+    old "Miss Vallière in this book. She's actually in love with you, Saito-san. Did you know that?"
+    new "Мадемуазель Вальер в этой книге. Она ведь на самом деле вас любит, Сайто-сан. Вы знали?"
+
+    old "Well… if that's… true, then… I'd be happy…"
+    new "Ну… если это… правда, то… я был бы рад…"
+
+    old "Miss Vallière and I are rivals. Romantic rivals."
+    new "Мы с мадемуазель Вальер соперницы. И любовные соперницы."
+
+    old "We've even… had grappling fights over you, Saito-san. You wouldn't know, would you?"
+    new "Мы даже… дрались, сцепившись, из-за вас, Сайто-сан. Вы же не знаете, правда?"
+
+    old "Ugh… no way…"
+    new "Угх… ни за что…"
+
+    old "But that Louise… she's going to get married, you know."
+    new "Но эта Луиза… она же выходит замуж, чёрт возьми."
+
+    old "Yes… with a partner her parents chose on their own. My romantic rival has just walked off the stage of her own accord."
+    new "Да… с человеком, которого её родители выбрали без её ведома. Моя любовная соперница сама сошла со сцены."
+
+    old "So even if I end up with you, Saito-san… I'm not happy at all."
+    new "Так что даже если я буду с вами, Сайто-сан… мне это совсем не радостно."
+
+    old "I want Miss Vallière to stand and fight, not run away."
+    new "Я хочу, чтобы мадемуазель Вальер не убегала, а гордо сражалась."
+
+    old "And if she doesn't win your love that way, I…"
+    new "И если она не завоюет вашу любовь именно так, я…"
+
+    old "…I don't think I'll ever have confidence that you love me, Saito-san."
+    new "…не думаю, что когда-нибудь смогу быть уверена, что вы меня любите, Сайто-сан."
+
+    old "Siesta{#ch14_3_s015}…"
+    new "Сиеста…"
+
+    old "So… please, go."
+    new "Поэтому… пожалуйста, идите."
+
+    old "There's still time. Please go and fetch Miss Vallière."
+    new "Ещё не поздно. Пожалуйста, сходите за мадемуазель Вальер."
+
+    old "Surely she's waiting for you too, Saito-san. That invitation… that's what it means, I'm sure. It's saying 'take her from me…' …'save her.'"
+    new "Наверняка и она вас ждёт, Сайто-сан. Это приглашение… вот что оно значит, наверняка. «Отберите её…» …«спасите её»."
+
+    old "I… see…"
+    new "Понятно…"
+
+    old "Please go, Saito-san."
+    new "Пожалуйста, идите, Сайто-сан."
+
+    old "Thank you, Siesta."
+    new "Спасибо, Сиеста."
+
+    old "I'll go."
+    new "Схожу."
+
+    old "Have a good trip."
+    new "Счастливого пути."
+
+    old "…………{#ch14_3_dots03}"
+    new "…………."
+
+    old "Hah… what am I even doing…"
+    new "Ха… что я вообще делаю…"
+
+    old "Oh well. Even if Saito-san chooses Miss Vallière!"
+    new "Ну и ладно. Даже если Сайто-сан выберет мадемуазель Вальер!"
+
+    old "For now, that's only inside this book. In the real world, the contest is still wide open. I'll work hard!"
+    new "Пока это только в книге. В настоящем мире состязание ещё впереди. Я буду стараться!"
+
+    old "Hah, hah, hah… There it is! Make it in time, Louise… don't go rushing the ring exchange…!"
+    new "Ха, ха, ха… Вижу, вон оно! Успей, Луиза… не спеши с обменом колец…!"
+
+    old "Louiseeeeee!!"
+    new "Луизаааааа!"
+
+    old "Saito!? Y-you idiot! What are you doing here now!"
+    new "Сайто!? Д-дурак! Что ты здесь делаешь, в такой час!"
+
+    old "I came to pick you up."
+    new "Пришёл за тобой."
+
+    old "Pick me up? What's that even mean. And why are you at someone's wedding in those worn-out, off-work clothes?"
+    new "За мной? И вообще — зачем ты на чужой свадьбе в этой неряшливой, рабочей одежде?"
+
+    old "Sorry. Didn't have time to change."
+    new "Прости. Некогда было переодеться."
+
+    old "More than that, Louise. I have a request."
+    new "Короче, Луиза. У меня просьба."
+
+    old "A request? What's that supposed to mean! Don't be ridiculous!"
+    new "Просьба? Что это значит! Не валяй дурака!"
+
+    old "Barging in like that and asking a favor? What do you think this sacred wedding is?! How shameless can you get!"
+    new "Ворваться так внезапно и просить об одолжении? Что ты себе вообразил, называя свадьбу святым делом?! Какая наглость!"
+
+    old "Yeah, I'll apologize for all of that. I mean it…"
+    new "Да, за всё это я извинюсь. Уж точно…"
+
+    old "Say nothing! Just marry me!"
+    new "Ничего не говори! Просто выйди за меня!"
+
+    old "Wh…!"
+    new "Что…!"
+
+    old "Let's get married, Louise!"
+    new "Давай поженимся, Луиза!"
+
+    old "Wh-wh-what are you saying, all of a sudden!"
+    new "Ч-ч-что ты такое говоришь, внезапно!"
+
+    old "Do you even know where we are?! Do you know what's going on?! What are you even thinking, you idiot, you dimwit, you blockhead, you clueless…!"
+    new "Ты знаешь, где мы находимся?! Ты понимаешь, что происходит?! Что ты вообще думаешь, идиот, тупица, болван, бездельник…!"
+
+    old "I'll let you say all the incantations you want later, come on!"
+    new "Все заклинания потом сколько угодно приму, давай!"
+
+    old "I already have someone, and people have come to attend too. Of course not!"
+    new "У меня уже есть жених, и пришли гости. Ни за что!"
+
+    old "Don't you want to marry me?"
+    new "Ты не хочешь выйти за меня?"
+
+    old "I-idiot, idiot, idiot! No way I could say that in a place like this!"
+    new "И-идиот, идиот, идиот! Я же не могу такое сказать в таком месте!"
+
+    old "Ah… that's true."
+    new "А… верно."
+
+    old "Yeah. Sorry. I got ahead of myself."
+    new "Да… прости. Я немного погорячился."
+
+    old "Let's run away."
+    new "Сбежим."
+
+    old "…Huh?{#ch14_3_l010}"
+    new "…А?"
+
+    old "Run away with me. Right now. From here."
+    new "Сбежим со мной. Прямо сейчас. Отсюда."
+
+    old "H-huh, um, that is… that's…"
+    new "А-а, ну, то есть… это…"
+
+    old "Even if you say no, I'll take you!"
+    new "Даже если ты откажешься, я утащу тебя!"
+
+    old "Eh!? Wait, no, wait, right now?! I mean, I'm in a dress, people came to attend, wait, please, no!"
+    new "А!? Подожди, нет, подожди, прямо сейчас!? Я же в платье, пришли гости, нет-нет-нет!"
+
+    old "Don't you want to be kidnapped by me?"
+    new "Ты не хочешь, чтобы я тебя похитил?"
+
+    old "…I can't say."
+    new "…не могу сказать."
+
+    old "There's no way I'd ever say that to someone who's already this late!"
+    new "Тому, кто и так опоздал на собственную свадьбу, я точно ничего не скажу!"
+
+    old "That's… sorry. I apologize."
+    new "За это… прости. Извиняюсь."
+
+    old "Let me wear that dress too."
+    new "Надень на меня это платье."
+
+    old "…………?{#ch14_3_dots04}"
+    new "…………а?"
+
+    old "You… what are you saying?"
+    new "Ты… что говоришь?"
+
+    old "Huh, missed? It was my ultimate Tristain joke to lighten the mood, though."
+    new "Что, промахнулся? А я-то думал, это спасёт положение — мой козырной тристейнский анекдот."
+
+    old "…You idiot! Idiot! You stupid dog!"
+    new "…Идиот! Идиот! Глупый пёс!"
+
+    old "Eeeeek!{#ch14_3_s038}"
+    new "А-а-а-а-а-а!"
+
+    old "Well, um, once more."
+    new "Так… ну… и снова."
+
+    old "…What?{#ch14_3_l018}"
+    new "…Что?"
+
+    old "I want you to wait on that wedding."
+    new "Хочу, чтобы ты повременила с этой свадьбой."
+
+    old "I'm not saying to stop. But not right now… just wait a little."
+    new "Не говорю, чтобы ты отменила. Но не сейчас… подожди немного."
+
+    old "Give me time."
+    new "Дай мне время."
+
+    old "Time? What time?"
+    new "Время? Какое время?"
+
+    old "Because I… I'm going to run for your partner too. Give me time to choose… an election period."
+    new "Потому что я… я тоже выдвинусь кандидатом на роль твоего избранника. Дай время выбрать… срок выборов."
+
+    old "Huh… You… do you even know what you're saying?"
+    new "А… Ты… понимаешь, что говоришь?"
+
+    old "Yeah.{#ch14_3_s044}"
+    new "Да."
+
+    old "If after considering it, you still decide to go ahead with the wedding as planned, I won't say anything."
+    new "Если после обдумывания ты всё равно решишь выйти замуж, как и планировалось, я ничего не скажу."
+
+    old "But if you're willing to at least consider me a little…"
+    new "Но если ты готова хоть немного меня рассмотреть…"
+
+    old "…I want you to add me to the list of your marriage candidates."
+    new "…хочу, чтобы ты включила меня в список своих кандидатов в мужья."
+
+    old "…no… could it be{#ch14_3_s048}?"
+    new "…нет… может быть?"
+
+    old "…………{#ch14_3_dots05}"
+    new "…………."
+
+    old "There's no 'no'… and nothing."
+    new "И отказа нет, и ничего нет…"
+
+    old "I guess it's no after all… it's too late now that things have come this far…"
+    new "Всё-таки нет… слишком поздно, раз дело дошло до сих пор…"
+
+    old "Yes, it's late! Too late! Why are you taking this long!?"
+    new "Да, поздно! Слишком поздно! Зачем ты так долго!?"
+
+    old "Yes…?{#ch14_3_s050}"
+    new "Да…?"
+
+    old "I… {i}sniff{/i} I… how long do you think I've been waiting to hear those words!?"
+    new "Я… *всхлип* Я… как давно, по-твоему, я жду услышать эти слова!?"
+
+    old "I've been waiting forever for you to say that…!"
+    new "Я же всё ждала, чтобы ты это сказал…!"
+
+    old "Waiting? You've never once said anything like that!"
+    new "Ждала? А ты ни разу не сказал ничего подобного!"
+
+    old "Figure it out, you idiot… you stupid dog…!"
+    new "Догадайся сам, идиот… глупый пёс…!"
+
+    old "…then, you'll hold off on this wedding, right?"
+    new "…тогда ты повременишь с этой свадьбой, да?"
+
+    old "…Yeah.{#ch14_3_l027}"
+    new "…Угу."
+
+    old "Will you make me one of the candidates?"
+    new "Включишь меня среди кандидатов?"
+
+    old "Yeah…{#ch14_3_l028}"
+    new "Угу…"
+
+    old "Will you choose me?"
+    new "Ты выберешь меня?"
+
+    old "Uh… what!"
+    new "Э-э…!"
+
+    old "What are you trying to make me say in all this confusion!"
+    new "Что ты пытаешься заставить меня сказать под шум и гам!"
+
+    old "So close!"
+    new "Жаль!"
+
+    old "…Come on. Idiot."
+    new "…Ладно. Идиот."
