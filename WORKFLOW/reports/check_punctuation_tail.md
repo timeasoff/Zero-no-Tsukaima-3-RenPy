@@ -2,5 +2,5 @@
 
 total=2
 
-russian dialogs_ch15_4.rpy:11 DOT->QUESTION
-russian dialogs_ch15_4.rpy:35 DOT->EXCLAM
+japanese dialogs_ch16_1.rpy:158 QUESTION->EXCLAM
+japanese dialogs_ch16_1.rpy:350 EXCLAM->QUESTION
