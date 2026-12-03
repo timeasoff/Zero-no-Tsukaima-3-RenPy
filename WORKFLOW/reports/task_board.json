@@ -3011,13 +3011,16 @@
           "target": "15_4",
           "scope": "part",
           "title": "Портировать часть 15_4",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-03 03:49:47",
-          "started": null,
-          "finished": null,
-          "session": null,
+          "started": "2026-12-03 07:40:45",
+          "finished": "2026-12-03 07:40:45",
+          "session": "ses_dc5f2108bffevsE54yHTN76Rg5",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch15/4.md",
+            "WORKFLOW/reports/tasks/T20261203-012548-97b1/S4.result.md"
+          ],
           "manual": ""
         }
       ]
