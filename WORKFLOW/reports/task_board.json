@@ -2962,6 +2962,54 @@
           "note": "",
           "evidence": [],
           "manual": ""
+        },
+        {
+          "id": "S2",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "15_2",
+          "scope": "part",
+          "title": "Портировать часть 15_2",
+          "status": "pending",
+          "created": "2026-12-03 03:49:47",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S3",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "15_3",
+          "scope": "part",
+          "title": "Портировать часть 15_3",
+          "status": "pending",
+          "created": "2026-12-03 03:49:47",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S4",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "15_4",
+          "scope": "part",
+          "title": "Портировать часть 15_4",
+          "status": "pending",
+          "created": "2026-12-03 03:49:47",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
         }
       ]
     }
