@@ -2,16 +2,16 @@
 translate japanese strings:
 
     old "That is… Tabitha and Momon.{#ch15_4_001}"
-    new "（あれは……タバサとモンモンだ）"
+    new "（あれは……タバサとモンモンだ）{#ch15_4_001}"
 
     old "What is it? Momon is making a weird sound and doing a strange dance.{#ch15_4_003}"
-    new "（なんだ？モンモンが奇声を上げて、不思議な踊りを踊っているぞ）"
+    new "（なんだ？モンモンが奇声を上げて、不思議な踊りを踊っているぞ）{#ch15_4_003}"
 
     old "Next to her, Tabitha is just standing. What a strange combination.{#ch15_4_005}"
-    new "（その横でタバサがただ、立っている。なんだか不思議な組み合わせだな）"
+    new "（その横でタバサがただ、立っている。なんだか不思議な組み合わせだな）{#ch15_4_005}"
 
     old "She really is standing perfectly still.{#ch15_4_017}"
-    new "（実際、直立不動でじっとしている）"
+    new "（実際、直立不動でじっとしている）{#ch15_4_017}"
 
     old "Is there such a convenient thing?{#ch15_4_021}"
-    new "（そんな便利なものがあるのか？）"
+    new "（そんな便利なものがあるのか？）{#ch15_4_021}"

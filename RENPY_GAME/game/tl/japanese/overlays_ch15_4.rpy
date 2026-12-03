@@ -2,4 +2,4 @@
 translate japanese strings:
 
     old "Find the Dragon!{#ch15_4_title}"
-    new "『ドラゴンを探すの！』"
+    new "『ドラゴンを探すの！』{#ch15_4_title}"

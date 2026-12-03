@@ -2,10 +2,10 @@
 translate japanese strings:
 
     old "Who cares about mosquitoes?{#ch15_4_010}"
-    new "蚊なんてどうでもいいだろ？"
+    new "蚊なんてどうでもいいだろ？{#ch15_4_010}"
 
     old "Tabitha isn't bothered at all{#ch15_4_011}"
-    new "タバサはまったく嫌がってないぞ"
+    new "タバサはまったく嫌がってないぞ{#ch15_4_011}"
 
     old "Yeah, mosquitoes really are annoying, aren't they{#ch15_4_012}"
-    new "確かに蚊は嫌だよな"
+    new "確かに蚊は嫌だよな{#ch15_4_012}"

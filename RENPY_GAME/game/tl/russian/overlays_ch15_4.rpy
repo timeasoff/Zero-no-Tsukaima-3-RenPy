@@ -2,4 +2,4 @@
 translate russian strings:
 
     old "Find the Dragon!{#ch15_4_title}"
-    new "Найдём дракона!"
+    new "Найдём дракона!{#ch15_4_title}"
