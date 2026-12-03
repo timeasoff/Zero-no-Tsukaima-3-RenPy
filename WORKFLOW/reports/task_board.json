@@ -2992,13 +2992,16 @@
           "target": "15_3",
           "scope": "part",
           "title": "Портировать часть 15_3",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-03 03:49:47",
-          "started": null,
-          "finished": null,
-          "session": null,
+          "started": "2026-12-03 06:58:10",
+          "finished": "2026-12-03 06:58:10",
+          "session": "ses_dc628d0bdffeSwq2eq1Y4zLYdH",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch15/3.md",
+            "WORKFLOW/reports/tasks/T20261203-012548-97b1/S3.result.md"
+          ],
           "manual": ""
         },
         {

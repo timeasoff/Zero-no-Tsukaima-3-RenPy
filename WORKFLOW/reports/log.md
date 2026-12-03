@@ -3250,3 +3250,45 @@ JA канон (readable + events_full); JA не правился. `python TOOLS/
 ### RECORD
 
 report `WORKFLOW/reports/ch15/2.md`, `S2.result.md`, this entry. `reports/translation_plan.md` updated. no `git commit`. no deletions. JA not edited.
+
+---
+
+## `T20261203-012548-97b1` S3 — часть 15_3 (scenes 0183–0188, 135 голосов) — `script-ch15_3.rpy`
+
+### DETECT / COMPARE
+Чтение JA `SOURCE/decoded_resourses/text/chapters/chapter_15_scenes0177-0189.txt` (scene-0183…0188 only) + `events_full/chapter_15_scenes0177-0189.txt` + `chapter_15_bk6a.txt` (`tundere`, `like`, `move`, clamp) + `chapter_stats.json` `"15"`. Контекст `WORKFLOW/reports/tasks/prompts/T20261203-012548-97b1_ch15_notes.md`. Эталоны `script-ch15_1`, `script-ch15_2`. Профиль + `TRANSLATION/{dictionary.md,addresses.md,PROMTS.md}`. Спор по аргументам → `events_full`.
+
+### CLASSIFICATION / DISPOSITION
+- `label ch15_3`, `scene0183..scene0188_ch15_3`, `jump ch15_4`; `【選択肑】→menu→*sel1_*+*sel_join`; `→ next scene N`=`goto *sel_join`/scene order/not boundary. → **OK / ACCEPTABLE ADAPTATION**.
+- `→ next scene 184/185/186/187/188/189`. `scene-0183→184→185→186→187→188→189`. `scene-0186→187`, `scene-0187→188`, `scene-0188→189→jump ch15_4`. → **OK / ACCEPTABLE ADAPTATION**.
+- `scene-0185` events_full `SET bookdone`, no `GOTO`; `→ next scene 186`. → **PROVISIONAL**. `scene-0186/0188` `MAPDEST move` not `→ next scene 187/189`. → **PROVISIONAL**. readable↔events_full (`bgm23`/`bgmb23`, `？？？`, `‥`/`……`, `talk` counts). → **RECONCILE** (events_full wins; JA not edited).
+- `【移動】moveinit/move` not ported; `【移動】森→scene186/187/188`→`scene0186_ch15_3`/`scene0187_ch15_3`/`scene0188_ch15_3`; `【移動】森→scene189→scene0189_ch15_4`→S4. → **PRESERVED — FUNCTIONAL / PROVISIONAL**.
+- `【好感度】riz+/-?→louise±10`, `tef+/-?→tiffania±10`, `syl+/-?→sylphid±10`, `tundere±N→tndl(±N)`, clamp inside `update_sympathy`. → **OK**; `tef→tiffania` **PROVISIONAL**; `syl→sylphid` **PROVISIONAL**.
+- `tiffania`/`sylphid` not in `sympathy_characters` (`sympathy.rpy`); no-op `update_sympathy`; `sympathy.*` not edited. → **PROVISIONAL / ???**.
+- `[TITLE 『ドラゴンを探すの！』]`→ONE `call overlay_screen("宿","Find the Dragon!{#ch15_3_title}") from _call_overlay_screen_161`. `Find the Dragon!`→`Найдём дракона!`. **PROVISIONAL**. K=161. `overlays`. → **OK / PROVISIONAL**.
+- BGM symbolic `bgm18`,`bgm25`,`bgm23`,`bgm04`,`bgmb12`,`bgmb13`; `[BGM stop]→stop music`; `t{K-1}` NOT applied; no `K`. → **PROVISIONAL**.
+- BG/CG symbolic `宿 夜`,`街道 夜`,`ジャングル 夜`,`ジャングル 昼`,`stage`,`ev47`,`ev47a`,`flblack`,`黒`; `[BG stage image=stage]→fade_fx("stage")`; `ev47→ev47a→ev47a`; `id(K)` not invented. → **PROVISIONAL**. `image map named=0`.
+- `[VIBRATE vibrate(2)]→shake_fx()`. `[SE se stop=true]→stop sound`. `[SE seb36/seb19/seb20]→play sound sebX` NOT ported **PROVISIONAL/???**. `[SPRITE hide]` omitted; `allchar→show_sprites(None)`. `[LAYER blackbase]→flblack`. `[LAYER white]→flash_fx`. `[SPRITE dir/level/x/y]` not copied. → **PRESERVED — FUNCTIONAL / PROVISIONAL**.
+- `MOVIE`,`COFFEE`,`item`,`battle*`,`moveinit`,`move`,`waitAction`,`waitSEStop`,`waitLoad`,`sync`,`create`,`setZoom`,`setRotate`,`setAffineOrigin`,`swapLayers`,`screenShow`,`msgon/msgoff`,`beginSkip/endSkip`,`begintrans/endtrans`,`SAVEPOINT`,`RESET`,`bookdone`,`[WAIT]`,`[TRANS]` not ported. → **PRESERVED — FUNCTIONAL**.
+- speakers `s,l,m,t,tf,il,th`; `？？？`.`イルククゥ`/`disp=？？？→il`; `null→th`; no new speaker; `unk` not used; `characters.rpy`/`tl/*/characters.rpy` not edited. → **OK**.
+- `【選択肑】` not voiced; `PROMTS`; `と言う/話しかける`. no `1`... 
+- `【選択肢】`/`menu`/`*sel1_*`/`*sel_join`. → **OK**.
+- non-voiced `‥‥‥‥。`,`‥‥‥‥‥‥。`,`………。`,`（…）`,`null ・…`,`‥‥‥‥。`. → **PRESERVED — JA**. `‥`/`……→…`, `......→…`. JA `new` verbatim. thoughts `th`.
+- `names` `dictionary.md`: `Сайто`,`Луиза`,`Монморанси`,`Табита`,`Тиффания`,`Ирукуку`,`Сильфида`,`Южная Гота`,`дракон`,`командир`,`Её Величество`,`подавляющий отряд`,`Тефа`. `addresses.md`. `-сан`. **not written** `dictionary.md`. → **OK**. 
+- `【選択肑】` `scene-0186 討伐隊に任命されたかったな` `サイト`. + voiced `サイト`. → **PRESERVED — JA**. `I'm just following Her Majesty's orders!`.`わたしは陛下の命令に従うだけよ！`.`*sel1_2`. noted. 
+- `tndl`. `tundere`. `tundere 80`. not `tundere 80`. 
+
+### EDIT / RECHECK
+- `script-ch15_3.rpy`; `tl/japanese/{dialogs,thoughts,choices,overlays}.rpy`; `tl/russian/{...}`; `voice_id_map.csv` +135; `WORKFLOW/reports/ch15/3.md`. 
+- `old`==scene; unique `{#ch15_3_NNN}`; `old`+`new`; `tl` `translate japanese/russian strings`. `fix_en_ellipsis`. 
+- `audio_converter convert --apply`→OK; `audio_converter check`→**RESULT: OK**; `check_project`→**RESULT: OK** errors=0 warnings=45(baseline). 
+- `check_renpy_syntax`/`check_tl_pair_integrity`/`check_old_sync`/`check_language_bucket`/`check_untranslated_filtered`/`check_typography ru|en|ja`/`check_thought_format`/`check_duplicate_translations`/`check_thought_pairing`/`check_ellipsis_consistency`/`check_punctuation_tail`/`fix_leaked_voice_markers`/`fix_new_edge_spaces`/`fix_wrapper_quotes`/`omission_precheck`. 
+- `stv_decode` `.STV→wav` +115; `.ogg` ch15.3 +135. `no_audio=0 unmapped=0`. 
+
+### PROVISIONAL (this part; not written to `dictionary.md`)
+`Find the Dragon!`,`K=161`,`scene-0185 no GOTO`,`scene-0186/0188 MAPDEST`,`scene018X_ch15_3`,`ch15_4` stub,`tef→tiffania`,`syl→sylphid`,`tiffania`/`sylphid` not in `sympathy_characters`,`tndl`,BGM symbolic,`t{K-1}` not applied,BG/CG symbolic,`ev47/ev47a`,`宿 夜`,`街道 夜`,`ジャングル 夜`,`ジャングル 昼`,`stage`,`flblack`,sprite tags,`SE seb*` not ported,`unk`,`（…）`. `???`: `seb36/seb19/seb20`,`scene-0185 bookdone`,`scene-0186/0188 MAPDEST`,`tiffania`/`sylphid`,`scene-0182 → next scene 184`(part15_2). `transcriptions_ja_ru.csv` absent. `Ren'Py SDK compile` not run. 
+
+### RECORD
+report `WORKFLOW/reports/ch15/3.md`, `S3.result.md`, this entry. no `git commit`. no deletions. JA not edited. JA-`new` verbatim. `dictionary.md`/`addresses.md`/`PROMTS.md`/`characters.rpy`/`sympathy.*`/`common.rpy`/`task_board.json` not edited. `tl/*/common.rpy` read-only. `scratch .tmp`. 
+
+NOTE(correcting own appended lines): read 【選択肢】 (not 【選択肑】); 【選択肢】 texts ARE translatable (tl/choices) and NOT voiced; no stray numbers. scene-0186 討伐隊に任命されたかったな is *sel1_3+voiced s, わたしは陛下の命令に従うだけよ！ is *sel1_2.

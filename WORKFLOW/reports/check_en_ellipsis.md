@@ -1,3 +1,3 @@
 # EN ellipsis replacement
 
-lines=1 unique=1 tl_old=2 qa=0
+lines=59 unique=59 tl_old=118 qa=0
