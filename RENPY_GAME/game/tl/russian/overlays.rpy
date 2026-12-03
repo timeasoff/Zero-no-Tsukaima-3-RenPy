@@ -458,3 +458,7 @@ translate russian strings:
 translate russian strings:
     old "Find the Dragon!{#ch15_1_title}"
     new "Найдём дракона!{#ch15_1_title}"
+
+translate russian strings:
+    old "Find the Dragon!{#ch15_2_title}"
+    new "Найдём дракона!"

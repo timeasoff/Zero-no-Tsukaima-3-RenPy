@@ -14408,3 +14408,391 @@ translate russian strings:
 
     old "…{#ch15_1_dup8}"
     new "…"
+
+translate russian strings:
+    old "……Welcome home."
+    new "……С возвращением."
+
+    old "Huh. Everyone's already back?"
+    new "А? Все уже вернулись?"
+
+    old "Is Louise not in the bathroom, by any chance?"
+    new "А не в ванной ли Луиза, часом?"
+
+    old "No, she isn't. Isn't she still out looking for a dragon?"
+    new "Нет, не в ванной. Она всё ещё ищет дракона, разве нет?"
+
+    old "Honestly, how long will you make me wait? That's ten refills of tea already."
+    new "Честно говоря, долго ли ты заставишь меня ждать? Это уже десятое пополнение чаю."
+
+    old "Ten refills…? You're coming back too soon."
+    new "Десятое пополнение…? Ты возвращаешься слишком рано."
+
+    old "That's fine. There's no dragon anyway, so no point in looking seriously."
+    new "Ничего. Дракона всё равно нет, так что незачем искать всерьёз."
+
+    old "Momon, that's no good. At least pretend to be looking properly."
+    new "Монмон, так нельзя. Хотя бы притворись, что ищешь как следует."
+
+    old "Heh… so you're pretending."
+    new "Хм… значит, притворяешься."
+
+    old "Yeah, that's right… L-Louise!?"
+    new "Да, вот именно… Л-Луиза!?"
+
+    old "From the looks of it, nobody's found a dragon."
+    new "Судя по виду, никто не нашёл дракона."
+
+    old "Well, with that attitude, you'll never find it even if you look…"
+    new "Вот с таким настроем ты никогда не найдёшь, даже если будешь искать…"
+
+    old "No, everyone's looking with all their might. 'Pretending to look' is just a light joke. A Tristain joke."
+    new "Нет, все ищут изо всех сил. «Притворяться, что ищешь» — это просто лёгкая шутка. Тристейнская шутка."
+
+    old "I'm not looking with all my might."
+    new "Я не ищу изо всех сил."
+
+    old "H-Hey! Don't say true things!"
+    new "Эй! Не говори правду!"
+
+    old "Heh… truly."
+    new "Хм… значит, правда."
+
+    old "Ah, ahahahahahahahaha!"
+    new "Ах, ахахахахахахаха!"
+
+    old "…{#ch15_2_dup1}"
+    new "…"
+
+    old "Ah, ahaha…"
+    new "А, ахаха…"
+
+    old "Um… Louise?"
+    new "Эм… Луиза?"
+
+    old "I admit that finding a dragon in the mountains is harder than I thought…"
+    new "Признаю, что найти дракона в горах сложнее, чем я думала…"
+
+    old "But… but! Put some spirit into it and look properly!"
+    new "Но… но! Соберись и ищи как следует!"
+
+    old "It's not like I'm the only one really looking…!"
+    new "Да я не единственная, кто ищет по-настоящему…!"
+
+    old "Like that, even what's possible becomes impossible! Dummy!"
+    new "Так нельзя — и возможное станет невозможным! Дура!"
+
+    old "…{#ch15_2_dup2}"
+    new "…"
+
+    old "Um… sorry. I'll do it properly tomorrow."
+    new "Эм… прости. Завтра я сделаю всё как надо."
+
+    old "I-I was wrong too."
+    new "И я виновата."
+
+    old "Louise-san, I'll try even harder. So please don't cry."
+    new "Луиза-сан, я буду стараться ещё сильнее. Так что не плачь."
+
+    old "I-I'm not crying or anything! But, if you understood, that's fine."
+    new "Я-я не плачу! Но, раз ты меня понял, и хорошо."
+
+    old "Well then… let's hurry back to the inn to prepare for tomorrow."
+    new "Что ж… давайте поспешим назад в таверну, чтобы подготовиться к завтрашнему дню."
+
+    old "…{#ch15_2_dup3}"
+    new "…"
+
+    old "Louise, can I ask you one thing, is that okay?"
+    new "Луиза, можно я спрошу одно, это нормально?"
+
+    old "If it's a boring story, I won't answer anything."
+    new "Если это скучная история, я ничего не отвечу."
+
+    old "Does Louise hate dragons?"
+    new "Луиза ненавидит драконов?"
+
+    old "…Huh?{#ch15_2_huh}"
+    new "…А?"
+
+    old "Sure, the mission is important, but the village's damage is just one livestock animal, right?"
+    new "Конечно, задание важно, но ущерб для деревни — одно животное, верно?"
+
+    old "…{#ch15_2_dup4}"
+    new "…"
+
+    old "You're unusually eager about the mission, so maybe there's another reason. I just thought that…"
+    new "Ты необычно усердна в задании, так что, может, есть другая причина. Мне просто так показалось…"
+
+    old "I see…{#ch15_2_isee}"
+    new "Понимаю…"
+
+    old "I didn't say it because I thought it would lower morale…"
+    new "Я не сказала, потому что думала, что это снизит боевой дух…"
+
+    old "I want to meet a dragon."
+    new "Я хочу встретить дракона."
+
+    old "You want to meet a dragon? I can't quite see where this is going…"
+    new "Ты хочешь встретить дракона? Я что-то не вижу, к чему это…"
+
+    old "That's…{#ch15_2_thats}"
+    new "Это…"
+
+    old "Explain it so I can understand."
+    new "Объясни так, чтобы я понял."
+
+    old "I can't understand without hearing it from the start… can I say."
+    new "Не пойму, если не расскажешь с самого начала… наверное."
+
+    old "Then tell me from the start."
+    new "Тогда расскажи с самого начала."
+
+    old "…{#ch15_2_dup5}"
+    new "…"
+
+    old "To be honest, it's not really something I'm good at rambling about… but no helping it."
+    new "Честно говоря, это не то, что мне охотно поливается… но делать нечего."
+
+    old "The start of the story is my father. My father was a famous knight."
+    new "История начинается с моего отца. Мой отец был знаменитым рыцарем."
+
+    old "At the time, he was on a mission to defeat a certain dragon alone."
+    new "В то время он был на задании — в одиночку победить одного дракона."
+
+    old "Father had cornered the dragon deep in an underground labyrinth, but at that moment, the dragon said."
+    new "Отец загнал дракона в глубину подземного лабиринта, но в тот миг дракон сказал."
+
+    old "'As a reward for coming this far, I'll give you half the world,' or so…"
+    new "«В награду за то, что ты дошёл досюда, я отдам тебе полмира», что-то вроде…"
+
+    old "Then, using magic, he stole away the power of my father, who had been a top-class knight."
+    new "Тут же, с помощью магии, он похитил силу моего отца, который был рыцарем высшего класса."
+
+    old "I don't know what kind of magic it was, but my father's swordsmanship fell terribly, and it seems he couldn't even match a new recruit."
+    new "Не знаю, что это была за магия, но у отца резко упало мастерство владения мечом, и, похоже, он перестал справляться даже с новичками."
+
+    old "It seems his talent itself disappeared; no matter how much he trained, he couldn't get stronger."
+    new "Похоже, сам талант исчез; как ни тренируйся, не станешь сильнее."
+
+    old "Left with no choice, my father quit being a knight…"
+    new "Тогда отец бросил рыцарское дело…"
+
+    old "…{#ch15_2_dup6}"
+    new "…"
+
+    old "My mother had already died of illness, so my father and I lived quietly together in our hometown village."
+    new "Мать к тому времени уже умерла от болезни, и мы с отцом тихо жили вместе в родной деревне."
+
+    old "Then, some years later, just before my father was about to die of an epidemic, he told me this…"
+    new "А спустя несколько лет, прямо перед тем как отца свалила эпидемия, он рассказал мне об этом…"
+
+    old "He said, 'I really did get half the world,' or so."
+    new "Он сказал: «Полмира я и правда получил», что-то вроде."
+
+    old "What do you mean? Did the dragon give him territory or something?"
+    new "Что это значит? Дракон ведь не дал ему земли или что-то в этом роде?"
+
+    old "No. A matter of the heart. For my father, my existence is half the world."
+    new "Нет. Дело в сердце. Для моего отца я — полмира."
+
+    old "Because his power was stolen and he quit being a knight, he was able to spend precious time with me and noticed that…"
+    new "Поскольку его силу похитили и он бросил рыцарское дело, он смог провести со мной драгоценное время и понял это…"
+
+    old "He said, 'Now I'm grateful to the dragon,' or… and went to my mother."
+    new "Он сказал: «Теперь я благодарен дракону», и… отправился к моей матери."
+
+    old "I also think that being able to spend time with my father is thanks to the dragon. I'm grateful."
+    new "Я тоже думаю, что возможность провести время с отцом — заслуга дракона. Я благодарна."
+
+    old "So I'll do the mission properly as a mission, but I want to meet a dragon."
+    new "Так что я буду исполнять задание как положено, но хочу встретить дракона."
+
+    old "And once I find a dragon, I intend to let it escape from this mountain. I'd like to report that it fled to another land."
+    new "А когда найду дракона, хочу выпустить его с этой горы. В отчёте напишу, что он улетел в другие земли."
+
+    old "…I see. You feel like Louise owes something to a dragon?"
+    new "…Понимаю. Ты считаешь, что Луиза кому-то обязана дракону?"
+
+    old "But the dragon that took refuge in this mountain is different from that labyrinth dragon back then, right?"
+    new "Но дракон, скрывшийся в этой горе, — не тот дракон из лабиринта тогда, верно?"
+
+    old "I know, but if I keep saying things like that, I can't do anything."
+    new "Я знаю, но если продолжать так говорить, я ничего не смогу сделать."
+
+    old "Maybe it's a child of that dragon…"
+    new "А вдруг это дитя того дракона…"
+
+    old "Anyway, I've decided to do what I can once I meet a dragon."
+    new "Короче, я решила сделать всё, что смогу, когда встречу дракона."
+
+    old "I see. There's a good side, isn't there?"
+    new "Понимаю. Ведь есть и хорошая сторона, не правда ли?"
+
+    old "Th-Is that so?"
+    new "Э-э, правда?"
+
+    old "Yeah, I think wanting to pay back a debt or gratitude is good."
+    new "Да, я думаю, хорошо желать отплатить долг или благодарность."
+
+    old "But… your father's story is a bit absurd."
+    new "Но… история твоего отца немного абсурдна."
+
+    old "Is there really magic that makes someone lose their swordsmanship?{#ch15_2_magic1}"
+    new "Правда ли есть магия, что лишает человека мастерства владения мечом?"
+
+    old "…{#ch15_2_dup7}"
+    new "…"
+
+    old "Is that story true?{#ch15_2_story2}"
+    new "Это правда, что история правдива?"
+
+    old "What do you mean!?"
+    new "Что ты имеешь в виду!?"
+
+    old "Is there really magic that makes someone lose their swordsmanship?{#ch15_2_magic2}"
+    new "Правда ли есть магия, что лишает человека мастерства владения мечом?"
+
+    old "…{#ch15_2_dup8}"
+    new "…"
+
+    old "The dragon just took your father's power, didn't it? I can't believe he'd go that far."
+    new "Дракон просто похитил силу твоего отца, разве нет? Не верю, что он зашёл так далеко."
+
+    old "Wha…"
+    new "Что…"
+
+    old "And is there really magic that makes someone lose their swordsmanship?"
+    new "А правда ли есть магия, что лишает человека мастерства владения мечом?"
+
+    old "…{#ch15_2_dup9}"
+    new "…"
+
+    old "Hmph! I knew you wouldn't understand!"
+    new "Хм! Я же знала, что ты меня не поймёшь!"
+
+    old "Wait, Louise. Irukukuu understands. It's a good story."
+    new "Подожди, Луиза. Ирукуку понимает. Хорошая история."
+
+    old "Irukukuu? Were you listening?"
+    new "Ирукуку? Ты слушала?"
+
+    old "Irukukuu… almost wanted to cry. It's that good a story."
+    new "Ирукуку… чуть не заплакала. История так хороша."
+
+    old "Huh? You understand?"
+    new "А? Ты понимаешь?"
+
+    old "Surely, the dragon wanted Louise's father to return to Louise. To be happy."
+    new "Должно быть, дракон хотел, чтобы отец Луизы вернулся к Луизе. Был счастлив."
+
+    old "That's right. That's right. Thank you for understanding, Irukukuu."
+    new "Именно так. Именно так. Спасибо, что понимаешь, Ирукуку."
+
+    old "People with a base heart can't understand a dragon's noble feelings."
+    new "Люди с низменной душой не поймут возвышенных чувств дракона."
+
+    old "That's right. Saito is a person with a base heart!"
+    new "Именно так. Сайто — человек с низменной душой!"
+
+    old "Ah, is that so, is that so."
+    new "А, вот как, вот как."
+
+    old "Well…{#ch15_2_well}"
+    new "Ну…"
+
+    old "Once Louise has calmed down, we'll start the 'secret strategy meeting' as planned."
+    new "Когда Луиза успокоится, начинаем «секретное стратегическое совещание» по плану."
+
+    old "Mumble mumble…"
+    new "Мурлык…"
+
+    old "I'm not sleeping."
+    new "Я не сплю."
+
+    old "K-Kya, Onee-sama, that hurts!"
+    new "К-кя, старшая сестра, больно!"
+
+    old "Irukukuu, Louise will wake up, so be quiet."
+    new "Ирукуку, Луиза проснётся, тише."
+
+    old "Hmm…"
+    new "Хм…"
+
+    old "Anyway, one thing is clear from Louise's story."
+    new "Короче, из истории Луизы ясно одно."
+
+    old "It seems Louise's goal is to find a dragon and let it escape from this land."
+    new "Похоже, цель Луизы — найти дракона и выпустить его с этих земель."
+
+    old "But there's no dragon in this mountain."
+    new "Но в этой горе нет дракона."
+
+    old "Is that true?"
+    new "Это правда?"
+
+    old "I checked just in case, but there were no dragon tracks or claw marks."
+    new "Я проверила на всякий случай, но ни следов дракона, ни следов когтей не было."
+
+    old "Right. There's no way a dragon is in an ordinary mountain like this."
+    new "Точно. Дракону не быть в такой обычной горе."
+
+    old "Wouldn't it be enough to just bring a dragon?"
+    new "Разве недостаточно просто привести дракона?"
+
+    old "From where?"
+    new "Откуда?"
+
+    old "That… I don't know, but."
+    new "Это… я не знаю, но."
+
+    old "Wouldn't it be enough to prepare 'something' that looks like a dragon?"
+    new "Разве недостаточно приготовить «что-то», что похоже на дракона?"
+
+    old "What do you mean, 'something' that looks like a dragon?"
+    new "Что ты имеешь в виду, «что-то» похожее на дракона?"
+
+    old "Isn't that what we'll figure out now?"
+    new "Разве это не то, что мы сейчас и решим?"
+
+    old "Wouldn't it be enough to lie to Louise? 'Found a dragon flying off from this mountain,' or something."
+    new "Разве недостаточно солгать Луизе? «Нашёл дракона, что улетает с этой горы», или что-то вроде."
+
+    old "Surely, Louise won't be convinced unless she sees it with her own eyes."
+    new "Наверное, Луиза не убедится, если не увидит своими глазами."
+
+    old "I guess that's true…"
+    new "Похоже, ты прав…"
+
+    old "Ko-hon!"
+    new "Кхм!"
+
+    old "What's with you, suddenly? Clearing your throat on purpose."
+    new "Что с тобой вдруг? Почему ты нарочно прочищаешь горло?"
+
+    old "If you have no good idea, Irukukuu will lend a hand!"
+    new "Если нет хорошей идеи, Ирукуку придётся приложить усилия!"
+
+    old "Lend a hand? Where are you going in the middle of the night?"
+    new "Приложить усилия? Куда ты идёшь среди ночи?"
+
+    old "To answer Louise's feelings toward a dragon!"
+    new "Ответить на чувства Луизы к дракону!"
+
+    old "H-Hey!"
+    new "Эй!"
+
+    old "You can trust Irukukuu."
+    new "Тебе можно доверять, Ирукуку."
+
+    old "…Well, if Tabitha says so."
+    new "…Что ж, раз так говорит Табита."
+
+    old "Then, expecting Irukukuu to do something, shall we each wait in our own rooms?"
+    new "Тогда, рассчитывая, что Ирукуку что-нибудь сделает, будем ждать в своих комнатах?"
+
+    old "I-Is that okay?"
+    new "Э-э, это нормально?"
+
+    old "Irukukuu will do her best!! Kyui kyui."
+    new "Ирукуку будет стараться!! Кьюи-кьюи."

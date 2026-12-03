@@ -845,3 +845,22 @@ translate japanese strings:
 
     old "Forest"
     new "森"
+
+translate japanese strings:
+    old "There's a good side, isn't there?"
+    new "いいところがあるじゃないか"
+
+    old "Is that story true?{#ch15_2_story1}"
+    new "その話は本当なのか？"
+
+    old "The dragon just took your father's power, didn't it?"
+    new "ドラゴンは父親の力を奪っただけだろ？"
+
+    old "Just bring a dragon."
+    new "ドラゴンを連れてくる"
+
+    old "Prepare something that looks like a dragon."
+    new "ドラゴンに見える何かを用意する"
+
+    old "Lie to Louise."
+    new "ルイズに嘘をつく"

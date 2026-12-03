@@ -2856,3 +2856,58 @@ translate japanese strings:
 
     old "Now then, where should I go…"
     new "（さて、俺はどこに行こうかな……）"
+
+translate japanese strings:
+    old "No, not everyone… or maybe they are…"
+    new "（いや、みんな……　じゃないか……）"
+
+    old "Tabitha and Irukukuu are over there eating…"
+    new "（タバサと、イルククゥは、　向こうでご飯を食べてる……）"
+
+    old "Tabitha's eating honeysuckle. Irukukuu is eating meat…"
+    new "（タバサはハシバミ草。　イルククゥはお肉……）"
+
+    old "But there's no sign of Louise. Has she not come back from the mountain yet…?"
+    new "（でも、ルイズの姿がないぞ。　まだ山から戻ってないのか……？）"
+
+    old "Has she not come back because she's still looking for a dragon? I'm a little worried…"
+    new "（ドラゴンを探したまま戻ってないのか。　少し心配だな……）"
+
+    old "Well, I'm more worried she ran into some bad person than into a dragon…"
+    new "（まあ、ドラゴンじゃなくて、悪い人間に　出くわしていないかが心配なんだけど……）"
+
+    old "Damn it! I totally slipped up!"
+    new "（し、しまった！　完全に口が滑った！）"
+
+    old "I'll get away with it by laughing!"
+    new "（笑って誤魔化しちまえ！）"
+
+    old "Huh? It looks like she's about to cry"
+    new "（あ、あれ？　泣きそうな顔をしてるぞ）"
+
+    old "When you say that with that face, it feels like I did something really bad"
+    new "（そんな顔して言われると、　なんかすごい悪いことしたみたいだ）"
+
+    old "Momon seems to feel guilty, watching Louise get angry while half-crying"
+    new "（モンモンも半泣きしながら怒るルイズを見て　罪悪感を覚えたみたいだ）"
+
+    old "Since leaving the dining hall, Louise hasn't said a word. That's not a good sign. For now, should I say something…?"
+    new "（食堂を出てからルイズは何も話さない。　これはあまりよくない傾向だな。　とりあえず、声でもかけておくか……）"
+
+    old "Her words are harsh. She's still angry, it seems."
+    new "（言葉がキツイ。　まだ、怒ってるみたいだ）"
+
+    old "Maybe your dad's arm just dulled for some reason, and he blamed it on the dragon?"
+    new "（お父さんが何かのキッカケで、　腕が鈍ったのを、ドラゴンのせいに　しただけじゃないのか？）"
+
+    old "It seems a bond of trust has formed between Louise and Irukukuu…"
+    new "（ルイズとイルククゥの間に　信頼関係が結ばれたみたいだ……）"
+
+    old "So Tabitha really was looking for a dragon…"
+    new "（タバサはちゃんと　ドラゴン探しをしてたんだな……）"
+
+    old "I know it's not in the mountain, but unless we do something about the dragon, the story won't end…"
+    new "（山にいないのはわかったけど、　ドラゴンをどうにかしないと、　物語は終わらないよな……）"
+
+    old "What should we do…?"
+    new "（どうするべきか……）"

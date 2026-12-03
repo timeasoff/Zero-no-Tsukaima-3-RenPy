@@ -14408,3 +14408,391 @@ translate japanese strings:
 
     old "…{#ch15_1_dup8}"
     new "‥‥‥‥。"
+
+translate japanese strings:
+    old "……Welcome home."
+    new "……お帰りなさい。"
+
+    old "Huh. Everyone's already back?"
+    new "なんだ。みんな帰ってたのか？"
+
+    old "Is Louise not in the bathroom, by any chance?"
+    new "ルイズはお手洗いじゃないよな？"
+
+    old "No, she isn't. Isn't she still out looking for a dragon?"
+    new "違うわよ。まだ、ドラゴンを探してるんじゃない？"
+
+    old "Honestly, how long will you make me wait? That's ten refills of tea already."
+    new "まったく、いつまで待たせるのかしら。お茶のおかわり十杯目よ。"
+
+    old "Ten refills…? You're coming back too soon."
+    new "十杯目って……。戻ってくるの、早すぎだろ。"
+
+    old "That's fine. There's no dragon anyway, so no point in looking seriously."
+    new "いいのよ。ドラゴンなんていないんだから、本気になって探しても仕方ないじゃない。"
+
+    old "Momon, that's no good. At least pretend to be looking properly."
+    new "モンモン駄目だろ。探しているふりくらいちゃんとしろよ。"
+
+    old "Heh… so you're pretending."
+    new "へぇ……ふりなんだ。"
+
+    old "Yeah, that's right… L-Louise!?"
+    new "そりゃ、そう……、ル、ルイズ！？"
+
+    old "From the looks of it, nobody's found a dragon."
+    new "その様子だと、誰もドラゴンは見つけてないようね。"
+
+    old "Well, with that attitude, you'll never find it even if you look…"
+    new "まあ、そんな心構えじゃ、探してても見つかるわけないけど……。"
+
+    old "No, everyone's looking with all their might. 'Pretending to look' is just a light joke. A Tristain joke."
+    new "いや、みんな全力で探したって。探しているふりってのは、これは軽い冗談だよ。トリステインジョーク。"
+
+    old "I'm not looking with all my might."
+    new "わたしは全力では探してないわよ。"
+
+    old "H-Hey! Don't say true things!"
+    new "お、おい！本当のことを言うな。"
+
+    old "Heh… truly."
+    new "へぇ……本当のことね。"
+
+    old "Ah, ahahahahahahahaha!"
+    new "あ、あはははははははははははっ！"
+
+    old "…{#ch15_2_dup1}"
+    new "‥‥‥‥。"
+
+    old "Ah, ahaha…"
+    new "あ、あはは……。"
+
+    old "Um… Louise?"
+    new "あ、あの……ルイズ？"
+
+    old "I admit that finding a dragon in the mountains is harder than I thought…"
+    new "山の中でドラゴンを探すのは、思ったより大変なのは認める……。"
+
+    old "But… but! Put some spirit into it and look properly!"
+    new "でも……でも！根性入れて探しなさいよっ！"
+
+    old "It's not like I'm the only one really looking…!"
+    new "本気になって探してるのはわたしだけなんて……！"
+
+    old "Like that, even what's possible becomes impossible! Dummy!"
+    new "そんなんじゃ、可能なことも不可能になっちゃうわよ！バカバカぁ！"
+
+    old "…{#ch15_2_dup2}"
+    new "‥‥‥‥。"
+
+    old "Um… sorry. I'll do it properly tomorrow."
+    new "その……すまなかった。明日はちゃんとやるから。"
+
+    old "I-I was wrong too."
+    new "わ、わたしも悪かったわよ。"
+
+    old "Louise-san, I'll try even harder. So please don't cry."
+    new "ルイズさん、わたしもっと頑張ります。だから、泣かないで。"
+
+    old "I-I'm not crying or anything! But, if you understood, that's fine."
+    new "な、泣いてなんかないわよ！で、でも、わかってくれたならいいわ。"
+
+    old "Well then… let's hurry back to the inn to prepare for tomorrow."
+    new "それじゃ……、明日に備えて早く宿に戻りましょう。"
+
+    old "…{#ch15_2_dup3}"
+    new "‥‥‥‥。"
+
+    old "Louise, can I ask you one thing, is that okay?"
+    new "ルイズ、一つ訊きたいんだけど、いいか？"
+
+    old "If it's a boring story, I won't answer anything."
+    new "……つまらない話なら何も答えないわよ。"
+
+    old "Does Louise hate dragons?"
+    new "ルイズは、ドラゴンが嫌いか？"
+
+    old "…Huh?{#ch15_2_huh}"
+    new "……は？"
+
+    old "Sure, the mission is important, but the village's damage is just one livestock animal, right?"
+    new "確かに任務は大切だけど、村の被害は、家畜一頭だろ？"
+
+    old "…{#ch15_2_dup4}"
+    new "‥‥‥‥。"
+
+    old "You're unusually eager about the mission, so maybe there's another reason. I just thought that…"
+    new "任務にしてはやけに熱心だし、もしかしたら、別の理由があるのかなぁって。そう思っただけなんだけど……。"
+
+    old "I see…{#ch15_2_isee}"
+    new "そう……。"
+
+    old "I didn't say it because I thought it would lower morale…"
+    new "こんなこと言ったら士気が下がると思って言わなかったけど……。"
+
+    old "I want to meet a dragon."
+    new "わたしはドラゴンに会いたいの。"
+
+    old "You want to meet a dragon? I can't quite see where this is going…"
+    new "ドラゴンに会いたい？なんか話が見えてこないんだけど……。"
+
+    old "That's…{#ch15_2_thats}"
+    new "それは……。"
+
+    old "Explain it so I can understand."
+    new "わかるように説明してくれよ。"
+
+    old "I can't understand without hearing it from the start… can I say."
+    new "一から話さないとわからない……かしらね。"
+
+    old "Then tell me from the start."
+    new "じゃあ、一から話してくれ。"
+
+    old "…{#ch15_2_dup5}"
+    new "‥‥‥‥。"
+
+    old "To be honest, it's not really something I'm good at rambling about… but no helping it."
+    new "本当はあまりぺらぺらと喋るようなことじゃないんだけど……仕方ないわ。"
+
+    old "The start of the story is my father. My father was a famous knight."
+    new "話の始まりは、お父様のことよ。わたしのお父様は有名な騎士だったの。"
+
+    old "At the time, he was on a mission to defeat a certain dragon alone."
+    new "当時、とあるドラゴンを一人で倒す任務についていたわ。"
+
+    old "Father had cornered the dragon deep in an underground labyrinth, but at that moment, the dragon said."
+    new "お父様は、地下迷宮の奥まで追い詰めたんだけど、その時、ドラゴンは言ったの。"
+
+    old "'As a reward for coming this far, I'll give you half the world,' or so…"
+    new "『ここまで来た褒美に、　世界の半分をくれてやろう』と……。"
+
+    old "Then, using magic, he stole away the power of my father, who had been a top-class knight."
+    new "そう言うと、魔法を使って、超一流の騎士だったお父様の力を奪い去ったのよ。"
+
+    old "I don't know what kind of magic it was, but my father's swordsmanship fell terribly, and it seems he couldn't even match a new recruit."
+    new "どういう魔法かわからないけど、お父様の剣の腕は、ひどく落ちて、新米の兵士にも敵わなくなってたらしいわ。"
+
+    old "It seems his talent itself disappeared; no matter how much he trained, he couldn't get stronger."
+    new "才能そのものがなくなってしまったようで、鍛えても強くなれない。"
+
+    old "Left with no choice, my father quit being a knight…"
+    new "どうしようもなくなって、お父様は騎士をやめた……。"
+
+    old "…{#ch15_2_dup6}"
+    new "‥‥‥‥。"
+
+    old "My mother had already died of illness, so my father and I lived quietly together in our hometown village."
+    new "お母様は既に病気で亡くなってたから、わたしと二人、故郷の村でひっそりくらすことになったの。"
+
+    old "Then, some years later, just before my father was about to die of an epidemic, he told me this…"
+    new "それから何年かして、お父様が流行病でなくなる寸前、このことを話してくれて……。"
+
+    old "He said, 'I really did get half the world,' or so."
+    new "『確かに世界の半分を手に入れたんだな』って言ったのよ。"
+
+    old "What do you mean? Did the dragon give him territory or something?"
+    new "どういうことだ？ドラゴンに領地でももらったのか？"
+
+    old "No. A matter of the heart. For my father, my existence is half the world."
+    new "違うわよ。心の問題。お父様にとって、わたしの存在が世界の半分。"
+
+    old "Because his power was stolen and he quit being a knight, he was able to spend precious time with me and noticed that…"
+    new "力を奪われて、騎士をやめたことで、わたしと大切な時間を過ごせてそのことに気づけたんだって……。"
+
+    old "He said, 'Now I'm grateful to the dragon,' or… and went to my mother."
+    new "『今となってはドラゴンに感謝してる』って言って……お母様の元に逝ったわ。"
+
+    old "I also think that being able to spend time with my father is thanks to the dragon. I'm grateful."
+    new "わたしもお父様と過ごせたこと、ドラゴンのおかげだと思ってる。感謝してる。"
+
+    old "So I'll do the mission properly as a mission, but I want to meet a dragon."
+    new "だから、任務は任務でちゃんとこなすけど、ドラゴンに会ってみたいのよ。"
+
+    old "And once I find a dragon, I intend to let it escape from this mountain. I'd like to report that it fled to another land."
+    new "そして、ドラゴンを見つけたら、この山から逃がすつもり。報告は、べつの土地に逃げたとしたいわね。"
+
+    old "…I see. You feel like Louise owes something to a dragon?"
+    new "……なるほどな。ルイズはドラゴンに借りがあるって感じてるんだ？"
+
+    old "But the dragon that took refuge in this mountain is different from that labyrinth dragon back then, right?"
+    new "でも、この山に逃げ込んだのはその時の迷宮のドラゴンと違うだろ？"
+
+    old "I know, but if I keep saying things like that, I can't do anything."
+    new "わかってるけど、そんなことを言ってたら、なにもできないわ。"
+
+    old "Maybe it's a child of that dragon…"
+    new "もしかしたら、あのドラゴンの子供かも知れないし……。"
+
+    old "Anyway, I've decided to do what I can once I meet a dragon."
+    new "とにかく、ドラゴンに会ったらできるだけのことをしようって心に決めてるのよ。"
+
+    old "I see. There's a good side, isn't there?"
+    new "なるほどね。いいところがあるじゃないか。"
+
+    old "Th-Is that so?"
+    new "そ、そう？"
+
+    old "Yeah, I think wanting to pay back a debt or gratitude is good."
+    new "ああ、借りや恩を返したいという気持ちはいいと思う。"
+
+    old "But… your father's story is a bit absurd."
+    new "でも……お父さんの話は少し荒唐無稽かな。"
+
+    old "Is there really magic that makes someone lose their swordsmanship?{#ch15_2_magic1}"
+    new "剣の腕を落とさせる魔法なんてそんなのあるのか？"
+
+    old "…{#ch15_2_dup7}"
+    new "………。"
+
+    old "Is that story true?{#ch15_2_story2}"
+    new "その話は本当なのか？"
+
+    old "What do you mean!?"
+    new "どういうことよ！？"
+
+    old "Is there really magic that makes someone lose their swordsmanship?{#ch15_2_magic2}"
+    new "剣の腕を落とさせる魔法なんて、そんなのあるのか？"
+
+    old "…{#ch15_2_dup8}"
+    new "………。"
+
+    old "The dragon just took your father's power, didn't it? I can't believe he'd go that far."
+    new "ドラゴンは父親の力を奪っただけだろ？そこまでの考えがあったとは思えないな。"
+
+    old "Wha…"
+    new "なっ……。"
+
+    old "And is there really magic that makes someone lose their swordsmanship?"
+    new "それに、剣の腕を落とさせる魔法なんてあるのか？"
+
+    old "…{#ch15_2_dup9}"
+    new "………。"
+
+    old "Hmph! I knew you wouldn't understand!"
+    new "ふ、ふん！どうせわかってくれないと思っていたわ！"
+
+    old "Wait, Louise. Irukukuu understands. It's a good story."
+    new "待って、ルイズ。イルククゥはわかるの。いい話なのね。"
+
+    old "Irukukuu? Were you listening?"
+    new "イルククゥ？お前話を聞いていたのか？"
+
+    old "Irukukuu… almost wanted to cry. It's that good a story."
+    new "イルククゥ……。思わず泣きそうになったの。それくらい、いいお話なの。"
+
+    old "Huh? You understand?"
+    new "え？わかってくれるの？"
+
+    old "Surely, the dragon wanted Louise's father to return to Louise. To be happy."
+    new "きっと、ドラゴンはルイズのお父様に、ルイズの元に帰ってほしかったの。幸せになって欲しかったのね。"
+
+    old "That's right. That's right. Thank you for understanding, Irukukuu."
+    new "そうよ。そうなのよ。わかってくれてありがとう、イルククゥ。"
+
+    old "People with a base heart can't understand a dragon's noble feelings."
+    new "心根の卑しい人間にはドラゴンの崇高な気持ちはわからないの。"
+
+    old "That's right. Saito is a person with a base heart!"
+    new "そうよ。サイトは心根の卑しい人間なのよ！"
+
+    old "Ah, is that so, is that so."
+    new "あー、そうですか、そうですか。"
+
+    old "Well…{#ch15_2_well}"
+    new "さて……。"
+
+    old "Once Louise has calmed down, we'll start the 'secret strategy meeting' as planned."
+    new "ルイズが寝静まったところで、予定通り『裏作戦会議』を始めるぞ。"
+
+    old "Mumble mumble…"
+    new "むにゃむにゃ……。"
+
+    old "I'm not sleeping."
+    new "寝ない。"
+
+    old "K-Kya, Onee-sama, that hurts!"
+    new "ひっ、お姉さま痛いのね！"
+
+    old "Irukukuu, Louise will wake up, so be quiet."
+    new "イルククゥ、ルイズが起きちまうから、静かにしてくれ。"
+
+    old "Hmm…"
+    new "む～……。"
+
+    old "Anyway, one thing is clear from Louise's story."
+    new "とにかく、ルイズの話からはっきりしたことが一つある。"
+
+    old "It seems Louise's goal is to find a dragon and let it escape from this land."
+    new "ルイズがドラゴンを見つけて、この土地から逃がすのが、ルイズの目的らしい。"
+
+    old "But there's no dragon in this mountain."
+    new "……でも、この山にドラゴンはいない。"
+
+    old "Is that true?"
+    new "本当か？"
+
+    old "I checked just in case, but there were no dragon tracks or claw marks."
+    new "念のために調べたけど、ドラゴンの足跡も、爪痕などもなかった。"
+
+    old "Right. There's no way a dragon is in an ordinary mountain like this."
+    new "そうよね。ドラゴンがこんな普通の山にいるわけないわよね。"
+
+    old "Wouldn't it be enough to just bring a dragon?"
+    new "ドラゴンを連れてくればいいんじゃないか？"
+
+    old "From where?"
+    new "どこから？"
+
+    old "That… I don't know, but."
+    new "それは……わからないけど。"
+
+    old "Wouldn't it be enough to prepare 'something' that looks like a dragon?"
+    new "ドラゴンに見える『何か』を用意すればいいんじゃないか？"
+
+    old "What do you mean, 'something' that looks like a dragon?"
+    new "ドラゴンに見える『何か』って何？"
+
+    old "Isn't that what we'll figure out now?"
+    new "それをこれから考えるんじゃないかよ。"
+
+    old "Wouldn't it be enough to lie to Louise? 'Found a dragon flying off from this mountain,' or something."
+    new "ルイズに、嘘をつけばいいんじゃないか？『この山から飛び去るドラゴンを見つけた』って。"
+
+    old "Surely, Louise won't be convinced unless she sees it with her own eyes."
+    new "きっと、ルイズは自分の目で見ないと納得しないわ。"
+
+    old "I guess that's true…"
+    new "そうだよなぁ……。"
+
+    old "Ko-hon!"
+    new "コホン！"
+
+    old "What's with you, suddenly? Clearing your throat on purpose."
+    new "急にどうした？わざとらしい咳払いして。"
+
+    old "If you have no good idea, Irukukuu will lend a hand!"
+    new "いいアイデアがないなら、イルククゥが一肌脱ぐのね！"
+
+    old "Lend a hand? Where are you going in the middle of the night?"
+    new "一肌って？こんな夜中にどこへ行くんだ？"
+
+    old "To answer Louise's feelings toward a dragon!"
+    new "ルイズのドラゴンに対する気持ちに応えるの！"
+
+    old "H-Hey!"
+    new "お、おい！"
+
+    old "You can trust Irukukuu."
+    new "イルククゥに任せて大丈夫。"
+
+    old "…Well, if Tabitha says so."
+    new "……まあ、タバサが言うなら。"
+
+    old "Then, expecting Irukukuu to do something, shall we each wait in our own rooms?"
+    new "じゃあ、イルククゥが何かしてくれるのを期待して、各々の部屋で待機してましょうか。"
+
+    old "I-Is that okay?"
+    new "そ、それでいいのかよ？"
+
+    old "Irukukuu will do her best!! Kyui kyui."
+    new "イルククゥ、がんばるの！！きゅいきゅい。"

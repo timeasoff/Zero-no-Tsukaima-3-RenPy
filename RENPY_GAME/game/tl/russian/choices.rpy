@@ -845,3 +845,22 @@ translate russian strings:
 
     old "Forest"
     new "Лес"
+
+translate russian strings:
+    old "There's a good side, isn't there?"
+    new "Есть и хорошая сторона, не правда ли?"
+
+    old "Is that story true?{#ch15_2_story1}"
+    new "Это правда, что история правдива?"
+
+    old "The dragon just took your father's power, didn't it?"
+    new "Дракон просто похитил силу твоего отца, разве нет?"
+
+    old "Just bring a dragon."
+    new "Просто привести дракона."
+
+    old "Prepare something that looks like a dragon."
+    new "Приготовить что-то похожее на дракона."
+
+    old "Lie to Louise."
+    new "Солгать Луизе."

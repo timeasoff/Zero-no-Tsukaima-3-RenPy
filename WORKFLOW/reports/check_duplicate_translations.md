@@ -1,10 +1,12 @@
 # Дубли строк перевода
 
-pairs=302 errors=0
+pairs=596 errors=0
 
-japanese: pairs=151 duplicate_pairs=0 repeated_new=1
-  japanese new='‥‥‥‥。' x5
-russian: pairs=151 duplicate_pairs=0 repeated_new=2
-  russian new='…' x7
-  russian new='…А?' x2
+japanese: pairs=298 duplicate_pairs=0 repeated_new=2
+  japanese new='‥‥‥‥。' x11
+  japanese new='………。' x4
+russian: pairs=298 duplicate_pairs=0 repeated_new=3
+  russian new='…' x16
+  russian new='…А?' x3
+  russian new='Правда ли есть магия, что лишает человека мастерст' x2
 

@@ -458,3 +458,7 @@ translate japanese strings:
 translate japanese strings:
     old "Find the Dragon!{#ch15_1_title}"
     new "『ドラゴンを探すの！』"
+
+translate japanese strings:
+    old "Find the Dragon!{#ch15_2_title}"
+    new "『ドラゴンを探すの！』"

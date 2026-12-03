@@ -3206,3 +3206,47 @@ JA канон (readable + events_full); JA не правился. `python TOOLS/
 - `warnings=45` baseline unchanged. 
 - `dictionary.md`/`addresses.md` NOT edited. `JA` NOT edited. `common.rpy` NOT edited. no `git commit`. no file deletions. `git clean` NOT used. `.ogg`/`.wav` not committed. 
 
+
+
+---
+
+## ch15_2 (S2) — scenes 0180-0182 — `script-ch15_2.rpy` — 2026-12-03
+
+**DETECT → CLASSIFICATION → PROVISIONAL RESOLUTION → EXECUTION.** Порт части 15_2 полностью, синхронно (EN + `tl/japanese` + `tl/russian` + голоса + отчёт). Единица части 15_2 = scenes **0180+0181+0182 = 128 голосов**; `label ch15_2`; `jump ch15_3`. Границы **не пересматривались**. Не тронуты: `ch15_1`, `SOURCE/` (JA read-only), `dictionary.md`, `addresses.md`, `PROMTS.md`, `characters.rpy`, `sympathy.*`, `common.rpy`, `task_board.json`. **git commit не выполнялся. Файлы не удалялись. `git clean` не использовался.**
+
+**Стаб `script-ch15_2.rpy` заменён полной частью; создан PROVISIONAL-стаб `script-ch15_3.rpy` `label ch15_3: return`.**
+
+### CLASSIFICATION + disposition (по кандидатам)
+
+* **scene-0180** `[TITLE 『ドラゴンを探すの！』]` + `[EVENT_CG hide]` + `[BG stage hide]` + `[BGM stop=0;bgmb09]` + `SET 酒場(夕=true)` + sprites → `call overlay_screen("酒場","Find the Dragon!{#ch15_2_title}") from _call_overlay_screen_160`; `fade_fx("flblack",hide=True)`; `fade_fx("酒場 夕",new_music="bgmb09",hide=True)`; `show_sprites(...)`. `→ next scene 181`. `[SE se stop=true]`→`stop sound`; `[BGM bgm stop=2000]`→`stop music fadeout 2.0`. scene-end black/crossfade not re-applied. **ACCEPTABLE ADAPTATION + PROVISIONAL** (symbolic BG `酒場 夕`; BGM `bgmb09`; sprite tags; no numeric K; `t{K-1}` not applied; no `id(K)` invented). `[LAYER...]`,`[TRANS...]`,`SET 黒`,`allchar`,`ev/stage` extras,`揺れ`,`nosync`,`stopaction`,`savepoint`,`hideall`,`reset`,`dellay`,`msgon/msgoff`,`screenShow`,`wait*`,`sync`,`create`,`setZoom`,`setRotate`,`setAffineOrigin`,`swapLayers`,`beginSkip/endSkip`,sprite hide omitted,`dir/level/x/y` **not ported** (one line, AGENTS §6 + renpy-remaster-api §4).
+* **scene-0181** `[TITLE...]`; `[EVENT_CG hide]`+`allchar hide`+black; `SET 日本空(夜=true)`→`fade_fx("日本空 夜",new_music="bgm18",hide=True)`; ev50/ev50a CG series `ev50→ev50a→ev50→ev50a→ev50`: first `$ fade_fx("ev50",type="cg")`, rest `$ dissolve_fx("ev50a"/"ev50",type="cg")`; ev50 hide; `SET キャンプ場(夜=true)`→`fade_fx("キャンプ場 夜",hide=True)` (music kept); sprites `シルフィード`; `[SPRITE allchar image=hide]`→`show_sprites(None)`. **【選択肢】×3→scene 181 → `menu:`→converge; local `→ next scene 181` (`goto *sel_join`) NOT scene boundary**; `→ next scene 182`. **ACCEPTABLE ADAPTATION + PROVISIONAL.**
+* **scene-0182** `[TITLE...]`; `[EVENT_CG hide]`+`allchar hide`+black; `SET ジャングル(夜=true)`→`fade_fx("ジャングル 夜",new_music="bgmb26",hide=True)`; sprites `サイト`/`シルフィード`/`タバサ`/`モンモランシー`. `[BGM stop=0;bgmb26]`. `VIBRATE vibrate(2)`+`SET 揺れ１`→`$ shake_fx()`. `[SE se stop=true]`→`stop sound`; `[SE se play=seb20,buf=0]`→`play sound seb20` **PROVISIONAL + ???** (`seb20` no proven file; no numeric K; not invented). **【選択肢】×3→scene 182 → `menu:`→converge; local `→ next scene 182`(`goto *sel_join`)×2 NOT scene boundary**; scene-end `[BGM stop=2000]`→`stop music fadeout 2.0`. **ACCEPTABLE ADAPTATION + PROVISIONAL.**
+* **【好感度】:** scene-0181 sel1_1 `riz +`→`update_sympathy(10,char_key="louise")` + `tundere 80`→`tndl(80)`; sel1_2 `riz -?`→`update_sympathy(-10,char_key="louise")` + `tundere -80`→`tndl(-80)`; sel1_3 no sympathy. scene-0182 sel1_1 `tundere 60`→`tndl(60)`; sel1_3 `tundere -60`→`tndl(-60)`. events_full `f.like_riz+=10/-=10` + clamp `f.like_riz=255/=0` + `好感度` + `ツンデレパラメータ`. clamp inside `update_sympathy`/`tndl`, not separately ported. **PRESERVED — FUNCTIONAL.** scene ordering/sympathy canon checked vs events_full + notes. **No `tef`/`syl` in this part.**
+* **scene-0181 `サイト：‥‥‥‥。`** no `[voice N]` in source → non-voiced spoken `s "…"` + tl pairs. (not `th`.) **PRESERVED — JA.**
+* **non-voiced `th`** thoughts `（…）`→`th`, no parens EN/RU, JA `new` keeps `（…）`. not voiced. **PRESERVED — JA.**
+* **scene-0182 `→ next scene 184`** in source order **NOT** `→ next scene 183`. events_full `GOTO next(storage="bk6a_07.ks")`→scene-0184. `scene-0183` reachable in source order separately; **part boundary synthetic `jump ch15_3`** (part 15_3 = scenes 0183-0188; `label ch15_3` in later part; not created by me except PROVISIONAL stub). source `→ next scene 184` vs part-boundary `jump ch15_3`. **PROVISIONAL** (also flagged in report). **`→ next scene 181`/`→ next scene 182` (goto `*sel1_*`/`*sel_join`) NOT scene boundaries.**
+* **title:** `『ドラゴンを探すの！』`×3 scenes → ONE `call overlay_screen(...,"Find the Dragon!{#ch15_2_title}")`; `Find the Dragon!` PROVISIONAL (no canonical EN in dictionary; S1 precedent); RU `Найдём дракона!`. `K=160`. scene_name `酒場` PROVISIONAL. title-card `[LAYER BOOKTITLE_*]`,`laytitle*`,`bookdone`,`title()` internals not ported. JA `new`=`『ドラゴンを探すの！』`; JA chapter title `『ドラゴンを探すの！』`. emitted once per part.
+* **`Find the Dragon!` title EN PROVISIONAL; `K=160`.**
+
+### PROVISIONAL (not written to `dictionary.md`)
+
+* symbolic BG `酒場 夕`/`日本空 夜`/`キャンプ場 夜`/`ジャングル 夜`/`flblack`; symbolic CG `ev50`/`ev50a`; no numeric `+K` in source; **no `id(K)` invented**; symbolic→archive mapping unproven. 
+* **readable-vs-events_full BG conflict scene-0182:** readable `[BG stage image=stage]` vs events_full `SET ジャングル(夜=true)`. Chose events_full `ジャングル 夜`. **PROVISIONAL.** (scene-0180 readable no-BG vs `SET 酒堡 夕`; scene-0181 `SET 日本空 夜`/`キャンプ場 夜`; events_full canon used.)
+* **BGM `t{K-1}` NOT applied** (no numeric `K` in events_full; notes; precedent ch13/14); symbolic `bgmb09`/`bgm18`/`bgmb26` new_music **PROVISIONAL**; `[BGM stop=N]`→`stop music fadeout N/1000`. `SE seb20` **PROVISIONAL + ???**; `[SE stop]`→`stop sound`. `[VIBRATE]`→`shake_fx`.
+* **sprite tags PROVISIONAL** symbolic (`サイト`/`ルイズ`/`モンモランシー`/`ティファニア`/`シルフィード`/`タバサ`; pose/emotion `平常/呆れ/悲しみ/怒り/笑い/疑念/ＲＰＧ服/ポーズＡ/ポーズＢ`; service `出/消去/左/右/中/中央/揺れ１/nosync/stopaction` removed); `[SPRITE X hide]` omitted; `allchar hide`→`show_sprites(None)`. sprite→file unproven.
+* **`Onee-sama`** (scene-0182 イルククゥ `お姉さま`→EN `Onee-sama`, RU `старшая сестра`; per addresses/PROMTS preserve; S1 precedent `Onee-sama→старшая сестра`). 
+* **`ハシバミ`** (scene-0180 `ハシバミ草`→EN `honeysuckle`, RU `жимолость`; **not in dictionary**; PROVISIONAL). 
+* **`トリステインジョーク`**→`Tristain joke`/`тристейнская шутка` (`Tristain`=Тристейн; PROVISIONAL; not invented certainty). 
+* **`裏作戦会議`**→`'secret strategy meeting'`/`«секретное стратегическое совещание»` PROVISIONAL. 
+* **`お父様`/`お父さん`/`父親`** Louise's father `father`/`your father`; Saito `お父さん`→`your dad`; `お母様`→`mother`. RU `отец`. not in dictionary PROVISIONAL. (subject corrected: Saito `お父さん` = Louise's father, not Saito's.)
+* **scene-0181 inner quotes** `『…』`→EN `''`/RU `«»`; JA `new` verbatim `『…』`. `……は？`,`‥‥‥‥。`,`………。`,`……`,`‥` JA verbatim; EN `…`; `......→…`.
+* **`Momon`** `モンモン`→`Momon`/`Монмон`. **`Louise-san`** `ルイズさん`→`Луиза-сан`. **`Saito`** `サイト`. **`Irukukuu`** `イルククゥ`/`Sylphid`-sprite `シルフィード`→`il`. **`Tiffania`** `tf`. no new speaking role; no `define` added.
+* **unique `old` `{#ch15_2_*}`** appended (`{#ch15_2_title}`,`{#ch15_2_dup1-9}`,`{#ch15_2_magic1-2}`,`{#ch15_2_story1-2}`,`{#ch15_2_isee}`,`{#ch15_2_thats}`,`{#ch15_2_well}`,`{#ch15_2_huh}`) for duplicate `old` (incl. collisions with earlier chapters `…`,`I see…`,`That's…`,`Well…`,`…Huh?`,`Is there really magic...`,`Is that story true?`); JA/RU `new` no tag. Ren'Py `{#}` not displayed.
+
+### RECHECK
+
+`check_project`→**OK** `errors=0 warnings=45` (baseline); `overlayK=160`; `check_renpy_syntax`; `check_tl_pair_integrity`; `check_old_sync`; `check_language_bucket`; `check_untranslated_filtered`; `check_typography` ru/en/ja; `check_thought_format`; `check_duplicate_translations`; `check_ellipsis_consistency`; `check_punctuation_tail`; `check_thought_pairing`; `fix_leaked_voice_markers`; `fix_new_edge_spaces`; `fix_wrapper_quotes`; `fix_en_ellipsis`. `audio_converter convert --apply`→OK converted=128; `audio_converter check`→**RESULT: OK** no_audio=0 unmapped=0 (2 non-blocking warnings `.gitkeep`/`README.md`, pre-existing). JA verbatim verified vs source. **128 `voice "ch15.2_*"`=128 `[voice N]`**; 128 manifest rows `WORKFLOW/references/voice_id_map.csv`; 128 `.ogg` `RENPY_GAME/game/audio/voices/ch15.2_*` (not git). transcription table `transcriptions_ja_ru.csv` absent (S1); nothing removed. `.STV→wav` `TOOLS/media/stv_decode.py`. **Ren'Py SDK compile not run on this host** (`renpy` not on PATH; `check_renpy_syntax` used; precedent S1).
+
+### RECORD
+
+report `WORKFLOW/reports/ch15/2.md`, `S2.result.md`, this entry. `reports/translation_plan.md` updated. no `git commit`. no deletions. JA not edited.

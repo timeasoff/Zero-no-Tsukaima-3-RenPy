@@ -2856,3 +2856,58 @@ translate russian strings:
 
     old "Now then, where should I go…"
     new "Итак, куда мне пойти…"
+
+translate russian strings:
+    old "No, not everyone… or maybe they are…"
+    new "Не все… а может, и все…"
+
+    old "Tabitha and Irukukuu are over there eating…"
+    new "Табита и Ирукуку там, за тем, едят…"
+
+    old "Tabitha's eating honeysuckle. Irukukuu is eating meat…"
+    new "Табита ест жимолость. Ирукуку ест мясо…"
+
+    old "But there's no sign of Louise. Has she not come back from the mountain yet…?"
+    new "Но Луизы не видно. Неужели она ещё не вернулась с горы…?"
+
+    old "Has she not come back because she's still looking for a dragon? I'm a little worried…"
+    new "Неужели она не вернулась, потому что всё ещё ищет дракона? Немного беспокоюсь…"
+
+    old "Well, I'm more worried she ran into some bad person than into a dragon…"
+    new "Да, и больше боюсь, что она встретилась с кем-то плохим, чем с драконом…"
+
+    old "Damn it! I totally slipped up!"
+    new "Вот так вот! Я точно сорвалась!"
+
+    old "I'll get away with it by laughing!"
+    new "Соскользнуть с языка и прикрыться смехом!"
+
+    old "Huh? It looks like she's about to cry"
+    new "А? Похоже, она вот-вот заплачет"
+
+    old "When you say that with that face, it feels like I did something really bad"
+    new "Когда ты говоришь это с таким лицом, кажется, будто я совершил что-то ужасное"
+
+    old "Momon seems to feel guilty, watching Louise get angry while half-crying"
+    new "Монмон, похоже, чувствует вину, глядя, как злится Луиза, наполовину плача"
+
+    old "Since leaving the dining hall, Louise hasn't said a word. That's not a good sign. For now, should I say something…?"
+    new "С тех пор как мы вышли из столовой, Луиза не сказала ни слова. Это нехороший знак. А не сказать ли что-нибудь…?"
+
+    old "Her words are harsh. She's still angry, it seems."
+    new "Слова резкие. Похоже, она всё ещё злится."
+
+    old "Maybe your dad's arm just dulled for some reason, and he blamed it on the dragon?"
+    new "А может, у твоего отца рука просто отупела по какой-то причине, и он свалил это на дракона?"
+
+    old "It seems a bond of trust has formed between Louise and Irukukuu…"
+    new "Похоже, между Луизой и Ирукуку завязались доверительные отношения…"
+
+    old "So Tabitha really was looking for a dragon…"
+    new "Значит, Табита и правда искала дракона…"
+
+    old "I know it's not in the mountain, but unless we do something about the dragon, the story won't end…"
+    new "Я знаю, что его нет в горе, но пока мы ничего не сделаем с драконом, история не закончится…"
+
+    old "What should we do…?"
+    new "Что нам делать…?"
