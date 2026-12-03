@@ -2777,3 +2777,82 @@ translate japanese strings:
 
     old "Geez, what was Momon even talking about… somewhere else… let's run away…"
     new "（まったく、モンモンは何を話したんだ……。　他の場所へ……逃げよう……）"
+
+translate japanese strings:
+    old "Whoa, I lost my train of thought…"
+    new "（おっと、思わずぼうっとしてた……）"
+
+    old "Ever since I entered this book's world, there's been no rest. I might be hitting my limit…"
+    new "（この本の世界に入ってから、　ずっと休み無しだからな。　そろそろ体力の限界かな……）"
+
+    old "I don't even remember what we were talking about…"
+    new "（話どころか、何も覚えてない……）"
+
+    old "But if I ask all kinds of questions now, Louise will naturally get angry, and things will get even messier"
+    new "（だけど、ここで色々訊いたら、　当然、ルイズは怒り出すだろうし、　話がややこしくなる）"
+
+    old "For now, I should just play along and try to remember on my own"
+    new "（今はやり過ごして、　自力で思い出すべきだな）"
+
+    old "I was under the pretense that I'm a soldier in Louise's recon unit, with her as commander"
+    new "（俺は、ルイズが隊長の偵察部隊の兵士　という設定だった）"
+
+    old "Momon, Tabitha, Irukukuu, Tefa, are also members of the same Louise squad"
+    new "（モンモン、タバサ、イルククゥ、テファ、　も、同じルイズ隊の一員だ）"
+
+    old "But they keep saying 'target', and I can't remember what the target was… Without knowing that, I can't join in"
+    new "（しかし、目標目標と言っているけど、　何が目標だったっけ……。　それがわからないと話に参加できないぞ）"
+
+    old "I might get scolded, but my own safety comes first. Let me ask about the target…"
+    new "（怒られそうだけど、身の危険が一番だ。　目標について聞いておくとするか……）"
+
+    old "A dragon!? You mean that dragon? Seriously?"
+    new "（ドラゴン！？　あのドラゴンのことだよな？　本気なのか？）"
+
+    old "Well, that's not exactly what I'm trying to say…"
+    new "（べつにそういうことを　言っているわけじゃないんだけどな……）"
+
+    old "In the end, are we going out with no plan at all?"
+    new "（結局、何も策もなく出かけるのか？）"
+
+    old "It all comes down to luck, I guess…"
+    new "（結局は運しだいか……）"
+
+    old "Since when…"
+    new "（いつの間に……）"
+
+    old "I don't know if it's because it's a mission, but Louise is oddly fired up. I don't think she'll accept this story"
+    new "（任務だからかどうか、わからないけど、　妙にルイズがヤル気まんまんなんだよな。　この話を納得するとは思えない）"
+
+    old "But I can't just leave it like this either…"
+    new "（かといって、このままってわけにも　いかないし……）"
+
+    old "I relayed Tabitha's story to Louise. But…"
+    new "（俺はタバサの話をルイズに伝えた。　ところが……）"
+
+    old "She won't listen at all. What am I supposed to do…"
+    new "（まったく聞き耳をもってくれない。　俺はどうすりゃいいんだ）"
+
+    old "I see — if it's an imperial order, overturning it would be a big deal"
+    new "（なるほど、勅命だとすると、　それを覆すのは大変だな）"
+
+    old "At worst, I might have to punish that villager…"
+    new "（最悪、その村人を罰しなければ　ならなくなるな……）"
+
+    old "If there is a dragon, splitting up seems dangerous…"
+    new "（ドラゴンがいるなら、離れ離れになるのは、　危険のような気がするけど……）"
+
+    old "Well, there isn't actually a dragon, so I guess it doesn't matter…"
+    new "（まあ、実際ドラゴンはいないんだし、　構わないか……）"
+
+    old "And she charged straight into the forest. She's not even assigning search areas"
+    new "（って、早速、森に突進していったぞ。　調査場所の割り振りもしないんだな）"
+
+    old "Even if there were a dragon in this mountain, it doesn't seem likely we'd get any results…"
+    new "（この山に、仮にドラゴンがいたとしても、　成果はなさそうだ……）"
+
+    old "Even so, I should at least check"
+    new "（それでも、一応調べないとな）"
+
+    old "Now then, where should I go…"
+    new "（さて、俺はどこに行こうかな……）"

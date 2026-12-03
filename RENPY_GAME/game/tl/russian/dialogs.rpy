@@ -14032,3 +14032,379 @@ translate russian strings:
 
     old "U… uaah…"
     new "У… уааа…"
+
+translate russian strings:
+    old "…{#ch15_1_dup2}"
+    new "…"
+
+    old "…{#ch15_1_dup3}"
+    new "…"
+
+    old "Saito! What's wrong? You look spaced out!?"
+    new "Сайто! Что случилось? Ты стоишь как во сне!?"
+
+    old "…Huh?{#ch15_1_dup2}"
+    new "…А?"
+
+    old "You weren't… not listening to a word I said, were you!?"
+    new "Ты ведь не… совсем не слушаешь меня, правда!?"
+
+    old "…{#ch15_1_dup4}"
+    new "…"
+
+    old "Don't worry. I'm listening carefully."
+    new "Не беспокойся. Я всё слушаю."
+
+    old "…Really? I couldn't tell."
+    new "…Правда? Мне так не показалось."
+
+    old "Louise. You don't need to worry about Saito. Let's just continue our story."
+    new "Луиза. Не стоит беспокоиться о Сайто. Давай просто продолжим разговор."
+
+    old "Wh-What are you saying!? I'm not worried at all!"
+    new "Чт-что ты несёшь!? Я ни о чём не беспокоюсь!"
+
+    old "Then all the better. No need to raise your voice."
+    new "Тогда тем лучше. Незачем повышать голос."
+
+    old "R-Right. Then… uh, where were we?"
+    new "Н-ну да. Тогда… гм, на чём мы остановились?"
+
+    old "We were on the villagers' testimony."
+    new "Мы были на рассказе свидетелей из деревни."
+
+    old "That's right. The target apparently ate livestock in a nearby village, then flew off south."
+    new "Точно. Похоже, цель съела скот в близлежащей деревне, а потом улетела на юг."
+
+    old "From that, we can reasonably conclude the target is hiding in the mountains ahead."
+    new "Отсюда можно заключить, что цель, по всей видимости, прячется в горах впереди."
+
+    old "So you're going to go to that mountain, then?"
+    new "Значит, ты собираешься подняться на эту гору?"
+
+    old "Of course. It's pointless unless I see it for myself, isn't it?"
+    new "Разумеется. Что толку, если я не увижу это своими глазами?"
+
+    old "Is that so? Don't you think it's unnecessary to go?"
+    new "Неужели? Разве нельзя обойтись без этого?"
+
+    old "I think telling the subjugation squad that's about to be dispatched that it's in the mountains is enough."
+    new "Мне кажется, для отправляемого отряда достаточно сведений, что оно в горах."
+
+    old "That's not nearly enough. Our unit's mission is reconnaissance. Such a half-baked report wouldn't suffice at all."
+    new "Совсем недостаточно. Задача нашего отряда — разведка. Такого недоделанного доклада явно мало."
+
+    old "Come on, let's go find it right away!"
+    new "Ну же, пойдём скорее найдём его!"
+
+    old "Wait a moment."
+    new "Подожди минутку."
+
+    old "What!? We were just getting excited!"
+    new "Что!? Мы как раз разгораемся!"
+
+    old "I-I'm sorry. But even if it is there, it'd be hard for us alone to find where in the mountain it is."
+    new "И-извини. Но даже если оно там, нам одним будет трудно найти, где именно в горах."
+
+    old "Why?{#ch15_1_dup2}"
+    new "Почему?"
+
+    old "Mountains are wide."
+    new "Горы обширны."
+
+    old "Onee-sama is right. The mountain is vast, isn't it?"
+    new "Старшая сестра права. Горы огромны, правда?"
+
+    old "O-Of course I know that. Finding the place in that wide mountain is the recon unit's job, isn't it?"
+    new "К-конечно я это знаю. Искать место в тех обширных горах — работа разведчиков, разве нет?"
+
+    old "A job…"
+    new "Работа…"
+
+    old "Wh-What's with that attitude!? You're not trying to make fun of me, the commander, are you!?"
+    new "Чт-что за тон!? Ты ведь не смеёшься надо мной, над командиром, правда!?"
+
+    old "Not at all. I just thought you were a little naive."
+    new "Вовсе нет. Просто мне показалось, что ты немного наивна."
+
+    old "Mmmph!"
+    new "Ммф!"
+
+    old "Hey Louise, what's the mission?"
+    new "Эй, Луиза, а в чём задача?"
+
+    old "…Huh?{#ch15_1_dup3}"
+    new "…А?"
+
+    old "What now?! You really weren't listening! It's the dragon investigation, obviously!"
+    new "Что ещё?! Ты и впрямь ничего не слышала! Это же расследование дракона!"
+
+    old "A-A dragon!?"
+    new "Д-дракон!?"
+
+    old "That's right! Finding the dragon is our mission!"
+    new "Верно! Наша задача — найти дракона!"
+
+    old "I'm dead serious. You really weren't listening, were you? Now, let's start getting ready."
+    new "Я совершенно серьёзна. Ты и впрямь ничего не слушаешь, да? Ну же, приступим к подготовке."
+
+    old "W-Wait. How are we supposed to find a dragon?"
+    new "С-стой. А как мы вообще найдём дракона?"
+
+    old "Dragons are huge, so it's easy, right!?"
+    new "Драконы ведь огромные, значит, легко!"
+
+    old "Huh…?{#ch15_1_dup2}"
+    new "А…?"
+
+    old "Huh? There's no way it's that easy!"
+    new "А? Да не может быть так просто!"
+
+    old "If it's not easy, so what? I intend to complete the mission I've been given, no matter what!"
+    new "А что, если не просто? Я в любом случае собираюсь выполнить возложенную на меня задачу!"
+
+    old "…Are dragons really that big?"
+    new "…Драконы правда такие большие?"
+
+    old "They're called dragons because they're big, right?"
+    new "Они и называются драконами, потому что большие, верно?"
+
+    old "That's such a rough way to put it…"
+    new "Это же грубое обобщение…"
+
+    old "It's not rough! I'm just stating the facts!"
+    new "Это не грубо! Я просто говорю факты!"
+
+    old "Well, if it's big, it's easier to find, I guess."
+    new "Верно, если оно большое, то найти проще."
+
+    old "Yes, exactly."
+    new "Да, именно так."
+
+    old "Anyway, once you're ready, meet outside! I'll go on ahead!"
+    new "Короче, как только будете готовы — собираемся снаружи! Я пойду первой!"
+
+    old "…{#ch15_1_dup5}"
+    new "…"
+
+    old "Saito, answer!"
+    new "Сайто, ответ!"
+
+    old "Yes, understood!"
+    new "Да, понял!"
+
+    old "Very well."
+    new "Хорошо."
+
+    old "Everyone else, don't dawdle either."
+    new "Остальные, и вы не мешкайте."
+
+    old "…{#ch15_1_dup6}"
+    new "…"
+
+    old "Louise is commander, huh… This book's going to be rough."
+    new "Луиза — командир, да… С этой книгой будет тяжко."
+
+    old "Yeah… And on top of that, that personality, right? No rest at all is too much."
+    new "Да… А ещё у неё такой характер, правда? Без передышки вообще тяжело."
+
+    old "Rough."
+    new "Тяжело."
+
+    old "Geez, I'm so hungry."
+    new "Ой, я вся изголодалась."
+
+    old "I'm troubled…"
+    new "Не знаю, что и делать…"
+
+    old "But as Louise's attendants, we have to see the story through to the end, don't we?"
+    new "Но нам, как служанкам Луизы, нужно довести дело до конца, да?"
+
+    old "Ah, that's true. But to end the story…"
+    new "А, и правда. Но чтобы всё кончилось…"
+
+    old "We have to find the dragon that's our mission…"
+    new "Нам нужно найти дракона — цель нашей задачи…"
+
+    old "Wait, isn't getting close to a dragon dangerous? Like, it might attack if we approach…"
+    new "Подожди, а разве не опасно подходить к дракону? Скажем, оно может напасть, если подойти…"
+
+    old "Who knows."
+    new "А кто знает."
+
+    old "That's not true! You're just prejudiced!"
+    new "Это неправда! Просто предрассудок!"
+
+    old "Be quiet."
+    new "Тихо."
+
+    old "O-Onee-sama…"
+    new "С-старшая сестра…"
+
+    old "Not all dragons are the same."
+    new "Драконы бывают разные."
+
+    old "R-Really! Just like people, there are bad ones and good ones!"
+    new "П-правда! Как и люди, есть злые и добрые!"
+
+    old "I checked."
+    new "Я проверила."
+
+    old "Huh?{#ch15_1_dup2}"
+    new "А?"
+
+    old "I went to the village where the dragon supposedly appeared and checked."
+    new "Съездила в деревню, где якобы появился дракон, и проверила."
+
+    old "Irukukuu went, didn't you. Kyui kyui!"
+    new "Это же Ирукуку съездила, да? Кюи-кюи!"
+
+    old "I talked to the villagers and learned a lot."
+    new "Поговорила с деревенскими и кое-что выяснила."
+
+    old "The dragon is a lie."
+    new "Дракона не существует."
+
+    old "…Huh? Really?"
+    new "…А? Правда?"
+
+    old "True."
+    new "Правда."
+
+    old "Um… a certain man accidentally killed some livestock."
+    new "Кхм… некий мужчина случайно убил скот."
+
+    old "But but, outrageously, he lied that a dragon ate it!"
+    new "Но, представь, он и соврал, что это дракон съел!"
+
+    old "Just then, by coincidence, someone mistook a tree's shadow for a dragon, and it turned into a big fuss."
+    new "Как раз в тот момент кто-то перепутал тень от дерева с драконом, и всё взвинтилось."
+
+    old "It seems the man who first said 'dragon' couldn't take it back once it got serious."
+    new "Похоже, мужчина, который первым заговорил о драконе, не смог потом отозваться, когда всё стало серьёзным."
+
+    old "He's felt guilty ever since, and confessed it to us Irukukuus. Kyui kyui."
+    new "Он всё время чувствует себя виноватым и признался нам, Ирукуку. Кюи-кюи."
+
+    old "Is that really true? You mean there's no dragon?"
+    new "Это правда? То есть дракона нет?"
+
+    old "Then, if we tell Louise this, the story's over, isn't it?"
+    new "Тогда если рассказать это Луизе, всё кончено, верно?"
+
+    old "Hmm. What do you think, Tabitha?"
+    new "Хм. А ты как думаешь, Табита?"
+
+    old "Probability: two percent."
+    new "Вероятность: два процента."
+
+    old "…Right."
+    new "…И правда."
+
+    old "A-Anyway, I'll try telling Louise from my side."
+    new "В-в любом случае, я сам попробую рассказать Луизе."
+
+    old "So, apparently the dragon might have been the villagers mistaking something."
+    new "Дело в том, что дракона, похоже, деревенские перепутали с чем-то."
+
+    old "…{#ch15_1_dup7}"
+    new "…"
+
+    old "Louise! Are you listening?"
+    new "Луиза! Ты слушаешь?"
+
+    old "I've heard the story many times. But what are you going to do by reporting it? I want firmer evidence."
+    new "Я уже слышала это много раз. Но что ты собираешься делать с этим докладом? Мне нужны более надёжные доказательства."
+
+    old "No, I'm saying…"
+    new "Нет, я же говорю…"
+
+    old "The story's over! Stop talking and start moving!"
+    new "Хватит разговоров! Не двигай губами — двигай ногами!"
+
+    old "Hey, Saito! Properly persuade Louise."
+    new "Эй, Сайто! Ты уж бери и убеди Луизу."
+
+    old "I-I know!"
+    new "Я-я знаю!"
+
+    old "Saito. Her Majesty judged that a dragon exists and gave us this mission."
+    new "Сайто. Её Величество решила, что дракон есть, и дала нам эту задачу."
+
+    old "Doubting that judgment is the same as doubting Her Majesty. You understand?"
+    new "Сомневаться в этом решении — всё равно что сомневаться в Её Величестве. Понимаешь?"
+
+    old "What guarantee the villagers' testimony isn't a sham? What about the situation on the ground? Overturning the mission without even that is a big deal, you know?"
+    new "А где гарантия, что показания деревенских — не выдумка? А как обстоят дела на месте? Отменять задачу без этого всего — дело серьёзное, понимаешь?"
+
+    old "I get the point. But commander, do you have any effective means of finding the dragon?"
+    new "Суть понятна. Но, командир, есть ли у тебя какие-то надёжные способы найти дракона?"
+
+    old "…Effective? Means?"
+    new "…Надёжные? Способы?"
+
+    old "Of course. We'll find it with our superb senses and our trained mental strength!"
+    new "Разумеется. Найдём за счёт нашего превосходного чутья и закалённой воли!"
+
+    old "In other words, guts and grit."
+    new "Иначе говоря, интуиция и упорство."
+
+    old "No plan at all, huh. Kyui kyui!"
+    new "То есть никакого плана, да? Кюи-кюи!"
+
+    old "S-Shut up! You're making fun of the commander again! Guts and grit are fine!"
+    new "Т-тише! Опять смеёшься над командиром! Интуиция и упорство — вполне!"
+
+    old "Look, that's not what I mean…"
+    new "Слушай, я не об этом…"
+
+    old "Momon, leave this to me."
+    new "Монмон, доверься мне."
+
+    old "Wh-What."
+    new "Ч-что."
+
+    old "We're not making fun of the commander. We're almost at the foot of the mountain. We're talking about what to do after that."
+    new "Мы не смеёмся над командиром. Мы почти у подножия горы. Речь о том, что делаем дальше."
+
+    old "Guts and grit are good, but I'm asking what concretely to do from here."
+    new "Интуиция и упорство — это хорошо, но я спрашиваю, что конкретно делать дальше."
+
+    old "Th-That's…{#ch15_1_dup2}"
+    new "Э-это…"
+
+    old "I-I've been thinking about it properly!"
+    new "Я-я всё продумала!"
+
+    old "Really? Then what are you going to do? Tell me."
+    new "Правда? Тогда что будем делать? Скажи."
+
+    old "Um…{#ch15_1_dup2}"
+    new "Гм…"
+
+    old "O-Oh, right! I was going to have everyone split up to search!"
+    new "А-точно! Я хотела, чтобы мы разделились и искали!"
+
+    old "That should let us check faster. Is everyone okay with that?"
+    new "Так быстрее проверим. Всем нормально?"
+
+    old "I don't mind."
+    new "Меня это устраивает."
+
+    old "Nothing to be done."
+    new "Ничего не поделаешь."
+
+    old "Then let's part ways here."
+    new "Ну что ж, расстанемся здесь."
+
+    old "Return to the dining hall from before by sunset. Understood?"
+    new "К закату вернитесь в ту же столовую. Понятно?"
+
+    old "Yeah.{#ch15_1_dup2}"
+    new "Ага."
+
+    old "Then let's go!"
+    new "Ну что, вперёд!"
+
+    old "…{#ch15_1_dup8}"
+    new "…"

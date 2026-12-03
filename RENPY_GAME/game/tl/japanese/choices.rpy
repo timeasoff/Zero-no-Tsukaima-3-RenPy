@@ -832,3 +832,16 @@ translate japanese strings:
 
     old "Actually, I'm curious about you"
     new "実は、あなたのことが気になる"
+
+translate japanese strings:
+    old "There's no way it's that easy!"
+    new "そんな簡単なわけないだろ？"
+
+    old "Are dragons really that big?"
+    new "ドラゴンって大きいのか？"
+
+    old "Well, if it's big, it's easier to find."
+    new "確かに、大きければ見つかるな"
+
+    old "Forest"
+    new "森"

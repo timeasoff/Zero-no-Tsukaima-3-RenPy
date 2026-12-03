@@ -2777,3 +2777,82 @@ translate russian strings:
 
     old "Geez, what was Momon even talking about… somewhere else… let's run away…"
     new "Боже, что вообще Момон говорила… В другое место… убежим…"
+
+translate russian strings:
+    old "Whoa, I lost my train of thought…"
+    new "Ой, сам себе и потерялся…"
+
+    old "Ever since I entered this book's world, there's been no rest. I might be hitting my limit…"
+    new "С тех пор как я попал в мир этой книги, покоя не было. Наверное, я уже на пределе…"
+
+    old "I don't even remember what we were talking about…"
+    new "Я даже не помню, о чём речь шла…"
+
+    old "But if I ask all kinds of questions now, Louise will naturally get angry, and things will get even messier"
+    new "Но если я сейчас начну всё переспрашивать, Луиза, естественно, взбесится, и всё станет ещё сложнее"
+
+    old "For now, I should just play along and try to remember on my own"
+    new "Пока я лучше подыграю и постараюсь вспомнить сам"
+
+    old "I was under the pretense that I'm a soldier in Louise's recon unit, with her as commander"
+    new "Было заявлено, что я солдат в разведывательном отряде Луизы, а она — командир"
+
+    old "Momon, Tabitha, Irukukuu, Tefa, are also members of the same Louise squad"
+    new "Монмон, Табита, Ирукуку и Тефа — тоже члены того же отряда Луизы"
+
+    old "But they keep saying 'target', and I can't remember what the target was… Without knowing that, I can't join in"
+    new "Но они всё говорят «цель», «цель», а что это была за цель, я не помню… Без этого я в разговоре не участвую"
+
+    old "I might get scolded, but my own safety comes first. Let me ask about the target…"
+    new "Наверное, меня будут ругать, но главное — моя безопасность. Пожалуй, спрошу про цель…"
+
+    old "A dragon!? You mean that dragon? Seriously?"
+    new "Дракон!? Ты про того дракона? Серьёзно?"
+
+    old "Well, that's not exactly what I'm trying to say…"
+    new "Ну, я вовсе не о том…"
+
+    old "In the end, are we going out with no plan at all?"
+    new "В итоге мы выдвигаемся вообще без плана?"
+
+    old "It all comes down to luck, I guess…"
+    new "В итоге всё зависит от случая…"
+
+    old "Since when…"
+    new "С каких пор…"
+
+    old "I don't know if it's because it's a mission, but Louise is oddly fired up. I don't think she'll accept this story"
+    new "Не знаю, из-за задачи это или нет, но Луиза непонятно заряжена. Не думаю, что она поверит этому рассказу"
+
+    old "But I can't just leave it like this either…"
+    new "Но и оставлять всё как есть нельзя…"
+
+    old "I relayed Tabitha's story to Louise. But…"
+    new "Я передал Луизе рассказ Табиты. Однако…"
+
+    old "She won't listen at all. What am I supposed to do…"
+    new "Она вообще не слушает. Что мне делать…"
+
+    old "I see — if it's an imperial order, overturning it would be a big deal"
+    new "Понятно — если это указ, отменить его будет непросто"
+
+    old "At worst, I might have to punish that villager…"
+    new "В худшем случае придётся наказать того деревенского…"
+
+    old "If there is a dragon, splitting up seems dangerous…"
+    new "Если дракон есть, расходиться врозь кажется опасным…"
+
+    old "Well, there isn't actually a dragon, so I guess it doesn't matter…"
+    new "Ну, дракона всё равно нет, так что, наверное, неважно…"
+
+    old "And she charged straight into the forest. She's not even assigning search areas"
+    new "И она тут же бросилась в лес. Она даже зоны поиска не раздаёт"
+
+    old "Even if there were a dragon in this mountain, it doesn't seem likely we'd get any results…"
+    new "Даже если бы в этих горах и был дракон, вряд ли что-то выйдет…"
+
+    old "Even so, I should at least check"
+    new "Но всё равно надо хоть проверить"
+
+    old "Now then, where should I go…"
+    new "Итак, куда мне пойти…"

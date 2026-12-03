@@ -454,3 +454,7 @@ translate russian strings:
 
     old "Toward the Church{#ch14_4_title}"
     new "К церкви"
+
+translate russian strings:
+    old "Find the Dragon!{#ch15_1_title}"
+    new "Найдём дракона!{#ch15_1_title}"

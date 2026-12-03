@@ -454,3 +454,7 @@ translate japanese strings:
 
     old "Toward the Church{#ch14_4_title}"
     new "『教会に向かって』"
+
+translate japanese strings:
+    old "Find the Dragon!{#ch15_1_title}"
+    new "『ドラゴンを探すの！』"

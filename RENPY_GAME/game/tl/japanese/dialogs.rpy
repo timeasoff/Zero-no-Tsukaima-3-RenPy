@@ -14032,3 +14032,379 @@ translate japanese strings:
 
     old "U… uaah…"
     new "う……うああ……。"
+
+translate japanese strings:
+    old "…{#ch15_1_dup2}"
+    new "‥‥‥‥。"
+
+    old "…{#ch15_1_dup3}"
+    new "‥‥‥‥。"
+
+    old "Saito! What's wrong? You look spaced out!?"
+    new "サイト！どうしたの？ほうけた顔して！？"
+
+    old "…Huh?{#ch15_1_dup2}"
+    new "……え？"
+
+    old "You weren't… not listening to a word I said, were you!?"
+    new "まさか、人の話をまったく聞いてなかったんじゃないでしょうね！？"
+
+    old "…{#ch15_1_dup4}"
+    new "………。"
+
+    old "Don't worry. I'm listening carefully."
+    new "心配するな。ちゃんと聞いてるよ。"
+
+    old "…Really? I couldn't tell."
+    new "……本当かしら？そうは思えなかったけど。"
+
+    old "Louise. You don't need to worry about Saito. Let's just continue our story."
+    new "ルイズ。サイトのことは気にしなくていいから、さっさと話の続きをしましょう。"
+
+    old "Wh-What are you saying!? I'm not worried at all!"
+    new "な、何言ってるの！？べつに気にしてなんていないわよ？"
+
+    old "Then all the better. No need to raise your voice."
+    new "それなら、なおさらいいじゃない。声を荒らげる必要はないわ。"
+
+    old "R-Right. Then… uh, where were we?"
+    new "そ、そうね。それじゃ……えっと、どこまで話したかしら？"
+
+    old "We were on the villagers' testimony."
+    new "村の目撃者の話よ。"
+
+    old "That's right. The target apparently ate livestock in a nearby village, then flew off south."
+    new "そうだったわね。目標は近くにある村の家畜を食べた後、南の方向に飛び去ったらしいの。"
+
+    old "From that, we can reasonably conclude the target is hiding in the mountains ahead."
+    new "そこから考えるに、目標はこの先の山に潜んでいると考えていいわ。"
+
+    old "So you're going to go to that mountain, then?"
+    new "つまり、その山に行くつもりなのね？"
+
+    old "Of course. It's pointless unless I see it for myself, isn't it?"
+    new "決まってるじゃない。実際に自分の目で確かめないと意味がないでしょ？"
+
+    old "Is that so? Don't you think it's unnecessary to go?"
+    new "そうかしら？行く必要はないんじゃない？"
+
+    old "I think telling the subjugation squad that's about to be dispatched that it's in the mountains is enough."
+    new "これから派遣される討伐隊には、山にいるっていう情報で十分だと思うけど。"
+
+    old "That's not nearly enough. Our unit's mission is reconnaissance. Such a half-baked report wouldn't suffice at all."
+    new "ぜんぜん十分じゃないわ。わたしたちの隊の任務は偵察。そんな中途半端な報告では不十分すぎるわよ。"
+
+    old "Come on, let's go find it right away!"
+    new "さあ、すぐに見つけてやりましょう！"
+
+    old "Wait a moment."
+    new "ちょっと待って。"
+
+    old "What!? We were just getting excited!"
+    new "何よ！盛り上がってきたのに！"
+
+    old "I-I'm sorry. But even if it is there, it'd be hard for us alone to find where in the mountain it is."
+    new "ご、ごめんなさい。でも、いるとしても、山のどこにいるのか、わたしたちだけじゃ見つけるのは難しいわ。"
+
+    old "Why?{#ch15_1_dup2}"
+    new "どうして？"
+
+    old "Mountains are wide."
+    new "山は広い。"
+
+    old "Onee-sama is right. The mountain is vast, isn't it?"
+    new "お姉さまの言うとおりなの。山は広大なのね。"
+
+    old "O-Of course I know that. Finding the place in that wide mountain is the recon unit's job, isn't it?"
+    new "そ、そんなこと、わかってるわよ。その広い山から居場所を探すのは偵察部隊の役目でしょ？"
+
+    old "A job…"
+    new "役目ねぇ……。"
+
+    old "Wh-What's with that attitude!? You're not trying to make fun of me, the commander, are you!?"
+    new "な、なによ、その態度は！まさか、隊長であるわたしをバカにしてるんじゃないでしょうね！"
+
+    old "Not at all. I just thought you were a little naive."
+    new "そんなことないわよ。ちょっと世間知らずだとは思ったけど。"
+
+    old "Mmmph!"
+    new "むむっ！"
+
+    old "Hey Louise, what's the mission?"
+    new "なあルイズ、任務って何なんだ？"
+
+    old "…Huh?{#ch15_1_dup3}"
+    new "……はぁ？"
+
+    old "What now?! You really weren't listening! It's the dragon investigation, obviously!"
+    new "今さら何よ？やっぱり何も聞いてなかったのね！ドラゴンの調査に決まってるでしょ！"
+
+    old "A-A dragon!?"
+    new "ド、ドラゴン！？"
+
+    old "That's right! Finding the dragon is our mission!"
+    new "そうよ！ドラゴンを見つけることがわたしたちの任務なのよ！"
+
+    old "I'm dead serious. You really weren't listening, were you? Now, let's start getting ready."
+    new "本気も本気よ。あんた本当に話を聞いてなかったのね。さぁ、行く準備を始めるわよ。"
+
+    old "W-Wait. How are we supposed to find a dragon?"
+    new "ま、待ってくれ。どうやってドラゴンを見つけるんだよ？"
+
+    old "Dragons are huge, so it's easy, right!?"
+    new "ドラゴンなんて、大きいんだから簡単でしょ！"
+
+    old "Huh…?{#ch15_1_dup2}"
+    new "え……？"
+
+    old "Huh? There's no way it's that easy!"
+    new "はぁ？そんな簡単なわけないだろ？"
+
+    old "If it's not easy, so what? I intend to complete the mission I've been given, no matter what!"
+    new "簡単じゃなきゃどうだっていうの。どうあっても、わたしは与えられた任務を達成するつもりよ！"
+
+    old "…Are dragons really that big?"
+    new "……ドラゴンって大きいのか？"
+
+    old "They're called dragons because they're big, right?"
+    new "大きいからドラゴンなんでしょ？"
+
+    old "That's such a rough way to put it…"
+    new "そんな大雑把な……。"
+
+    old "It's not rough! I'm just stating the facts!"
+    new "大雑把じゃないわよ！事実を言っているだけよ！"
+
+    old "Well, if it's big, it's easier to find, I guess."
+    new "確かに大きければ見つかるよな。"
+
+    old "Yes, exactly."
+    new "ええ、その通りよ。"
+
+    old "Anyway, once you're ready, meet outside! I'll go on ahead!"
+    new "とにかく、用意ができたら外で集合よ！わたしは、先に行っているからね！"
+
+    old "…{#ch15_1_dup5}"
+    new "‥‥‥‥。"
+
+    old "Saito, answer!"
+    new "サイト、返事は！"
+
+    old "Yes, understood!"
+    new "はい、了解しました！"
+
+    old "Very well."
+    new "よろしい。"
+
+    old "Everyone else, don't dawdle either."
+    new "他のみんなも、グズグズするんじゃないわよ。"
+
+    old "…{#ch15_1_dup6}"
+    new "…………。"
+
+    old "Louise is commander, huh… This book's going to be rough."
+    new "ルイズが隊長か……。この本は大変そうだな。"
+
+    old "Yeah… And on top of that, that personality, right? No rest at all is too much."
+    new "そうね……。しかも、あの性格でしょ？ずっと休みなしは堪えるわ。"
+
+    old "Rough."
+    new "大変。"
+
+    old "Geez, I'm so hungry."
+    new "もう、お腹ぺこぺこなのねぇ。"
+
+    old "I'm troubled…"
+    new "困りました……。"
+
+    old "But as Louise's attendants, we have to see the story through to the end, don't we?"
+    new "でも、わたしたちは、ルイズの従者として、話を最後までもっていかなければ、ならないのよね。"
+
+    old "Ah, that's true. But to end the story…"
+    new "ああ、そうなるな。でも、話を終わらせるには……。"
+
+    old "We have to find the dragon that's our mission…"
+    new "任務であるドラゴンを見つけなければならないのね……。"
+
+    old "Wait, isn't getting close to a dragon dangerous? Like, it might attack if we approach…"
+    new "って、ドラゴンに近づくなんて危険じゃないのか？たとえば近づいたら襲ってくるとか……。"
+
+    old "Who knows."
+    new "さあ。"
+
+    old "That's not true! You're just prejudiced!"
+    new "そんなことないの！偏見なのね！"
+
+    old "Be quiet."
+    new "黙って。"
+
+    old "O-Onee-sama…"
+    new "お、お姉さま……。"
+
+    old "Not all dragons are the same."
+    new "一概にドラゴンと言っても色々。"
+
+    old "R-Really! Just like people, there are bad ones and good ones!"
+    new "そ、そうなの！人間と同じで、悪いのもいればいいのもいるの！"
+
+    old "I checked."
+    new "調べてきた。"
+
+    old "Huh?{#ch15_1_dup2}"
+    new "え？"
+
+    old "I went to the village where the dragon supposedly appeared and checked."
+    new "ドラゴンが現れたという村に行って調べてきた。"
+
+    old "Irukukuu went, didn't you. Kyui kyui!"
+    new "イルククゥと行ってきたのね。きゅいきゅい！"
+
+    old "I talked to the villagers and learned a lot."
+    new "村人に話を聞いて色々とわかった。"
+
+    old "The dragon is a lie."
+    new "ドラゴンは嘘。"
+
+    old "…Huh? Really?"
+    new "……え？ホントか？"
+
+    old "True."
+    new "本当。"
+
+    old "Um… a certain man accidentally killed some livestock."
+    new "ええと……ある男の人が、家畜を誤って死なせてしまったの。"
+
+    old "But but, outrageously, he lied that a dragon ate it!"
+    new "でもでも、事もあろうにドラゴンが食べたと嘘をついたの！"
+
+    old "Just then, by coincidence, someone mistook a tree's shadow for a dragon, and it turned into a big fuss."
+    new "偶然その時、木の影をドラゴンと見間違えた人が出て、それで大騒ぎになって。"
+
+    old "It seems the man who first said 'dragon' couldn't take it back once it got serious."
+    new "初めにドラゴンと言った男の人は、大事になって言い出せなくなっちゃったみたいなの。"
+
+    old "He's felt guilty ever since, and confessed it to us Irukukuus. Kyui kyui."
+    new "ずっと罪の意識を持ってて、イルククゥたちにそう告白してくれたの。きゅいきゅい。"
+
+    old "Is that really true? You mean there's no dragon?"
+    new "それって本当？ドラゴンはいないってこと？"
+
+    old "Then, if we tell Louise this, the story's over, isn't it?"
+    new "それじゃ、この話をルイズにすれば、お話は終わりってことかしら？"
+
+    old "Hmm. What do you think, Tabitha?"
+    new "う～ん。タバサはどう思う？"
+
+    old "Probability: two percent."
+    new "確率０．２割。"
+
+    old "…Right."
+    new "……そうだよなぁ。"
+
+    old "A-Anyway, I'll try telling Louise from my side."
+    new "と、とにかく、俺からルイズに話してみるよ。"
+
+    old "So, apparently the dragon might have been the villagers mistaking something."
+    new "だから、ドラゴンは村人が見間違えた可能性があるんだってよ。"
+
+    old "…{#ch15_1_dup7}"
+    new "‥‥‥‥。"
+
+    old "Louise! Are you listening?"
+    new "ルイズ！聞いてるのか？"
+
+    old "I've heard the story many times. But what are you going to do by reporting it? I want firmer evidence."
+    new "話は何度も聞いたわ。でも、それを報告してどうするつもり？もう少し確たる証拠がほしいわ。"
+
+    old "No, I'm saying…"
+    new "いや、だから……。"
+
+    old "The story's over! Stop talking and start moving!"
+    new "話はこれで終わり！口を動かさずに、足を動かしなさい！"
+
+    old "Hey, Saito! Properly persuade Louise."
+    new "ちょっと、サイト！ちゃんと、ルイズを説得しなさいよ。"
+
+    old "I-I know!"
+    new "わ、わかってるって。"
+
+    old "Saito. Her Majesty judged that a dragon exists and gave us this mission."
+    new "サイト。陛下がドラゴンがいると判断して、わたしたちに任務を与えてくれたのよ。"
+
+    old "Doubting that judgment is the same as doubting Her Majesty. You understand?"
+    new "その判断を疑うということは、陛下を疑うのと同じことなの。わかってるの？"
+
+    old "What guarantee the villagers' testimony isn't a sham? What about the situation on the ground? Overturning the mission without even that is a big deal, you know?"
+    new "村人の証言が狂言じゃないって保証は？現地の状況は？それも無しで任務を覆すのは大変なのよ？"
+
+    old "I get the point. But commander, do you have any effective means of finding the dragon?"
+    new "話はわかったわ。でも、隊長は、ドラゴンを見つける何か有効な手段を持ってるの？"
+
+    old "…Effective? Means?"
+    new "……有効？手段？"
+
+    old "Of course. We'll find it with our superb senses and our trained mental strength!"
+    new "そんなの決まってるじゃない。わたしたちの卓越したセンスと、鍛えられた精神力で見つけるのよ！"
+
+    old "In other words, guts and grit."
+    new "つまり、勘と根性。"
+
+    old "No plan at all, huh. Kyui kyui!"
+    new "ノープランなのね。きゅいきゅい！"
+
+    old "S-Shut up! You're making fun of the commander again! Guts and grit are fine!"
+    new "う、うるさいわね！また隊長をバカにするつもり！勘と根性、結構じゃない！"
+
+    old "Look, that's not what I mean…"
+    new "あのね、そういうことじゃなくて……。"
+
+    old "Momon, leave this to me."
+    new "モンモン、ここは俺に任せてくれ。"
+
+    old "Wh-What."
+    new "な、何よ。"
+
+    old "We're not making fun of the commander. We're almost at the foot of the mountain. We're talking about what to do after that."
+    new "俺たちは隊長をバカにしてるんじゃない。あともう少しで山の麓に着く。その後、どうするんだって話だよ。"
+
+    old "Guts and grit are good, but I'm asking what concretely to do from here."
+    new "勘も根性もいいけど、これから具体的にどうするかを訊いてるんだ。"
+
+    old "Th-That's…{#ch15_1_dup2}"
+    new "そ、それは……。"
+
+    old "I-I've been thinking about it properly!"
+    new "ちゃ、ちゃんと、考えてるわよ！"
+
+    old "Really? Then what are you going to do? Tell me."
+    new "本当か？じゃあ、どうするんだ？教えてくれ。"
+
+    old "Um…{#ch15_1_dup2}"
+    new "ええと……。"
+
+    old "O-Oh, right! I was going to have everyone split up to search!"
+    new "そ、そうだったわ！手分けして探すつもりだったのよ！"
+
+    old "That should let us check faster. Is everyone okay with that?"
+    new "その方が早く調べることができるだろうし、みんなはそれでいいか？"
+
+    old "I don't mind."
+    new "わたしはかまいません。"
+
+    old "Nothing to be done."
+    new "仕方ないわね。"
+
+    old "Then let's part ways here."
+    new "それじゃ、この場で別れましょう。"
+
+    old "Return to the dining hall from before by sunset. Understood?"
+    new "日没までに、さっきの食堂に戻ること。いいかしら？"
+
+    old "Yeah.{#ch15_1_dup2}"
+    new "ああ。"
+
+    old "Then let's go!"
+    new "それじゃ、行くわよ！"
+
+    old "…{#ch15_1_dup8}"
+    new "‥‥‥‥。"

@@ -3158,3 +3158,51 @@ JA канон (readable + events_full); JA не правился. `python TOOLS/
 **RECHECK.** `check_project`→RESULT OK errors=0 warnings=45 labels=400 overlayK=158 strings=8540 voices=6523. `check_tl_pair_integrity`/`check_old_sync`/`check_language_bucket`/`check_untranslated_filtered`/`check_duplicate_translations`/`check_thought_format`/`check_thought_pairing`/`check_renpy_syntax`/`check_typography(ru/en)`/`renpy_gui_smoke precheck`→OK. `check_typography en` 1 pre-existing ch14_1 `Um...`. `omission_precheck 14_4`. `audio_converter`. `check_renpy_syntax`. **Ren'Py SDK compile/lint NOT run (no renpy.exe); NOT claiming.** `check_ellipsis_consistency`/`check_punctuation_tail` evidence. 
 
 **RECORD.** report `WORKFLOW/reports/ch14/4.md`. `dictionary.md`,`addresses.md`,`PROMTS.md`,`characters.rpy`,`sympathy.rpy`,`tl/*/common.rpy` NOT edited; `task_board.json` NOT touched; JA NOT edited; **no git commit**; no file deletions; no intermediate output/translates/merged; `.tmp` scratch. `WORKFLOW/reports/translation_plan.md` NOT edited by subagent (orchestrator). PROVISIONAL + `???` above.
+
+
+---
+
+## 2026-12-03 — S1 ch15_1: часть 15_1 (scenes 0177-0179, 121 голос)
+
+**DETECT.** `label ch15`, `jump ch15_2`, `jump scene0186_ch15_3…`, `[TITLE]`, `【選択肢】`, `【移動】`, `【好感度】`, symbolic BG/BGM/SE/sprite, `call overlay_screen K`, voice ids, `scene0179 移動`, `tef/syl`, `確率０．２割`, `テファ`, `陛下`, `討伐隊`, transcription table absent.
+
+**CLASSIFY.** `ERROR`→fixed; `CANDIDATE`→`PRESERVED — JA` / `PRESERVED — FUNCTIONAL` / `ACCEPTABLE ADAPTATION` / `PROVISIONAL` / `???`. `moveinit/move`→`SKIP`. `MOVIE/COFFEE/item/battle*`→`SKIP` (none present). symbolic assets→`PROVISIONAL`. 
+
+**INVESTIGATE.** JA + `events_full` scene-0177/0178/0179; `【好感度】` exact `eval`; `【移動】` `moveadd` storage `BK6A_M0X` vs readable `→scene 18X`; `moveinit storage=BK6A_03`; `scene0179` no `→ next scene 180`; `scene0186-0189`→`scene018X_ch15_3/4` (notes + task); `tf→tiffania`, `tav→tabitha`, `syl→sylphid`, `riz→louise`, `tundere→tndl`; `like()` clamp; `sympathy_characters` keys; `characters.rpy`. dictionary/addresses canon. `voice_id.bin` `VOICE_ID.BIN_%08X.STV`. `audio_converter`. `check_project` baseline `errors=0 warnings=45`. 
+
+**DECIDE.** 
+
+- scene0179 `【移動】森→scene 186/187/188/189`→`$ sprite_choice(4×Forest→scene0186_ch15_3/scene0187_ch15_3/scene0188_ch15_3/scene0189_ch15_4)`; NOT `→ next scene 180`; `moveinit/move` not ported; boundary `jump ch15_2`. `sprite_choice` call+return + `jump ch15_2` (ch14_1 pattern). `Forest`/`Лес`. **PROVISIONAL.**
+- part boundary `jump ch15_2` + stub `script-ch15_2.rpy` `label ch15_2` `return`. 
+- `【選択肢】`→`menu:`; `→ next scene 178`/`goto *sel_join`→local `*sel_join`; not boundaries. choice3 JA `確かに、大きければ見つかるな`. 
+- `[TITLE]`×3→ONE `call overlay_screen("酒場","Find the Dragon!{#ch15_1_title}") from _call_overlay_screen_159`. `K=159`. `Find the Dragon!` PROVISIONAL. 
+- `[TITLE]` card `『ドラゴンを探すの！』`. 
+- `【好感度】tef+→update_sympathy(10,char_key="tiffania")`, `tav+→...tabitha`, `syl+→...sylphid`, `riz-?→louise -10`, `riz+→louise +10`, `tundere ±80→tndl(±80)`. `+10`. clamp not ported. `tef→tiffania` PROVISIONAL; `syl→sylphid` fallback `sylphid_sympathy` not in `sympathy_characters`; `tiffania` not in `sympathy_characters`. 
+- BG `酒場 昼`(scene0177/178, `SET 酒場(昼=true)`; scene0177 `[BG stage hide]`), `ジャングル 昼`(scene0179 `SET ジャングル(昼=true)`; readable `[BG stage hide]`). `flblack`. symbolic **PROVISIONAL**, no `id(K)`. 
+- BGM `[BGM stop=0]+play`→`fade_fx(new_music=…)`; `bgmb09`,`bgm26` symbolic **PROVISIONAL**, `t{K-1}` not applied; `[BGM stop=2000]`→`stop music fadeout 2.0`; `[SE se stop=true]`→`stop sound`. 
+- sprites `tagname`+true fields (service `出/消去/左/右/中/中央`+`nosync` removed), **PROVISIONAL**; `[SPRITE hide]` omit; `[SPRITE allchar hide]`→`show_sprites(None)`. no invented Latin. 
+- `[LAYER]`,`[TRANS]`,`SET 黒`,`hideall`,scene-end black,`bookdone`,`msgon/msgoff`,`wait*`,`savepoint`,`er`,`nosync`,`screenShow`,`moveinit/move`,`moveadd`,`LIKE` clamps,`好感度`,`ツンデレパラメータ` clamps,`dir/level/x/y/zoom`,`BOOKTITLE_*`,`laytitle*`,`waitAction/waitSEStop/waitLoad/sync/create/setZoom/setRotate/setAffineOrigin/swapLayers/beginSkip/endSkip`→not ported. no MOVIE/COFFEE/item/battle*. 
+- `（……）`→`th`, no parens EN/RU; JA `new` verbatim `（）`. no voice for `th`. non-voiced `s ‥‥‥‥。`. `‥`/`…` JA verbatim; EN `…`. `fix_en_ellipsis`. 
+- `‥‥‥‥。`/`………。`/`…………。` EN `…`; `{#ch15_1_dupN}` where `old` duplicates base. 
+- `確率０．２割`. `割`=tenth→0.2割=2%. EN `two percent`, RU `два процента`. **`???`/PROVISIONAL** (Tabitha's estimate; literal `0.2割` not kept; not canonical). 
+- `テファ`. canonical `ティファニア→Tiffania`. `テファ→Tefa/Тефа`. **not in dictionary. `モンモン→Momon`. `???`/PROVISIONAL.**
+- `陛下`. scene0179. EN `Her Majesty`, RU `Её Величество`. **`???`/PROVISIONAL** re which ruler; not `Её Высочество`. 
+- `討伐隊`. `subjugation squad`. **not in dictionary. `???`/PROVISIONAL.**
+- `お姉さま`→Onee-sama. `イルククゥ`→Irukukuu. `シルフィード`→Sylphid. `-сан` preserved. no `-san` invented. 
+- no new speaker. `s/l/m/t/tf/il/th`. 
+- `old`==scene; JA `new` verbatim+joined+`　`+`（）`; `old`+`new` both tl; `old` dup `{#}`. `dialogs`/`thoughts`/`choices`/`overlays`. read-only `common`. 
+- `K=159` unique. `label` unique. 
+- voice `ch15_<spk>_<NNN>` part1; +121; `.STV→wav→ogg`; `check`→OK. `transcriptions_ja_ru.csv` absent `???`. no `.ogg` committed. 
+- `tl/japanese` `new` only appended; not edited. 
+- `scan ch15` MISMATCH names=121 ids=400 (part1 only; chapter source `chapter_15_bk6a.txt` 400); not a check_project failure. 
+
+**EDIT.** `script-ch15_1.rpy`, stub `script-ch15_2.rpy`, `tl/{japanese,russian}/{dialogs,thoughts,choices,overlays}.rpy`, `voice_id_map.csv`, `.ogg`, report `ch15/1.md`. 
+
+**RECHECK.** `check_project`→OK `errors=0 warnings=45`; `check_renpy_syntax`; `check_tl_pair_integrity`; `check_old_sync`; `check_language_bucket`; `check_untranslated_filtered`; `check_typography`; `check_thought_format`; `check_duplicate_translations`; `check_*`; `audio_converter check`→OK; `omission_precheck`. 
+
+**RECORD.** report `ch15/1.md`, `S1.result.md`, this entry. PROVISIONAL/??? above. 
+
+- `scene0186_ch15_3`/`scene0187_ch15_3`/`scene0188_ch15_3`/`scene0189_ch15_4` not yet created (later parts S3/S4); referenced. `Ren'Py SDK compile` not run on this host. 
+- `warnings=45` baseline unchanged. 
+- `dictionary.md`/`addresses.md` NOT edited. `JA` NOT edited. `common.rpy` NOT edited. no `git commit`. no file deletions. `git clean` NOT used. `.ogg`/`.wav` not committed. 
+

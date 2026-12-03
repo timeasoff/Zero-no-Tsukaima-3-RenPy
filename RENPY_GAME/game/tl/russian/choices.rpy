@@ -832,3 +832,16 @@ translate russian strings:
 
     old "Actually, I'm curious about you"
     new "На самом деле, мне интересно, кто вы."
+
+translate russian strings:
+    old "There's no way it's that easy!"
+    new "Да не может быть так просто!"
+
+    old "Are dragons really that big?"
+    new "Драконы правда такие большие?"
+
+    old "Well, if it's big, it's easier to find."
+    new "Верно, если оно большое, то найти проще."
+
+    old "Forest"
+    new "Лес"
