@@ -3078,13 +3078,16 @@
           "target": "16_3",
           "scope": "part",
           "title": "Портировать часть 16_3",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-03 19:43:52",
-          "started": null,
-          "finished": null,
-          "session": null,
+          "started": "2026-12-04 14:32:33",
+          "finished": "2026-12-04 14:32:33",
+          "session": "ses_dbf3e7f76ffea1P56UPUaGkxIz",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch16/3.md",
+            "WORKFLOW/reports/tasks/T20261203-194344-d1d9/S3.result.md"
+          ],
           "manual": ""
         },
         {
