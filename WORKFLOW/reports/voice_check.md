@@ -1,7 +1,7 @@
 # Голоса: сверка (check)
 
-Запуск: `2026-12-03 19:20`
-Команда: `python TOOLS/media/audio_converter.py check --only ch16`
+Запуск: `2026-12-03 20:24`
+Команда: `python TOOLS/media/audio_converter.py check --only ch16.2`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
 WAV: `SOURCE/decoded_resourses/voices_wav`
@@ -10,14 +10,14 @@ WAV: `SOURCE/decoded_resourses/voices_wav`
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 120 |
-| уже есть .ogg | 120 |
+| проверено имён | 94 |
+| уже есть .ogg | 94 |
 | ждут конвертации (есть wav) | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте (нет пары имя↔id)** | **0** |
 | манифест без voice_id | 0 |
-| манифест: строк всего | 7043 |
-| манифест: не используются сценарием | 6923 |
+| манифест: строк всего | 7137 |
+| манифест: не используются сценарием | 7043 |
 | wav в wav_source | 5684 |
 
 ## Нет аудио: wav в wav_source не найден (voice_id из манифеста есть, файла нет)
@@ -3007,6 +3007,126 @@ _нет_
 - `ch15_tf_002` (voice_id=21059)
 - `ch15_tf_003` (voice_id=21060)
 - `ch15_tf_004` (voice_id=21061)
+- `ch16_e_001` (voice_id=3720)
+- `ch16_h_001` (voice_id=772)
+- `ch16_h_002` (voice_id=773)
+- `ch16_h_003` (voice_id=774)
+- `ch16_h_004` (voice_id=775)
+- `ch16_h_005` (voice_id=776)
+- `ch16_h_006` (voice_id=777)
+- `ch16_h_007` (voice_id=778)
+- `ch16_h_008` (voice_id=779)
+- `ch16_h_009` (voice_id=780)
+- `ch16_k_001` (voice_id=1925)
+- `ch16_k_002` (voice_id=1926)
+- `ch16_k_003` (voice_id=1927)
+- `ch16_k_004` (voice_id=1928)
+- `ch16_k_005` (voice_id=1929)
+- `ch16_k_006` (voice_id=1930)
+- `ch16_k_007` (voice_id=1931)
+- `ch16_k_008` (voice_id=1932)
+- `ch16_k_009` (voice_id=1933)
+- `ch16_k_010` (voice_id=1934)
+- `ch16_k_011` (voice_id=1935)
+- `ch16_k_012` (voice_id=1936)
+- `ch16_k_013` (voice_id=1937)
+- `ch16_k_014` (voice_id=1938)
+- `ch16_k_015` (voice_id=1939)
+- `ch16_k_016` (voice_id=1940)
+- `ch16_k_017` (voice_id=1941)
+- `ch16_k_018` (voice_id=1942)
+- `ch16_k_019` (voice_id=1943)
+- `ch16_k_020` (voice_id=1944)
+- `ch16_k_021` (voice_id=1945)
+- `ch16_k_022` (voice_id=1946)
+- `ch16_k_023` (voice_id=1947)
+- `ch16_k_024` (voice_id=1948)
+- `ch16_k_025` (voice_id=1949)
+- `ch16_k_026` (voice_id=1950)
+- `ch16_k_027` (voice_id=1951)
+- `ch16_l_001` (voice_id=8483)
+- `ch16_l_002` (voice_id=8484)
+- `ch16_l_003` (voice_id=8485)
+- `ch16_l_004` (voice_id=8486)
+- `ch16_l_005` (voice_id=8487)
+- `ch16_l_006` (voice_id=8488)
+- `ch16_l_007` (voice_id=8489)
+- `ch16_l_008` (voice_id=8490)
+- `ch16_l_009` (voice_id=8491)
+- `ch16_l_010` (voice_id=8492)
+- `ch16_l_011` (voice_id=8493)
+- `ch16_l_012` (voice_id=8494)
+- `ch16_l_013` (voice_id=8495)
+- `ch16_l_014` (voice_id=8496)
+- `ch16_l_015` (voice_id=8497)
+- `ch16_l_016` (voice_id=8498)
+- `ch16_l_017` (voice_id=8499)
+- `ch16_l_018` (voice_id=8500)
+- `ch16_l_019` (voice_id=8501)
+- `ch16_l_020` (voice_id=8502)
+- `ch16_l_021` (voice_id=8503)
+- `ch16_l_022` (voice_id=8504)
+- `ch16_l_023` (voice_id=8505)
+- `ch16_l_024` (voice_id=8506)
+- `ch16_l_025` (voice_id=8507)
+- `ch16_l_026` (voice_id=8508)
+- `ch16_l_027` (voice_id=8509)
+- `ch16_l_028` (voice_id=8510)
+- `ch16_l_029` (voice_id=8511)
+- `ch16_l_030` (voice_id=8512)
+- `ch16_l_031` (voice_id=8513)
+- `ch16_l_032` (voice_id=8514)
+- `ch16_l_033` (voice_id=8515)
+- `ch16_l_034` (voice_id=8516)
+- `ch16_l_035` (voice_id=8517)
+- `ch16_l_036` (voice_id=8518)
+- `ch16_l_037` (voice_id=8519)
+- `ch16_l_038` (voice_id=8520)
+- `ch16_l_039` (voice_id=8521)
+- `ch16_l_040` (voice_id=8522)
+- `ch16_l_041` (voice_id=8523)
+- `ch16_l_042` (voice_id=8524)
+- `ch16_l_043` (voice_id=8525)
+- `ch16_l_044` (voice_id=8526)
+- `ch16_l_045` (voice_id=8527)
+- `ch16_l_046` (voice_id=8528)
+- `ch16_l_047` (voice_id=8529)
+- `ch16_l_048` (voice_id=8530)
+- `ch16_s_001` (voice_id=16894)
+- `ch16_s_002` (voice_id=16895)
+- `ch16_s_003` (voice_id=16896)
+- `ch16_s_004` (voice_id=16897)
+- `ch16_s_005` (voice_id=16898)
+- `ch16_s_006` (voice_id=16899)
+- `ch16_s_007` (voice_id=16900)
+- `ch16_s_008` (voice_id=16901)
+- `ch16_s_009` (voice_id=16902)
+- `ch16_s_010` (voice_id=16903)
+- `ch16_s_011` (voice_id=16904)
+- `ch16_s_012` (voice_id=16905)
+- `ch16_s_013` (voice_id=16906)
+- `ch16_s_014` (voice_id=16907)
+- `ch16_s_015` (voice_id=16908)
+- `ch16_s_016` (voice_id=16909)
+- `ch16_s_017` (voice_id=16910)
+- `ch16_s_018` (voice_id=16911)
+- `ch16_s_019` (voice_id=16912)
+- `ch16_s_020` (voice_id=16913)
+- `ch16_s_021` (voice_id=16914)
+- `ch16_s_022` (voice_id=16915)
+- `ch16_s_023` (voice_id=16916)
+- `ch16_s_024` (voice_id=16917)
+- `ch16_s_025` (voice_id=16918)
+- `ch16_s_026` (voice_id=16919)
+- `ch16_s_027` (voice_id=16920)
+- `ch16_s_028` (voice_id=16921)
+- `ch16_s_029` (voice_id=16922)
+- `ch16_s_030` (voice_id=16923)
+- `ch16_s_031` (voice_id=16924)
+- `ch16_s_032` (voice_id=16925)
+- `ch16_s_033` (voice_id=16926)
+- `ch16_s_034` (voice_id=16927)
+- `ch16_s_035` (voice_id=16928)
 - `ch1_c_001` (voice_id=1207)
 - `ch1_c_002` (voice_id=1208)
 - `ch1_c_003` (voice_id=1209)
@@ -6965,6 +7085,6 @@ _нет_
 
 ## Итог
 
-**OK** (проблем: 0; предупреждений: 6925; ждут конвертации: 0)
+**OK** (проблем: 0; предупреждений: 7045; ждут конвертации: 0)
 
 Предупреждения не блокируют конвертацию, но **обязательно переносятся в отчёт части** (незарегистрированные говорящие, неразобранные файлы, неиспользуемые строки манифеста).

@@ -1,4 +1,4 @@
-﻿# Статус перевода
+# Статус перевода
 
 Статус ведётся под кодом `<PROJECT>` (см. `WORKFLOW/reports/project_profile.md`);
 конкретные главы и части — из профиля проекта.
@@ -392,4 +392,4 @@ Git-коммит/удаления по запрету задания не вып
 ## Глава 16 — `chapter_16_scenes0190-0203` (PROVISIONAL; scenes 0190..0203, 432 голосов; chapter_16; 14 scenes; dialogue_lines 898)
 
 - [x] `script-ch16_1.rpy` `ch16` ✅ EN/JA/RU · **120/120** голосов + 153 строки (scenes 0190+0191+0192; 120 voices; remarks без voice; `label ch16`; `→ next scene 191/192` linear; `→ next scene 193`→`jump ch16_2`; **NOT chapter-15 `next(scene-0190)`, NOT `jump ch16` from ch15, ch15 NOT edited**; no `【選択肢】`/`【移動】`/menu; `【好感度】ere +5→update_sympathy(5,eleonore)`, `【好感度】anl +10→update_sympathy(10,henrietta)`, clamp `f.like_X=255` not separate PROVISIONAL; **overlay K=163** `The World of Eternity` PROVISIONAL JA `『えいえんのせかい』` RU `Мир вечности`, title-card internals not ported, `scene_name="title"`, `{#ch16_1_title}`; `[TITLE]` per scene emitted once; speakers k/l/s/e/h+th no new; `symbolic BG `ジャングル 昼`/`キャンプ場 昼`, BGM `bgmb09`/`bgm17`/`bgm28`/`bgm27`, `t{K-1}` not applied, sprite PROVISIONAL, SE `seb27`, `[LAYER...]`/`[TRANS]`/hideall/`[SPRITE hide]` not ported, `[MOVIE`/`COFFEE`/item/battle none; `[BGM stop=N]→stop music fadeout`, `[SE stop]→stop sound`; manifest +120 `ch16_*`; `.ogg`120; `.STV→wav→ogg`; **PROVISIONAL-stub `script-ch16_2.rpy` `label ch16_2: return`** (S2); `ch16_1_*` unique; `dialogs_ch16_1`/`thoughts_ch16_1`/`overlays_ch16_1`; `check_project`→OK `errors=0 warnings=45`; `check_renpy_syntax`→OK; `audio_converter convert --apply` converted=120 `check`→OK; `transcriptions_ja_ru.csv` absent `???`; Ren'Py SDK compile not run; `check_tl_pair_integrity`/`check_old_sync`/`check_language_bucket`/`check_untranslated_filtered`/`check_thought_*`/`check_typography`/`check_duplicate_translations`→OK; `omission_precheck` evidence; **no JA edit; no dictionary/addresses/PROMTS/characters/sympathy/common/task_board edit; no git commit; no delete**; отчёт `ch16/1.md`; журнал `log.md`.
-- [ ] `script-ch16_2.rpy` `ch16_2` scenes 0193+, 312 голосов (S2; replaces PROVISIONAL stub; chapter 16 total 432).
+- [x] `script-ch16_2.rpy` `ch16_2` scenes 0193+0194+0195+0196, 94/94 (S2; replaces PROVISIONAL stub; chapter 16 total 432).
