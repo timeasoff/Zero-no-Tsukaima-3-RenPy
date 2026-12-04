@@ -1,6 +1,6 @@
 # Проверка ассетов
 
-Дата: 2026-12-04 14:41
+Дата: 2026-12-04 19:11
 
 ## INFO (2)
 
@@ -9,8 +9,8 @@
 
 ## Статистика
 
-- chapter_16_images: 25
-- chapter_16_voices: 432
+- chapter_17_images: 14
+- chapter_17_voices: 90
 - images_named: 0
 - images_total: 2596
 - images_unnamed: 2596

@@ -4,11 +4,452 @@
 
 Строго (ERROR) проверяются строки в `RENPY_GAME/game/chapters/`; остальной игре — предупреждения; `game/remark/` исключён (у него свои файлы на каждый язык).
 
-## ERROR (0)
+## ERROR (442)
 
-- нет
+- E4 missing in tl/japanese: dialogue (A competition to see who finds the treasure!{#ch17_2_057}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:264
+- E4 missing in tl/japanese: dialogue (A-Aaah! Found it! Found it!{#ch17_2_065}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:314
+- E4 missing in tl/japanese: dialogue (A-Alright already! Just go back to everyone!{#ch17_2_038}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:177
+- E4 missing in tl/japanese: dialogue (And so… put this weight on…{#ch17_2_098}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:428
+- E4 missing in tl/japanese: dialogue (Annoyed? Then what, aren't you going to face it?{#ch17_2_030}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:156
+- E4 missing in tl/japanese: dialogue (Anyway, cheer up. Being depressed doesn't help.{#ch17_2_026}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:145
+- E4 missing in tl/japanese: dialogue (Anyway, let's regroup. Put the statue back where it was.{#ch17_2_125}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:508
+- E4 missing in tl/japanese: dialogue (But strictly scolding, what should I do?{#ch17_2_t008}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:104
+- E4 missing in tl/japanese: dialogue (By the story, this is the deepest part, but it's not much different fr) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:225
+- E4 missing in tl/japanese: dialogue (Destroy?{#ch17_2_116}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:482
+- E4 missing in tl/japanese: dialogue (Don't say whiny things! This stupid Louise!!{#ch17_2_019}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:110
+- E4 missing in tl/japanese: menu (Encourage her{#ch17_2_c01}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:75
+- E4 missing in tl/japanese: dialogue (Even saying that, it's just futile…{#ch17_2_t005}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:94
+- E4 missing in tl/japanese: dialogue (Get up. We're going.{#ch17_2_007}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:60
+- E4 missing in tl/japanese: dialogue (Golden statue? Found treasure?{#ch17_2_113}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:474
+- E4 missing in tl/japanese: dialogue (Got it.{#ch17_2_063}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:294
+- E4 missing in tl/japanese: dialogue (H-Hey! The door closed!{#ch17_2_082}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:375
+- E4 missing in tl/japanese: dialogue (Her tone is rough. She's back to her usual Louise.{#ch17_2_t012}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:179
+- E4 missing in tl/japanese: dialogue (Here goes…{#ch17_2_072}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:338
+- E4 missing in tl/japanese: dialogue (Hey! Are you in this room?{#ch17_2_070}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:332
+- E4 missing in tl/japanese: dialogue (Hey, Louise. If you're not well today, you can try tomorrow, right?{#c) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:78
+- E4 missing in tl/japanese: dialogue (Hey, Louise. What are you doing?{#ch17_2_002}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:48
+- E4 missing in tl/japanese: dialogue (Hey, now. Don't say such pathetic things.{#ch17_2_006}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:58
+- E4 missing in tl/japanese: dialogue (Hey, you get it, don't you? Sulking like that is being selfish too.{#c) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:66
+- E4 missing in tl/japanese: dialogue (Hm?{#ch17_2_067}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:319
+- E4 missing in tl/japanese: dialogue (Hmm. The moment we moved the golden statue, the door closed…{#ch17_2_t) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:386
+- E4 missing in tl/japanese: dialogue (How about this!{#ch17_2_103}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:444
+- E4 missing in tl/japanese: dialogue (I mapped carefully, examined thoroughly, found there's a space here, f) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:495
+- E4 missing in tl/japanese: dialogue (I want to find the treasure quickly and end the story too… well, whate) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:281
+- E4 missing in tl/japanese: dialogue (I won't take it.{#ch17_2_090}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:404
+- E4 missing in tl/japanese: dialogue (I'd take it back too if I could.{#ch17_2_124}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:504
+- E4 missing in tl/japanese: dialogue (I'll take it right away.{#ch17_2_078}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:361
+- E4 missing in tl/japanese: dialogue (I'll wait here. Everyone, do your best.{#ch17_2_060}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:276
+- E4 missing in tl/japanese: dialogue (I'm fine being defeated by a monster, you know…{#ch17_2_005}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:55
+- E4 missing in tl/japanese: dialogue (I've always been laughed at for it, and it's all so annoying!{#ch17_2_) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:153
+- E4 missing in tl/japanese: dialogue (If she makes a sad face, I can't just leave her be…{#ch17_2_t004}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:71
+- E4 missing in tl/japanese: dialogue (If tomorrow is no good, the day after.{#ch17_2_013}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:83
+- E4 missing in tl/japanese: dialogue (If you find the treasure, shout to let everyone know.{#ch17_2_061}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:286
+- E4 missing in tl/japanese: dialogue (If you're frustrated, you can always get back at them later.{#ch17_2_0) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:147
+- E4 missing in tl/japanese: dialogue (In cases like this, gentle encouragement is useless. You have to scold) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:103
+- E4 missing in tl/japanese: dialogue (In here… there are probably no monsters.{#ch17_2_054}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:252
+- E4 missing in tl/japanese: dialogue (Is that voice Louise? Treasure found!?{#ch17_2_t021}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:320
+- E4 missing in tl/japanese: dialogue (Is this… a shrine!?{#ch17_2_052}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:246
+- E4 missing in tl/japanese: dialogue (It seems, moving this golden statue from here closes the door.{#ch17_2) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:412
+- E4 missing in tl/japanese: dialogue (It wasn't a room sleeping with gold and silver treasure like expected,) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:353
+- E4 missing in tl/japanese: dialogue (It won't open from this side?{#ch17_2_111}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:470
+- E4 missing in tl/japanese: dialogue (I… don't want to run away. Then I choose death.{#ch17_2_034}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:167
+- E4 missing in tl/japanese: dialogue (Just leave me alone already…{#ch17_2_010}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:69
+- E4 missing in tl/japanese: dialogue (L-Let go of me! Leave me alone!{#ch17_2_008}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:63
+- E4 missing in tl/japanese: dialogue (Left camp, and in half a day, we've come this far.{#ch17_2_t013}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:212
+- E4 missing in tl/japanese: dialogue (Lend me that golden statue for a bit.{#ch17_2_086}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:390
+- E4 missing in tl/japanese: dialogue (Louise isn't being pushy; she's making a map.{#ch17_2_t014}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:218
+- E4 missing in tl/japanese: dialogue (Louise! Saito! Are you in here?{#ch17_2_108}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:462
+- E4 missing in tl/japanese: dialogue (Louise, where!{#ch17_2_068}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:323
+- E4 missing in tl/japanese: dialogue (Louise, you shouldn't.{#ch17_2_117}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:484
+- E4 missing in tl/japanese: dialogue (Louise.{#ch17_2_037}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:174
+- E4 missing in tl/japanese: dialogue (Louise?{#ch17_2_044}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:194
+- E4 missing in tl/japanese: dialogue (Mm, mm! Right now, my heart is really pounding.{#ch17_2_077}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:358
+- E4 missing in tl/japanese: dialogue (Mm, yeah.{#ch17_2_096}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:422
+- E4 missing in tl/japanese: dialogue (N-No way!{#ch17_2_120}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:492
+- E4 missing in tl/japanese: dialogue (No objection to splitting up seems to be raised…{#ch17_2_t018}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:279
+- E4 missing in tl/japanese: dialogue (No reaction.{#ch17_2_099}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:432
+- E4 missing in tl/japanese: dialogue (No! This golden statue is mine!{#ch17_2_087}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:393
+- E4 missing in tl/japanese: dialogue (No, no, wait, it's a joke. Why are you turning bright red?{#ch17_2_024) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:134
+- E4 missing in tl/japanese: dialogue (Oh no. Even as a joke, it's a subtle feeling, neither joke nor serious) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:117
+- E4 missing in tl/japanese: dialogue (Oh! Isn't this a fitting place!{#ch17_2_t016}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:244
+- E4 missing in tl/japanese: dialogue (Oh, everyone's come. Let's all think about it.{#ch17_2_109}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:465
+- E4 missing in tl/japanese: dialogue (Oh, she's actually close.{#ch17_2_t003}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:46
+- E4 missing in tl/japanese: dialogue (Once more, take the golden statue… and lift it.{#ch17_2_095}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:419
+- E4 missing in tl/japanese: dialogue (Ooh!{#ch17_2_051}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:234
+- E4 missing in tl/japanese: dialogue (Otherwise, this book won't end.{#ch17_2_t028}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:505
+- E4 missing in tl/japanese: dialogue (Over here. Look. This golden statue!{#ch17_2_074}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:349
+- E4 missing in tl/japanese: dialogue (O… ooooooooooohhh!!{#ch17_2_075}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:352
+- E4 missing in tl/japanese: dialogue (Really? Was a midboss waiting, I thought… it's anticlimactic.{#ch17_2_) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:255
+- E4 missing in tl/japanese: dialogue (Right now, Louise is just running away from what she hates, turning he) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:159
+- E4 missing in tl/japanese: dialogue (Right. Here, don't be so serious, just tease her.{#ch17_2_t011}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:121
+- E4 missing in tl/japanese: dialogue (Right. There's a leather bag here, so…{#ch17_2_094}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:417
+- E4 missing in tl/japanese: dialogue (Saito can't understand. My intuition is always wrong.{#ch17_2_028}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:150
+- E4 missing in tl/japanese: dialogue (Saito? Over here!{#ch17_2_069}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:325
+- E4 missing in tl/japanese: menu (Scold her{#ch17_2_c02}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:101
+- E4 missing in tl/japanese: dialogue (Seems hard to take back. At worst, we might have to give up.{#ch17_2_1) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:489
+- E4 missing in tl/japanese: dialogue (She knows it's dangerous to leave the monster-repelling formation set ) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:39
+- E4 missing in tl/japanese: dialogue (So this is basement floor 13…{#ch17_2_046}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:211
+- E4 missing in tl/japanese: dialogue (So, definitely! I don't want to give up!{#ch17_2_123}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:501
+- E4 missing in tl/japanese: dialogue (Someone! Found it! Found it!{#ch17_2_066}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:316
+- E4 missing in tl/japanese: dialogue (Something seems to trigger on sensing some magic attached to this gold) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:454
+- E4 missing in tl/japanese: dialogue (Sorry. It's just, I like you, so I ended up teasing you.{#ch17_2_022}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:126
+- E4 missing in tl/japanese: dialogue (Splitting up? I think it's dangerous once everyone's alone…{#ch17_2_t0) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:260
+- E4 missing in tl/japanese: menu (Tease her{#ch17_2_c03}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:119
+- E4 missing in tl/japanese: dialogue (Th-That's… not sure about that.{#ch17_2_042}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:189
+- E4 missing in tl/japanese: dialogue (That's a serious injury…{#ch17_2_t006}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:99
+- E4 missing in tl/japanese: dialogue (That's just as good, isn't it? So no other party gets ahead, let's spl) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:259
+- E4 missing in tl/japanese: dialogue (That's right! Can't we destroy the door from the other side!?{#ch17_2_) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:480
+- E4 missing in tl/japanese: dialogue (That's so. But don't let your guard down.{#ch17_2_049}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:227
+- E4 missing in tl/japanese: dialogue (The day after that is no good too.{#ch17_2_016}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:89
+- E4 missing in tl/japanese: dialogue (The day after that will be no good too.{#ch17_2_014}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:85
+- E4 missing in tl/japanese: dialogue (The direction Louise's voice comes from… right, it's this way!{#ch17_2) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:326
+- E4 missing in tl/japanese: dialogue (The door closes, huh.{#ch17_2_097}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:426
+- E4 missing in tl/japanese: dialogue (The door doesn't budge at all…{#ch17_2_t027}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:451
+- E4 missing in tl/japanese: dialogue (The map was useful! And I finally got my hands on it!{#ch17_2_122}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:498
+- E4 missing in tl/japanese: dialogue (Then the day after that.{#ch17_2_015}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:87
+- E4 missing in tl/japanese: dialogue (Then the day after that…{#ch17_2_017}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:92
+- E4 missing in tl/japanese: dialogue (Then you know what to do, don't you?{#ch17_2_035}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:170
+- E4 missing in tl/japanese: dialogue (Then, Louise, you try it.{#ch17_2_101}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:438
+- E4 missing in tl/japanese: dialogue (Then, can't anything be done?{#ch17_2_106}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:457
+- E4 missing in tl/japanese: dialogue (Then, put something of the same weight in its place?{#ch17_2_093}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:415
+- E4 missing in tl/japanese: dialogue (Then, with Louise's hand, put the statue back where it was.{#ch17_2_08) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:398
+- E4 missing in tl/japanese: dialogue (There's a lot that she must have thought about, but secretly, because ) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:219
+- E4 missing in tl/japanese: dialogue (This area can't be called unbreakable. If you apply shock, the whole r) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:486
+- E4 missing in tl/japanese: dialogue (This is right, so… left is this corridor.{#ch17_2_047}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:217
+- E4 missing in tl/japanese: dialogue (Tomorrow will probably be no good either.{#ch17_2_012}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:81
+- E4 missing in tl/japanese: overlay (Trouble Dungeon{#ch17_2_title}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:31
+- E4 missing in tl/japanese: dialogue (Turning back… running away?{#ch17_2_032}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:162
+- E4 missing in tl/japanese: dialogue (Ufufu, sounds fun.{#ch17_2_058}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:268
+- E4 missing in tl/japanese: dialogue (Understood.{#ch17_2_064}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:298
+- E4 missing in tl/japanese: dialogue (W-Well then, I'm heading back first!{#ch17_2_045}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:197
+- E4 missing in tl/japanese: dialogue (W-What do we do?{#ch17_2_085}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:384
+- E4 missing in tl/japanese: dialogue (W-What? Did any trap activate…! Ah!?{#ch17_2_081}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:372
+- E4 missing in tl/japanese: dialogue (W-w-wha…! What are you saying!? I-It's not like I like you at all…{#ch) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:131
+- E4 missing in tl/japanese: dialogue (We did it, Louise!{#ch17_2_076}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:355
+- E4 missing in tl/japanese: dialogue (We found this golden statue over here, but moving it shuts it.{#ch17_2) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:472
+- E4 missing in tl/japanese: dialogue (Well, the golden statue is about this heavy… add a bit more sand to th) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:441
+- E4 missing in tl/japanese: dialogue (Well, whatever. Just say it with momentum!{#ch17_2_t009}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:107
+- E4 missing in tl/japanese: dialogue (What a small entrance, good that I found it.{#ch17_2_t023}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:336
+- E4 missing in tl/japanese: dialogue (What do you do when a monster shows up? Come, let's go back to camp.{#) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:53
+- E4 missing in tl/japanese: dialogue (What!? So we're locked in!?{#ch17_2_083}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:378
+- E4 missing in tl/japanese: dialogue (What!? W-Wait! There might be a trap…! Don't lift it!{#ch17_2_079}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:364
+- E4 missing in tl/japanese: dialogue (What's wrong?{#ch17_2_040}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:184
+- E4 missing in tl/japanese: dialogue (What, are you charmed by the treasure?{#ch17_2_t026}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:395
+- E4 missing in tl/japanese: dialogue (Where did that Louise guy go?{#ch17_2_t001}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:37
+- E4 missing in tl/japanese: dialogue (Yeah. But to take it out…{#ch17_2_114}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:477
+- E4 missing in tl/japanese: dialogue (Yeah. I get it. Now, let's head for the treasure!{#ch17_2_050}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:230
+- E4 missing in tl/japanese: dialogue (Yes, just come in!{#ch17_2_071}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:334
+- E4 missing in tl/japanese: dialogue (Yes.{#ch17_2_062}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:290
+- E4 missing in tl/japanese: dialogue (You didn't like being sarcastic, huh…{#ch17_2_021}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:124
+- E4 missing in tl/japanese: dialogue (You have a bad mouth, but you're always encouraging me, aren't you.{#c) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:186
+- E4 missing in tl/japanese: dialogue (You think anything can be done?{#ch17_2_107}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:460
+- E4 missing in tl/japanese: dialogue (…Alright.{#ch17_2_091}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:407
+- E4 missing in tl/japanese: dialogue (…Got it.{#ch17_2_126}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:511
+- E4 missing in tl/japanese: dialogue (…Huh? Nothing here?{#ch17_2_073}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:347
+- E4 missing in tl/japanese: dialogue (…If I find it first, I can get back at them.{#ch17_2_059}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:272
+- E4 missing in tl/japanese: dialogue (…Isn't the weight different?{#ch17_2_100}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:435
+- E4 missing in tl/japanese: dialogue (…Saito.{#ch17_2_039}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:182
+- E4 missing in tl/japanese: dialogue (…Well, that's how it is.{#ch17_2_084}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:381
+- E4 missing in tl/japanese: dialogue (…Well, where should I search?{#ch17_2_t020}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:299
+- E4 missing in tl/japanese: dialogue (…Yeah.{#ch17_2_110}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:468
+- E4 missing in tl/japanese: dialogue (…Yes, it seems so. I feel a holy presence.{#ch17_2_053}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:250
+- E4 missing in tl/japanese: dialogue (…You're not honest.{#ch17_2_043}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:192
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_001}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:44
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_003}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:50
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_018}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:97
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_020}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:115
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_025}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:137
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_033}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:164
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_036}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:172
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_089}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:401
+- E4 missing in tl/japanese: dialogue (…………{#ch17_2_104}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:449
+- E4 missing in tl/japanese: dialogue (────!?{#ch17_2_080}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:369
+- E5 missing in tl/russian: dialogue (A competition to see who finds the treasure!{#ch17_2_057}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:264
+- E5 missing in tl/russian: dialogue (A-Aaah! Found it! Found it!{#ch17_2_065}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:314
+- E5 missing in tl/russian: dialogue (A-Alright already! Just go back to everyone!{#ch17_2_038}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:177
+- E5 missing in tl/russian: dialogue (And so… put this weight on…{#ch17_2_098}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:428
+- E5 missing in tl/russian: dialogue (Annoyed? Then what, aren't you going to face it?{#ch17_2_030}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:156
+- E5 missing in tl/russian: dialogue (Anyway, cheer up. Being depressed doesn't help.{#ch17_2_026}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:145
+- E5 missing in tl/russian: dialogue (Anyway, let's regroup. Put the statue back where it was.{#ch17_2_125}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:508
+- E5 missing in tl/russian: dialogue (But strictly scolding, what should I do?{#ch17_2_t008}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:104
+- E5 missing in tl/russian: dialogue (By the story, this is the deepest part, but it's not much different fr) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:225
+- E5 missing in tl/russian: dialogue (Destroy?{#ch17_2_116}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:482
+- E5 missing in tl/russian: dialogue (Don't say whiny things! This stupid Louise!!{#ch17_2_019}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:110
+- E5 missing in tl/russian: menu (Encourage her{#ch17_2_c01}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:75
+- E5 missing in tl/russian: dialogue (Even saying that, it's just futile…{#ch17_2_t005}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:94
+- E5 missing in tl/russian: dialogue (Get up. We're going.{#ch17_2_007}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:60
+- E5 missing in tl/russian: dialogue (Golden statue? Found treasure?{#ch17_2_113}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:474
+- E5 missing in tl/russian: dialogue (Got it.{#ch17_2_063}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:294
+- E5 missing in tl/russian: dialogue (H-Hey! The door closed!{#ch17_2_082}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:375
+- E5 missing in tl/russian: dialogue (Her tone is rough. She's back to her usual Louise.{#ch17_2_t012}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:179
+- E5 missing in tl/russian: dialogue (Here goes…{#ch17_2_072}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:338
+- E5 missing in tl/russian: dialogue (Hey! Are you in this room?{#ch17_2_070}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:332
+- E5 missing in tl/russian: dialogue (Hey, Louise. If you're not well today, you can try tomorrow, right?{#c) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:78
+- E5 missing in tl/russian: dialogue (Hey, Louise. What are you doing?{#ch17_2_002}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:48
+- E5 missing in tl/russian: dialogue (Hey, now. Don't say such pathetic things.{#ch17_2_006}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:58
+- E5 missing in tl/russian: dialogue (Hey, you get it, don't you? Sulking like that is being selfish too.{#c) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:66
+- E5 missing in tl/russian: dialogue (Hm?{#ch17_2_067}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:319
+- E5 missing in tl/russian: dialogue (Hmm. The moment we moved the golden statue, the door closed…{#ch17_2_t) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:386
+- E5 missing in tl/russian: dialogue (How about this!{#ch17_2_103}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:444
+- E5 missing in tl/russian: dialogue (I mapped carefully, examined thoroughly, found there's a space here, f) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:495
+- E5 missing in tl/russian: dialogue (I want to find the treasure quickly and end the story too… well, whate) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:281
+- E5 missing in tl/russian: dialogue (I won't take it.{#ch17_2_090}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:404
+- E5 missing in tl/russian: dialogue (I'd take it back too if I could.{#ch17_2_124}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:504
+- E5 missing in tl/russian: dialogue (I'll take it right away.{#ch17_2_078}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:361
+- E5 missing in tl/russian: dialogue (I'll wait here. Everyone, do your best.{#ch17_2_060}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:276
+- E5 missing in tl/russian: dialogue (I'm fine being defeated by a monster, you know…{#ch17_2_005}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:55
+- E5 missing in tl/russian: dialogue (I've always been laughed at for it, and it's all so annoying!{#ch17_2_) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:153
+- E5 missing in tl/russian: dialogue (If she makes a sad face, I can't just leave her be…{#ch17_2_t004}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:71
+- E5 missing in tl/russian: dialogue (If tomorrow is no good, the day after.{#ch17_2_013}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:83
+- E5 missing in tl/russian: dialogue (If you find the treasure, shout to let everyone know.{#ch17_2_061}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:286
+- E5 missing in tl/russian: dialogue (If you're frustrated, you can always get back at them later.{#ch17_2_0) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:147
+- E5 missing in tl/russian: dialogue (In cases like this, gentle encouragement is useless. You have to scold) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:103
+- E5 missing in tl/russian: dialogue (In here… there are probably no monsters.{#ch17_2_054}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:252
+- E5 missing in tl/russian: dialogue (Is that voice Louise? Treasure found!?{#ch17_2_t021}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:320
+- E5 missing in tl/russian: dialogue (Is this… a shrine!?{#ch17_2_052}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:246
+- E5 missing in tl/russian: dialogue (It seems, moving this golden statue from here closes the door.{#ch17_2) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:412
+- E5 missing in tl/russian: dialogue (It wasn't a room sleeping with gold and silver treasure like expected,) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:353
+- E5 missing in tl/russian: dialogue (It won't open from this side?{#ch17_2_111}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:470
+- E5 missing in tl/russian: dialogue (I… don't want to run away. Then I choose death.{#ch17_2_034}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:167
+- E5 missing in tl/russian: dialogue (Just leave me alone already…{#ch17_2_010}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:69
+- E5 missing in tl/russian: dialogue (L-Let go of me! Leave me alone!{#ch17_2_008}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:63
+- E5 missing in tl/russian: dialogue (Left camp, and in half a day, we've come this far.{#ch17_2_t013}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:212
+- E5 missing in tl/russian: dialogue (Lend me that golden statue for a bit.{#ch17_2_086}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:390
+- E5 missing in tl/russian: dialogue (Louise isn't being pushy; she's making a map.{#ch17_2_t014}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:218
+- E5 missing in tl/russian: dialogue (Louise! Saito! Are you in here?{#ch17_2_108}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:462
+- E5 missing in tl/russian: dialogue (Louise, where!{#ch17_2_068}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:323
+- E5 missing in tl/russian: dialogue (Louise, you shouldn't.{#ch17_2_117}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:484
+- E5 missing in tl/russian: dialogue (Louise.{#ch17_2_037}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:174
+- E5 missing in tl/russian: dialogue (Louise?{#ch17_2_044}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:194
+- E5 missing in tl/russian: dialogue (Mm, mm! Right now, my heart is really pounding.{#ch17_2_077}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:358
+- E5 missing in tl/russian: dialogue (Mm, yeah.{#ch17_2_096}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:422
+- E5 missing in tl/russian: dialogue (N-No way!{#ch17_2_120}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:492
+- E5 missing in tl/russian: dialogue (No objection to splitting up seems to be raised…{#ch17_2_t018}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:279
+- E5 missing in tl/russian: dialogue (No reaction.{#ch17_2_099}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:432
+- E5 missing in tl/russian: dialogue (No! This golden statue is mine!{#ch17_2_087}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:393
+- E5 missing in tl/russian: dialogue (No, no, wait, it's a joke. Why are you turning bright red?{#ch17_2_024) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:134
+- E5 missing in tl/russian: dialogue (Oh no. Even as a joke, it's a subtle feeling, neither joke nor serious) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:117
+- E5 missing in tl/russian: dialogue (Oh! Isn't this a fitting place!{#ch17_2_t016}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:244
+- E5 missing in tl/russian: dialogue (Oh, everyone's come. Let's all think about it.{#ch17_2_109}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:465
+- E5 missing in tl/russian: dialogue (Oh, she's actually close.{#ch17_2_t003}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:46
+- E5 missing in tl/russian: dialogue (Once more, take the golden statue… and lift it.{#ch17_2_095}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:419
+- E5 missing in tl/russian: dialogue (Ooh!{#ch17_2_051}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:234
+- E5 missing in tl/russian: dialogue (Otherwise, this book won't end.{#ch17_2_t028}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:505
+- E5 missing in tl/russian: dialogue (Over here. Look. This golden statue!{#ch17_2_074}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:349
+- E5 missing in tl/russian: dialogue (O… ooooooooooohhh!!{#ch17_2_075}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:352
+- E5 missing in tl/russian: dialogue (Really? Was a midboss waiting, I thought… it's anticlimactic.{#ch17_2_) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:255
+- E5 missing in tl/russian: dialogue (Right now, Louise is just running away from what she hates, turning he) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:159
+- E5 missing in tl/russian: dialogue (Right. Here, don't be so serious, just tease her.{#ch17_2_t011}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:121
+- E5 missing in tl/russian: dialogue (Right. There's a leather bag here, so…{#ch17_2_094}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:417
+- E5 missing in tl/russian: dialogue (Saito can't understand. My intuition is always wrong.{#ch17_2_028}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:150
+- E5 missing in tl/russian: dialogue (Saito? Over here!{#ch17_2_069}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:325
+- E5 missing in tl/russian: menu (Scold her{#ch17_2_c02}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:101
+- E5 missing in tl/russian: dialogue (Seems hard to take back. At worst, we might have to give up.{#ch17_2_1) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:489
+- E5 missing in tl/russian: dialogue (She knows it's dangerous to leave the monster-repelling formation set ) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:39
+- E5 missing in tl/russian: dialogue (So this is basement floor 13…{#ch17_2_046}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:211
+- E5 missing in tl/russian: dialogue (So, definitely! I don't want to give up!{#ch17_2_123}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:501
+- E5 missing in tl/russian: dialogue (Someone! Found it! Found it!{#ch17_2_066}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:316
+- E5 missing in tl/russian: dialogue (Something seems to trigger on sensing some magic attached to this gold) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:454
+- E5 missing in tl/russian: dialogue (Sorry. It's just, I like you, so I ended up teasing you.{#ch17_2_022}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:126
+- E5 missing in tl/russian: dialogue (Splitting up? I think it's dangerous once everyone's alone…{#ch17_2_t0) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:260
+- E5 missing in tl/russian: menu (Tease her{#ch17_2_c03}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:119
+- E5 missing in tl/russian: dialogue (Th-That's… not sure about that.{#ch17_2_042}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:189
+- E5 missing in tl/russian: dialogue (That's a serious injury…{#ch17_2_t006}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:99
+- E5 missing in tl/russian: dialogue (That's just as good, isn't it? So no other party gets ahead, let's spl) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:259
+- E5 missing in tl/russian: dialogue (That's right! Can't we destroy the door from the other side!?{#ch17_2_) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:480
+- E5 missing in tl/russian: dialogue (That's so. But don't let your guard down.{#ch17_2_049}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:227
+- E5 missing in tl/russian: dialogue (The day after that is no good too.{#ch17_2_016}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:89
+- E5 missing in tl/russian: dialogue (The day after that will be no good too.{#ch17_2_014}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:85
+- E5 missing in tl/russian: dialogue (The direction Louise's voice comes from… right, it's this way!{#ch17_2) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:326
+- E5 missing in tl/russian: dialogue (The door closes, huh.{#ch17_2_097}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:426
+- E5 missing in tl/russian: dialogue (The door doesn't budge at all…{#ch17_2_t027}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:451
+- E5 missing in tl/russian: dialogue (The map was useful! And I finally got my hands on it!{#ch17_2_122}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:498
+- E5 missing in tl/russian: dialogue (Then the day after that.{#ch17_2_015}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:87
+- E5 missing in tl/russian: dialogue (Then the day after that…{#ch17_2_017}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:92
+- E5 missing in tl/russian: dialogue (Then you know what to do, don't you?{#ch17_2_035}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:170
+- E5 missing in tl/russian: dialogue (Then, Louise, you try it.{#ch17_2_101}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:438
+- E5 missing in tl/russian: dialogue (Then, can't anything be done?{#ch17_2_106}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:457
+- E5 missing in tl/russian: dialogue (Then, put something of the same weight in its place?{#ch17_2_093}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:415
+- E5 missing in tl/russian: dialogue (Then, with Louise's hand, put the statue back where it was.{#ch17_2_08) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:398
+- E5 missing in tl/russian: dialogue (There's a lot that she must have thought about, but secretly, because ) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:219
+- E5 missing in tl/russian: dialogue (This area can't be called unbreakable. If you apply shock, the whole r) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:486
+- E5 missing in tl/russian: dialogue (This is right, so… left is this corridor.{#ch17_2_047}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:217
+- E5 missing in tl/russian: dialogue (Tomorrow will probably be no good either.{#ch17_2_012}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:81
+- E5 missing in tl/russian: overlay (Trouble Dungeon{#ch17_2_title}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:31
+- E5 missing in tl/russian: dialogue (Turning back… running away?{#ch17_2_032}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:162
+- E5 missing in tl/russian: dialogue (Ufufu, sounds fun.{#ch17_2_058}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:268
+- E5 missing in tl/russian: dialogue (Understood.{#ch17_2_064}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:298
+- E5 missing in tl/russian: dialogue (W-Well then, I'm heading back first!{#ch17_2_045}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:197
+- E5 missing in tl/russian: dialogue (W-What do we do?{#ch17_2_085}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:384
+- E5 missing in tl/russian: dialogue (W-What? Did any trap activate…! Ah!?{#ch17_2_081}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:372
+- E5 missing in tl/russian: dialogue (W-w-wha…! What are you saying!? I-It's not like I like you at all…{#ch) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:131
+- E5 missing in tl/russian: dialogue (We did it, Louise!{#ch17_2_076}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:355
+- E5 missing in tl/russian: dialogue (We found this golden statue over here, but moving it shuts it.{#ch17_2) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:472
+- E5 missing in tl/russian: dialogue (Well, the golden statue is about this heavy… add a bit more sand to th) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:441
+- E5 missing in tl/russian: dialogue (Well, whatever. Just say it with momentum!{#ch17_2_t009}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:107
+- E5 missing in tl/russian: dialogue (What a small entrance, good that I found it.{#ch17_2_t023}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:336
+- E5 missing in tl/russian: dialogue (What do you do when a monster shows up? Come, let's go back to camp.{#) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:53
+- E5 missing in tl/russian: dialogue (What!? So we're locked in!?{#ch17_2_083}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:378
+- E5 missing in tl/russian: dialogue (What!? W-Wait! There might be a trap…! Don't lift it!{#ch17_2_079}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:364
+- E5 missing in tl/russian: dialogue (What's wrong?{#ch17_2_040}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:184
+- E5 missing in tl/russian: dialogue (What, are you charmed by the treasure?{#ch17_2_t026}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:395
+- E5 missing in tl/russian: dialogue (Where did that Louise guy go?{#ch17_2_t001}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:37
+- E5 missing in tl/russian: dialogue (Yeah. But to take it out…{#ch17_2_114}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:477
+- E5 missing in tl/russian: dialogue (Yeah. I get it. Now, let's head for the treasure!{#ch17_2_050}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:230
+- E5 missing in tl/russian: dialogue (Yes, just come in!{#ch17_2_071}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:334
+- E5 missing in tl/russian: dialogue (Yes.{#ch17_2_062}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:290
+- E5 missing in tl/russian: dialogue (You didn't like being sarcastic, huh…{#ch17_2_021}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:124
+- E5 missing in tl/russian: dialogue (You have a bad mouth, but you're always encouraging me, aren't you.{#c) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:186
+- E5 missing in tl/russian: dialogue (You think anything can be done?{#ch17_2_107}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:460
+- E5 missing in tl/russian: dialogue (…Alright.{#ch17_2_091}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:407
+- E5 missing in tl/russian: dialogue (…Got it.{#ch17_2_126}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:511
+- E5 missing in tl/russian: dialogue (…Huh? Nothing here?{#ch17_2_073}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:347
+- E5 missing in tl/russian: dialogue (…If I find it first, I can get back at them.{#ch17_2_059}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:272
+- E5 missing in tl/russian: dialogue (…Isn't the weight different?{#ch17_2_100}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:435
+- E5 missing in tl/russian: dialogue (…Saito.{#ch17_2_039}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:182
+- E5 missing in tl/russian: dialogue (…Well, that's how it is.{#ch17_2_084}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:381
+- E5 missing in tl/russian: dialogue (…Well, where should I search?{#ch17_2_t020}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:299
+- E5 missing in tl/russian: dialogue (…Yeah.{#ch17_2_110}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:468
+- E5 missing in tl/russian: dialogue (…Yes, it seems so. I feel a holy presence.{#ch17_2_053}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:250
+- E5 missing in tl/russian: dialogue (…You're not honest.{#ch17_2_043}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:192
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_001}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:44
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_003}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:50
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_018}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:97
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_020}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:115
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_025}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:137
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_033}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:164
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_036}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:172
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_089}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:401
+- E5 missing in tl/russian: dialogue (…………{#ch17_2_104}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:449
+- E5 missing in tl/russian: dialogue (────!?{#ch17_2_080}) at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:369
+- E3 voice without ogg: ch17.2_l_001 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:43
+- E3 voice without ogg: ch17.2_s_001 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:47
+- E3 voice without ogg: ch17.2_l_002 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:49
+- E3 voice without ogg: ch17.2_s_002 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:52
+- E3 voice without ogg: ch17.2_l_003 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:54
+- E3 voice without ogg: ch17.2_s_003 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:57
+- E3 voice without ogg: ch17.2_s_004 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:59
+- E3 voice without ogg: ch17.2_l_004 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:62
+- E3 voice without ogg: ch17.2_s_005 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:65
+- E3 voice without ogg: ch17.2_l_005 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:68
+- E3 voice without ogg: ch17.2_s_006 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:77
+- E3 voice without ogg: ch17.2_l_006 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:80
+- E3 voice without ogg: ch17.2_s_007 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:82
+- E3 voice without ogg: ch17.2_l_007 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:84
+- E3 voice without ogg: ch17.2_s_008 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:86
+- E3 voice without ogg: ch17.2_l_008 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:88
+- E3 voice without ogg: ch17.2_s_009 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:91
+- E3 voice without ogg: ch17.2_l_009 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:96
+- E3 voice without ogg: ch17.2_s_010 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:109
+- E3 voice without ogg: ch17.2_l_010 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:114
+- E3 voice without ogg: ch17.2_s_011 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:123
+- E3 voice without ogg: ch17.2_s_012 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:125
+- E3 voice without ogg: ch17.2_l_011 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:130
+- E3 voice without ogg: ch17.2_s_013 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:133
+- E3 voice without ogg: ch17.2_l_012 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:136
+- E3 voice without ogg: ch17.2_s_014 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:144
+- E3 voice without ogg: ch17.2_s_015 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:146
+- E3 voice without ogg: ch17.2_l_013 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:149
+- E3 voice without ogg: ch17.2_l_014 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:152
+- E3 voice without ogg: ch17.2_s_016 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:155
+- E3 voice without ogg: ch17.2_s_017 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:158
+- E3 voice without ogg: ch17.2_l_015 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:161
+- E3 voice without ogg: ch17.2_l_016 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:163
+- E3 voice without ogg: ch17.2_l_017 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:166
+- E3 voice without ogg: ch17.2_s_018 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:169
+- E3 voice without ogg: ch17.2_l_018 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:171
+- E3 voice without ogg: ch17.2_s_019 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:173
+- E3 voice without ogg: ch17.2_l_019 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:176
+- E3 voice without ogg: ch17.2_l_020 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:181
+- E3 voice without ogg: ch17.2_s_020 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:183
+- E3 voice without ogg: ch17.2_l_021 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:185
+- E3 voice without ogg: ch17.2_s_021 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:188
+- E3 voice without ogg: ch17.2_l_022 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:191
+- E3 voice without ogg: ch17.2_s_022 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:193
+- E3 voice without ogg: ch17.2_l_023 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:196
+- E3 voice without ogg: ch17.2_s_023 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:210
+- E3 voice without ogg: ch17.2_l_024 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:216
+- E3 voice without ogg: ch17.2_g_001 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:224
+- E3 voice without ogg: ch17.2_s_024 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:226
+- E3 voice without ogg: ch17.2_g_002 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:229
+- E3 voice without ogg: ch17.2_il_001 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:233
+- E3 voice without ogg: ch17.2_g_003 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:245
+- E3 voice without ogg: ch17.2_si_001 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:249
+- E3 voice without ogg: ch17.2_si_002 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:251
+- E3 voice without ogg: ch17.2_g_004 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:254
+- E3 voice without ogg: ch17.2_s_025 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:258
+- E3 voice without ogg: ch17.2_il_002 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:263
+- E3 voice without ogg: ch17.2_c_001 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:267
+- E3 voice without ogg: ch17.2_l_025 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:271
+- E3 voice without ogg: ch17.2_si_003 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:275
+- E3 voice without ogg: ch17.2_g_005 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:285
+- E3 voice without ogg: ch17.2_c_002 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:289
+- E3 voice without ogg: ch17.2_il_003 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:293
+- E3 voice without ogg: ch17.2_s_026 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:297
+- E3 voice without ogg: ch17.2_l_026 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:313
+- E3 voice without ogg: ch17.2_l_027 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:315
+- E3 voice without ogg: ch17.2_s_027 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:318
+- E3 voice without ogg: ch17.2_s_028 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:322
+- E3 voice without ogg: ch17.2_l_028 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:324
+- E3 voice without ogg: ch17.2_s_029 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:331
+- E3 voice without ogg: ch17.2_l_029 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:333
+- E3 voice without ogg: ch17.2_s_030 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:337
+- E3 voice without ogg: ch17.2_s_031 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:346
+- E3 voice without ogg: ch17.2_l_030 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:348
+- E3 voice without ogg: ch17.2_s_032 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:351
+- E3 voice without ogg: ch17.2_s_033 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:354
+- E3 voice without ogg: ch17.2_l_031 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:357
+- E3 voice without ogg: ch17.2_l_032 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:360
+- E3 voice without ogg: ch17.2_s_034 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:363
+- E3 voice without ogg: ch17.2_s_035 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:368
+- E3 voice without ogg: ch17.2_s_036 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:371
+- E3 voice without ogg: ch17.2_s_037 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:374
+- E3 voice without ogg: ch17.2_l_033 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:377
+- E3 voice without ogg: ch17.2_s_038 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:380
+- E3 voice without ogg: ch17.2_l_034 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:383
+- E3 voice without ogg: ch17.2_s_039 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:389
+- E3 voice without ogg: ch17.2_l_035 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:392
+- E3 voice without ogg: ch17.2_s_040 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:397
+- E3 voice without ogg: ch17.2_l_036 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:400
+- E3 voice without ogg: ch17.2_s_041 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:403
+- E3 voice without ogg: ch17.2_l_037 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:406
+- E3 voice without ogg: ch17.2_s_042 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:411
+- E3 voice without ogg: ch17.2_l_038 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:414
+- E3 voice without ogg: ch17.2_s_043 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:416
+- E3 voice without ogg: ch17.2_s_044 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:418
+- E3 voice without ogg: ch17.2_l_039 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:421
+- E3 voice without ogg: ch17.2_s_045 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:425
+- E3 voice without ogg: ch17.2_s_046 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:427
+- E3 voice without ogg: ch17.2_s_047 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:431
+- E3 voice without ogg: ch17.2_l_040 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:434
+- E3 voice without ogg: ch17.2_s_048 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:437
+- E3 voice without ogg: ch17.2_l_041 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:440
+- E3 voice without ogg: ch17.2_l_042 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:443
+- E3 voice without ogg: ch17.2_l_043 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:448
+- E3 voice without ogg: ch17.2_s_049 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:453
+- E3 voice without ogg: ch17.2_l_044 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:456
+- E3 voice without ogg: ch17.2_s_050 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:459
+- E3 voice without ogg: ch17.2_g_006 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:461
+- E3 voice without ogg: ch17.2_s_051 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:464
+- E3 voice without ogg: ch17.2_l_045 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:467
+- E3 voice without ogg: ch17.2_g_007 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:469
+- E3 voice without ogg: ch17.2_s_052 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:471
+- E3 voice without ogg: ch17.2_g_008 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:473
+- E3 voice without ogg: ch17.2_s_053 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:476
+- E3 voice without ogg: ch17.2_l_046 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:479
+- E3 voice without ogg: ch17.2_g_009 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:481
+- E3 voice without ogg: ch17.2_c_003 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:483
+- E3 voice without ogg: ch17.2_c_004 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:485
+- E3 voice without ogg: ch17.2_s_054 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:488
+- E3 voice without ogg: ch17.2_l_047 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:491
+- E3 voice without ogg: ch17.2_l_048 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:494
+- E3 voice without ogg: ch17.2_l_049 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:497
+- E3 voice without ogg: ch17.2_l_050 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:500
+- E3 voice without ogg: ch17.2_s_055 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:503
+- E3 voice without ogg: ch17.2_s_056 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:507
+- E3 voice without ogg: ch17.2_l_051 at RENPY_GAME/game/chapters/17/script-ch17_2.rpy:510
 
-## WARNING (45)
+## WARNING (47)
 
 - W5 83 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:32: Abstract art, I guess. Not that nothing can be seen as a shape... line
@@ -23,6 +464,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:34: Honestly, I don't really get it.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:12: Huh... from outside... But you call it an intruder because it comes fr
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:28: I'd love to say something like that, but if I slip up once I'm a smoot
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs_ch17_1.rpy:301: Kyaaaaaaaaaaaaaaaaaaaaaaaaa!{#ch17_1_077}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:42: No, it's you who's inflaming many people's hearts... Cattleya-san...
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:24: Not really, nothing's wrong... For a moment it sounded like someone el
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:44: Or I'd like to say something smooth like that, but I'm not really that
@@ -45,6 +487,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:34: Honestly, I don't really get it.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:12: Huh... from outside... But you call it an intruder because it comes fr
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:28: I'd love to say something like that, but if I slip up once I'm a smoot
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs_ch17_1.rpy:229: Kyaaaaaaaaaaaaaaaaaaaaaaaaa!{#ch17_1_077}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:42: No, it's you who's inflaming many people's hearts... Cattleya-san...
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:24: Not really, nothing's wrong... For a moment it sounded like someone el
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:44: Or I'd like to say something smooth like that, but I'm not really that
@@ -59,8 +502,8 @@
 ## INFO (5)
 
 - speakers defined: 20
-- overlay K: max=166 used=166 next_free=167
-- voices: refs=7355 ogg=7357 missing=0
+- overlay K: max=168 used=168 next_free=169
+- voices: refs=7571 ogg=7447 missing=126
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=429 rpy=94 strings(strict=9461) tl_old=japanese:9501,russian:9501
+- labels=434 rpy=97 strings(strict=9741) tl_old=japanese:9624,russian:9624
 

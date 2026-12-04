@@ -3031,7 +3031,7 @@
       "created": "2026-12-03 19:43:44",
       "request": "Портировать главу 16: 4 части в EN/RU + аудиты",
       "target": "16",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3107,6 +3107,80 @@
             "WORKFLOW/reports/ch16/4.md",
             "WORKFLOW/reports/tasks/T20261203-194344-d1d9/S4.result.md"
           ],
+          "manual": ""
+        }
+      ],
+      "closed": "2026-12-04 18:16:19"
+    },
+    {
+      "id": "T20261204-182057-8e3e",
+      "created": "2026-12-04 18:20:57",
+      "request": "Портировать главу 17: 4 части в EN/RU + аудиты",
+      "target": "17",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "17_1",
+          "scope": "part",
+          "title": "Портировать часть 17_1",
+          "status": "pending",
+          "created": "2026-12-04 18:21:06",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S2",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "17_2",
+          "scope": "part",
+          "title": "Портировать часть 17_2",
+          "status": "pending",
+          "created": "2026-12-04 18:21:06",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S3",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "17_3",
+          "scope": "part",
+          "title": "Портировать часть 17_3",
+          "status": "pending",
+          "created": "2026-12-04 18:21:06",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S4",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "17_4",
+          "scope": "part",
+          "title": "Портировать часть 17_4",
+          "status": "pending",
+          "created": "2026-12-04 18:21:06",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
           "manual": ""
         }
       ]
