@@ -3699,3 +3699,19 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **PROVISIONAL:** Rivel/Texte; символические ассеты; стаб `ch20_3`.
   Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch20/2.md`; `translation_plan.md` (20_2 ✅).
+
+## 2026-12-05 — глава 20, часть 20_3 (`script-ch20_3.rpy`, scenes 0240–0243, 136 голосов)
+
+- **EDIT.** `script-ch20_3.rpy`: 136 voice-строк (si41 s45 l35 riv4 tex1 df10; по сценам
+  47/41/26/22 = канону), 12 мыслей, `menu`×2 (0240, 0243); `script-ch20_4.rpy` — PROVISIONAL-стаб.
+- **Симпатия по `events_full`:** 0240 sel1_1 riz+10+tndl+80; sel1_2 riz−10+sie+10+tndl−80;
+  sel1_3 riz−10+sie−10+tndl−100. 0243 sel1_1 riz+10+tndl+80; sel1_2 sie+10+tndl−80;
+  sel1_3 riz−10+sie−10+tndl−80. Клэмпы не портировались (RECONCILE).
+- **`【移動】` 0243** → `sprite_choice` (scene0249/0250_ch20_4, scene0251/0252_ch20_5);
+  тексты пунктов добавлены в `tl/choices_ch20_3.rpy` (ja/ru), иначе E4/E5.
+- **EDIT (tl/голоса).** dialogs 136, thoughts 12, choices 6; манифест +136;
+  `.STV→wav→ogg` (136 ogg, errors=0). `null:・・・` 0240 → `th "・　・　・"`, JA `new` `・　・　・`.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/`tl_pair_integrity`/
+  `old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **PROVISIONAL:** символические ассеты; стаб `ch20_4`. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch20/3.md`; `translation_plan.md` (20_3 ✅, 20_4/20_5 — [ ]).
