@@ -371,7 +371,7 @@ label ch17_3:
         "The role of the party's flower{#ch17.3_c05}":
             voice "ch17.3_s_038"
             s "The role of the party's flower.{#ch17.3_094}"
-            $ update_sympathy(60, char_key="tundere")  # 【好感度】tundere 60 ONLY *sel1_2 (PROVISIONAL key)
+            $ tndl(60)  # 【好感度】tundere 60 ONLY *sel1_2
             voice "ch17.3_g_026"
             g "…Flower?{#ch17.3_095}"
             $ show_sprites("ギーシュ 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
@@ -388,7 +388,7 @@ label ch17_3:
             s "Well, it's the role of the failure.{#ch17.3_099}"
             voice "ch17.3_s_041"
             s "Hahaha!{#ch17.3_100}"
-            $ update_sympathy(-60, char_key="tundere")  # 【好感度】tundere -60 ONLY *sel1_3 (PROVISIONAL key)
+            $ tndl(-60)  # 【好感度】tundere -60 ONLY *sel1_3
             $ show_sprites("ギーシュ ＲＰＧ服 ポーズＢ 悲しみ")  # PROVISIONAL symbolic
             voice "ch17.3_g_029"
             g "I'm not joking.{#ch17.3_101}"
