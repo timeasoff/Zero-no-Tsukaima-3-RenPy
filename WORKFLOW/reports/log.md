@@ -3617,3 +3617,24 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   `renpy_gui_smoke compile` → **rc=0, parse_errors=0**. Многострочные JA `new` склеены (конвенция).
 - **PROVISIONAL:** символические CG/BG/BGM/SE; стаб `ch18_3`. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch18/2.md`; статус в `translation_plan.md` (18_2 ✅, 18_3 — [ ]).
+
+## 2026-12-05 — глава 18, часть 18_3 (`script-ch18_3.rpy`, scenes 0223–0227, 130 голосов) — конец главы
+
+- **EDIT.** `script-ch18_3.rpy`: 130 voice-строк (s55 l18 si21 k16 h20; по сценам
+  34/26/27/24/19 = канону), 14 мыслей, `menu`×4 (0224–0227) с `ch18_3_0224/0225/0226/0227_join`.
+- **Симпатия по `events_full`:** 0224 start riz+10; sel1_1 riz+10+tndl+80; sel1_2 riz−10+tndl−80.
+  0225 start sie+10; sel1_1 sie+10+tndl−80; sel1_3 sie−10+tndl+80. 0226 start anl+10;
+  sel1_2 anl−10+tndl+80; sel1_3 anl+10+tndl−80. 0227 sel1_2 tndl−60; sel1_3 tndl+60.
+  Клэмпы внутри `update_sympathy` не портировались (RECONCILE).
+- **ERROR → FIXED (при самопроверке):** в строке 469 был `#ch18_3_118}"` без `{`; и 5 тегов
+  выборов записаны как `#ch18_3_cNN` без фигурных скобок (потом один стал `{ch18_3_c06}`).
+  Все теги приведены к `{#ch18_3_*}`; счётчики: 130 диалогов (уникальные), 14 мыслей, 12 выборов.
+- **EDIT (tl/голоса).** `tl/japanese`+`tl/russian`: dialogs 130, thoughts 14, choices 12.
+  Манифест +130 пар; `.STV→wav→ogg` (130 ogg, errors=0).
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/
+  `tl_pair_integrity`/`old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK;
+  `renpy_gui_smoke compile` → **rc=0, parse_errors=0**. Многострочные JA `new` склеены.
+- **END CHAPTER 18 → `return` PROVISIONAL:** scene 0228 и `jump ch19` не выдуманы (E7);
+  переход к следующей главе оставлен вызывающему, как у ch16_4/ch17_4.
+- **PROVISIONAL:** символические CG/BG/BGM/SE. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch18/3.md`; `translation_plan.md` — глава 18 закрыта (18_1/18_2/18_3 ✅).
