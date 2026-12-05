@@ -60,7 +60,7 @@
 
 - speakers defined: 20
 - overlay K: max=169 used=169 next_free=170
-- voices: refs=7829 ogg=7832 missing=0
+- voices: refs=7968 ogg=7971 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=443 rpy=100 strings(strict=10057) tl_old=japanese:10097,russian:10097
+- labels=446 rpy=101 strings(strict=10218) tl_old=japanese:10258,russian:10258
 

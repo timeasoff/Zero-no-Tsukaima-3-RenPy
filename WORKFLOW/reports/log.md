@@ -3600,3 +3600,20 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **PROVISIONAL:** заголовок «Maidly Maid»/«Горничная горничной»; символические
   BG/BGM/SE/спрайты; стаб `ch18_2`. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch18/1.md`; статус в `translation_plan.md` (18_1 ✅, 18_2/18_3 — [ ]).
+
+## 2026-12-05 — глава 18, часть 18_2 (`script-ch18_2.rpy`, scenes 0219–0222, 139 голосов)
+
+- **EDIT.** `script-ch18_2.rpy`: 139 voice-строк (s62 l50 si9 k10 h8; по сценам 9/29/59/42 = канону),
+  16 мыслей (включая `null:・・・` → `th "・　・　・"`), `menu`×2 (0221/0222) с
+  `ch18_2_0221_join` / `ch18_2_0222_join`; `script-ch18_3.rpy` — PROVISIONAL-стаб.
+- **Симпатия по `events_full`:** 0221 sel1_1 riz−10+tndl−80, sel1_2 riz−10+tndl−80,
+  sel1_3 riz+10+tndl+80; 0222 sel1_1 riz+10+tndl+80, sel1_2 riz−10+tndl−80, sel1_3 без изменений.
+  Клэмпы внутри `update_sympathy` не портировались (RECONCILE). `*sel_join` обеих сцен — в конце.
+- **`【移動】` 0219** (`廊下/厨房/部屋/ホール → scene ?`) не портирован: цели неизвестны (PROVISIONAL).
+- **EDIT (tl/голоса).** `tl/japanese`+`tl/russian`: dialogs 139, thoughts 16, choices 6.
+  Манифест +139 пар; `.STV→wav→ogg` (139 ogg, errors=0).
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/
+  `tl_pair_integrity`/`old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK;
+  `renpy_gui_smoke compile` → **rc=0, parse_errors=0**. Многострочные JA `new` склеены (конвенция).
+- **PROVISIONAL:** символические CG/BG/BGM/SE; стаб `ch18_3`. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch18/2.md`; статус в `translation_plan.md` (18_2 ✅, 18_3 — [ ]).
