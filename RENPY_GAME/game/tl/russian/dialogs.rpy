@@ -12764,7 +12764,7 @@ translate russian strings:
     new "Мм…"
     old "Come on, again."
     new "Вот опять."
-    old "Um…"{#ch14_1_um}
+    old "Um…{#ch14_1_um}"
     new "Это…{#ch14_1_um}"
     old "What is it. Say it already."
     new "Ну что. Выкладывай."

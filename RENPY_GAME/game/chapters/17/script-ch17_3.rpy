@@ -79,7 +79,7 @@ label ch17_3:
             $ show_sprites("ルイズ ＲＰＧ服 怒り ポーズＢ")
             voice "ch17.3_l_004"
             l "I know that! But the treasure I found is just this one!{#ch17.3_011}"
-            jump ch17.3_0210_join
+            jump ch17_3_0210_join
         "There are things more important than treasure in this world{#ch17.3_c02}":
             $ show_sprites("サイト 呆れ ポーズＢ")
             voice "ch17.3_s_004"
@@ -89,7 +89,7 @@ label ch17_3:
             $ tndl(80)
             voice "ch17.3_l_005"
             l "Just because you say it bluntly doesn't mean I'll accept it!{#ch17.3_013}"
-            jump ch17.3_0210_join
+            jump ch17_3_0210_join
         "Why not stay here with the treasure?{#ch17.3_c03}":
             $ show_sprites("サイト 呆れ ポーズＢ")
             th "Maybe I should push her away a little…{#ch17.3_t007}"
@@ -126,7 +126,7 @@ label ch17_3:
             $ show_sprites("ルイズ ＲＰＧ服 ポーズＡ 悲しみ 左")
             voice "ch17.3_l_008"
             l "…………{#ch17.3_022}"
-    label ch17.3_0210_join:
+    label ch17_3_0210_join:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack")
@@ -267,7 +267,7 @@ label ch17_3:
             $ show_sprites("ギーシュ ポーズＡ ＲＰＧ服 悲しみ")
             voice "ch17.3_g_014"
             g "I see…{#ch17.3_055}"
-            jump ch17.3_0212_join
+            jump ch17_3_0212_join
         "The role of the party's flower{#ch17.3_c05}":
             voice "ch17.3_s_021"
             s "The role of the party's flower.{#ch17.3_056}"
@@ -279,7 +279,7 @@ label ch17_3:
             g "Miss Cattleya I can understand, but Miss Vallière is not up to the role, is she?{#ch17.3_058}"
             voice "ch17.3_s_022"
             s "Sorry about that.{#ch17.3_059}"
-            jump ch17.3_0212_join
+            jump ch17_3_0212_join
         "The role of the failure{#ch17.3_c06}":
             $ show_sprites("サイト ポーズＡ ＲＰＧ服 笑い")
             voice "ch17.3_s_023"
@@ -298,7 +298,7 @@ label ch17_3:
             g "I understand you're against it. We'll discuss this again later.{#ch17.3_064}"
             voice "ch17.3_g_020"
             g "Well then, I'll go investigate somewhere else. Excuse me.{#ch17.3_065}"
-    label ch17.3_0212_join:
+    label ch17_3_0212_join:
     voice "ch17.3_s_025"
     s "Right.{#ch17.3_066}"
     th "…Should I go too?{#ch17.3_t012}"
@@ -400,7 +400,7 @@ label ch17_3:
             $ show_sprites("イルククゥ ポーズＡ ＲＰＧ服 怒り 右")
             voice "ch17.3_il_017"
             il "Sophistry?!{#ch17.3_089}"
-            jump ch17.3_0213_join
+            jump ch17_3_0213_join
         "You're alive. There's always next time{#ch17.3_c08}":
             $ show_sprites("サイト ＲＰＧ服 ポーズＢ 笑い")
             voice "ch17.3_s_030"
@@ -414,7 +414,7 @@ label ch17_3:
             $ show_sprites("ルイズ ＲＰＧ服 ポーズＢ 悲しみ")
             voice "ch17.3_l_022"
             l "But I don't want to fail anymore…{#ch17.3_092}"
-            jump ch17.3_0213_join
+            jump ch17_3_0213_join
         "Nothing in this world is perfect{#ch17.3_c09}":
             $ show_sprites("サイト ＲＰＧ服 ポーズＢ 笑い")
             voice "ch17.3_s_031"
@@ -444,7 +444,7 @@ label ch17_3:
             $ show_sprites("イルククゥ ポーズＡ ＲＰＧ服 笑い 左")
             voice "ch17.3_il_020"
             il "Got it!{#ch17.3_100}"
-    label ch17.3_0213_join:
+    label ch17_3_0213_join:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack")
@@ -483,7 +483,7 @@ label ch17_3:
             $ show_sprites("カトレア 照れ ＲＰＧ服 ポーズＢ")
             voice "ch17.3_c_007"
             c "Oh, you're good at this. Hehehe.{#ch17.3_108}"
-            jump ch17.3_0214_join
+            jump ch17_3_0214_join
         "What's truly wonderful is you, big sis{#ch17.3_c11}":
             $ show_sprites("サイト ポーズＡ ＲＰＧ服 笑い")
             voice "ch17.3_s_037"
@@ -497,7 +497,7 @@ label ch17_3:
             $ show_sprites("カトレア 照れ ＲＰＧ服 ポーズＢ")
             voice "ch17.3_c_009"
             c "My my.{#ch17.3_112}"
-            jump ch17.3_0214_join
+            jump ch17_3_0214_join
         "I'd rather have gold and silver treasure{#ch17.3_c12}":
             $ show_sprites("サイト ポーズＡ ＲＰＧ服 笑い")
             voice "ch17.3_s_039"
@@ -513,7 +513,7 @@ label ch17_3:
             $ show_sprites("カトレア ポーズＡ ＲＰＧ服 笑い")
             voice "ch17.3_c_011"
             c "Yes. Good luck.{#ch17.3_116}"
-    label ch17.3_0214_join:
+    label ch17_3_0214_join:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack")

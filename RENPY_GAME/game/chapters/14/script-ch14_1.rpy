@@ -126,7 +126,7 @@ label ch14:
     # [SPRITE ルイズ image=スーツ,平常,ポーズＡ]
     $ show_sprites(("ルイズ スーツ 平常 ポーズＡ", "サイト スーツ 平常 ポーズＡ"))
     voice "ch14_l_008"
-l "Um…"{#ch14_1_um}
+    l "Um…{#ch14_1_um}"
 
     voice "ch14_s_010"
     s "What is it. Say it already."

@@ -69,7 +69,7 @@ label ch17_4:
             $ tndl(-60)  # 【好感度】tundere -60 ONLY *sel1_1
             voice "ch17.4_si_006"
             si "Nope. Too bad.{#ch17.4_011}"
-            jump ch17.4_0215_join
+            jump ch17_4_0215_join
         "Beef{#ch17.4_c02}":
             $ show_sprites("サイト 平常 ＲＰＧ服 ポーズＡ")  # PROVISIONAL symbolic
             voice "ch17.4_s_006"
@@ -79,7 +79,7 @@ label ch17_4:
             $ tndl(-60)  # 【好感度】tundere -60 ONLY *sel1_2
             voice "ch17.4_si_007"
             si "Nope. Too bad.{#ch17.4_013}"
-            jump ch17.4_0215_join
+            jump ch17_4_0215_join
         "Some kind of meat{#ch17.4_c03}":
             $ show_sprites("サイト 平常 ＲＰＧ服 ポーズＡ")  # PROVISIONAL symbolic
             voice "ch17.4_s_007"
@@ -109,7 +109,7 @@ label ch17_4:
             $ show_sprites("サイト ポーズＡ ＲＰＧ服 疑念")  # PROVISIONAL symbolic
             s "…………"
 
-    label ch17.4_0215_join:
+    label ch17_4_0215_join:
     # scene 0215 `→ next scene 215` scene-end; `*sel_join`.
     # scene 0215 `‥‥‥‥。` no voice (handled above in *sel1_3); scene-end here.
 

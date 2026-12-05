@@ -3511,3 +3511,67 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **Не трогались:** `script-ch17_1.rpy`, `script-ch17_3.rpy`, `characters.rpy`, `common.rpy`,
   словари, `PROMTS.md`, `task_board.json`; git commit/удаления не выполнялись; scratch — `.tmp/`.
 - Отчёт: `WORKFLOW/reports/ch17/2.md`; статус в `WORKFLOW/reports/translation_plan.md` (строка 17_2).
+
+## 2026-12-05 — закрытие части 17_3 (`script-ch17_3.rpy`, scenes 0210–0214, 116 голосов)
+
+- **DETECT.** Скрипт: 179 voice-строк против 116 `[voice N]` канона; `tl` для 17_3 отсутствовал
+  (`check_project` E4).
+- **INVESTIGATE.** «Лишние» строки — не выдуманные реплики, а **разбитые EN-фрагменты одной
+  JA-реплики** (одна JA-реплика = 1–3 EN-строки).
+- **CLASSIFY / DECIDE.** ERROR; канон-список `WORKFLOW/references/ch17_3_voice_canon.csv`
+  (116; s40 l25 g20 il20 c11) собран программно из JA-источника; склейка фрагментов по
+  смыслу EN↔JA с сохранением структуры (спрайты/меню/sympathy).
+- **EDIT.** Одна voice-строка = одна каноническая реплика; теги `{#ch17.3_001..116}`,
+  voice-имена по спикеру; мысли 23→20 (3 пары фрагментов = 3 JA-мысли), теги t001..t020.
+  `tl/japanese` и `tl/russian`: dialogs 116 + thoughts 20 + choices 12 (old == строка
+  сценария, new с тем же тегом; RU переведён из JA). Манифест: +116 пар `ch17.3_*`;
+  `.STV → wav → ogg` (116 ogg, errors=0).
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0** (весь проект);
+  `check_renpy_syntax`/`check_tl_pair_integrity`/`check_old_sync`/`check_language_bucket`/
+  `check_untranslated_filtered` → OK; `check_duplicate_translations` errors=0.
+- **PRESERVED — FALSE POSITIVE (evidence):** `omission_precheck` 17_3 → 116 «FULL».
+  Причина: в зоне источника **два** текста главы 17 (`chapter_17_bk6c.txt` и
+  `chapter_17_scenes0204-0215.txt`), precheck парсит оба → JA-id считаются дважды
+  (232 = 2×116) при 116 EN-id; реальных пропусков нет (все id покрыты, счётчики по
+  спикерам = канону). Детерминированный слой evidence, не вердикт; JA не редактировалась.
+- **`???` / OPEN:** в 0212 две строки в скрипте идут `g → s`, в источнике `s → g`;
+  `tl` сопоставлен по смыслу (g↔4114, s↔17114), порядок оставлен — требует решения
+  пользователя. PROVISIONAL: символические BG/CG/спрайты/BGM/SE. Аудиты A/B/C + Analyzer
+  и SDK compile/testcase — DEFERRED (как в 17_1/17_2).
+- Отчёт: `WORKFLOW/reports/ch17/3.md`; статус в `translation_plan.md` (17_3 ✅).
+
+## 2026-12-05 — исправление части 17_4 (`script-ch17_4.rpy`, scene 0215, 19 голосов)
+
+- **DETECT.** 28 voice-строк при 19 `[voice N]`; 28 имён без `.ogg` и без строк в манифесте
+  (`check_project` E3 ×28).
+- **INVESTIGATE / CLASSIFY.** ERROR: 9 разбиений одной JA-реплики на несколько EN-строк.
+- **EDIT.** Склейка в 19 канонических строк; имена/теги перенумерованы; `tl` dialogs
+  перегенерированы (JA из источника, RU из прежних фрагментных переводов); thoughts 4 и
+  choices 3 не менялись; +19 строк манифеста; `.STV → wav → ogg` (19 ogg, errors=0).
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; остальные механические проверки → OK.
+- **RECORD.** Конец главы 17: `return` PROVISIONAL (нет scene 0216/`jump ch18`).
+- Отчёт: `WORKFLOW/reports/ch17/4.md`; статус в `translation_plan.md` (17_4 ✅).
+
+## 2026-12-05 — Ren'Py SDK compile: первые реальные parse-ошибки и их исправление
+
+- **DETECT.** `renpy_gui_smoke compile` (SDK) впервые прогнан по проекту: `rc=1`,
+  6 parse-ошибок, которых не видит статическая `check_renpy_syntax`.
+- **INVESTIGATE / CLASSIFY / DECIDE / EDIT / RECHECK.**
+  - **ERROR → FIXED (глава 17):** `label/jump ch17.3_*_join` и `ch17.4_0215_join` —
+    Ren'Py не допускает `.` в именах label → переименованы в `ch17_3_*_join` /
+    `ch17_4_0215_join` (script-ch17_3/17_4.rpy).
+  - **ERROR → FIXED (глава 17):** многострочные `new` в `tl/japanese/dialogs_ch17_{1,3,4}.rpy`
+    (literal newline внутри строки → «Could not parse string») → JA-строки склеены в одну;
+    в ch17_1 также добавлены отсутствовавшие `{#ch17_1_*}` в `new` (55 пар) для конвенции.
+    `check_tl_pair_integrity --chapter 17` → OK.
+  - **ERROR → FIXED (вне главы 17, необходимо для компиляции; запись обязательна):**
+    `chapters/13/script-ch13_4.rpy` — удалена мусорная первая строка-путь
+    (` RENPY_GAME/game/chapters/13/script-ch13_4.rpy`, «Unexpected indentation at start of file»);
+    `chapters/14/script-ch14_1.rpy:129` — `l "Um…"{#ch14_1_um}` → `    l "Um…{#ch14_1_um}"`
+    (тег вне кавычек + нулевой отступ); `tl/{japanese,russian}/dialogs.rpy` — тот же тег
+    `{#ch14_1_um}` перенесён внутрь `old`; `tl/{japanese,russian}/overlays_ch13_3.rpy` —
+    пустой `translate … strings:` блок закомментирован (parse error, содержимого не было).
+  - **RECHECK.** `renpy_gui_smoke compile` → **rc=0, parse_errors=0**;
+    `check_project` → **RESULT: OK, errors=0**; `check_old_sync`/`check_language_bucket` → OK.
+- **RECORD.** Это единственные правки вне главы 17; содержимое глав 13/14 не менялось,
+  кроме переноса тега и удаления мусорной строки. Git-история сохраняет прежние версии.

@@ -1,4 +1,3 @@
- RENPY_GAME/game/chapters/13/script-ch13_4.rpy
 # Part 13_4: canonical JA source chapter_13_scenes0152-0163.txt scene 0163
 # (23 voices per AGENTS 3; scene-0163; end of chapter 13 -> next chapter).
 # EN base from JA; JA/RU pairs live in tl/. Part 1-3 already written; not rewritten.

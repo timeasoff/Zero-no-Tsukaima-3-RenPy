@@ -12764,7 +12764,7 @@ translate japanese strings:
     new "うん……。"
     old "Come on, again."
     new "ほら、また。"
-    old "Um…"{#ch14_1_um}
+    old "Um…{#ch14_1_um}"
     new "あのね……。{#ch14_1_um}"
     old "What is it. Say it already."
     new "なんだよ。早く言えよ。"
