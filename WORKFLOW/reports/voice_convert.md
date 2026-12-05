@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-12-05 17:22`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch17.2_ --apply`
+Запуск: `2026-12-05 19:55`
+Команда: `python TOOLS/media/audio_converter.py convert --only ch17.3_ --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,65 +9,70 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 127 |
+| проверено имён | 116 |
 | уже есть .ogg | 0 |
-| к конвертации | 127 |
-| сконвертировано сейчас | 127 |
+| к конвертации | 116 |
+| сконвертировано сейчас | 116 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 127 |
+| wav в wav_source | 5800 |
 
 ## Сконвертировано
 
-- `ch17.2_c_001.ogg`
-- `ch17.2_c_002.ogg`
-- `ch17.2_c_003.ogg`
-- `ch17.2_c_004.ogg`
-- `ch17.2_g_001.ogg`
-- `ch17.2_g_002.ogg`
-- `ch17.2_g_003.ogg`
-- `ch17.2_g_004.ogg`
-- `ch17.2_g_005.ogg`
-- `ch17.2_g_006.ogg`
-- `ch17.2_g_007.ogg`
-- `ch17.2_g_008.ogg`
-- `ch17.2_g_009.ogg`
-- `ch17.2_il_001.ogg`
-- `ch17.2_il_002.ogg`
-- `ch17.2_il_003.ogg`
-- `ch17.2_l_001.ogg`
-- `ch17.2_l_002.ogg`
-- `ch17.2_l_003.ogg`
-- `ch17.2_l_004.ogg`
-- `ch17.2_l_005.ogg`
-- `ch17.2_l_006.ogg`
-- `ch17.2_l_007.ogg`
-- `ch17.2_l_008.ogg`
-- `ch17.2_l_009.ogg`
-- `ch17.2_l_010.ogg`
-- `ch17.2_l_011.ogg`
-- `ch17.2_l_012.ogg`
-- `ch17.2_l_013.ogg`
-- `ch17.2_l_014.ogg`
-- `ch17.2_l_015.ogg`
-- `ch17.2_l_016.ogg`
-- `ch17.2_l_017.ogg`
-- `ch17.2_l_018.ogg`
-- `ch17.2_l_019.ogg`
-- `ch17.2_l_020.ogg`
-- `ch17.2_l_021.ogg`
-- `ch17.2_l_022.ogg`
-- `ch17.2_l_023.ogg`
-- `ch17.2_l_024.ogg`
-- `ch17.2_l_025.ogg`
-- `ch17.2_l_026.ogg`
-- `ch17.2_l_027.ogg`
-- `ch17.2_l_028.ogg`
-- `ch17.2_l_029.ogg`
-- `ch17.2_l_030.ogg`
-- `ch17.2_l_031.ogg`
-- `ch17.2_l_032.ogg`
-- `ch17.2_l_033.ogg`
-- `ch17.2_l_034.ogg`
-- … и ещё 77 (итого 127)
+- `ch17.3_c_001.ogg`
+- `ch17.3_c_002.ogg`
+- `ch17.3_c_003.ogg`
+- `ch17.3_c_004.ogg`
+- `ch17.3_c_005.ogg`
+- `ch17.3_c_006.ogg`
+- `ch17.3_c_007.ogg`
+- `ch17.3_c_008.ogg`
+- `ch17.3_c_009.ogg`
+- `ch17.3_c_010.ogg`
+- `ch17.3_c_011.ogg`
+- `ch17.3_g_001.ogg`
+- `ch17.3_g_002.ogg`
+- `ch17.3_g_003.ogg`
+- `ch17.3_g_004.ogg`
+- `ch17.3_g_005.ogg`
+- `ch17.3_g_006.ogg`
+- `ch17.3_g_007.ogg`
+- `ch17.3_g_008.ogg`
+- `ch17.3_g_009.ogg`
+- `ch17.3_g_010.ogg`
+- `ch17.3_g_011.ogg`
+- `ch17.3_g_012.ogg`
+- `ch17.3_g_013.ogg`
+- `ch17.3_g_014.ogg`
+- `ch17.3_g_015.ogg`
+- `ch17.3_g_016.ogg`
+- `ch17.3_g_017.ogg`
+- `ch17.3_g_018.ogg`
+- `ch17.3_g_019.ogg`
+- `ch17.3_g_020.ogg`
+- `ch17.3_il_001.ogg`
+- `ch17.3_il_002.ogg`
+- `ch17.3_il_003.ogg`
+- `ch17.3_il_004.ogg`
+- `ch17.3_il_005.ogg`
+- `ch17.3_il_006.ogg`
+- `ch17.3_il_007.ogg`
+- `ch17.3_il_008.ogg`
+- `ch17.3_il_009.ogg`
+- `ch17.3_il_010.ogg`
+- `ch17.3_il_011.ogg`
+- `ch17.3_il_012.ogg`
+- `ch17.3_il_013.ogg`
+- `ch17.3_il_014.ogg`
+- `ch17.3_il_015.ogg`
+- `ch17.3_il_016.ogg`
+- `ch17.3_il_017.ogg`
+- `ch17.3_il_018.ogg`
+- `ch17.3_il_019.ogg`
+- … и ещё 66 (итого 116)
+
+## Неразобранные файлы wav_source
+
+- `SOURCE/decoded_resourses/voices_wav/.gitkeep`
+- `SOURCE/decoded_resourses/voices_wav/README.md`

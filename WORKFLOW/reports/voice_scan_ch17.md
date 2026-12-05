@@ -1,15 +1,15 @@
 # Скан манифеста голосов: ch17
 
-Запуск: `2026-12-04 19:32`
+Запуск: `2026-12-05 19:51`
 
 | | значений |
 |---|---:|
-| проверено имён | 216 |
+| проверено имён | 361 |
 | [voice N] в источнике | 352 |
-| расхождение | -136 |
+| расхождение | 9 |
 
 Источник: SOURCE/decoded_resourses/text/chapters/chapter_17_bk6c.txt
-Сценарии: RENPY_GAME/game/chapters/17/script-ch17_1.rpy, RENPY_GAME/game/chapters/17/script-ch17_2.rpy, RENPY_GAME/game/chapters/17/script-ch17_3.rpy
+Сценарии: RENPY_GAME/game/chapters/17/script-ch17_1.rpy, RENPY_GAME/game/chapters/17/script-ch17_2.rpy, RENPY_GAME/game/chapters/17/script-ch17_3.rpy, RENPY_GAME/game/chapters/17/script-ch17_4.rpy
 
 ## Результат: расхождение счётчиков — черновик НЕ записан
 
