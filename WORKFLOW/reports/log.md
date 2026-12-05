@@ -3638,3 +3638,21 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   переход к следующей главе оставлен вызывающему, как у ch16_4/ch17_4.
 - **PROVISIONAL:** символические CG/BG/BGM/SE. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch18/3.md`; `translation_plan.md` — глава 18 закрыта (18_1/18_2/18_3 ✅).
+
+## 2026-12-05 — глава 19, пролог (`script-ch19_1.rpy`, scene 0228)
+
+- **EDIT.** `script-ch19_1.rpy`: `label ch19`, K=170 «Prologue»; мысль `{#ch19_1_t001}`;
+  реплика `？？？` `{#ch19_1_001}` через `unk` + `voice "ch19_unk_001"`.
+- **`f.tundere=245` (прямой SET, не дельта) → `$ renpy.store.zero_tundele = 245`**
+  (PROVISIONAL/RECONCILE: в порте `tndl()` только дельта; прямой SET сохранён в store-переменную,
+  которую использует `tndl`).
+- **PRESERVED / PROVISIONAL (не портировано):** 4 voice-over пролога **4985–4988 без текста**
+  (`[playvoice]/[waitvoice name="リーヴル"]`) к image-последовательности **PRTEXT00–05**:
+  текст пролога нарисован картинками, текстового источника нет; представить их репликой нельзя
+  (`talk`-текста нет), пустые voice-only строки ухудшили бы UX → как MOVIE/image-only, в отчёте.
+- **Голоса.** Манифест `ch19_unk_001,4989`; `.STV 0x137D → wav → ogg` (1 ogg, errors=0).
+- **PROVISIONAL:** `リーヴル` не зарегистрирована (в сцене имя скрыто `？？？`, использован `unk`);
+  BG `図書館内部 夜`, BGM `bgmb24`, спрайты — символические; `return` в конце главы.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/
+  `tl_pair_integrity`/`old_sync`/`language_bucket` → OK; `renpy_gui_smoke compile` → **rc=0**.
+- Отчёт: `WORKFLOW/reports/ch19/1.md`; `translation_plan.md` — глава 19 ✅.
