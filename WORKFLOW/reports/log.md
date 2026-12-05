@@ -3681,3 +3681,21 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **PROVISIONAL:** символические ассеты; заголовок «The End of the Beginning»; стаб `ch20_2`.
   Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch20/1.md`; `translation_plan.md` — глава 20 начата (20_1 ✅, 20_2–20_5 — [ ]).
+
+## 2026-12-05 — глава 20, часть 20_2 (`script-ch20_2.rpy`, scenes 0234–0239, 113 голосов)
+
+- **EDIT.** `script-ch20_2.rpy`: 113 voice-строк (s28 l37 df2 h12 riv28 tex5 unk1; по сценам
+  0/8/35/24/36/10 = канону), 11 мыслей, `menu`×1 (0238); `script-ch20_3.rpy` — PROVISIONAL-стаб.
+- **Новые говорящие:** `riv` Rivel (リーヴル), `tex` Texte (テクスト, пингвин-фамильяр) —
+  романизация **PROVISIONAL** (нет статьи словаря; тема имён «книга/текст» отмечена).
+  `？？？` [voice 4990] (скрытое имя Ривэль) → `unk`; у Генриетты малые PS2-id 0–11.
+- **Симпатия по `events_full`:** 0238 sel1_1 (мнение Ривэль) riz−10+tndl−80;
+  sel1_2 (мнение Луизы) riz+10+tndl+80; sel1_3 без изменений. Клэмпы не портировались (RECONCILE).
+- **ERROR → FIXED:** лишняя кавычка в `mistake?"{#ch20_2_029}` (скрипт + оба `tl`) → исправлено.
+- **EDIT (tl/голоса).** dialogs 113, thoughts 11, choices 3; манифест +113;
+  `.STV→wav→ogg` (113 ogg, errors=0).
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/`tl_pair_integrity`/
+  `old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **PROVISIONAL:** Rivel/Texte; символические ассеты; стаб `ch20_3`.
+  Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch20/2.md`; `translation_plan.md` (20_2 ✅).
