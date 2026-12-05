@@ -4,36 +4,9 @@
 
 Строго (ERROR) проверяются строки в `RENPY_GAME/game/chapters/`; остальной игре — предупреждения; `game/remark/` исключён (у него свои файлы на каждый язык).
 
-## ERROR (28)
+## ERROR (0)
 
-- E3 voice without ogg: ch17.4_si_001 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:34
-- E3 voice without ogg: ch17.4_s_001 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:36
-- E3 voice without ogg: ch17.4_s_002 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:38
-- E3 voice without ogg: ch17.4_si_002 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:41
-- E3 voice without ogg: ch17.4_si_003 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:43
-- E3 voice without ogg: ch17.4_s_003 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:46
-- E3 voice without ogg: ch17.4_s_004 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:48
-- E3 voice without ogg: ch17.4_s_005 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:50
-- E3 voice without ogg: ch17.4_si_004 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:53
-- E3 voice without ogg: ch17.4_si_005 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:55
-- E3 voice without ogg: ch17.4_si_006 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:58
-- E3 voice without ogg: ch17.4_s_006 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:61
-- E3 voice without ogg: ch17.4_si_007 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:64
-- E3 voice without ogg: ch17.4_si_008 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:66
-- E3 voice without ogg: ch17.4_s_007 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:75
-- E3 voice without ogg: ch17.4_si_009 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:80
-- E3 voice without ogg: ch17.4_si_010 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:82
-- E3 voice without ogg: ch17.4_s_008 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:87
-- E3 voice without ogg: ch17.4_si_011 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:92
-- E3 voice without ogg: ch17.4_si_012 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:94
-- E3 voice without ogg: ch17.4_s_009 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:99
-- E3 voice without ogg: ch17.4_si_013 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:104
-- E3 voice without ogg: ch17.4_si_014 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:106
-- E3 voice without ogg: ch17.4_s_010 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:109
-- E3 voice without ogg: ch17.4_si_015 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:112
-- E3 voice without ogg: ch17.4_s_011 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:120
-- E3 voice without ogg: ch17.4_si_016 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:123
-- E3 voice without ogg: ch17.4_si_017 at RENPY_GAME/game/chapters/17/script-ch17_4.rpy:125
+- нет
 
 ## WARNING (45)
 
@@ -87,7 +60,7 @@
 
 - speakers defined: 20
 - overlay K: max=168 used=168 next_free=169
-- voices: refs=7715 ogg=7690 missing=28
+- voices: refs=7706 ogg=7709 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=435 rpy=98 strings(strict=9926) tl_old=japanese:9966,russian:9966
+- labels=435 rpy=98 strings(strict=9917) tl_old=japanese:9957,russian:9957
 

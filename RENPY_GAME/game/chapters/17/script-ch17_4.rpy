@@ -39,32 +39,22 @@ label ch17_4:
     s "Siesta, what are you doing?{#ch17.4_003}"
     $ show_sprites("シエスタ ポーズＢ 笑い")  # PROVISIONAL symbolic
     voice "ch17.4_si_002"
-    si "I'm making everyone's meal.{#ch17.4_004}"
-    voice "ch17.4_si_003"
-    si "Please look forward to it.{#ch17.4_005}"
+    si "I'm making everyone's meal. Please look forward to it.{#ch17.4_004}"
     $ show_sprites("サイト ＲＰＧ服 ポーズＢ 笑い")  # PROVISIONAL symbolic
     voice "ch17.4_s_003"
-    s "It looks really delicious.{#ch17.4_006}"
-    voice "ch17.4_s_004"
-    s "Especially this stew.{#ch17.4_007}"
-    voice "ch17.4_s_005"
-    s "It smells tasty.{#ch17.4_008}"
+    s "It looks really delicious. Especially this stew. It smells tasty.{#ch17.4_005}"
     $ show_sprites("シエスタ ポーズＡ ＲＰＧ服 笑い")  # PROVISIONAL symbolic
-    voice "ch17.4_si_004"
-    si "Thank you.{#ch17.4_009}"
-    voice "ch17.4_si_005"
-    si "Saito-san.{#ch17.4_010}"
+    voice "ch17.4_si_003"
+    si "Thank you. Saito-san.{#ch17.4_006}"
     $ show_sprites("シエスタ 平常 ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
-    voice "ch17.4_si_006"
-    si "By the way, can you guess what's in this stew?{#ch17.4_011}"
+    voice "ch17.4_si_004"
+    si "By the way, can you guess what's in this stew?{#ch17.4_007}"
     $ show_sprites("サイト 平常 ＲＰＧ服 ポーズＡ")  # PROVISIONAL symbolic
-    voice "ch17.4_s_006"
-    s "You mean ingredients?{#ch17.4_012}"
+    voice "ch17.4_s_004"
+    s "You mean ingredients?{#ch17.4_008}"
     $ show_sprites("シエスタ 照れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
-    voice "ch17.4_si_007"
-    si "Yes.{#ch17.4_013}"
-    voice "ch17.4_si_008"
-    si "If you can guess, I'll give you a reward.{#ch17.4_014}"
+    voice "ch17.4_si_005"
+    si "Yes. If you can guess, I'll give you a reward.{#ch17.4_009}"
     $ show_sprites("サイト 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
     th "Hmm. There's a meat smell, but what is it?{#ch17.4_t001}"
 
@@ -72,58 +62,50 @@ label ch17_4:
     menu:
         "Pork{#ch17.4_c01}":
             $ show_sprites("サイト 平常 ＲＰＧ服 ポーズＡ")  # PROVISIONAL symbolic
-            voice "ch17.4_s_007"
-            s "Maybe pork?{#ch17.4_015}"
+            voice "ch17.4_s_005"
+            s "Maybe pork?{#ch17.4_010}"
             $ show_sprites("シエスタ ポーズＡ ＲＰＧ服 笑い")  # PROVISIONAL symbolic
             $ update_sympathy(5, char_key="siesta")  # 【好感度】sie + ONLY *sel1_1 (f.like_sie+=5)
             $ tndl(-60)  # 【好感度】tundere -60 ONLY *sel1_1
-            voice "ch17.4_si_009"
-            si "Nope.{#ch17.4_016}"
-            voice "ch17.4_si_010"
-            si "Too bad.{#ch17.4_017}"
+            voice "ch17.4_si_006"
+            si "Nope. Too bad.{#ch17.4_011}"
             jump ch17.4_0215_join
         "Beef{#ch17.4_c02}":
             $ show_sprites("サイト 平常 ＲＰＧ服 ポーズＡ")  # PROVISIONAL symbolic
-            voice "ch17.4_s_008"
-            s "Maybe beef?{#ch17.4_018}"
+            voice "ch17.4_s_006"
+            s "Maybe beef?{#ch17.4_012}"
             $ show_sprites("シエスタ ポーズＡ ＲＰＧ服 笑い")  # PROVISIONAL symbolic
             $ update_sympathy(5, char_key="siesta")  # 【好感度】sie + ONLY *sel1_2 (f.like_sie+=5)
             $ tndl(-60)  # 【好感度】tundere -60 ONLY *sel1_2
-            voice "ch17.4_si_011"
-            si "Nope.{#ch17.4_019}"
-            voice "ch17.4_si_012"
-            si "Too bad.{#ch17.4_020}"
+            voice "ch17.4_si_007"
+            si "Nope. Too bad.{#ch17.4_013}"
             jump ch17.4_0215_join
         "Some kind of meat{#ch17.4_c03}":
             $ show_sprites("サイト 平常 ＲＰＧ服 ポーズＡ")  # PROVISIONAL symbolic
-            voice "ch17.4_s_009"
-            s "Maybe some kind of meat?{#ch17.4_021}"
+            voice "ch17.4_s_007"
+            s "Maybe some kind of meat?{#ch17.4_014}"
             $ show_sprites("シエスタ ポーズＡ 呆れ ＲＰＧ服")  # PROVISIONAL symbolic
             $ update_sympathy(-10, char_key="siesta")  # 【好感度】sie -? ONLY *sel1_3 (f.like_sie-=10)
             $ tndl(80)  # 【好感度】tundere 80 ONLY *sel1_3
-            voice "ch17.4_si_013"
-            si "That's cheating.{#ch17.4_022}"
-            voice "ch17.4_si_014"
-            si "You're wrong.{#ch17.4_023}"
+            voice "ch17.4_si_008"
+            si "That's cheating. You're wrong.{#ch17.4_015}"
             $ show_sprites("サイト 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
-            voice "ch17.4_s_010"
-            s "Then what kind of meat is it?{#ch17.4_024}"
+            voice "ch17.4_s_008"
+            s "Then what kind of meat is it?{#ch17.4_016}"
             $ show_sprites("シエスタ ＲＰＧ服 ポーズＢ 笑い")  # PROVISIONAL symbolic
-            voice "ch17.4_si_015"
-            si "The fun starts after eating.{#ch17.4_025}"
+            voice "ch17.4_si_009"
+            si "The fun starts after eating.{#ch17.4_017}"
             $ show_sprites("サイト ポーズＡ ＲＰＧ服 疑念")  # PROVISIONAL symbolic
             th "Come to think of it, did we even bring meat into the cave?{#ch17.4_t002}"
             th "Could it be a monster…? There was a game like that once…{#ch17.4_t003}"
             $ show_sprites("サイト ポーズＡ 呆れ ＲＰＧ服")  # PROVISIONAL symbolic
             th "Best not to think about it too much.{#ch17.4_t004}"
             $ show_sprites("サイト 平常 ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
-            voice "ch17.4_s_011"
-            s "I-I'll go look for treasure then.{#ch17.4_026}"
+            voice "ch17.4_s_009"
+            s "I-I'll go look for treasure then.{#ch17.4_018}"
             $ show_sprites("シエスタ ポーズＡ ＲＰＧ服 笑い")  # PROVISIONAL symbolic
-            voice "ch17.4_si_016"
-            si "Yes.{#ch17.4_027}"
-            voice "ch17.4_si_017"
-            si "Please look forward to the meal.{#ch17.4_028}"
+            voice "ch17.4_si_010"
+            si "Yes. Please look forward to the meal.{#ch17.4_019}"
             $ show_sprites("サイト ポーズＡ ＲＰＧ服 疑念")  # PROVISIONAL symbolic
             s "…………"
 
