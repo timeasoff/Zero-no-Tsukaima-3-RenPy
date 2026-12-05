@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-12-05 19:58`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch17.4_ --apply`
+Запуск: `2026-12-05 20:29`
+Команда: `python TOOLS/media/audio_converter.py convert --only ch18_ --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,36 +9,68 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 19 |
+| проверено имён | 123 |
 | уже есть .ogg | 0 |
-| к конвертации | 19 |
-| сконвертировано сейчас | 19 |
+| к конвертации | 123 |
+| сконвертировано сейчас | 123 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 5819 |
+| wav в wav_source | 5942 |
 
 ## Сконвертировано
 
-- `ch17.4_s_001.ogg`
-- `ch17.4_s_002.ogg`
-- `ch17.4_s_003.ogg`
-- `ch17.4_s_004.ogg`
-- `ch17.4_s_005.ogg`
-- `ch17.4_s_006.ogg`
-- `ch17.4_s_007.ogg`
-- `ch17.4_s_008.ogg`
-- `ch17.4_s_009.ogg`
-- `ch17.4_si_001.ogg`
-- `ch17.4_si_002.ogg`
-- `ch17.4_si_003.ogg`
-- `ch17.4_si_004.ogg`
-- `ch17.4_si_005.ogg`
-- `ch17.4_si_006.ogg`
-- `ch17.4_si_007.ogg`
-- `ch17.4_si_008.ogg`
-- `ch17.4_si_009.ogg`
-- `ch17.4_si_010.ogg`
+- `ch18_h_001.ogg`
+- `ch18_h_002.ogg`
+- `ch18_h_003.ogg`
+- `ch18_h_004.ogg`
+- `ch18_h_005.ogg`
+- `ch18_h_006.ogg`
+- `ch18_h_007.ogg`
+- `ch18_h_008.ogg`
+- `ch18_h_009.ogg`
+- `ch18_h_010.ogg`
+- `ch18_h_011.ogg`
+- `ch18_h_012.ogg`
+- `ch18_h_013.ogg`
+- `ch18_h_014.ogg`
+- `ch18_h_015.ogg`
+- `ch18_h_016.ogg`
+- `ch18_h_017.ogg`
+- `ch18_h_018.ogg`
+- `ch18_h_019.ogg`
+- `ch18_k_001.ogg`
+- `ch18_k_002.ogg`
+- `ch18_k_003.ogg`
+- `ch18_k_004.ogg`
+- `ch18_k_005.ogg`
+- `ch18_k_006.ogg`
+- `ch18_k_007.ogg`
+- `ch18_l_001.ogg`
+- `ch18_l_002.ogg`
+- `ch18_l_003.ogg`
+- `ch18_l_004.ogg`
+- `ch18_l_005.ogg`
+- `ch18_l_006.ogg`
+- `ch18_l_007.ogg`
+- `ch18_l_008.ogg`
+- `ch18_l_009.ogg`
+- `ch18_l_010.ogg`
+- `ch18_l_011.ogg`
+- `ch18_l_012.ogg`
+- `ch18_l_013.ogg`
+- `ch18_l_014.ogg`
+- `ch18_l_015.ogg`
+- `ch18_l_016.ogg`
+- `ch18_l_017.ogg`
+- `ch18_l_018.ogg`
+- `ch18_l_019.ogg`
+- `ch18_l_020.ogg`
+- `ch18_l_021.ogg`
+- `ch18_l_022.ogg`
+- `ch18_l_023.ogg`
+- `ch18_l_024.ogg`
+- … и ещё 73 (итого 123)
 
 ## Неразобранные файлы wav_source
 

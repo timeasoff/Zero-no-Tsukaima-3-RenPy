@@ -3575,3 +3575,28 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
     `check_project` → **RESULT: OK, errors=0**; `check_old_sync`/`check_language_bucket` → OK.
 - **RECORD.** Это единственные правки вне главы 17; содержимое глав 13/14 не менялось,
   кроме переноса тега и удаления мусорной строки. Git-история сохраняет прежние версии.
+
+## 2026-12-05 — начало главы 18, часть 18_1 (`script-ch18_1.rpy`, scenes 0216–0218, 123 голоса)
+
+- **DETECT.** Глава 18 в источнике есть (`chapter_18_scenes0216-0227.txt`, 392 голоса, 12 сцен),
+  но план проекта обрывался на главе 17; `jump ch18` был бы E7.
+- **DECIDE / нарезка (§3, кумулятивно по сильным границам сцен):**
+  **18_1 = 0216–0218 = 123** (30+39+54), **18_2 = 0219–0222 = 139** (9+29+59+42),
+  **18_3 = 0223–0227 = 130** (34+26+27+24+19); 123+139+130 = 392.
+- **EDIT.** `script-ch18_1.rpy`: 123 voice-строки (s51 l38 h19 k7 si8; сверено по сценам:
+  30/39/54), 12 мыслей, `menu`×1 (0218) + `ch18_1_0218_join`, K=169.
+  `tl/japanese` + `tl/russian`: dialogs 123, thoughts 12, choices 3, overlays 1.
+  Манифест: +123 пары `ch18_*`; `.STV → wav → ogg` (123 ogg, errors=0).
+  `script-ch18_2.rpy` — PROVISIONAL-стаб (`label ch18_2: return`), чтобы `jump ch18_2` был закрыт.
+- **Симпатия по `events_full`:** 0217 `anl+10`→henrietta; 0218 start `sie+10`→siesta;
+  `*sel1_2` riz−10+tndl−80+anl−10+sie−10; `*sel1_3` riz+10+tndl+80. Клэмпы внутри
+  `update_sympathy` не портировались (RECONCILE).
+- **`*sel_join` 0218:** по `events_full` стоит после [voice 8755] и перед [voice 8756];
+  8754/8755/мысль — ветка 3, 8756 — общий хвост.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/
+  `tl_pair_integrity`/`old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK;
+  `renpy_gui_smoke compile` → **rc=0, parse_errors=0**. При compile многострочные JA `new`
+  были склеены в одну строку (конвенция главы 17).
+- **PROVISIONAL:** заголовок «Maidly Maid»/«Горничная горничной»; символические
+  BG/BGM/SE/спрайты; стаб `ch18_2`. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch18/1.md`; статус в `translation_plan.md` (18_1 ✅, 18_2/18_3 — [ ]).
