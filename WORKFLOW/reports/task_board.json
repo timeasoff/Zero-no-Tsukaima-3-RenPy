@@ -3126,13 +3126,16 @@
           "target": "17_1",
           "scope": "part",
           "title": "Портировать часть 17_1",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-04 18:21:06",
-          "started": null,
-          "finished": null,
-          "session": null,
+          "started": "2026-12-05 17:14:33",
+          "finished": "2026-12-05 17:14:39",
+          "session": "ses_db97d3f03ffeqTGeJnXtErlkmZ",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch17/1.md",
+            "WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md"
+          ],
           "manual": ""
         },
         {
@@ -3142,13 +3145,16 @@
           "target": "17_2",
           "scope": "part",
           "title": "Портировать часть 17_2",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-04 18:21:06",
-          "started": null,
-          "finished": null,
-          "session": null,
+          "started": "2026-12-05 17:28:23",
+          "finished": "2026-12-05 17:28:28",
+          "session": "ses_db97139f4ffeN99ofHFyajb3Ji",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch17/2.md",
+            "WORKFLOW/reports/tasks/T20261204-182057-8e3e/S2.result.md"
+          ],
           "manual": ""
         },
         {

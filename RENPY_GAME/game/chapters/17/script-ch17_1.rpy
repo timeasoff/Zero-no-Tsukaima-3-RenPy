@@ -14,7 +14,7 @@
 #   `【好感度】riz +`+`tundere 80` ONLY in *sel1_3 (`左でいいんじゃないか` voice 17027).
 #   scene-0205 `→ next scene 205` inside sel = reconverge, NOT scene boundary. `→ next scene 206` scene-end.
 # Sympathy 【好感度】 scene 0204-0206 (events_full): `syl +`->update_sympathy(10,sylphid);
-#   `cat +`->update_sympathy(10,cattleya); `sie +`->update_sympathy(10,siesta);
+#   `cat +`->update_sympathy(5,cattleya) (events_full f.like_cat+=5); `sie +`->update_sympathy(10,siesta);
 #   `riz -?`->update_sympathy(-10,louise); `riz +`->update_sympathy(10,louise);
 #   `tundere`->tndl(±); PS2 clamps f.like_X=0/255 NOT separate (inside update_sympathy); PROVISIONAL.
 # Speakers s/l/g/si/c/il + unk(全員) + th; all defined in characters.rpy (not edited).
@@ -84,7 +84,7 @@ label ch17:
     voice "ch17_il_001"
     il "Ow, it hurts! Why did it explode!?{#ch17_1_010}"
     $ show_sprites("カトレア ＲＰＧ服 ポーズＢ 悲しみ")  # PROVISIONAL symbolic
-    $ update_sympathy(10, char_key="cattleya")  # 【好感度】cat + (f.like_cat+=10)
+    $ update_sympathy(5, char_key="cattleya")  # 【好感度】cat + (events_full f.like_cat+=5)
     voice "ch17_c_001"
     c "A-Ah…{#ch17_1_011}"
     $ show_sprites("シエスタ 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
@@ -367,17 +367,16 @@ label ch17:
             l "Of course. Obviously. No need to even ask.{#ch17_1_073}"
             $ show_sprites(None)  # [SPRITE サイト hide]; hide omitted; clear
             $ show_sprites("ギーシュ 平常 ＲＰＧ服 ポーズＡ")  # PROVISIONAL symbolic
-            # `→ next scene 205` reconverge; g(4080) `とにかく、これで決まったな` is at *sel_join, NOT inside *sel1_3
-            # *sel1_3 falls through / reconverge
+            # events_full: voice 4080 is inside *sel1_3 (before *sel_join label 1609)
+            voice "ch17_g_019"
+            g "Anyway, that settles it.{#ch17_1_074}"
+            # *sel1_3 falls through / reconverge at *sel_join
 
     # ---------- *sel_join (→ next scene 205 converge) ----------
     label ch17_1_0205_join:
 
     $ show_sprites(None)  # [SPRITE allchar hide]
-    $ show_sprites("ギーシュ ＲＰＧ服 ポーズＢ 怒り")  # PROVISIONAL symbolic
-    voice "ch17_g_019"
-    g "Anyway, that settles it.{#ch17_1_074}"
-    $ show_sprites(None)  # [SPRITE allchar hide]
+    $ show_sprites("ギーシュ ＲＰＧ服 ポーズＢ 怒り")  # PROVISIONAL symbolic (events_full ギーシュ 出/中央/怒り/ポーズＢ)
     voice "ch17_g_020"
     g "Let's go left! Follow me!{#ch17_1_076}"
     $ show_sprites(None)  # [SPRITE allchar hide]
@@ -386,8 +385,9 @@ label ch17:
     $ fade_fx("stage")  # [BG stage image=stage level=200]; symbolic PROVISIONAL
     $ shake_fx()  # [VIBRATE vibrate(3)]
     $ fade_fx("stage")  # [BG stage image=stage level=200]; symbolic PROVISIONAL
+    # 全員 voice 21151; `unk` PROVISIONAL
     voice "ch17_unk_001"
-    unk "Kyaaaaaaaaaaaaaaaaaaaaaaaaa!{#ch17_1_077}"  # 全員 voice; `unk` PROVISIONAL
+    unk "Kyaaaaaaaaaaaaaaaaaaaaaaaaa!{#ch17_1_077}"
     stop sound  # [SE se stop=true]
     stop music fadeout 2.0  # [BGM bgm stop=2000]
     $ fade_fx("flblack")  # [LAYER blackbase image=flblack opacity=255]; scene-end fade

@@ -3412,3 +3412,102 @@ NOTE(correcting own appended line): s_004 -> 16890 (not 4950); s_004=ch15.4_s_00
 - **Не тронуты:** JA `SOURCE/**`, `TRANSLATION/{dictionary,addresses,PROMTS}.md`, `RENPY_GAME/game/characters.rpy`, `sympathy.rpy`, `tl/*/common.rpy`, `WORKFLOW/reports/task_board.json` (НЕ читался/НЕ менялся/НЕ восстанавливался), 16_1/16_2. **git commit НЕ делался; файлы не удалялись; scratch только в `.tmp`.**
 
 Отчёт: `WORKFLOW/reports/ch16/3.md`; `translation_plan.md`, `voice_check.md`, `voice_convert.md`, `check_project.md` и др. обновлены.
+
+
+---
+
+## 2026-12-05 — проверка/закрытие части 17_1 (`script-ch17_1.rpy`, scenes 0204+0205+0206, 90 голосов; ch17)
+
+**DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE → EDIT → RECHECK → RECORD.**
+Задача `T20261204-182057-8e3e` S1. Часть была портирована ранее; проверка по JA-источнику
+`chapter_17_scenes0204-0215.txt` (scenes 0204–0206) и `events_full` (`## SCENE 0204/0205/0206`).
+Сцены 0207–0215 (части 17_2/17_3/17_4) **не читались/не трогались**.
+
+- **ERROR → FIXED: симпатия `cat +`.** JA scene 0204 `【好感度】cat +`; `events_full` (строки 211–212)
+  `f.like_cat+=5` (кламп 255 отдельно). В `.rpy` было `update_sympathy(10, "cattleya")` →
+  исправлено на `update_sympathy(5, "cattleya")`; шапка скрипта синхронизирована. `syl+=10`, `sie+=10`
+  по events_full — уже верно. Кламп `f.like_X=0/255` не портируется отдельно — RECONCILE/PROVISIONAL.
+- **ERROR → FIXED: положение реплики 4080.** `events_full`: реплика `とにかく、これで決まったな`
+  (voice 4080, `Anyway, that settles it`) находится **внутри `*sel1_3` (ветка 左)**,
+  `DECL label *sel_join` — строка 1311, т. е. ПОСЛЕ 4080; в `*sel1_1`/`*sel1_2` — `GOTO *sel_join`.
+  В `.rpy` реплика стояла в `*sel_join` и проигрывалась во всех трёх ветках → перенесена
+  в ветку `Left`; лишний `show_sprites(None)` перед 4081 убран (по source 1312/1316:
+  allchar hide → ギーシュ 出/中央/怒り/ポーズＢ → 4081).
+- **W1 (CANDIDATE, detector artifact) → FIXED.** `check_project` давал `W1 stale old` для
+  `Kya…!{#ch17_1_077}` в ja/ru: `DIALOGUE_RE` требует конец строки сразу после `"…"`,
+  а после строки стоял хвостовой комментарий `# 全員 voice; unk PROVISIONAL`.
+  Комментарий перенесён на отдельную строку; `old`/`new`/перевод не менялись. W1 2→0, warnings 47→45 (baseline).
+- **Сверка голосов.** 90 `[voice N]` JA scenes 0204–0206 == 90 `voice` в `.rpy` ==
+  90 пар в `voice_id_map.csv`; последовательность id совпадает; дублей нет.
+  `c=3,g=23,il=5,l=29,s=14,si=15,unk=1`. `unk` = `全員` voice 21151 PROVISIONAL.
+  Голоса 4082 в источнике нет (пропуск `ch17_g_021` — артефакт нумерации, не потеря).
+  `convert --apply --only ch17_`: 90/90, converted=0 errors=0; `check --only ch17_`: `RESULT: OK`.
+  Свежие `voice_convert.md`/`voice_check.md`. `transcriptions_ja_ru.csv` отсутствует `???`.
+- **Сверка строк.** 123 уникальных `{#ch17_1_*}` = 90 dialogs + 29 thoughts + 3 choices + 1 title;
+  по 123 `old/new` в `tl/japanese` и `tl/russian`; `check_tl_pair_integrity`/`check_old_sync`/
+  `check_language_bucket`/`check_untranslated_filtered`/`check_thought_*`/`check_typography`/
+  `check_duplicate_translations` → OK.
+- **??? (JA НЕ редактировался, запрет пользователя).** В `tl/japanese/dialogs_ch17_1.rpy`
+  обнаружены аномалии JA `new`: 55 блоков с физическим переносом строки, 5 с вкраплением
+  `【好感度】`, 6 с префиксом говорящего через `：`; только 35 `new` несут `{#tag}`.
+  По `tl-en-ru` §5/`PROMTS` JA-`new` должен быть дословной репликой со склеенными переносами
+  и без служебных вкраплений. **Правка JA-`new` запрещена** — требуется явное решение
+  пользователя; зафиксировано в отчёте `ch17/1.md` §6/§8.
+- **PROVISIONAL (не в `dictionary.md`):** title EN «Trouble Dungeon» / RU «Данж проблем»;
+  `マッパー`→mapper/маппер, `方術`→spell/заклинание, `きゅいきゅい`→Kyui kyui;
+  `-сан` (Guiche-san/Louise-san/Saito-san) — game 2, форма не канонизирована;
+  `シルフィード/イルククゥ`→`sylphid`, `全員`→`unk`; символические sprite/BG/CG/BGM/SE
+  (`stage`, `flblack`, `ev49`, `bgmb09`, `bgm17`, `bgm24`, `seb17`, `seb26`, `seb21`) —
+  нет доказанных имён, `id(K)`/`t{K-1}` не подставлялись; `scene_name="title"`;
+  `tundere→tndl`, `riz→louise`, clamp 0/255 (RECONCILE).
+- **Проверки проекта.** `check_project`: `errors=442 warnings=45 info=5`, однако **все 442 ERROR
+  и 126 ERROR `check_assets` относятся к `script-ch17_2.rpy` (другая часть)** — по 17_1
+  0 ERROR/0 WARNING; `check_project --chapter 17` не изолирует часть, поэтому подтверждено
+  grep-ом отчёта (`ch17_1` — 0 совпадений). `check_renpy_syntax --chapter 17` → OK.
+  `omission_precheck --chapter 17_1` → evidence `Candidates: 90`.
+  `renpy_gui_smoke precheck` — утилита падает с `UnicodeEncodeError` в cp1251; до падения:
+  57 pre-existing unterminated строк по проекту — evidence, не вердикт, не скоуп части.
+- **DEFERRED:** Ren'Py SDK compile (SDK недоступен в окружении, как в ch14–ch16);
+  семантические аудиты A/B/C + Analyzer отдельными субагентами не запускались —
+  выполнен self-review; PROVISIONAL/`???` разбираются отдельным проходом после главы.
+- **Не трогались:** JA-источник и JA `new`; `dictionary.md`/`addresses.md`/`PROMTS.md`;
+  `characters.rpy`; `tl/*/common.rpy`; `WORKFLOW/reports/task_board.json` (не читался/не менялся);
+  `script-ch17_2.rpy`/`script-ch17_3.rpy`; transcription CSV. **git commit не выполнялся;
+  удалений нет; scratch — только `.tmp/`; Japanese/Cyrillic в консоль не печатались; UTF-8.**
+
+Отчёт: `WORKFLOW/reports/ch17/1.md`; статус в `WORKFLOW/reports/translation_plan.md` (строка 17_1).
+RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`.
+
+## 2026-12-05 — часть 17_2 (субагент S2)
+
+- **ERROR → FIXED:** в JA scenes 0207–0209 — 127 `[voice N]`, в `script-ch17_2.rpy` было 126.
+  Пропуск локализован: `chapter_17_scenes0204-0215.txt:919` `サイト：‥‥‥‥。 [voice 17071]`
+  (между `voice 17070` и `voice 17072`) был портирован как `s "…………"` без строки `voice`.
+  Добавлены `voice "ch17.2_s_039"  # [voice 17071]` и `{#ch17_2_086}`; последующие
+  `ch17.2_s_039..056` → `040..057` и теги `086..126` → `087..127` (descending, без коллизий).
+  Нумерация приведена к порядку источника.
+- **ERROR → FIXED:** EN `{#ch17_2_095}` «There's a leather bag here, so…» терял JA
+  `砂を詰めて` («насыплем песка») — дополнено «so let's fill it with sand…». `old` в обоих
+  `tl/` записан по исправленной EN-строке (пары создавались после правки).
+- **ERROR → FIXED:** манифест `voice_id_map.csv` не содержал ни одной пары `ch17.2_*`
+  (unmapped=126): добавлены 127 пар `voice_name,voice_id` (id десятичные, по `[voice N]`).
+  Дорожки `VOICE_ID.BIN_%08X.STV` декодированы ffmpeg-VAG через `TOOLS/media/stv_decode.py`
+  (22050 Hz mono, scratch `.tmp/s2_wav/`) → `audio_converter convert --apply` (127 ogg, errors=0).
+  `check --scope script --only ch17`: names=217 ogg=217 pending=0 unmapped=0 `RESULT: OK`.
+- **PRESERVED — JA (CANDIDATE, evidence only):** `check_ellipsis_consistency` — 15 расхождений
+  класса многоточия в JA-`new` 17_2 (EN `…` ↔ JA `‥‥‥‥。`); JA канон не редактируется,
+  как и в 17_1 (73 находки).
+- **ACCEPTABLE ADAPTATION (CANDIDATES):** `check_punctuation_tail` — 5 находок в RU 17_2:
+  `027/041/098` — JA `じゃないか/わよね/よな` — вопросительная интонация передана `верно?/правда?/да?`
+  (EN-точка — стилистический выбор); `038` — JA `んでしょ！` → `да?`; `092` — JA `わかった……。`
+  → `Ладно…` (RU ближе к JA, чем EN). Варианты сохранены: модальность JA не ослаблена.
+- **PROVISIONAL:** EN-заголовок «Trouble Dungeon» / RU «Данж проблем»; символические
+  BG/CG/спрайты/BGM/SE (`stage`, `flblack`, `ev49a`, `bgm10`, `bgmb09`, `bgmb23`, `seb28`);
+  `-сан` в EN (game 2, `addresses.md` §EXTERNAL); «mapper»/«маппер» как в 17_1.
+- **RECONCILE:** clamp `f.like_riz=0/255` внутри `update_sympathy` — как в 17_1, отдельно не портировался.
+- **`???` / OPEN:** реальные имена ассетов (image_id_map: 2596/2596 без `filename`);
+  `transcriptions_ja_ru.csv` отсутствует; аудиты A/B/C + Analyzer и SDK compile — DEFERRED
+  (как в 17_1). JA-`new`/JA-источник не редактировались.
+- **Не трогались:** `script-ch17_1.rpy`, `script-ch17_3.rpy`, `characters.rpy`, `common.rpy`,
+  словари, `PROMTS.md`, `task_board.json`; git commit/удаления не выполнялись; scratch — `.tmp/`.
+- Отчёт: `WORKFLOW/reports/ch17/2.md`; статус в `WORKFLOW/reports/translation_plan.md` (строка 17_2).

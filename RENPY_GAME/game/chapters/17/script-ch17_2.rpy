@@ -384,131 +384,132 @@ label ch17_2:
     l "W-What do we do?{#ch17_2_085}"
     $ show_sprites("サイト ポーズＡ 呆れ ＲＰＧ服")  # PROVISIONAL symbolic
     th "Hmm. The moment we moved the golden statue, the door closed…{#ch17_2_t025}"
-    s "…………"
+    voice "ch17.2_s_039"  # [voice 17071]
+    s "…………{#ch17_2_086}"
     $ show_sprites("サイト ＲＰＧ服 ポーズＡ 平常")  # PROVISIONAL symbolic
-    voice "ch17.2_s_039"
-    s "Lend me that golden statue for a bit.{#ch17_2_086}"
+    voice "ch17.2_s_040"
+    s "Lend me that golden statue for a bit.{#ch17_2_087}"
     $ show_sprites("ルイズ ＲＰＧ服 怒り ポーズＢ")  # PROVISIONAL symbolic
     voice "ch17.2_l_035"
-    l "No! This golden statue is mine!{#ch17_2_087}"
+    l "No! This golden statue is mine!{#ch17_2_088}"
     $ show_sprites("サイト ポーズＡ ＲＰＧ服 疑念")  # PROVISIONAL symbolic
     th "What, are you charmed by the treasure?{#ch17_2_t026}"
     $ show_sprites("サイト 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
-    voice "ch17.2_s_040"
-    s "Then, with Louise's hand, put the statue back where it was.{#ch17_2_088}"
+    voice "ch17.2_s_041"
+    s "Then, with Louise's hand, put the statue back where it was.{#ch17_2_089}"
     $ show_sprites("ルイズ ポーズＡ ＲＰＧ服 疑念")  # PROVISIONAL symbolic
     voice "ch17.2_l_036"
-    l "…………{#ch17_2_089}"
+    l "…………{#ch17_2_090}"
     $ show_sprites("サイト ポーズＡ 呆れ ＲＰＧ服")  # PROVISIONAL symbolic
-    voice "ch17.2_s_041"
-    s "I won't take it.{#ch17_2_090}"
+    voice "ch17.2_s_042"
+    s "I won't take it.{#ch17_2_091}"
     $ show_sprites("ルイズ ＲＰＧ服 ポーズＢ 悲しみ")  # PROVISIONAL symbolic
     voice "ch17.2_l_037"
-    l "…Alright.{#ch17_2_091}"
+    l "…Alright.{#ch17_2_092}"
     stop sound  # [SE se stop=true]
     play sound "seb28"  # [SE se play=seb28] symbolic PROVISIONAL
     $ show_sprites("サイト ＲＰＧ服 ポーズＡ 平常")  # PROVISIONAL symbolic
-    voice "ch17.2_s_042"
-    s "It seems, moving this golden statue from here closes the door.{#ch17_2_092}"
+    voice "ch17.2_s_043"
+    s "It seems, moving this golden statue from here closes the door.{#ch17_2_093}"
     $ show_sprites("ルイズ ポーズＡ 呆れ ＲＰＧ服")  # PROVISIONAL symbolic
     voice "ch17.2_l_038"
-    l "Then, put something of the same weight in its place?{#ch17_2_093}"
-    voice "ch17.2_s_043"
-    s "Right. There's a leather bag here, so…{#ch17_2_094}"
+    l "Then, put something of the same weight in its place?{#ch17_2_094}"
     voice "ch17.2_s_044"
-    s "Once more, take the golden statue… and lift it.{#ch17_2_095}"
+    s "Right. There's a leather bag here, so let's fill it with sand…{#ch17_2_095}"
+    voice "ch17.2_s_045"
+    s "Once more, take the golden statue… and lift it.{#ch17_2_096}"
     $ show_sprites("ルイズ 平常 ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
     voice "ch17.2_l_039"
-    l "Mm, yeah.{#ch17_2_096}"
+    l "Mm, yeah.{#ch17_2_097}"
     stop sound  # [SE se stop=true]
     play sound "seb28"  # [SE se play=seb28] symbolic PROVISIONAL
-    voice "ch17.2_s_045"
-    s "The door closes, huh.{#ch17_2_097}"
     voice "ch17.2_s_046"
-    s "And so… put this weight on…{#ch17_2_098}"
+    s "The door closes, huh.{#ch17_2_098}"
+    voice "ch17.2_s_047"
+    s "And so… put this weight on…{#ch17_2_099}"
     $ show_sprites("サイト ポーズＡ 呆れ ＲＰＧ服")  # PROVISIONAL symbolic
     s "…………"
-    voice "ch17.2_s_047"
-    s "No reaction.{#ch17_2_099}"
+    voice "ch17.2_s_048"
+    s "No reaction.{#ch17_2_100}"
     $ show_sprites("ルイズ 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
     voice "ch17.2_l_040"
-    l "…Isn't the weight different?{#ch17_2_100}"
+    l "…Isn't the weight different?{#ch17_2_101}"
     $ show_sprites("サイト ＲＰＧ服 ポーズＡ 平常")  # PROVISIONAL symbolic
-    voice "ch17.2_s_048"
-    s "Then, Louise, you try it.{#ch17_2_101}"
+    voice "ch17.2_s_049"
+    s "Then, Louise, you try it.{#ch17_2_102}"
     $ show_sprites("ルイズ ＲＰＧ服 ポーズＡ 平常")  # PROVISIONAL symbolic
     voice "ch17.2_l_041"
-    l "Well, the golden statue is about this heavy… add a bit more sand to the bag…{#ch17_2_102}"
+    l "Well, the golden statue is about this heavy… add a bit more sand to the bag…{#ch17_2_103}"
     $ show_sprites("ルイズ ポーズＡ ＲＰＧ服 笑い")  # PROVISIONAL symbolic
     voice "ch17.2_l_042"
-    l "How about this!{#ch17_2_103}"
+    l "How about this!{#ch17_2_104}"
     $ show_sprites("サイト ポーズＡ ＲＰＧ服 悲しみ")  # PROVISIONAL symbolic
     s "…………"
     $ show_sprites("ルイズ ポーズＡ ＲＰＧ服 悲しみ")  # PROVISIONAL symbolic
     voice "ch17.2_l_043"
-    l "…………{#ch17_2_104}"
+    l "…………{#ch17_2_105}"
     $ show_sprites("サイト 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
     th "The door doesn't budge at all…{#ch17_2_t027}"
     $ show_sprites("サイト ＲＰＧ服 ポーズＢ 悲しみ")  # PROVISIONAL symbolic
-    voice "ch17.2_s_049"
-    s "Something seems to trigger on sensing some magic attached to this golden statue.{#ch17_2_105}"
+    voice "ch17.2_s_050"
+    s "Something seems to trigger on sensing some magic attached to this golden statue.{#ch17_2_106}"
     $ show_sprites("ルイズ ＲＰＧ服 ポーズＢ 悲しみ")  # PROVISIONAL symbolic
     voice "ch17.2_l_044"
-    l "Then, can't anything be done?{#ch17_2_106}"
+    l "Then, can't anything be done?{#ch17_2_107}"
     $ show_sprites("サイト ポーズＡ 呆れ ＲＰＧ服")  # PROVISIONAL symbolic
-    voice "ch17.2_s_050"
-    s "You think anything can be done?{#ch17_2_107}"
-    voice "ch17.2_g_006"
-    g "Louise! Saito! Are you in here?{#ch17_2_108}"
-    $ show_sprites("サイト ＲＰＧ服 ポーズＡ 平常")  # PROVISIONAL symbolic
     voice "ch17.2_s_051"
-    s "Oh, everyone's come. Let's all think about it.{#ch17_2_109}"
+    s "You think anything can be done?{#ch17_2_108}"
+    voice "ch17.2_g_006"
+    g "Louise! Saito! Are you in here?{#ch17_2_109}"
+    $ show_sprites("サイト ＲＰＧ服 ポーズＡ 平常")  # PROVISIONAL symbolic
+    voice "ch17.2_s_052"
+    s "Oh, everyone's come. Let's all think about it.{#ch17_2_110}"
     $ show_sprites("ルイズ 平常 ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
     voice "ch17.2_l_045"
-    l "…Yeah.{#ch17_2_110}"
+    l "…Yeah.{#ch17_2_111}"
     voice "ch17.2_g_007"
-    g "It won't open from this side?{#ch17_2_111}"
-    voice "ch17.2_s_052"
-    s "We found this golden statue over here, but moving it shuts it.{#ch17_2_112}"
-    voice "ch17.2_g_008"
-    g "Golden statue? Found treasure?{#ch17_2_113}"
-    $ show_sprites("サイト ポーズＡ ＲＰＧ服 悲しみ")  # PROVISIONAL symbolic
+    g "It won't open from this side?{#ch17_2_112}"
     voice "ch17.2_s_053"
-    s "Yeah. But to take it out…{#ch17_2_114}"
+    s "We found this golden statue over here, but moving it shuts it.{#ch17_2_113}"
+    voice "ch17.2_g_008"
+    g "Golden statue? Found treasure?{#ch17_2_114}"
+    $ show_sprites("サイト ポーズＡ ＲＰＧ服 悲しみ")  # PROVISIONAL symbolic
+    voice "ch17.2_s_054"
+    s "Yeah. But to take it out…{#ch17_2_115}"
     $ show_sprites("ルイズ ＲＰＧ服 ポーズＢ 笑い")  # PROVISIONAL symbolic
     voice "ch17.2_l_046"
-    l "That's right! Can't we destroy the door from the other side!?{#ch17_2_115}"
+    l "That's right! Can't we destroy the door from the other side!?{#ch17_2_116}"
     voice "ch17.2_g_009"
-    g "Destroy?{#ch17_2_116}"
+    g "Destroy?{#ch17_2_117}"
     voice "ch17.2_c_003"
-    c "Louise, you shouldn't.{#ch17_2_117}"
+    c "Louise, you shouldn't.{#ch17_2_118}"
     voice "ch17.2_c_004"
-    c "This area can't be called unbreakable. If you apply shock, the whole room might collapse.{#ch17_2_118}"
+    c "This area can't be called unbreakable. If you apply shock, the whole room might collapse.{#ch17_2_119}"
     $ show_sprites("サイト 呆れ ＲＰＧ服 ポーズＢ")  # PROVISIONAL symbolic
-    voice "ch17.2_s_054"
-    s "Seems hard to take back. At worst, we might have to give up.{#ch17_2_119}"
+    voice "ch17.2_s_055"
+    s "Seems hard to take back. At worst, we might have to give up.{#ch17_2_120}"
     $ show_sprites("ルイズ ＲＰＧ服 怒り ポーズＢ")  # PROVISIONAL symbolic
     voice "ch17.2_l_047"
-    l "N-No way!{#ch17_2_120}"
+    l "N-No way!{#ch17_2_121}"
     $ show_sprites("ルイズ ＲＰＧ服 ポーズＢ 悲しみ")  # PROVISIONAL symbolic
     voice "ch17.2_l_048"
-    l "I mapped carefully, examined thoroughly, found there's a space here, found the hidden room…!{#ch17_2_121}"
+    l "I mapped carefully, examined thoroughly, found there's a space here, found the hidden room…!{#ch17_2_122}"
     $ show_sprites("ルイズ ＲＰＧ服 怒り ポーズＢ")  # PROVISIONAL symbolic
     voice "ch17.2_l_049"
-    l "The map was useful! And I finally got my hands on it!{#ch17_2_122}"
+    l "The map was useful! And I finally got my hands on it!{#ch17_2_123}"
     $ show_sprites("ルイズ ポーズＡ ＲＰＧ服 怒り")  # PROVISIONAL symbolic
     voice "ch17.2_l_050"
-    l "So, definitely! I don't want to give up!{#ch17_2_123}"
+    l "So, definitely! I don't want to give up!{#ch17_2_124}"
     $ show_sprites("サイト ポーズＡ ＲＰＧ服 悲しみ")  # PROVISIONAL symbolic
-    voice "ch17.2_s_055"
-    s "I'd take it back too if I could.{#ch17_2_124}"
+    voice "ch17.2_s_056"
+    s "I'd take it back too if I could.{#ch17_2_125}"
     th "Otherwise, this book won't end.{#ch17_2_t028}"
     $ show_sprites("サイト ＲＰＧ服 ポーズＢ 平常")  # PROVISIONAL symbolic
-    voice "ch17.2_s_056"
-    s "Anyway, let's regroup. Put the statue back where it was.{#ch17_2_125}"
+    voice "ch17.2_s_057"
+    s "Anyway, let's regroup. Put the statue back where it was.{#ch17_2_126}"
     $ show_sprites("ルイズ ポーズＡ ＲＰＧ服 悲しみ")  # PROVISIONAL symbolic
     voice "ch17.2_l_051"
-    l "…Got it.{#ch17_2_126}"
+    l "…Got it.{#ch17_2_127}"
     stop sound  # [SE se stop=true]
     stop music fadeout 2.0  # [BGM bgm stop=2000]
     $ fade_fx("flblack")  # [LAYER blackbase image=flblack opacity=255]; scene-end fade
