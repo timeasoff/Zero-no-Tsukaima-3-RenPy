@@ -10,7 +10,7 @@
 
 ## WARNING (45)
 
-- W5 83 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 86 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:32: Abstract art, I guess. Not that nothing can be seen as a shape... line
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:8: And then, Tabitha and Louise keep up their contest of wits, but that's
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:40: Art's art. Deep.
@@ -32,7 +32,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:16: That's what it means to have no safe footing. No helping it, guess I'l
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:10: What about around here?
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:22: What kind of diamond is it...
-- W5 83 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W5 86 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:32: Abstract art, I guess. Not that nothing can be seen as a shape... line
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:8: And then, Tabitha and Louise keep up their contest of wits, but that's
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:40: Art's art. Deep.
@@ -58,9 +58,9 @@
 
 ## INFO (5)
 
-- speakers defined: 20
-- overlay K: max=170 used=170 next_free=171
-- voices: refs=8099 ogg=8102 missing=0
+- speakers defined: 23
+- overlay K: max=171 used=171 next_free=172
+- voices: refs=8220 ogg=8223 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=451 rpy=102 strings(strict=10377) tl_old=japanese:10417,russian:10417
+- labels=454 rpy=104 strings(strict=10527) tl_old=japanese:10567,russian:10567
 

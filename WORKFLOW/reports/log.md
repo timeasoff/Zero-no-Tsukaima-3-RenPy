@@ -3656,3 +3656,28 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/
   `tl_pair_integrity`/`old_sync`/`language_bucket` → OK; `renpy_gui_smoke compile` → **rc=0**.
 - Отчёт: `WORKFLOW/reports/ch19/1.md`; `translation_plan.md` — глава 19 ✅.
+
+## 2026-12-05 — глава 20, часть 20_1 (`script-ch20_1.rpy`, scenes 0229–0233, 121 голос)
+
+- **Нарезка главы 20 (§3):** 20_1 = 0229–0233 = **121**, 20_2 = 0234–0239 = **113**,
+  20_3 = 0240–0243 = **136**, 20_4 = 0244–0250 = **115**, 20_5 = 0251–0252 = **32**; 121+113+136+115+32 = **517**.
+- **EDIT.** `script-ch20_1.rpy`: 121 voice-строк (s28 l44 df4 k5 t1 g1 m1 si3 co14 e8 c3 os9;
+  по сценам 15/26/42/22/16 = канону), 18 мыслей + вопрос-мысль `null` 0231, `menu`×1 (0231),
+  `sprite_choice` (0233). `script-ch20_2.rpy` — PROVISIONAL-стаб.
+- **Новые говорящие:** `df` Derflinger, `co` Colbert, `os` Osmond зарегистрированы в `characters.rpy`
+  (имена по `dictionary.md`; коды/цвета PROVISIONAL).
+- **Симпатия по `events_full`:** 0231 sel1_1 riz+10+tndl+80, sel1_2 без изменений, sel1_3 riz−10+tndl−80;
+  0229 `f.tundere=245` — прямой SET → `renpy.store.zero_tundele = 245` (PROVISIONAL/RECONCILE).
+- **`【条件分岐】sf.clear_game==1 && sf.tundere_system==1`** → PROVISIONAL menu (Да/Нет) с каноническим
+  объяснением «ツンデレシステム» (10 голосов) — оба варианта сохранены (как в 16_3); `sf.tundere_system=1`
+  не портирован.
+- **`【移動】` 0233** → `sprite_choice` (цели scene0245..0248_ch20_4, будут в 20_4); `moveinit/move` не портируются.
+- **[MOVIE movie(0)] 0229** не портирован (нет видеофайла).
+- **EDIT (tl/голоса).** `tl/japanese`+`tl/russian`: dialogs 121, thoughts 19, choices 5
+  (+4 текста `sprite_choice`), overlays 1; манифест +121; `.STV→wav→ogg` (121 ogg, errors=0).
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/`tl_pair_integrity`/
+  `old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK; `renpy_gui_smoke compile` → **rc=0**.
+  Многострочные JA `new` склеены (конвенция); тексты `sprite_choice` добавлены в `tl/choices_ch20_1.rpy`.
+- **PROVISIONAL:** символические ассеты; заголовок «The End of the Beginning»; стаб `ch20_2`.
+  Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch20/1.md`; `translation_plan.md` — глава 20 начата (20_1 ✅, 20_2–20_5 — [ ]).

@@ -415,3 +415,11 @@ Git-коммит/удаления по запрету задания не вып
 ## Глава 19 — `chapter_19_pr00` (пролог, scene 0228, 5 голосов)
 
 - [x] `script-ch19_1.rpy` `ch19` ✅ EN/JA/RU (пролог, scene 0228) · **1/1** текстовая реплика + 1 мысль (из 5 голосов источника: 4 voice-over 4985-4988 без текста к PRTEXT00-05 не портированы, PROVISIONAL); `label ch19`; K=170 «Prologue»/«Пролог»; `f.tundere=245` → `zero_tundele=245` PROVISIONAL; `ch19_unk_001`↔4989 + ogg; `tl` dialogs 1/thoughts 1/overlays 1 на язык; `check_project`→OK; `check_renpy_syntax`/`tl_pair_integrity`/`old_sync`/`language_bucket`→OK; `renpy_gui_smoke compile` rc=0; отчёт `ch19/1.md`; журнал. **END CHAPTER 19 → `return` PROVISIONAL** (scene 0229 = глава 20).
+
+## Глава 20 — `chapter_20_scenes0229-0252` (scenes 0229..0252, 24 сцены, 517 голосов)
+
+- [x] `script-ch20_1.rpy` `ch20_1` ✅ EN/JA/RU · **121/121** голосов (scenes 0229+0230+0231+0232+0233 = 15+26+42+22+16; s28 l44 df4 k5 t1 g1 m1 si3 co14 e8 c3 os9; `label ch20_1`→`jump ch20_2`; `menu`×1 (0231, riz/tndl) + `【条件分岐】`→PROVISIONAL menu «ツンデレシステム» explanation 10 голосов; симпатия по events_full: 0231 sel1_1 riz+10+tndl+80, sel1_3 riz-10+tndl-80; 0229 `f.tundere=245` direct SET→`zero_tundele=245` PROVISIONAL; `[MOVIE movie(0)]` не портирован; `【移動】` 0233→`sprite_choice` targets scene0245..0248_ch20_4 (в 20_4); K=171 «The End of the Beginning»/«Начало конца»; новые говорящие df/co/os зарегистрированы; символические ассеты PROVISIONAL; 121 `ch20.1_*` в манифесте + 121 ogg; `tl` dialogs 121 + thoughts 19 + choices 5(+4 sprite_choice) + overlays 1 на язык; `check_project`→OK errors=0 warnings=45; `check_renpy_syntax`/`tl_pair_integrity`/`old_sync`/`language_bucket`/`untranslated`/`duplicates`→OK; `renpy_gui_smoke compile` rc=0 parse_errors=0; отчёт `ch20/1.md`; журнал `log.md`; `script-ch20_2.rpy` — PROVISIONAL-стаб).
+- [ ] `script-ch20_2.rpy` `ch20_2` scenes 0234-0239, **113** голосов — PROVISIONAL-стаб.
+- [ ] `script-ch20_3.rpy` `ch20_3` scenes 0240-0243, **136** голосов — не создана.
+- [ ] `script-ch20_4.rpy` `ch20_4` scenes 0244-0250, **115** голосов (включая hub-цели scene0245..0248) — не создана.
+- [ ] `script-ch20_5.rpy` `ch20_5` scenes 0251-0252, **32** голоса (последняя часть главы) — не создана.

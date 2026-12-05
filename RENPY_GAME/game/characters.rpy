@@ -130,3 +130,8 @@ define char_data = {
 define ga = Character(_("Guard A"), color="#a0a0a0")
 define gb = Character(_("Guard B"), color="#a0a0a0")
 define nb = Character(_("Noble"), color="#b0a090")
+
+# Chapter 20: new speaking roles (codes/colors PROVISIONAL; names per dictionary.md)
+define df = Character(_("Derflinger"), color="#a0a080")
+define co = Character(_("Colbert"),    color="#c9a07f")
+define os = Character(_("Osmond"),     color="#b8a8c8")
