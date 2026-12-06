@@ -3760,3 +3760,18 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все механические проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
 - **PROVISIONAL:** символические ассеты; `ch21_3`-стаб. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch21/2.md`; `translation_plan.md` (21_2 ✅, 21_3 — [ ]).
+
+## 2026-12-06 — глава 21, часть 21_3 (`script-ch21_3.rpy`, scenes 0258–0261, 110 голосов) — ФИНАЛ ГЛАВЫ
+
+- **EDIT.** `script-ch21_3.rpy`: 110 voice-строк (k4 t12 s22 riv10 tex23 m3 g2 il8 tf1 h13 e9 c3 — канон),
+  15 мыслей, `menu`×1 (0259); конец главы → `return` PROVISIONAL.
+- **Симпатия по `events_full`:** 0259 sel1_1 anl+20+tndl−80; sel1_2 anl−20+tndl+80; sel1_3 anl+10.
+  Клэмпы не портировались (RECONCILE). `sf.voice_sylpheed` — служебный флаг, не портирован.
+- **EDIT (tl/голоса).** dialogs 110, thoughts 15, choices 3; манифест +110; `.STV→wav→ogg` (110 ogg, errors=0).
+- **ERROR → FIXED (самопроверка):** теги в choices-файлах без `#`; два `‥‥‥‥。` (мысли, null voice)
+  ошибочно как voice;Menu-ветки с неправильной indentation; кавычки в `"sister-like"` не экранированы;
+  RU-фрагменты с латиницей (`serious`, `properly`) → исправлено.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все механические проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **PROVISIONAL:** `[MOVIE movie(3)]` не портирован; `pause` вместо COFFEE; `return` в конце главы. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- **ИТОГ ГЛАВЫ 21:** 107+103+110 = **320/320 голосов** (scenes 0253–0261). Отчёт: `WORKFLOW/reports/ch21/3.md`;
+  `translation_plan.md` (21_1…21_3 ✅, глава 21 завершена).
