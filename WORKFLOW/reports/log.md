@@ -3732,3 +3732,21 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **PROVISIONAL:** символические ассеты; `return` в конце главы. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - **ИТОГ ГЛАВЫ 20:** 121+113+136+115+32 = **517/517 голосов** (scenes 0229–0252). Отчёт: `WORKFLOW/reports/ch20/5.md`;
   `translation_plan.md` (20_1…20_5 ✅, глава 20 завершена).
+
+## 2026-12-06 — глава 21, часть 21_1 (`script-ch21_1.rpy`, scenes 0253–0255, 107 голосов)
+
+- **ANALYSIS/CLASSIFICATION.** Глава 21 = 9 сцен (0253–0261), 320 голосов. Резка по алгоритму §3:
+  21_1 0253+0254+0255 = 107, 21_2 0256+0257 = 103, 21_3 0258+0259+0260+0261 = 110.
+  PROVISIONAL соответствие «проект глава 21 ↔ chapter_21» (как гл.13–20).
+- **EDIT.** `script-ch21_1.rpy`: 107 voice-строк (s46 df9 l3 tex13 riv24 os7 co5 — канон), 6 мыслей;
+  `script-ch21_2.rpy` — PROVISIONAL-стаб.
+- **`f.tundere=245`** (`events_full:9`) — PROVISIONAL/RECONCILE (как гл.20).
+- **EDIT (tl/голоса).** dialogs 107, thoughts 6; манифест +107; `.STV→wav→ogg` (107 ogg, errors=0).
+- **ERROR → FIXED (самопроверка):** теги сначала без `#` (`{ch21_1_001}`), исправлено на `{#ch21_1_001}`;
+  в RU-файле случайные CJK/латиница (`强大ная`, `现在我们`, `magicой`) → исправлено на русские слова.
+- **nl_diff_japanese=70** — ACCEPTABLE ADAPTATION: EN-проза не сохраняет переносы строк JA-источника
+  (evidence проверки `check_tl_pair_integrity`, не ERROR).
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/`tl_pair_integrity`/
+  `old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **PROVISIONAL:** символические ассеты; `f.tundere=245`; `ch21_2`-стаб. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch21/1.md`; `translation_plan.md` (21_1 ✅, 21_2/21_3 — [ ]).

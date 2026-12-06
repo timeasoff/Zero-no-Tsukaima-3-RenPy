@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-12-06 05:15`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch20.5_ --apply`
+Запуск: `2026-12-06 05:26`
+Команда: `python TOOLS/media/audio_converter.py convert --only ch21.1_ --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,49 +9,68 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 32 |
+| проверено имён | 107 |
 | уже есть .ogg | 0 |
-| к конвертации | 32 |
-| сконвертировано сейчас | 32 |
+| к конвертации | 107 |
+| сконвертировано сейчас | 107 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 6729 |
+| wav в wav_source | 6834 |
 
 ## Сконвертировано
 
-- `ch20.5_df_001.ogg`
-- `ch20.5_df_002.ogg`
-- `ch20.5_s_001.ogg`
-- `ch20.5_s_002.ogg`
-- `ch20.5_s_003.ogg`
-- `ch20.5_s_004.ogg`
-- `ch20.5_s_005.ogg`
-- `ch20.5_s_006.ogg`
-- `ch20.5_s_007.ogg`
-- `ch20.5_s_008.ogg`
-- `ch20.5_s_009.ogg`
-- `ch20.5_s_010.ogg`
-- `ch20.5_s_011.ogg`
-- `ch20.5_s_012.ogg`
-- `ch20.5_s_013.ogg`
-- `ch20.5_s_014.ogg`
-- `ch20.5_s_015.ogg`
-- `ch20.5_s_016.ogg`
-- `ch20.5_s_017.ogg`
-- `ch20.5_si_001.ogg`
-- `ch20.5_si_002.ogg`
-- `ch20.5_si_003.ogg`
-- `ch20.5_si_004.ogg`
-- `ch20.5_si_005.ogg`
-- `ch20.5_si_006.ogg`
-- `ch20.5_si_007.ogg`
-- `ch20.5_si_008.ogg`
-- `ch20.5_si_009.ogg`
-- `ch20.5_si_010.ogg`
-- `ch20.5_si_011.ogg`
-- `ch20.5_si_012.ogg`
-- `ch20.5_unk_001.ogg`
+- `ch21.1_co_001.ogg`
+- `ch21.1_co_002.ogg`
+- `ch21.1_co_003.ogg`
+- `ch21.1_co_004.ogg`
+- `ch21.1_co_005.ogg`
+- `ch21.1_df_001.ogg`
+- `ch21.1_df_002.ogg`
+- `ch21.1_df_003.ogg`
+- `ch21.1_df_004.ogg`
+- `ch21.1_df_005.ogg`
+- `ch21.1_df_006.ogg`
+- `ch21.1_df_007.ogg`
+- `ch21.1_df_008.ogg`
+- `ch21.1_df_009.ogg`
+- `ch21.1_l_001.ogg`
+- `ch21.1_l_002.ogg`
+- `ch21.1_l_003.ogg`
+- `ch21.1_os_001.ogg`
+- `ch21.1_os_002.ogg`
+- `ch21.1_os_003.ogg`
+- `ch21.1_os_004.ogg`
+- `ch21.1_os_005.ogg`
+- `ch21.1_os_006.ogg`
+- `ch21.1_os_007.ogg`
+- `ch21.1_riv_001.ogg`
+- `ch21.1_riv_002.ogg`
+- `ch21.1_riv_003.ogg`
+- `ch21.1_riv_004.ogg`
+- `ch21.1_riv_005.ogg`
+- `ch21.1_riv_006.ogg`
+- `ch21.1_riv_007.ogg`
+- `ch21.1_riv_008.ogg`
+- `ch21.1_riv_009.ogg`
+- `ch21.1_riv_010.ogg`
+- `ch21.1_riv_011.ogg`
+- `ch21.1_riv_012.ogg`
+- `ch21.1_riv_013.ogg`
+- `ch21.1_riv_014.ogg`
+- `ch21.1_riv_015.ogg`
+- `ch21.1_riv_016.ogg`
+- `ch21.1_riv_017.ogg`
+- `ch21.1_riv_018.ogg`
+- `ch21.1_riv_019.ogg`
+- `ch21.1_riv_020.ogg`
+- `ch21.1_riv_021.ogg`
+- `ch21.1_riv_022.ogg`
+- `ch21.1_riv_023.ogg`
+- `ch21.1_riv_024.ogg`
+- `ch21.1_s_001.ogg`
+- `ch21.1_s_002.ogg`
+- … и ещё 57 (итого 107)
 
 ## Неразобранные файлы wav_source
 
