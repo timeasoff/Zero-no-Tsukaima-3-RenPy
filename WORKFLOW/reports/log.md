@@ -3775,3 +3775,17 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **PROVISIONAL:** `[MOVIE movie(3)]` не портирован; `pause` вместо COFFEE; `return` в конце главы. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - **ИТОГ ГЛАВЫ 21:** 107+103+110 = **320/320 голосов** (scenes 0253–0261). Отчёт: `WORKFLOW/reports/ch21/3.md`;
   `translation_plan.md` (21_1…21_3 ✅, глава 21 завершена).
+
+## 2026-12-06 — глава 22 (`script-ch22_1.rpy`, scenes 0262–0266, 69 голосов) — ФИНАЛ ГЛАВЫ
+
+- **EDIT.** `script-ch22_1.rpy`: 69 voice-строк (l3 s26 riv8 tex1 k13 il2 t9 si7 — канон), 13 мыслей,
+  `menu`×1 (0263); конец главы → `return` PROVISIONAL.
+- **Симпатия по `events_full`:** 0263 sel1_1 sie+10+tav+10+tndl−80; sel1_2 нет; sel1_3 sie−10+tndl+80.
+  Клэмпы не портировались (RECONCILE). `f.tundere=245` — PROVISIONAL/RECONCILE.
+- **EDIT (tl/голоса).** dialogs 69, thoughts 13, choices 3; манифест +69; `.STV→wav→ogg` (69 ogg, errors=0).
+- **ERROR → FIXED (самопроверка):**JA-опечатка `もしくして` → `もしかして`; теги RU-файла в конце сдвинуты
+  (t007/t015, 066-074) → пересопоставлены по фактическим тегам; пропущен RU `ch22_066`.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все механические проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **PROVISIONAL:** `[MOVIE movie(3)]` не портирован; `pause` вместо COFFEE; `return` в конце главы. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- **ИТОГ ГЛАВЫ 22:** **69/69 голосов** (scenes 0262–0266). Отчёт: `WORKFLOW/reports/ch22/1.md`;
+  `translation_plan.md` (глава 22 ✅).
