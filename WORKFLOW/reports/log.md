@@ -3750,3 +3750,13 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   `old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK; `renpy_gui_smoke compile` → **rc=0**.
 - **PROVISIONAL:** символические ассеты; `f.tundere=245`; `ch21_2`-стаб. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch21/1.md`; `translation_plan.md` (21_1 ✅, 21_2/21_3 — [ ]).
+
+## 2026-12-06 — глава 21, часть 21_2 (`script-ch21_2.rpy`, scenes 0256–0257, 103 голоса)
+
+- **EDIT.** `script-ch21_2.rpy`: 103 voice-строки (l2 s34 df8 k13 t16 tf3 g7 m7 si13 — канон), 6 мыслей;
+  `script-ch21_3.rpy` — PROVISIONAL-стаб.
+- **EDIT (tl/голоса).** dialogs 103, thoughts 6; манифест +103; `.STV→wav→ogg` (103 ogg, errors=0).
+- **ERROR → FIXED (самопроверка):** в RU-файле случайные латиница/CJK (`amongst`, `魔力`) → исправлено на русские слова.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все механические проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **PROVISIONAL:** символические ассеты; `ch21_3`-стаб. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- Отчёт: `WORKFLOW/reports/ch21/2.md`; `translation_plan.md` (21_2 ✅, 21_3 — [ ]).
