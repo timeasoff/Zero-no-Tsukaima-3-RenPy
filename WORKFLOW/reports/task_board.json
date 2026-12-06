@@ -3117,7 +3117,7 @@
       "created": "2026-12-04 18:20:57",
       "request": "Портировать главу 17: 4 части в EN/RU + аудиты",
       "target": "17",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3164,13 +3164,16 @@
           "target": "17_3",
           "scope": "part",
           "title": "Портировать часть 17_3",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-04 18:21:06",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-05 23:17:12",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "Работа выполнена (116 голосов, 4 меню, jump ch17_4); результата/маркера нет -- закрывается по проверке диска (доска не велась после S2)",
+          "evidence": [
+            "RENPY_GAME/game/chapters/17/script-ch17_3.rpy",
+            "WORKFLOW/reports/ch17/3.md"
+          ],
           "manual": ""
         },
         {
@@ -3180,16 +3183,20 @@
           "target": "17_4",
           "scope": "part",
           "title": "Портировать часть 17_4",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-04 18:21:06",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-05 23:17:12",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "Работа выполнена (19 голосов, 1 меню, return PROVISIONAL); результата/маркера нет -- закрывается по проверке диска",
+          "evidence": [
+            "RENPY_GAME/game/chapters/17/script-ch17_4.rpy",
+            "WORKFLOW/reports/ch17/4.md"
+          ],
           "manual": ""
         }
-      ]
+      ],
+      "closed": "2026-12-05 23:17:15"
     }
   ]
 }

@@ -3715,3 +3715,20 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   `old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK; `renpy_gui_smoke compile` → **rc=0**.
 - **PROVISIONAL:** символические ассеты; стаб `ch20_4`. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - Отчёт: `WORKFLOW/reports/ch20/3.md`; `translation_plan.md` (20_3 ✅, 20_4/20_5 — [ ]).
+
+## 2026-12-06 — глава 20, часть 20_5 (`script-ch20_5.rpy`, scenes 0251–0252, 32 голоса) — ФИНАЛ ГЛАВЫ
+
+- **EDIT.** `script-ch20_5.rpy`: 32 voice-строки (unk1 s17 si12 df2; 0251=0, 0252=32 — канон JA),
+  10 мыслей, `menu`×2; конец главы → FadeToBlack, `return` PROVISIONAL.
+- **Симпатия по `events_full`:** 0252 sel1_1 — нет; sel1_2 sie+10+tndl−80; sel1_3 sie−10+tndl+80.
+  Клэмпы не портировались (RECONCILE).
+- **EDIT (tl/голоса).** dialogs 32, thoughts 10, choices 6; манифест +32;
+  `.STV→wav→ogg` (32 ogg, errors=0). Переносы строк в `old/new` экранированы `\n` (иначе
+  `check_tl_pair_integrity nl_diff` и SDK parse error).
+- **ERROR → FIXED (самопроверка):** voices сначала пронумерованы с пропусками и дублями (35 вместо 32),
+  теги `ch20.5_012` вместо `ch20_5_012` (точка вместо подчёркивания); исправлено → 32/32.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `check_renpy_syntax`/`tl_pair_integrity`/
+  `old_sync`/`language_bucket`/`untranslated`/`duplicates` → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **PROVISIONAL:** символические ассеты; `return` в конце главы. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
+- **ИТОГ ГЛАВЫ 20:** 121+113+136+115+32 = **517/517 голосов** (scenes 0229–0252). Отчёт: `WORKFLOW/reports/ch20/5.md`;
+  `translation_plan.md` (20_1…20_5 ✅, глава 20 завершена).
