@@ -3801,3 +3801,13 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   латиница/CJK в RU-текстах (`aqui`, `allows`, `in_pack`, `Rather`, `с\Windows`, `самец`) → исправлено.
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
 - Отчёт: `WORKFLOW/reports/ch23/1.md`; `translation_plan.md` (23_1 ✅, 23_2 — [ ]).
+
+## 2026-12-06 — глава 23, часть 23_2 (`script-ch23_2.rpy`, scenes 0269–0272, 79 голосов) — ФИНАЛ ГЛАВЫ
+
+- **EDIT.** 79 voice-строк (riv5 s32 tex29 df4 l9 — канон), 7 мыслей (включая t900/t901 для `・　・　・`),
+  `menu`×1 (0272); конец главы → `return` PROVISIONAL.
+- **Симпатия:** 0272 sel1_1 tndl−60; sel1_2 нет; sel1_3 tndl+60. JA `new` взяты из `events_full`.
+- **ERROR → FIXED:** дубль тега t004 (`・　・　・`) → t901; латиница/CJK в RU (`should`, `jeszcze`, `内容是`) → исправлено.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **ИТОГ ГЛАВЫ 23:** 90+79 = **169/169 голосов** (scenes 0267–0272). Отчёт: `WORKFLOW/reports/ch23/2.md`;
+  `translation_plan.md` (глава 23 ✅).
