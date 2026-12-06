@@ -442,3 +442,7 @@ Git-коммит/удаления по запрету задания не вып
 ## Глава 24 — `chapter_24_scenes0273-0277` (scenes 0273..0277, 5 сцен, 95 голосов)
 
 - [x] `script-ch24_1.rpy` `ch24` ✅ EN/JA/RU · **95/95** голосов (scenes 0273+0274+0275+0276+0277 = 37+49+7+2+0; si10 l16 s24 tex4 riv39 tf2; `label ch24` — финал главы 24, `return` PROVISIONAL; `menu`×1 0274: sel1_1 нет, sel1_2 tndl-60, sel1_3 tndl+60; 31 мысль; JA `new` дословно из `events_full`; `f.tundere=245` PROVISIONAL; `[MOVIE movie(3)]` не портирован, `[COFFEE]`→`pause` PROVISIONAL; 95 `ch24_*` в манифесте + 95 ogg; `tl` dialogs 95 + thoughts 31 + choices 3 на язык; все проверки → OK; `check_project` errors=0; `renpy_gui_smoke compile` rc=0; отчёт `ch24/1.md`; журнал `log.md`). **ГЛАВА 24 ЗАВЕРШЕНА: 95/95 голосов.**
+
+## Глава 25 — `chapter_25_scenes0278-0285` (scenes 0278..0285, 8 сцен, 221 голос)
+
+- [x] `script-ch25_1.rpy` `ch25_1` ✅ EN/JA/RU · **122/122** голосов (scenes 0278+0279+0280 = 33+48+41; s50 l5 tf16 t27 il24; `label ch25_1`→`jump ch25_2` PROVISIONAL-стаб; `menu`×2: 0279 sel1_1 tav+10+tndl-80, sel1_2 tav-10+tndl+80, sel1_3 нет; 0280 sel1_1 tav+10+syl-10+tndl-80, sel1_2 syl-10+tndl-60, sel1_3 syl+20+syl-10+tndl-80; 18 мыслей; JA `new` из `events_full`; 122 `ch25.1_*` в манифесте + 122 ogg; `tl` dialogs 122 + thoughts 18 + choices 6 на язык; все проверки → OK; `check_project` errors=0; `renpy_gui_smoke compile` rc=0; отчёт `ch25/1.md`; журнал `log.md`).
