@@ -3789,3 +3789,15 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **PROVISIONAL:** `[MOVIE movie(3)]` не портирован; `pause` вместо COFFEE; `return` в конце главы. Аудиты A/B/C + Analyzer и SDK testcase — DEFERRED.
 - **ИТОГ ГЛАВЫ 22:** **69/69 голосов** (scenes 0262–0266). Отчёт: `WORKFLOW/reports/ch22/1.md`;
   `translation_plan.md` (глава 22 ✅).
+
+## 2026-12-06 — глава 23, часть 23_1 (`script-ch23_1.rpy`, scenes 0267–0268, 90 голосов)
+
+- **ANALYSIS/CLASSIFICATION.** Глава 23 = 6 сцен (0267–0272), 169 голосов. Резка: 23_1 0267+0268=90,
+  23_2 0269+0270+0271+0272=79.
+- **EDIT.** 90 voice-строк (s35 e19 c4 k6 t5 tex19 si2 — канон), 21 мысль, `menu`×1;
+  JA `new` извлечены прямо из `events_full` (исключая опечатки). `script-ch23_2.rpy` — PROVISIONAL-стаб.
+- **Симпатия:** 0268 sel1_1 ere+10+tndl−80; sel1_2 ere−10+tndl+80; sel1_3 нет. `f.tundere=245` PROVISIONAL.
+- **ERROR → FIXED:** теги энтрисов с `#` вместо чистых имён; незаэкранированные кавычки в `"medical procedure"`;
+  латиница/CJK в RU-текстах (`aqui`, `allows`, `in_pack`, `Rather`, `с\Windows`, `самец`) → исправлено.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
+- Отчёт: `WORKFLOW/reports/ch23/1.md`; `translation_plan.md` (23_1 ✅, 23_2 — [ ]).

@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-12-06 05:47`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch22_ --apply`
+Запуск: `2026-12-06 05:55`
+Команда: `python TOOLS/media/audio_converter.py convert --only ch23.1_ --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,68 +9,68 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 69 |
+| проверено имён | 90 |
 | уже есть .ogg | 0 |
-| к конвертации | 69 |
-| сконвертировано сейчас | 69 |
+| к конвертации | 90 |
+| сконвертировано сейчас | 90 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 7116 |
+| wav в wav_source | 7206 |
 
 ## Сконвертировано
 
-- `ch22_il_001.ogg`
-- `ch22_il_002.ogg`
-- `ch22_k_001.ogg`
-- `ch22_k_002.ogg`
-- `ch22_k_003.ogg`
-- `ch22_k_004.ogg`
-- `ch22_k_005.ogg`
-- `ch22_k_006.ogg`
-- `ch22_k_007.ogg`
-- `ch22_k_008.ogg`
-- `ch22_k_009.ogg`
-- `ch22_k_010.ogg`
-- `ch22_k_011.ogg`
-- `ch22_k_012.ogg`
-- `ch22_k_013.ogg`
-- `ch22_l_001.ogg`
-- `ch22_l_002.ogg`
-- `ch22_l_003.ogg`
-- `ch22_riv_001.ogg`
-- `ch22_riv_002.ogg`
-- `ch22_riv_003.ogg`
-- `ch22_riv_004.ogg`
-- `ch22_riv_005.ogg`
-- `ch22_riv_006.ogg`
-- `ch22_riv_007.ogg`
-- `ch22_riv_008.ogg`
-- `ch22_s_001.ogg`
-- `ch22_s_002.ogg`
-- `ch22_s_003.ogg`
-- `ch22_s_004.ogg`
-- `ch22_s_005.ogg`
-- `ch22_s_006.ogg`
-- `ch22_s_007.ogg`
-- `ch22_s_008.ogg`
-- `ch22_s_009.ogg`
-- `ch22_s_010.ogg`
-- `ch22_s_011.ogg`
-- `ch22_s_012.ogg`
-- `ch22_s_013.ogg`
-- `ch22_s_014.ogg`
-- `ch22_s_015.ogg`
-- `ch22_s_016.ogg`
-- `ch22_s_017.ogg`
-- `ch22_s_018.ogg`
-- `ch22_s_019.ogg`
-- `ch22_s_020.ogg`
-- `ch22_s_021.ogg`
-- `ch22_s_022.ogg`
-- `ch22_s_023.ogg`
-- `ch22_s_024.ogg`
-- … и ещё 19 (итого 69)
+- `ch23.1_c_001.ogg`
+- `ch23.1_c_002.ogg`
+- `ch23.1_c_003.ogg`
+- `ch23.1_c_004.ogg`
+- `ch23.1_e_001.ogg`
+- `ch23.1_e_002.ogg`
+- `ch23.1_e_003.ogg`
+- `ch23.1_e_004.ogg`
+- `ch23.1_e_005.ogg`
+- `ch23.1_e_006.ogg`
+- `ch23.1_e_007.ogg`
+- `ch23.1_e_008.ogg`
+- `ch23.1_e_009.ogg`
+- `ch23.1_e_010.ogg`
+- `ch23.1_e_011.ogg`
+- `ch23.1_e_012.ogg`
+- `ch23.1_e_013.ogg`
+- `ch23.1_e_014.ogg`
+- `ch23.1_e_015.ogg`
+- `ch23.1_e_016.ogg`
+- `ch23.1_e_017.ogg`
+- `ch23.1_e_018.ogg`
+- `ch23.1_e_019.ogg`
+- `ch23.1_k_001.ogg`
+- `ch23.1_k_002.ogg`
+- `ch23.1_k_003.ogg`
+- `ch23.1_k_004.ogg`
+- `ch23.1_k_005.ogg`
+- `ch23.1_k_006.ogg`
+- `ch23.1_s_001.ogg`
+- `ch23.1_s_002.ogg`
+- `ch23.1_s_003.ogg`
+- `ch23.1_s_004.ogg`
+- `ch23.1_s_005.ogg`
+- `ch23.1_s_006.ogg`
+- `ch23.1_s_007.ogg`
+- `ch23.1_s_008.ogg`
+- `ch23.1_s_009.ogg`
+- `ch23.1_s_010.ogg`
+- `ch23.1_s_011.ogg`
+- `ch23.1_s_012.ogg`
+- `ch23.1_s_013.ogg`
+- `ch23.1_s_014.ogg`
+- `ch23.1_s_015.ogg`
+- `ch23.1_s_016.ogg`
+- `ch23.1_s_017.ogg`
+- `ch23.1_s_018.ogg`
+- `ch23.1_s_019.ogg`
+- `ch23.1_s_020.ogg`
+- `ch23.1_s_021.ogg`
+- … и ещё 40 (итого 90)
 
 ## Неразобранные файлы wav_source
 

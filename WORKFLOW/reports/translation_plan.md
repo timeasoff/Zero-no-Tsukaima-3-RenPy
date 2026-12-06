@@ -433,3 +433,7 @@ Git-коммит/удаления по запрету задания не вып
 ## Глава 22 — `chapter_22_scenes0262-0266` (scenes 0262..0266, 5 сцен, 69 голосов)
 
 - [x] `script-ch22_1.rpy` `ch22` ✅ EN/JA/RU · **69/69** голосов (scenes 0262+0263+0264+0265+0266 = 18+48+2+1+0; l3 s26 riv8 tex1 k13 il2 t9 si7; `label ch22` — финал главы 22, `return` PROVISIONAL; `menu`×1 0263: sel1_1 sie+10+tav+10+tndl-80, sel1_2 нет, sel1_3 sie-10+tndl+80; 13 мыслей; `f.tundere=245` PROVISIONAL; `[MOVIE movie(3)]` не портирован, `[COFFEE]`→`pause` PROVISIONAL; символические ассеты ev00/BGA30B, bgmb27/18/24/02, seb12/13/20 PROVISIONAL; 69 `ch22_*` в манифесте + 69 ogg; `tl` dialogs 69 + thoughts 13 + choices 3 на язык; `check_project`→OK errors=0 warnings=45; `check_renpy_syntax`/`tl_pair_integrity`/`old_sync`/`language_bucket`/`untranslated`/`duplicates`→OK; `renpy_gui_smoke compile` rc=0; отчёт `ch22/1.md`; журнал `log.md`). **ГЛАВА 22 ЗАВЕРШЕНА: 69/69 голосов.**
+
+## Глава 23 — `chapter_23_scenes0267-0272` (scenes 0267..0272, 6 сцен, 169 голосов)
+
+- [x] `script-ch23_1.rpy` `ch23_1` ✅ EN/JA/RU · **90/90** голосов (scenes 0267+0268 = 21+69; s35 e19 c4 k6 t5 tex19 si2; `label ch23_1`→`jump ch23_2` PROVISIONAL-стаб; `menu`×1 0268: sel1_1 ere+10+tndl-80, sel1_2 ere-10+tndl+80, sel1_3 нет; 21 мысль; JA `new` дословно из `events_full`; `f.tundere=245` PROVISIONAL; символические ассеты PROVISIONAL; 90 `ch23.1_*` в манифесте + 90 ogg; `tl` dialogs 90 + thoughts 21 + choices 3 на язык; все проверки → OK; `check_project` errors=0; `renpy_gui_smoke compile` rc=0; отчёт `ch23/1.md`; журнал `log.md`).
