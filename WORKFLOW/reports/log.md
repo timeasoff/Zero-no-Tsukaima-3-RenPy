@@ -3811,3 +3811,14 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
 - **ИТОГ ГЛАВЫ 23:** 90+79 = **169/169 голосов** (scenes 0267–0272). Отчёт: `WORKFLOW/reports/ch23/2.md`;
   `translation_plan.md` (глава 23 ✅).
+
+## 2026-12-06 — глава 24 (`script-ch24_1.rpy`, scenes 0273–0277, 95 голосов) — ФИНАЛ ГЛАВЫ
+
+- **EDIT.** 95 voice-строк (si10 l16 s24 tex4 riv39 tf2 — канон), 31 мысль, `menu`×1 (0274);
+  конец главы → `return` PROVISIONAL. JA `new` извлечены из `events_full`.
+- **Симпатия:** 0274 sel1_1 нет; sel1_2 tndl−60; sel1_3 tndl+60. `f.tundere=245` PROVISIONAL.
+- **ERROR → FIXED:** латиница/CJK в RU (`容许`, `wished`, `VERY`, `上说`, `preparations`, `deepest`) → исправлено;
+  незаэкранированные кавычки в четырёх репликах сказки и двух мыслях; дубль `menu:` в скрипте → устранён.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
+- **ИТОГ ГЛАВЫ 24:** **95/95 голосов** (scenes 0273–0277). Отчёт: `WORKFLOW/reports/ch24/1.md`;
+  `translation_plan.md` (глава 24 ✅).
