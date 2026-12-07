@@ -446,3 +446,7 @@ Git-коммит/удаления по запрету задания не вып
 ## Глава 25 — `chapter_25_scenes0278-0285` (scenes 0278..0285, 8 сцен, 221 голос)
 
 - [x] `script-ch25_1.rpy` `ch25_1` ✅ EN/JA/RU · **122/122** голосов (scenes 0278+0279+0280 = 33+48+41; s50 l5 tf16 t27 il24; `label ch25_1`→`jump ch25_2` PROVISIONAL-стаб; `menu`×2: 0279 sel1_1 tav+10+tndl-80, sel1_2 tav-10+tndl+80, sel1_3 нет; 0280 sel1_1 tav+10+syl-10+tndl-80, sel1_2 syl-10+tndl-60, sel1_3 syl+20+syl-10+tndl-80; 18 мыслей; JA `new` из `events_full`; 122 `ch25.1_*` в манифесте + 122 ogg; `tl` dialogs 122 + thoughts 18 + choices 6 на язык; все проверки → OK; `check_project` errors=0; `renpy_gui_smoke compile` rc=0; отчёт `ch25/1.md`; журнал `log.md`).
+
+## Глава 25 — продолжение
+
+- [x] `script-ch25_2.rpy` `ch25_2` ✅ EN/JA/RU · **99/99** голосов (scenes 0281–0285 = 34+9+1+26+29; s38 si10 k5 tf4 t1 il3 riv4 l2 tex18 unk12 df2; `label ch25_2`→`return` конец главы; `menu`×1: 0285 sel1_1 riz+10+tndl+80, sel1_2 riz-10+tndl-80, sel1_3 нет; 13 мыслей; JA `new` из `events_full`; 99 `ch25.2_*` в манифесте + 99 ogg; `tl` dialogs 99 + thoughts 13 + choices 3 на язык; все проверки → OK; `check_project` errors=0; `renpy_gui_smoke compile` rc=0; отчёт `ch25/2.md`; журнал `log.md`). **Глава 25 завершена.**

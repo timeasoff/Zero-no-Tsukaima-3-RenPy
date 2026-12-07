@@ -1,6 +1,6 @@
 # TL pair integrity
 
-total=76
+total=134
 
 NL_DIFF japanese dialogs_ch25_1.rpy:11
 NL_DIFF japanese dialogs_ch25_1.rpy:14

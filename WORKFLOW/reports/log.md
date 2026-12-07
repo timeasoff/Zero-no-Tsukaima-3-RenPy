@@ -3832,3 +3832,12 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   сдвинутые теги RU-словаря 097–122 → пересопоставлены по фактическим тегам энтрисов.
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0**; все проверки → OK; `renpy_gui_smoke compile` → **rc=0**.
 - Отчёт: `WORKFLOW/reports/ch25/1.md`; `translation_plan.md` (25_1 ✅, 25_2 — [ ]).
+
+## 2026-12-07 — глава 25, часть 25_2 (`script-ch25_2.rpy`, scenes 0281–0285, 99 голоса)
+
+- **ANALYSIS.** 25_2: 0281+0282+0283+0284+0285 = 34+9+1+26+29 = 99. Конец главы → `return`.
+- **EDIT.** 99 voice-строк (s38 si10 k5 tf4 t1 il3 riv4 l2 tex18 unk12 df2), 13 мыслей (включая `・　・　・` t900), `menu`×1; JA `new` из `events_full`.
+- **Симпатия:** 0285 sel1_1 riz+10+tndl+80; sel1_2 riz-10+tndl-80; sel1_3 нет.
+- **MOVIE(3)** не портирован (нет видеофайла); **COFFEE** → `$ pause(1.0)`.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `renpy_gui_smoke compile` → **rc=0**.
+- Отчёт: `WORKFLOW/reports/ch25/2.md`; `translation_plan.md` (25_2 ✅, глава 25 завершена).

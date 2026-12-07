@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-12-06 06:14`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch25.1_ --apply`
+Запуск: `2026-12-07 23:19`
+Команда: `python TOOLS/media/audio_converter.py convert --only ch25.2_ --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,68 +9,68 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 122 |
+| проверено имён | 99 |
 | уже есть .ogg | 0 |
-| к конвертации | 122 |
-| сконвертировано сейчас | 122 |
+| к конвертации | 99 |
+| сконвертировано сейчас | 99 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 7502 |
+| wav в wav_source | 7601 |
 
 ## Сконвертировано
 
-- `ch25.1_il_001.ogg`
-- `ch25.1_il_002.ogg`
-- `ch25.1_il_003.ogg`
-- `ch25.1_il_004.ogg`
-- `ch25.1_il_005.ogg`
-- `ch25.1_il_006.ogg`
-- `ch25.1_il_007.ogg`
-- `ch25.1_il_008.ogg`
-- `ch25.1_il_009.ogg`
-- `ch25.1_il_010.ogg`
-- `ch25.1_il_011.ogg`
-- `ch25.1_il_012.ogg`
-- `ch25.1_il_013.ogg`
-- `ch25.1_il_014.ogg`
-- `ch25.1_il_015.ogg`
-- `ch25.1_il_016.ogg`
-- `ch25.1_il_017.ogg`
-- `ch25.1_il_018.ogg`
-- `ch25.1_il_019.ogg`
-- `ch25.1_il_020.ogg`
-- `ch25.1_il_021.ogg`
-- `ch25.1_il_022.ogg`
-- `ch25.1_il_023.ogg`
-- `ch25.1_il_024.ogg`
-- `ch25.1_l_001.ogg`
-- `ch25.1_l_002.ogg`
-- `ch25.1_l_003.ogg`
-- `ch25.1_l_004.ogg`
-- `ch25.1_l_005.ogg`
-- `ch25.1_s_001.ogg`
-- `ch25.1_s_002.ogg`
-- `ch25.1_s_003.ogg`
-- `ch25.1_s_004.ogg`
-- `ch25.1_s_005.ogg`
-- `ch25.1_s_006.ogg`
-- `ch25.1_s_007.ogg`
-- `ch25.1_s_008.ogg`
-- `ch25.1_s_009.ogg`
-- `ch25.1_s_010.ogg`
-- `ch25.1_s_011.ogg`
-- `ch25.1_s_012.ogg`
-- `ch25.1_s_013.ogg`
-- `ch25.1_s_014.ogg`
-- `ch25.1_s_015.ogg`
-- `ch25.1_s_016.ogg`
-- `ch25.1_s_017.ogg`
-- `ch25.1_s_018.ogg`
-- `ch25.1_s_019.ogg`
-- `ch25.1_s_020.ogg`
-- `ch25.1_s_021.ogg`
-- … и ещё 72 (итого 122)
+- `ch25.2_df_001.ogg`
+- `ch25.2_df_002.ogg`
+- `ch25.2_il_001.ogg`
+- `ch25.2_il_002.ogg`
+- `ch25.2_il_003.ogg`
+- `ch25.2_k_001.ogg`
+- `ch25.2_k_002.ogg`
+- `ch25.2_k_003.ogg`
+- `ch25.2_k_004.ogg`
+- `ch25.2_k_005.ogg`
+- `ch25.2_l_001.ogg`
+- `ch25.2_l_002.ogg`
+- `ch25.2_riv_001.ogg`
+- `ch25.2_riv_002.ogg`
+- `ch25.2_riv_003.ogg`
+- `ch25.2_riv_004.ogg`
+- `ch25.2_s_001.ogg`
+- `ch25.2_s_002.ogg`
+- `ch25.2_s_003.ogg`
+- `ch25.2_s_004.ogg`
+- `ch25.2_s_005.ogg`
+- `ch25.2_s_006.ogg`
+- `ch25.2_s_007.ogg`
+- `ch25.2_s_008.ogg`
+- `ch25.2_s_009.ogg`
+- `ch25.2_s_010.ogg`
+- `ch25.2_s_011.ogg`
+- `ch25.2_s_012.ogg`
+- `ch25.2_s_013.ogg`
+- `ch25.2_s_014.ogg`
+- `ch25.2_s_015.ogg`
+- `ch25.2_s_016.ogg`
+- `ch25.2_s_017.ogg`
+- `ch25.2_s_018.ogg`
+- `ch25.2_s_019.ogg`
+- `ch25.2_s_020.ogg`
+- `ch25.2_s_021.ogg`
+- `ch25.2_s_022.ogg`
+- `ch25.2_s_023.ogg`
+- `ch25.2_s_024.ogg`
+- `ch25.2_s_025.ogg`
+- `ch25.2_s_026.ogg`
+- `ch25.2_s_027.ogg`
+- `ch25.2_s_028.ogg`
+- `ch25.2_s_029.ogg`
+- `ch25.2_s_030.ogg`
+- `ch25.2_s_031.ogg`
+- `ch25.2_s_032.ogg`
+- `ch25.2_s_033.ogg`
+- `ch25.2_s_034.ogg`
+- … и ещё 49 (итого 99)
 
 ## Неразобранные файлы wav_source
 
