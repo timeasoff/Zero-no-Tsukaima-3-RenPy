@@ -3841,3 +3841,11 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **MOVIE(3)** не портирован (нет видеофайла); **COFFEE** → `$ pause(1.0)`.
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `renpy_gui_smoke compile` → **rc=0**.
 - Отчёт: `WORKFLOW/reports/ch25/2.md`; `translation_plan.md` (25_2 ✅, глава 25 завершена).
+
+## 2026-12-07 — глава 26, часть 26_1 (`script-ch26_1.rpy`, scenes 0286–0289, 111 голосов)
+
+- **ANALYSIS.** Глава 26 = 6 сцен, 186 голосов. Резка: 26_1 0286-0289=111, 26_2 0290-0291=75.
+- **EDIT.** 111 voice-строк (k19 t6 si4 tf2 s30 tex11 h16 c4 e6 df3 riv10), 13 мыслей, `menu`×1; JA `new` из `events_full`.
+- **Симпатия:** 0286 tndl+60/-60; 0287 anl/ere±10+tndl∓80.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `renpy_gui_smoke compile` → **rc=0**.
+- Отчёт: `WORKFLOW/reports/ch26/1.md`; `translation_plan.md` (26_1 ✅, 26_2 — [ ]).

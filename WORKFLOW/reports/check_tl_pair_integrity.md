@@ -1,24 +1,24 @@
 # TL pair integrity
 
-total=134
+total=86
 
-NL_DIFF japanese dialogs_ch25_1.rpy:11
-NL_DIFF japanese dialogs_ch25_1.rpy:14
-NL_DIFF japanese dialogs_ch25_1.rpy:17
-NL_DIFF japanese dialogs_ch25_1.rpy:20
-NL_DIFF japanese dialogs_ch25_1.rpy:29
-NL_DIFF japanese dialogs_ch25_1.rpy:32
-NL_DIFF japanese dialogs_ch25_1.rpy:35
-NL_DIFF japanese dialogs_ch25_1.rpy:38
-NL_DIFF japanese dialogs_ch25_1.rpy:47
-NL_DIFF japanese dialogs_ch25_1.rpy:53
-NL_DIFF japanese dialogs_ch25_1.rpy:59
-NL_DIFF japanese dialogs_ch25_1.rpy:62
-NL_DIFF japanese dialogs_ch25_1.rpy:65
-NL_DIFF japanese dialogs_ch25_1.rpy:68
-NL_DIFF japanese dialogs_ch25_1.rpy:71
-NL_DIFF japanese dialogs_ch25_1.rpy:74
-NL_DIFF japanese dialogs_ch25_1.rpy:77
-NL_DIFF japanese dialogs_ch25_1.rpy:83
-NL_DIFF japanese dialogs_ch25_1.rpy:86
-NL_DIFF japanese dialogs_ch25_1.rpy:92
+NL_DIFF japanese dialogs_ch26_1.rpy:4
+NL_DIFF japanese dialogs_ch26_1.rpy:10
+NL_DIFF japanese dialogs_ch26_1.rpy:16
+NL_DIFF japanese dialogs_ch26_1.rpy:19
+NL_DIFF japanese dialogs_ch26_1.rpy:25
+NL_DIFF japanese dialogs_ch26_1.rpy:28
+NL_DIFF japanese dialogs_ch26_1.rpy:34
+NL_DIFF japanese dialogs_ch26_1.rpy:37
+NL_DIFF japanese dialogs_ch26_1.rpy:46
+NL_DIFF japanese dialogs_ch26_1.rpy:49
+NL_DIFF japanese dialogs_ch26_1.rpy:58
+NL_DIFF japanese dialogs_ch26_1.rpy:67
+NL_DIFF japanese dialogs_ch26_1.rpy:70
+NL_DIFF japanese dialogs_ch26_1.rpy:76
+NL_DIFF japanese dialogs_ch26_1.rpy:79
+NL_DIFF japanese dialogs_ch26_1.rpy:91
+NL_DIFF japanese dialogs_ch26_1.rpy:97
+NL_DIFF japanese dialogs_ch26_1.rpy:106
+NL_DIFF japanese dialogs_ch26_1.rpy:109
+NL_DIFF japanese dialogs_ch26_1.rpy:112
