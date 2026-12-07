@@ -3849,3 +3849,16 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **Симпатия:** 0286 tndl+60/-60; 0287 anl/ere±10+tndl∓80.
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0**; `renpy_gui_smoke compile` → **rc=0**.
 - Отчёт: `WORKFLOW/reports/ch26/1.md`; `translation_plan.md` (26_1 ✅, 26_2 — [ ]).
+
+## 2026-12-08 — глава 26, часть 26_2 (`script-ch26_2.rpy`, scenes 0290–0291, 75 голосов) — ФИНАЛ ГЛАВЫ
+
+- **ANALYSIS.** 26_2: 0290+0291 = 64+11 = 75. Сцена 0290 = `ST07_04` (`*start`+3 выбора+`*sel_join`), 0291 = `ST07_05`. Конец главы → `return`.
+- **EDIT.** 75 voice-строк (s33 l31 riv5 unk6), 9 мыслей (t001–t009), `menu`×1 (e01 поцелуй/e02 гипноз/e03 повязка); JA `new` из `events_full` (одинарный `\n` — конвенция 1–25_2); теги `{#ch26_2_*}` в `old` и `new` (174 записи); RU 066 = «Ну-ну, трудов не пожалела. Ты мне очень выручила.» (Данприм→Ривель, пол/тон по контексту).
+- **Симпатия:** 0290 sel1_1 riz+10+tndl+80; sel1_2 riz-10+tndl-80; sel1_3 нет — сверено со схемой развилок, совпадает.
+- **BGM (дополнение mid-scene, было пропущено в черновике):** `bgmb03` (начало) + `bgm28` (после 018 e01; после 040 e03) + `bgmb02` (после `*sel_join`) + `bgmb21` (0291) + stop-переходы (`stop music fadeout 0.5` перед 023/после 035/после 040/043; `0.0`+play после метки; `2.0` на финалах). Прецедент: 26_1 портил все BGM сцены; символьные имена PROVISIONAL (K нет).
+- **VIBRATE:** `vibrate(1)` перед 023 и `vibrate(2)` перед 053 → `$ shake_fx()` (прецедент ch25_1/ch15_2/ch15_3/ch14_3/ch14_4).
+- **SE seb13/seb20 — НЕ портированы** (`USER DECISION` открыт): sfx README «только по решению USER DECISION; несуществующие алиасы не создаются»; файлов нет в git; решение в журнале отсутствует; прецеденты расходятся (25_1 портил seb20, 26_1 — нет). `stop sound` на финалах портирован.
+- **Аномалии (OPEN/???):** (1) дубль-файл `chapter_26_st07.txt` → `omission_precheck` 75 FULL-кандидатов = FALSE POSITIVE (покрытие доказано `.tmp/coverage_ch26_2.py` 75/75 COVERAGE OK); (2) `\\n` в tl 26_1 — double-escape регрессия, не правил (утверждённая часть), OPEN; (3) `$ pause(1.0)` без определения — 13 вхождений в ch20_4/21_3/22_1/23_2/24_1/25_2, потенциальный NameError, вне scope.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0** (warnings=45, info=5 baseline); `renpy_gui_smoke compile` → **rc=0, parse_errors=0**; `check_renpy_syntax --chapter 26` OK; tl-верификация ALL CHECKS PASSED (87 записей == порядок скрипта, `old` дословно, JA `new` == `events_full`); `check_tl_pair_integrity` baseline 733/5166/4573 (прирост 0); `check_language_bucket`/`check_old_sync`/`check_untranslated_filtered`/`check_duplicate_translations`/`check_typography ru`/`check_placeholders`/`check_assets`/precheck/`fix_leaked_voice_markers`/`fix_new_edge_spaces`/`check_thought_pairing` — OK; `audio_converter convert --only ch26.2_ --apply` → 75 ogg errors=0; `check --only ch26.2_` → RESULT OK.
+- Аудиты A/B/C + Analyzer — DEFERRED (как 26_1).
+- Отчёт: `WORKFLOW/reports/ch26/2.md`; `translation_plan.md` (26_2 ✅, **глава 26 завершена: 186/186**).

@@ -1,24 +1,24 @@
 # TL pair integrity
 
-total=86
+total=10472
 
-NL_DIFF japanese dialogs_ch26_1.rpy:4
-NL_DIFF japanese dialogs_ch26_1.rpy:10
-NL_DIFF japanese dialogs_ch26_1.rpy:16
-NL_DIFF japanese dialogs_ch26_1.rpy:19
-NL_DIFF japanese dialogs_ch26_1.rpy:25
-NL_DIFF japanese dialogs_ch26_1.rpy:28
-NL_DIFF japanese dialogs_ch26_1.rpy:34
-NL_DIFF japanese dialogs_ch26_1.rpy:37
-NL_DIFF japanese dialogs_ch26_1.rpy:46
-NL_DIFF japanese dialogs_ch26_1.rpy:49
-NL_DIFF japanese dialogs_ch26_1.rpy:58
-NL_DIFF japanese dialogs_ch26_1.rpy:67
-NL_DIFF japanese dialogs_ch26_1.rpy:70
-NL_DIFF japanese dialogs_ch26_1.rpy:76
-NL_DIFF japanese dialogs_ch26_1.rpy:79
-NL_DIFF japanese dialogs_ch26_1.rpy:91
-NL_DIFF japanese dialogs_ch26_1.rpy:97
-NL_DIFF japanese dialogs_ch26_1.rpy:106
-NL_DIFF japanese dialogs_ch26_1.rpy:109
-NL_DIFF japanese dialogs_ch26_1.rpy:112
+TAG_DIFF japanese choices.rpy:32
+TAG_DIFF japanese choices.rpy:81
+TAG_DIFF japanese choices.rpy:83
+TAG_DIFF japanese choices.rpy:87
+TAG_DIFF japanese choices.rpy:114
+TAG_DIFF japanese choices.rpy:116
+TAG_DIFF japanese choices.rpy:118
+TAG_DIFF japanese choices.rpy:120
+TAG_DIFF japanese choices.rpy:122
+TAG_DIFF japanese choices.rpy:124
+TAG_DIFF japanese choices.rpy:128
+TAG_DIFF japanese choices.rpy:130
+TAG_DIFF japanese choices.rpy:132
+TAG_DIFF japanese choices.rpy:136
+TAG_DIFF japanese choices.rpy:138
+TAG_DIFF japanese choices.rpy:140
+TAG_DIFF japanese choices.rpy:142
+TAG_DIFF japanese choices.rpy:144
+TAG_DIFF japanese choices.rpy:146
+TAG_DIFF japanese choices.rpy:148
