@@ -3869,3 +3869,61 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **INVESTIGATE/COMPARE.** JA (`dialogs_ch25_1.rpy` 215): 「変な趣味の持ち主なのね！　キュイキュイ！」; EN: «What a strange hobby! Kyuikui!». В закоммиченной RU было `И какой же странный!), Кьюикьюи!` — лишняя последовательность `),` (невалидная русская пунктуация).
 - **CLASSIFY.** ERROR (опечатка пунктуации). **DISPOSITION.** FIXED → `И какой же странный! Кьюикьюи!`. Смысл по JA сохранён; переписывать дальше не стали (прежняя вольность перевода «hobby» — вне scope, Leave-Unchanged Accuracy).
 - **RECHECK.** Правка внутри строки `new` в кавычках — синтаксис не затрагивает.
+
+## 2026-12-08 — глава 27: план резки, конвенции имён/обращений/тегов (предстартовая запись)
+
+- **ANALYSIS.** Глава 27 = `chapter_27_scenes0292-0301`, 10 сцен, 422 голоса. Резка по §3 AGENTS.md (окно 90…140, только сильные границы):
+  - P1 `script-ch27_1.rpy` = scenes 0292+0293 = 117 голосов → `jump ch27_2`;
+  - P2 `script-ch27_2.rpy` = scenes 0294+0295+0296 = 113 (центральный хаб 【移動】 в конце 0294);
+  - P3 `script-ch27_3.rpy` = scenes 0297+0298+0299 = 129;
+  - P4 `script-ch27_4.rpy` = scenes 0300+0301 = 63 (финальная часть <90 — допустимо, прецедент ch26_2=75).
+  Сцена 0297 завершает основную линию (COFFEE → `$ pause(1.0)` + `return`); сцены 0298–0301 — боковые вылазки из хаба, каждая цель заканчивается `return`.
+- **Классификация/решение — имя части 1.** AGENTS.md §3: лейбл части 1 = `ch<N>`, голоса части 1 = `ch<N>_<spk>_<NNN>` (без точки), части 2+ = `ch<N>.<M>_<spk>_<NNN>`. Утверждённые ch25_1/ch26_1 используют полный суффикс (`ch25.1_*`, `ch26.1_*`). Решение: для главы 27 — буквально по AGENTS.md (P1: лейбл `ch27`, голоса `ch27_<spk>_<NNN>`; P2–4: `ch27.<M>_*`); отклонение ch25/26 зафиксировано как известное, не тиражируется. `check_project.py` шаблон имён голосов не требует.
+- **Классификация/решение — обращения (по `addresses.md`).** `サイトさん` → EN "Saito-san" / RU «Сайто-сан» (186 подтверждённых RU); `シエスタさん` → EN "Siesta-san" / RU «Сиеста-сан» (0 вхождений до сих пор; аналогия с утверждённым ルイズさん→«Луиза-сан»); `ミス・ヴァリエール` → EN "Miss Vallière" (42 утверждённых) / RU «мадемуазель Вальер» — канон addresses.md: «мисс Вальер» НЕВЕРНО; утверждённое расхождение 17 «мадемуазель Вальер» vs 18 «мисс Вальер», в ch26_1 опечатка «мисс Валье» (не правим, OPEN); новая работа — по канону + RECONCILE-запись; `女王陛下` → EN "Your Majesty" / RU «Ваше Величество»; `使い魔さん` → EN "Familiar-san" / RU «Фамильяр» (прецедент ch18_1, dictionary.md:362).
+- **Классификация/решение — теги спрайтов.** Следовать последнему утверждённому ch26_2: JA `tagname` + поля `true` через `_`, канонический порядок `[基本服]_[эмоция]_poseA|poseB_[left|right|center]`; `SET サイト(基本服,出,ポーズＡ,中央,悲しみ)` → `サイト_基本服_悲しみ_poseA_center`; 消去 → `show_sprites("<tagname> hide")`; `SET allchar(hide)` → `show_sprites("allchar hide")`. Заметка: ch26_1 использовал кириллические теги (кирке, сайт…) — отклонение зафиксировано; ch27 следует ch26_2 (JA-теги). Все теги символические/PROVISIONAL (`sprite_tag_map.csv` пуст); замена на канонические имена после заполнения справочника.
+- **Аномалии концовок частей (log-only, не правим).** ch25_1 заканчивается пустым `label ch25_1_0280_join:` на EOF без `jump ch26_2`; ch26_1 заканчивается `return` (строка 401) + осиротевший пустой `label ch26_1_0286_join:` (строка 402), что противоречит собственному отчёту («конец → jump ch26_2»). Ren'Py 8.5.2 парсит хвостовые пустые лейблы без ошибок (compile rc=0). Решение: утверждённые части не переписываем; ch27 использует чистый паттерн `jump` (прецеденты ch23_1 строка 375, ch20_1).
+- **OPEN — ch26_2_002 RU gender error.** RU-строка `{#ch26_2_002}` (голос 5550, Louise): «я рад» — мужской род для женского персонажа. Классификация ERROR; disposition OPEN (утверждённая часть — не правим без решения пользователя); запись сделана в журнал, фикс отложен.
+- **Прочее.** `chapter_27_st08a.txt` — дубль-файл источника; возможен FALSE POSITIVE `omission_precheck` (прецедент ch26). Начальные LIKE-оценки 0292 (`f.tundere=245`, `f.like_riz=255`, прочие=0): переносим `f.tundere=245` как `$ renpy.store.zero_tundele = 245` (PROVISIONAL, прецедент ch19_1:19); сбросы like_X не портируем (PS2 0..255 vs проект -100..+100 — RECONCILE); других изменений симпатии в главе нет.
+
+## 2026-12-08 — глава 27, часть 27_1 (`script-ch27_1.rpy`, scenes 0292–0293, 117 голосов)
+
+- **ANALYSIS.** P1 = scenes 0292+0293 = 58+59 = 117 голосов (окно 90…140, в окне).
+  Сцена 0292 = страница `st08a_00`/метка `*strat`, сцена 0293 = `st08a_01`/`*strat`.
+  Конец части → `jump ch27_2` (чистый паттерн, прецеденты ch23_1:375/ch20_1; стаб
+  `script-ch27_2.rpy` записан).
+- **EDIT.** 117 voice-строк (s35 l32 si23 h6 k4 t3 tf4 c3 e3 df4), 9 мыслей (t001–t008 +
+  точки t900), `menu`×1 (e01/e02/e03, без симпатии; ветки сходятся в `ch27_0293_join:`);
+  теги `{#ch27_NNN}`/`{#ch27_tNNN}`/`{#ch27_eNN}` в `old` и `new`.
+- **Симпатия:** `menu`×1 без изменений (в `events_full` scenes 0292–0293 нет `【好感度】`);
+  LIKE-оценки 0292 → `zero_tundele=245` PROVISIONAL; сбросы like_X не портированы (RECONCILE).
+- **BGM:** `bgmb02` (начало 0292) → stop 0.5 + точки t900 → stop 0.0 + `bgmb03` (mid-0292) →
+  stop 2.0 (конец 0292) → `bgmb15` (начало 0293) → stop 2.0 (конец части). Символьные имена
+  PROVISIONAL.
+- **ERROR → FIXED (self-caught):** tag 027 — JA お前がさびしがるようなタマか？ = Site ДРАЗНИТ
+  Derflinger («Would you get lonely?»), подтверждено отрицанием Derflinger 俺が、じゃねえよ;
+  прежний EN «You think I'd get lonely?» имел неверный субъект → `s "Would you get
+  lonely?{#ch27_027}"`; RU «Ты что, сохнёшь по кому-нибудь?» (черновик RU тоже был от
+  первого лица — исправлен). `check_old_sync` подтвердил синхронизацию EN==tl old.
+- **??? t001 (妹 referent):** мысль Site （妹がこんなによそよそしいことにいら立ってるんだろうな） — референт
+  неоднозначен (Каттлея vs Луиза); EN сохраняет двусмысленность JA. Статус ??? / OPEN.
+- **Аномалии:** (1) дубль `chapter_27_st08a.txt` → `omission_precheck` 117 FULL-кандидатов =
+  FALSE POSITIVE (evidence `reports/sma/ch27/1/precheck/20261208-224732-p0a1.md`; покрытие
+  доказано `.tmp/coverage_ch27_1.py` → COVERAGE OK 117/117); (2) `\\n` в tl 26_1 — OPEN;
+  (3) `$ pause(1.0)` без определения — OPEN; (4) RU «мисс Валье» ch26_1 vs канон
+  addresses.md «мадемуазель Вальер» — RECONCILE, старую часть не правим, новая работа по канону.
+- **SE seb13** (4 места источника) — НЕ портирован (USER DECISION открыт, прецедент ch26_2);
+  `stop sound` только на финалах сцен (прецедент ch26_2). `[TITLE]` не портирован.
+- **RECHECK.** `check_project` → **RESULT: OK, errors=0** (warnings=45, info=5 baseline);
+  `renpy_gui_smoke compile` → **rc=0, parse_errors=0**; `check_renpy_syntax --chapter 27` OK;
+  tl-верификация генератора PASSED (126 пар, многоточия EN=JA=RU по каждой паре — двойной
+  U+2026, где в JA нет многоточия RU не добавляет); `check_tl_pair_integrity` baseline
+  FINDINGS (0 ch27-упоминаний; nl_diff_ja 733→810 = +77 ровно паттерн JA-multiline `\n`;
+  tag_diff без изменений); `check_language_bucket`/`check_old_sync` (missing=0 mismatch=0)/
+  `check_untranslated_filtered`/`check_duplicate_translations` (252 пары, errors=0)/
+  `check_typography ru`/`check_placeholders`/`check_assets`/precheck/`fix_leaked_voice_markers`/
+  `fix_new_edge_spaces`/`check_thought_pairing` — OK.
+- **Голоса:** манифест +117 строк `ch27_<code>_<NNN>,<vid>,,ch27_1` (коллизий нет);
+  декод STV 117/117 missing=0; `audio_converter convert --only ch27_ --apply` → 117 ogg
+  errors=0 RESULT OK; `check` → RESULT OK (9794=9794, pending=0).
+- Аудиты A/B/C + Analyzer — DEFERRED (как ch26).
+- Отчёт: `WORKFLOW/reports/ch27/1.md`; `translation_plan.md` (27_1 ✅, 27_2–27_4 — [ ]).
