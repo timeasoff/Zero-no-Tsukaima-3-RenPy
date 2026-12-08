@@ -3862,3 +3862,10 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **RECHECK.** `check_project` → **RESULT: OK, errors=0** (warnings=45, info=5 baseline); `renpy_gui_smoke compile` → **rc=0, parse_errors=0**; `check_renpy_syntax --chapter 26` OK; tl-верификация ALL CHECKS PASSED (87 записей == порядок скрипта, `old` дословно, JA `new` == `events_full`); `check_tl_pair_integrity` baseline 733/5166/4573 (прирост 0); `check_language_bucket`/`check_old_sync`/`check_untranslated_filtered`/`check_duplicate_translations`/`check_typography ru`/`check_placeholders`/`check_assets`/precheck/`fix_leaked_voice_markers`/`fix_new_edge_spaces`/`check_thought_pairing` — OK; `audio_converter convert --only ch26.2_ --apply` → 75 ogg errors=0; `check --only ch26.2_` → RESULT OK.
 - Аудиты A/B/C + Analyzer — DEFERRED (как 26_1).
 - Отчёт: `WORKFLOW/reports/ch26/2.md`; `translation_plan.md` (26_2 ✅, **глава 26 завершена: 186/186**).
+
+## 2026-12-08 — фикс опечатки RU в ch25_1 (WIP прошлой сессии)
+
+- **DETECT.** `git status`: незакоммиченная правка `tl/russian/dialogs_ch25_1.rpy` (строка `{#ch25_1_071}`) + обновление даты в `reports/check_renpy_syntax.md`.
+- **INVESTIGATE/COMPARE.** JA (`dialogs_ch25_1.rpy` 215): 「変な趣味の持ち主なのね！　キュイキュイ！」; EN: «What a strange hobby! Kyuikui!». В закоммиченной RU было `И какой же странный!), Кьюикьюи!` — лишняя последовательность `),` (невалидная русская пунктуация).
+- **CLASSIFY.** ERROR (опечатка пунктуации). **DISPOSITION.** FIXED → `И какой же странный! Кьюикьюи!`. Смысл по JA сохранён; переписывать дальше не стали (прежняя вольность перевода «hobby» — вне scope, Leave-Unchanged Accuracy).
+- **RECHECK.** Правка внутри строки `new` в кавычках — синтаксис не затрагивает.
