@@ -10,6 +10,34 @@
 
 ---
 
+## 0. Операционное ядро (исполняется, остальное — справочник по требованию)
+
+Рабочий цикл одной части — ровно пять шагов; всё остальное в этом файле — правила,
+которые нельзя нарушать, а не список действий. Не читайте файл целиком повторно:
+он читается один раз за сессию, дальше — разделы по ссылке из промпта.
+
+```text
+1. task_board status                     # что в работе; обрыв -> task_board check <task>
+2. agent_workflow --prompt <id> --chapter <N>[_M] --out <файл>   # каноничный промпт (не руками)
+3. порт части: events_full -> fx -> voice -> EN -> menu -> jump + old/new в оба tl
+4. chapter_pipeline --chapter <файл части> --run                # ЕДИНСТВЕННАЯ проверка, rc=1 -> правь -> повтори
+5. audio_converter convert --only <префикс>_ --apply --jobs 4 && audio_converter check
+   -> renpy_gui_smoke compile (rc=0) -> отчёт части -> план/журнал -> коммит порции
+```
+
+* **Один рабочий на главу, не на часть**: части 2+ продолжаются в той же сессии
+  (`sessionID`), холодный старт платится один раз. Промпты — только из генератора.
+* **Готовность — по диску, а не по словам**: маркер + `task_board check` +
+  `chapter_pipeline --status` + отчёт части. Слова «готово» недостаточно.
+* **Лента владеет своими файлами** (`chapters/<N>/`, `tl/*_ch<N>*`, `reports/ch<N>/`);
+  общие (`voice_id_map.csv`, `log.md`, `translation_plan.md`) дописывает оркестратор.
+* Отдельные сканеры (`check_*`, `fix_*`) запускаются только по прямому сигналу
+  pipeline — для адресной диагностики класса ошибок. «На всякий случай» — запрещено.
+* Локальная модель (узкий контекст/низкая скорость): один шаг = одна запись файла;
+  не перечитывать источник и эталоны повторно; при обрыве — продолжение той же сессии.
+
+---
+
 ## 1. Языки и приоритет источников
 
 ```text
@@ -405,43 +433,43 @@ agent_workflow                 # меню промптов/действий (--l
 task_board status              # ПЕРВЫЙ ШАГ сессии: что уже в работе
 task_board check <task>        # диагностика обрыва: READY / PARTIAL / ORPHANED / PENDING
 
-# Pipeline проверки порта части/главы (оркестратор + механические проверки):
-chapter_pipeline --chapter <N>       # фазы с галочками, кэш, MD5-детект изменений
-                                     # (--status / --reset / --phase; слои агента — ручные)
-check_renpy_syntax --chapter <N>     # синтаксис Ren'Py (без --chapter — весь проект)
-check_typography --chapter <N> --lang ru  # типографика: «…» не «...», «ёлочки» в RU,
-                                     # скобки-мысли; langs ru|en|ja; скоуп RU по главе
-check_placeholders --chapter <N>     # id(K)-заглушки, TODO, пустые new "", filename
-check_assets --chapter <N>           # .ogg/.png/звуки на месте + статистика по главе
-omission_precheck --chapter <N>_<M>  # детерминированный pre-check пропусков JA→EN→RU
-fix_en_ellipsis --chapter <N> [--apply]  # замена ... → … в EN-базе + old/new в tl/ja+ru (dry-run по умолчанию)
-check_thought_format --chapter <N> [--apply]  # проверка/исправление оформления мыслей _(мысль)_ → th без скобок/подчёркиваний в EN/RU
-check_duplicate_translations --chapter <N>  # проверка дублей old/new в tl/; одинаковый new у разных old — INFO, дубли пары — ERROR
-fix_wrapper_quotes --chapter <N> [--apply]  # снять 「...」 и «...» с реплик; убрать одиночные знаки и сломанные `\"`
-check_tl_pair_integrity --chapter <N>  # структура tl-пар: old+new, \n, {#tag}, наборы тегов JA/RU
-check_language_bucket --chapter <N>  # русский в JA new, японский в RU new (перевод не применится)
-check_old_sync --chapter <N>  # old в tl != EN-база по {#tag} (перевод молча не применится)
-check_untranslated_filtered --chapter <N>  # new == old, кроме пунктуации и тегов
-check_ellipsis_consistency --chapter <N>  # класс многоточия в old vs new (только evidence)
-check_punctuation_tail --chapter <N>  # разный конечный знак в old и new (только evidence)
-check_thought_pairing --chapter <N>  # непарные скобки мыслей с учётом соседних записей
-fix_leaked_voice_markers --chapter <N>  # [voice N] / voice=NNNN в тексте реплики; [--apply]; JA -- только явный дефект
-fix_new_edge_spaces --chapter <N>  # крайние ASCII-пробелы в new (U+3000 не трогается) [--apply]
-output_util                          # общий безопасный вывод (cp1251), лимит печати
+# Pipeline проверки порта части/главы — ЕДИНАЯ команда (механические фазы):
+chapter_pipeline --chapter <цель> --run   # синтаксис + типографика RU/EN + заглушки + ассеты +
+                                          #   голоса + check_project + omission + audio — одним прогоном,
+                                          #   с кэшем и MD5-детектом изменений; rc=1 при ошибке;
+                                          #   агентные фазы (аудиты/humanizer) остаются pending,
+                                          #   их запускает оркестратор через agent_workflow.
+chapter_pipeline --chapter <цель> --status   # только показать статус фаз
+chapter_pipeline --chapter <цель> --phase <фаза>   # начать с конкретной фазы
+# <цель> = <N> | <N>_<M> | script-ch<N>_<M>.rpy | путь от корня (см. TOOLS/targets.py).
+
+# Оркестратор сессии/доски (состояние — в git):
+agent_workflow --prompt <id> --chapter <N>[_M] --scope part|chapter --out <файл>   # каноничный промпт
+task_board status              # ПЕРВЫЙ ШАГ сессии: что в работе
+task_board check <task>        # диагностика обрыва: READY / PARTIAL / ORPHANED / PENDING
+
+# Финальный этап голосов части:
+audio_converter convert --only <префикс>_ --apply --jobs 4   # затем audio_converter check -> RESULT: OK
+renpy_gui_smoke compile        # `renpy <game> compile`: rc=0 — фаза-гейт перед закрытием части
+
+# Утилиты точечной диагностики/исправления — ТОЛЬКО по прямому сигналу pipeline или отчёту,
+# не «на всякий случай» (run -> правь класс ошибок -> повтори pipeline --run):
+#   check_renpy_syntax / check_typography --lang {ru|en|ja} / check_placeholders / check_assets
+#   check_tl_pair_integrity / check_language_bucket / check_old_sync / check_untranslated_filtered
+#   check_duplicate_translations / omission_precheck --chapter <N>_<M>
+#   fix_en_ellipsis / check_thought_format / fix_wrapper_quotes / fix_leaked_voice_markers [--apply]
+#   fix_new_edge_spaces [--apply] / check_ellipsis_consistency / check_punctuation_tail / check_thought_pairing
+#   build_image_id_map / replace_bg_placeholders (dry-run default) / rename_sprite_tags / output_util
 ```
 
-### Механические проверки перевода -- когда запускать
+### Механические проверки перевода — что закрывает `chapter_pipeline --run`
 
-| Скрипт | Когда запускать |
-|---|---|
-| `check_tl_pair_integrity` | после каждой порции old/new, до автопроверки: дыра в паре, теге или наборе ключей JA/RU |
-| `check_language_bucket` | после перевода главы и перед переключением языка: русский в JA-бакете, японский в RU-бакете |
-| `check_old_sync` | после правки EN-базы или old: расхождение с базой = перевод молча не применится |
-| `check_untranslated_filtered` | после перевода части: непереведённые строки, в которых есть буквы |
-| `check_ellipsis_consistency`, `check_punctuation_tail`, `check_thought_pairing` | в аудите части -- только evidence; решение принимает человек |
-| `fix_leaked_voice_markers` | перед сборкой: [voice N] / voice=NNNN в тексте; сначала отчёт, потом --apply; JA -- только при явном дефекте |
-| `fix_new_edge_spaces` | после перевода: крайние ASCII-пробелы в new (U+3000 не трогается) |
-| `fix_en_ellipsis`, `check_thought_format`, `fix_wrapper_quotes`, `check_duplicate_translations` | см. точки входа выше и скиллы tl-en-ru / russian-* |
+Единая команда `chapter_pipeline --chapter <цель> --run` закрывает весь блок «когда
+запускать»: после каждой порции old/new, после правки EN-базы/old, после перевода
+части, перед сборкой и аудитом. rc=0 — блок зелёный; rc=1 — смотри отчёты фаз в
+`WORKFLOW/reports/` и правь конкретный класс ошибок (не весь блок вручную). Конкретные
+привязки «какой сканер ловит какой класс» — в таблице «Что какой пункт закрывает»
+ниже; это справочник для адресной диагностики, а не чек-лист ручного запуска.
 
 **Что какой пункт закрывает** (полнота инструкции по шагам порта):
 

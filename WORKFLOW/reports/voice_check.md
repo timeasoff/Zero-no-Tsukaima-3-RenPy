@@ -1,6 +1,6 @@
 # Голоса: сверка (check)
 
-Запуск: `2026-12-08 22:46`
+Запуск: `2026-12-09 00:21`
 Команда: `python TOOLS/media/audio_converter.py check`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
