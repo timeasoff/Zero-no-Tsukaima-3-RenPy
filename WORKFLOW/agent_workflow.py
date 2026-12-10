@@ -1507,9 +1507,10 @@ def prompt_first_launch(ch: Chapter) -> str:
 первой частью. Пользователь уже поручил обработать эту главу - это разрешение
 на выполнение; отдельного подтверждения «начинать ли?» не требуется.
 ПОДГОТОВИТЕЛЬНЫЙ ЭТАП (выполни в ЭТОМ же запуске, без остановки):
-1. Прочитай AGENTS.md целиком (разделы 3, 4, 5, 7, 8, 9).
-2. Прочитай скиллы ps2-source, project-constraints, renpy-remaster-api,
-   project-checks; перечитай TRANSLATION/dictionary.md, TRANSLATION/addresses.md, TRANSLATION/PROMTS.md.
+1. AGENTS.md уже в контексте: сразу работай по разделам 3, 4, 5, 8, 9,
+   НЕ открывай файл повторно инструментом чтения.
+2. Прочитай только нужные для резки скиллы ps2-source и renpy-remaster-api;
+   словари/адреса/PROMTS — точечно, при первом же конкретном термине.
 3. Прочитай ВСЮ главу источника: {ch.source_chapter_glob} целиком, затем
    {ch.source_events_glob} (точные set/next/selectItem/dateItem);
    статистика - SOURCE/decoded_resourses/text/chapter_stats.json (ключ "{ch.stats_key}").
@@ -1546,8 +1547,8 @@ def prompt_continue(ch: Chapter) -> str:
 РЕЖИМ: ПРОДОЛЖЕНИЕ РАБОТЫ НАД ЧАСТЬЮ {ch.part_id}
 Продолжи работу над частью {ch.part_id} с её текущего состояния.
 Сначала проверь (без переспрашивания):
-- AGENTS.md (разделы 4, 5, 9) и скиллы ps2-source, renpy-remaster-api,
-  tl-en-ru, project-checks;
+- AGENTS.md уже в контексте: разделы 4, 5, 9 по ссылке, не перечитывай файл;
+  скиллы ps2-source, renpy-remaster-api, tl-en-ru, project-checks — при шаге;
 - сам файл части {ch.script_rel} (что уже портировано, где обрыв);
 - оба tl-бакета: какие строки уже получили old/new;
 - отчёт части {ch.report_rel}, если он есть;
@@ -1578,10 +1579,11 @@ scratch и без откладывания «пока не разберу всё
 этапа — не более 15 минут на чтение перед первой записью файла проекта;
 если есть handoff (.tmp/{ch.part_id}_handoff.md) — возьми его за готовую
 базу, не перечитывай источник и эталоны повторно.
-0. Перечитай AGENTS.md, раздел 4 (порядок работы), и скиллы ps2-source,
-   renpy-remaster-api, tl-en-ru, voice-workflow, assets, project-checks.
-   Справочники (dictionary/addresses/PROMTS) не читай целиком — только
-   точечный поиск термина или персонажа по мере надобности.
+0. AGENTS.md уже в контексте — используй раздел 4 (порядок работы) по ссылке,
+   НЕ открывай файл повторно. Скиллы ps2-source и renpy-remaster-api —
+   по началу порта; остальные — на соответствующем шаге. Справочники
+   (dictionary/addresses/PROMTS) не читай целиком — точечный поиск по мере
+   надобности.
 1. Границы и содержимое части бери ТОЛЬКО из источника:
    {ch.source_chapter_glob} (порядок реплик и событий) и
    {ch.source_events_glob} (точные аргументы). Ни один вызов не переносится
@@ -1691,9 +1693,10 @@ def prompt_full_audit(ch: Chapter) -> str:
 {project_context(ch)}
 РЕЖИМ: ПОЛНЫЙ АУДИТ {ch.scope_object}
 Проведи полный аудит по слоям (порядок обязателен):
-0. Перечитай AGENTS.md, раздел 5 (жизненный цикл сигнала, неопределённость),
-   раздел 8 (отчёт) и раздел 9 (чек-лист); dictionary.md, addresses.md,
-   TRANSLATION/PROMTS.md; скилл project-checks.
+0. AGENTS.md уже в контексте: разделы 5 (жизненный цикл сигнала,
+   неопределённость), 8 (отчёт) и 9 (чек-лист) по ссылке, не перечитывай файл;
+   dictionary.md, addresses.md, TRANSLATION/PROMTS.md — точечно; скилл
+   project-checks — перед финальным прогоном.
 1. СМЫСЛОВАЯ СВЕРКА JA -> EN и JA -> RU: построчно по файлам {scope_area(ch)}
    и русским бакетам против {ch.source_chapter_glob} (аргументы событий -
    {ch.source_events_glob}). Ищи пропуски, добавления, смысловые сдвиги,
@@ -4469,6 +4472,10 @@ def self_test_sma() -> int:
           and "не более 15 минут" in texts["port-part"])
     check("Узкий контекст: project_context содержит проверку handoff",
           "СНАЧАЛА ПРОВЕРЬ НАЛИЧИЕ HANDOFF" in texts["port-part"])
+    check("Узкий контекст: AGENTS.md не перечитывается инструментом",
+          "НЕ открывай файл повторно" in texts["port-part"]
+          and "Перечитай AGENTS.md" not in texts["port-part"]
+          and "Прочитай AGENTS.md целиком" not in texts["port-part"])
     check("Узкий контекст: обязательное чтение сокращено (по шагам)",
           "ОБЯЗАТЕЛЬНОЕ ЧТЕНИЕ (минимальный набор" in texts["port-part"]
           and "не читай целиком" in texts["port-part"])
