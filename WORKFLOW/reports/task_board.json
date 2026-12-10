@@ -3197,6 +3197,79 @@
         }
       ],
       "closed": "2026-12-05 23:17:15"
+    },
+    {
+      "id": "T20261209-233329-c06c",
+      "created": "2026-12-09 23:33:29",
+      "request": "Продолжить портирование главы 27: части 2-4 (EN/RU + голоса), контроль субагентов",
+      "target": "27",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "27_2",
+          "scope": "part",
+          "title": "Порт части 27_2 (scenes 0294-0296, 113 голосов)",
+          "status": "running",
+          "created": "2026-12-09 23:33:51",
+          "started": "2026-12-10 01:57:09",
+          "finished": null,
+          "session": "ses_da37bfb47ffezY4HCydntlFQ8i",
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S2",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "27_3",
+          "scope": "part",
+          "title": "Порт части 27_3 (scenes 0297-0299, 129 голосов)",
+          "status": "pending",
+          "created": "2026-12-09 23:33:51",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S3",
+          "kind": "prompt",
+          "prompt": "port-part",
+          "target": "27_4",
+          "scope": "part",
+          "title": "Порт части 27_4 (scenes 0300-0301, 63 голоса)",
+          "status": "pending",
+          "created": "2026-12-09 23:33:52",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": ""
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "27",
+          "scope": "part",
+          "title": "Финальная проверка главы 27: chapter_pipeline --run, сводка плана, коммит",
+          "status": "pending",
+          "created": "2026-12-09 23:33:52",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Финальная проверка главы 27: chapter_pipeline --run, сводка плана, коммит"
+        }
+      ]
     }
   ]
 }
