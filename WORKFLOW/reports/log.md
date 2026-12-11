@@ -3974,3 +3974,54 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   rc=0 parse_errors=0. Аудиты A/B/C + Analyzer — DEFERRED (как ch26/ch27_1).
 - Отчёт: `WORKFLOW/reports/ch27/2.md`; `translation_plan.md` (27_2 ✅, 27_3–27_4 — [ ]).
   Git commit не делался — порцию коммитит ведущий агент.
+
+## 2026-12-11 — глава 27, часть 27_3 (`script-ch27_3.rpy`, scenes 0297–0299, 129 голосов)
+
+- Замена PROVISIONAL-стаба (`label ch27_3:` + `return`) на полный порт. JA-источник
+  `chapter_27_scenes0292-0301.txt` **lines 900–1367**; сцены 0297 (34) + 0298 (45) +
+  0299 (50) = **129 голосов** + 4 мысли + 9 menu-вариантов. Границы: `→ next scene 297`
+  (L899) и `---- SCENE 0300 ----` (L1368).
+- **Структура:** `label ch27_3` = 0297, завершает ОСНОВНУЮ линию → `return` (НЕ `jump ch28` —
+  выдумывать переход к 28 запрещено). `label scene0298_ch27_3` / `label scene0299_ch27_3`
+  — боковые вылазки, цели `sprite_choice` из части 27_2; `scene0300_ch27_4` /
+  `scene0301_ch27_4` остаются неопределёнными до 27_4 (динамический `renpy.call`,
+  компиляцию не ломает — прецедент ch20_1/ch27_2).
+- **CHOICE:** 3 `menu` (シエスタを強く責める/遠回しに/責めない; 姫さまと仲良く/会話に
+  入れない/調子が悪い; 新しい服/食べ物/家) → 6 ветвей `ch27_3_0297_a/b/c`, `0298_a/b/c`,
+  `0299_a/b/c` + 3 точки схода `ch27_3_0297_join` / `0298_join` / `0299_join`.
+  Теги `e01`–`e09`, тексты — отдельные записи в `choices` (как ch27_1).
+- **Симпатии нет** (нет `【好感度】`/`like()`) — `update_sympathy` не вызывался.
+- **BGM** `bgm26`/`bgm08`/`bgm29` — символические имена PS2, **PROVISIONAL**; все
+  спрайт-теги выведены из SET-событий в каноническом порядке
+  `[基本服]_[эмоция]_poseA|poseB_[left|right|center]`, **PROVISIONAL** (`sprite_tag_map.csv`
+  пуст). Menu-тексты e01–e09 — PROVISIONAL, коллизий `old` нет.
+- **Не портируются:** TITLE×3, title-оверлеи, WAIT/RESET er/SKIP, stage-SETs,
+  begintrans/hideall/endtrans, COFFEE (L1056 — `$ pause(1.0)` в конце не нужен:
+  сцена завершается `return`), SE `seb12` (L915) + mid-scene se-stop — USER DECISION
+  открыт (как ch27_1/ch27_2), только комментарии. `stop sound` — только на концах
+  0298/0299. `movie`/`item`/`battle*`/§6-вызовов в границах нет.
+- **Фрагменты с неоднозначной модальностью (FUNCTIONAL, не ???):** v10735
+  「あ……、それはないな……」 → EN "Ah…… No, we didn't……" / RU «Ах…… Нет, не было
+  такого……» (отрицание вопроса Луизы, без прямого JA-утверждения «раньше не
+  держались»); v5684 「あまりおもしろくはありません」 сохранено дословно
+  («не очень смешно» — ирония, не «не хочу»).
+- **Аномалия (expected FALSE POSITIVE):** дубль `chapter_27_st08a.txt` удваивает JA-охват
+  в `omission_precheck`; pipeline OK, покрытие доказано независимо
+  `.tmp/coverage_ch27_3.py` → **COVERAGE OK 129/129** (JA id ↔ манифест ↔ ogg ↔ скрипт).
+- **Перевод:** генератор `.tmp/gen_ch27_3.py` → 6 файлов, 129+4+9 пар на язык,
+  `old` дословно, JA `new` дословно (`\\n`→`\n`), верификация PASSED: порядок 129 voice-id
+  совпадает с JA-источником, U+FFFD нет, дублей нет, счётчики s=53/l=42/si=14/h=12/
+  tex=5/df=3. v5647/v18205/v10717/v10737 — `……`/`…………` дословно во всех слоях.
+  Регистры RU: сайт «ты», Луиза «вы»+стаммер, Сиеста «вы», Анриетта «ты» с лёгкой
+  официальностью, Дельфлингер «Партнёр», Тест нейтрально.
+- **Голоса:** +129 строк `ch27.3_<spk>_<NNN>,<id>,,ch27_3` (10035 → 10164; коллизий 0);
+  STV→wav 129/129 missing=0 (`.tmp/decode_ch27_3.py` + `stv_decode.py`);
+  `audio_converter convert --only ch27.3_ --apply --jobs 4` → 129 ogg errors=0
+  RESULT OK; `check` → RESULT OK (10036=10036, pending=0, no_audio=0, warnings=2 —
+  baseline).
+- **Проверки:** `python TOOLS/chapter_pipeline.py --chapter 27_3 --run` → **rc=0**
+  (9/17 механических фаз, ошибок 0; агентные фазы pending — ведёт оркестратор);
+  `check_project` errors=0 (warnings=45, info=5 baseline); `renpy_gui_smoke compile`
+  rc=0 parse_errors=0. Аудиты A/B/C + Analyzer — DEFERRED (как ch26/ch27_1/ch27_2).
+- Отчёт: `WORKFLOW/reports/ch27/3.md`; `translation_plan.md` (27_3 ✅, 27_4 — [ ]).
+  Git commit не делался — порцию коммитит ведущий агент (согласно протоколу завершения).

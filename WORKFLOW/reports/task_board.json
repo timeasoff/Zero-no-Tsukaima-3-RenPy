@@ -3232,13 +3232,17 @@
           "target": "27_3",
           "scope": "part",
           "title": "Порт части 27_3 (scenes 0297-0299, 129 голосов)",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-09 23:33:51",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-11 17:48:37",
           "session": null,
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch27/3.md",
+            "RENPY_GAME/game/chapters/27/script-ch27_3.rpy",
+            "WORKFLOW/reports/tasks/T20261209-233329-c06c/S2.result.md"
+          ],
           "manual": ""
         },
         {
