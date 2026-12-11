@@ -3252,13 +3252,17 @@
           "target": "27_4",
           "scope": "part",
           "title": "Порт части 27_4 (scenes 0300-0301, 63 голоса)",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-09 23:33:52",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-11 17:58:19",
           "session": null,
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch27/4.md",
+            "RENPY_GAME/game/chapters/27/script-ch27_4.rpy",
+            "WORKFLOW/reports/tasks/T20261209-233329-c06c/S3.result.md"
+          ],
           "manual": ""
         },
         {
