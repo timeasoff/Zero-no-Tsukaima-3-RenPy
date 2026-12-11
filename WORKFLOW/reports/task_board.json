@@ -3203,7 +3203,7 @@
       "created": "2026-12-09 23:33:29",
       "request": "Продолжить портирование главы 27: части 2-4 (EN/RU + голоса), контроль субагентов",
       "target": "27",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3272,16 +3272,17 @@
           "target": "27",
           "scope": "part",
           "title": "Финальная проверка главы 27: chapter_pipeline --run, сводка плана, коммит",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-09 23:33:52",
-          "started": null,
-          "finished": null,
+          "started": "2026-12-11 17:58:41",
+          "finished": "2026-12-11 17:59:37",
           "session": null,
           "note": "",
           "evidence": [],
           "manual": "Финальная проверка главы 27: chapter_pipeline --run, сводка плана, коммит"
         }
-      ]
+      ],
+      "closed": "2026-12-11 17:59:37"
     }
   ]
 }
