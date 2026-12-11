@@ -3927,3 +3927,50 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   errors=0 RESULT OK; `check` → RESULT OK (9794=9794, pending=0).
 - Аудиты A/B/C + Analyzer — DEFERRED (как ch26).
 - Отчёт: `WORKFLOW/reports/ch27/1.md`; `translation_plan.md` (27_1 ✅, 27_2–27_4 — [ ]).
+
+## 2026-12-11 — глава 27, часть 27_2 (`script-ch27_2.rpy`, scenes 0294–0296, 113 голосов)
+
+- **Порт завершён:** JA-канон `events_full` lines 1560–3117 (0294=38, 0295=35, 0296=40 голоса,
+  18 мыслей). Лейбл `ch27_2`, голоса `ch27.2_<spk>_<NNN>` (s50 l31 df15 tex17), теги
+  `{#ch27_2_NNN}` / `{#ch27_2_tNNN}`. Конец → `jump ch27_3`; создан стаб `script-ch27_3.rpy`
+  (P3 заменит). Hub-цели `scene0298_ch27_3`, `scene0299_ch27_3`, `scene0300_ch27_4`,
+  `scene0301_ch27_4` — неопределены до P3/P4 (динамический `renpy.call`, прецедент ch20_1).
+- **Сцены/ассеты:** 0294 — CG-only `ev52` → `dissolve_fx("ev52a")`, BGM `bgm29`, мысли
+  t001–t005, хаб 【移動】 → `sprite_choice` с 4 целями; 0295 — BGM `bgm10`, спрайт-трейс
+  сайт/Луиза по SET-событиям, ритуал#1 `fade_fx("flblack")` и избыточный no-op L2368–2377,
+  t006–t012, CG `BGC02B`; 0296 — BGM `bgmb20`, t013–t017 на чёрном, избыточный no-op
+  L2618–2627, テクスト не снимается до финала, CG `BGA30C`, t018. `stop sound` — только
+  L1999/L2520/L3099. **Симпатии и CHOICE в 0294–0296 нет** — `update_sympathy` не вызывался.
+- **PROVISIONAL (новые):** BGM `bgm29`/`bgm10`/`bgmb20`; CG `ev52`/`ev52a`/`BGC02B`/`BGA30C`;
+  все спрайт-теги (`sprite_tag_map.csv` пуст); 4 hub-текста 城内/市場/図書館/山道 — коллизия
+  «Library» (ch20_1 `old "Library"` = 図書室) разрешена формой "The library"/«Библиотека»;
+  `ルイズ君` → "Louise-kun"/«Луиза-кун»; романизация `tex` (chars.rpy:140);
+  `ペンギンの旦那` → "penguin fellow" (прецедент ch25_2) / «пингвин-приятель».
+- **Уточнение к handoff:** デルフ → **"Derf"/«Дерф»** (устоялось в ch20_1/ch21_1/ch25_2/
+  ch26_1), а не гипотетическое "Derfl"; зафиксировано как сверка с эталоном.
+- **??? / OPEN:** v2690 「さいでっか？」 — единственное вхождение, этимология не найдена;
+  EN "Is that so?" / RU «Это ещё как?» — PROVISIONAL, FUNCTIONAL (насмешливый переспрос
+  реплики сайта _035); пометка ??? в отчёте. L2828 — SET デルフリンガー только 出 после
+  снятия L2773 → восстановлено последнее известное состояние
+  `デルフリンガー_基本服_平常_poseA_right` (judgment call; голых имён в ch21–27 нет).
+  SE `seb11`/`seb12`/`seb13` + mid-scene se-stop L2640/L2659 — не перенесены
+  (USER DECISION открыт, как ch27_1; только комментарии). TITLE×3, WAIT, RESET er, SKIP,
+  stage-SETs, begintrans/hideall/endtrans, moveinit/moveadd/move — не портируются.
+- **Аномалия (expected FALSE POSITIVE):** дубль `chapter_27_st08a.txt` удваивает JA-охват
+  в `omission_precheck`; pipeline в этот раз OK, покрытие доказано независимо
+  `.tmp/coverage_ch27_2.py` → **COVERAGE OK 113/113** (JA id ↔ манифест ↔ ogg ↔ скрипт).
+- **Перевод:** генератор `.tmp/gen_ch27_2_tl.py` → 6 файлов, 113+18 пар + 4 хаба,
+  `old` дословно, JA `new` дословно (`\\n`→`\n`), верификация PASSED (многоточия EN=JA=RU,
+  без ASCII-точек в RU, без скобок в EN/RU-мыслях, без U+FFFD). Self-caught: _032 RU
+  убрано лишнее многоточие (в JA его нет). v5614 = U+2026×4+U+3002 дословно во всех слоях;
+  v2686 переиспользует ch27_055. v2690 — ??? (см. выше).
+- **Голоса:** +113 строк `ch27.2_<spk>_<NNN>,<id>,,ch27_2` (9922 → 10035; коллизий 0;
+  16/16 anchor-ид); STV→wav 113/113 missing=0; `audio_converter convert --only ch27.2_
+  --apply --jobs 4` → 113 ogg errors=0 RESULT OK; `check` → RESULT OK (9907=9907,
+  pending=0, no_audio=0, warnings=2 — baseline).
+- **Проверки:** `python TOOLS/chapter_pipeline.py --chapter 27_2 --run` → **rc=0**
+  (9/17 механических фаз, ошибок 0; агентные фазы pending — ведёт оркестратор);
+  `check_project` errors=0 (warnings=45, info=5 baseline); `renpy_gui_smoke compile`
+  rc=0 parse_errors=0. Аудиты A/B/C + Analyzer — DEFERRED (как ch26/ch27_1).
+- Отчёт: `WORKFLOW/reports/ch27/2.md`; `translation_plan.md` (27_2 ✅, 27_3–27_4 — [ ]).
+  Git commit не делался — порцию коммитит ведущий агент.

@@ -3212,13 +3212,17 @@
           "target": "27_2",
           "scope": "part",
           "title": "Порт части 27_2 (scenes 0294-0296, 113 голосов)",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-09 23:33:51",
           "started": "2026-12-10 01:57:09",
-          "finished": null,
+          "finished": "2026-12-11 17:30:14",
           "session": "ses_da37bfb47ffezY4HCydntlFQ8i",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch27/2.md",
+            "RENPY_GAME/game/chapters/27/script-ch27_2.rpy",
+            "WORKFLOW/reports/tasks/T20261209-233329-c06c/S1.result.md"
+          ],
           "manual": ""
         },
         {
