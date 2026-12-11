@@ -4080,3 +4080,86 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - Отчёт: `WORKFLOW/reports/ch27/4.md` (с итоговой сводкой по главе);
   `translation_plan.md` (27_4 ✅, глава 27 завершена). Git commit не делался —
   порцию коммитит ведущий агент (согласно протоколу завершения).
+
+## 2026-12-11 — ch28_1: глава 28, первый запуск; scene 0302; 92/92 голоса
+
+- **Источник/границы:** `chapter_28_scenes0302-0311`, project ch28 ↔ source chapter 28,
+  scenes 0302..0311, 10 сцен, **587 голосов**; scene 0302 only в part 1; scene counts
+  92,114,97,13,50,27,53,62,34,45; total=587. JA не правился. Конец ch27 `return`
+  PROVISIONAL; `jump ch28` в ch27 не добавлялся. `events_full` scene 302 + `chapter_stats` key 28.
+- **Резка (PROVISIONAL):** **5 частей**, contiguous rendered-scene order, no scene split;
+  strict k=5 scan: **no contiguous scene-boundary partition satisfies 90..140 everywhere**;
+  choose minimum-deviation. 
+  1. `ch28_1` scene 0302 **92**, boundary 0302→0303 strongest `→ next scene`; **PORTED**.
+  2. `ch28_2` scene 0303 **114**, printed 0303→0304; scene 303 `【移動】` 4 targets
+     市場→308 / 裏通り→309 / 街道→310 / 街→311; `moveinit count=2 back=BGC02A
+      storage=ST08B_03 bgm=BGMB03`, poses empty; convergence scene 304 `PROVISIONAL`.
+  3. `ch28_3` scenes 0304+0305 **97+13=110**; scene 304→305→306; printed boundary 0305→0306.
+  4. `ch28_4` scenes 0306+0307+308 **50+27+53=130**; scene 306 `【選択肢】` e01/e02/e03
+     `そんな言い方はないだろ`, `急にどうしたんだ？`, `少し落ち着けよ`, `*sel_join`,→307;
+     scene 307 `[COFFEE]`→`$ pause(1.0)` later; scene 308 `【選択肢】` e01/e02/e03
+     `お母さんみたいだな`, `魔性の女みたいだな`, `ちゃっかりしてるな`, `*sel_join`, ends `move()`;
+     printed boundary 0308→0309; actual routes `PROVISIONAL`.
+  5. `ch28_5` scenes 0309+0310+0311 **62+34+45=141**; printed chapter-end order; scene 309
+     `【選択肢】` `お、叔父さんのことを！`, `い、いとこのことを……`, `シエスタのことに決まってるさ！`;
+     scene 310 `万能包丁……かな？`, `まさか、じゃがいもの皮むき機か？`, `もしかして、石鹸とか？`;
+     scene 311 `き、兄妹とか……`, `まあ、恋人じゃないかなぁ……`, `メイドとご主人様かも`;
+     `*sel1_1/2/3`, `*sel_join`; ends `move()`; chapter end convention pending; no `jump ch29`.
+  **Total** 92+114+110+130+141=587; P5=141 exceeds upper bound by 1; no perfect split; no invention.
+- **Part 1 rendered scene:** `label ch28`; scene 302; `*_fx` `$ fade_fx("控え室２ 昼",
+  hide=True,new_music="bgmb02")`, `stop sound`, `stop music fadeout 2.0`, `$ fade_fx("flblack",hide=True)`;
+  BG `控え室２(昼=true)`→`控え室２ 昼` PROVISIONAL; `[BGM play=bgmb02]`; `[BGM stop=0/2000]`;
+  `[SE stop=true]`; title `call overlay_screen("title","Siesta and Rivel{#ch28_1_title}") from
+  _call_overlay_screen_172`, K=172; title JA/RU `シエスタとリーヴル` / `Сиеста и Ривэль`,
+  EN `Siesta and Rivel` PROVISIONAL; `[TITLE]` inner details not ported. 
+  Scene 302 `LIKE eval(exp="f.tundere=245")`→`$ renpy.store.zero_tundele=245` PROVISIONAL
+  (precedent ch27; `f.tundere` vs `zero_tundele`, range `???`); no `update_sympathy`.
+- **Sprites:** all scene-302 `[SPRITE]`, `hide`, `allchar`, fields `左/右/中央`, `ポーズＡ/ポーズＢ`,
+  emotion/outfit converted to `show_sprites`, project tag form `X_outfit_emote_poseX_pos` PROVISIONAL;
+  service `出` dropped; `dir/x/y/level/nosync/timing` not copied; `ルーブル` PRESERVED — JA
+  (source sprite `ルーブル_悲しみ` PROVISIONAL; not corrected); no new `define`; no `id(K)`.
+- **Rendered scene check:** **104 lines**; **95 spoken** (s=35/si=23/l=11/riv=19/tex=7) + **9 thoughts**;
+  **92 voiced** (s=32/si=23/l=11/riv=19/tex=7); unvoiced **3 spoken + 9 thoughts**;
+  source order verified; no choice; silent `‥‥‥‥。`, `…………。`, `――――っっっ！！！`, `……`;
+  JA `new` verbatim + `（...）`, physical lines joined + inner `　`; no JA drop/add/correction.
+- **Speakers:** `s` Saito / サイト; `si` Siesta / シエスタ; `l` Louise / ルイズ;
+  `riv` Rivel / リーヴル; `tex` Texte / テクスト; `th`; `Rivel`/`Texte` already registered ch20_2;
+  no `おじさん`, `デルフリンガー`, `null`, `ルーブル`. No dictionary additions. `Rivel`, `Texte`,
+  `Siesta`, `Saito`, `Louise`, `Miss Vallière`, `Miss Rivel`, `Saito-san`, `Louise-san`,
+  `Siesta-san`, `Master`, `Lady` checked `dictionary.md` / `addresses.md` / project precedent;
+  `Rivel` / `Miss Rivel` / `Master` referent `PROVISIONAL`. 
+- **Translation:** 6 `tl` files; per language dialogs=95 thoughts=9 overlays=1 choices=0; 
+  `{#ch28_001...}` / `{#ch28_t001...}` / `{#ch28_1_title}`; `old` verbatim EN; 
+  `new` JA verbatim / RU faithful; `old` unique per language; `new` non-empty; no silent rewrites;
+  JA→EN/JA→RU; modality; names/addresses; `PROMTS.md`; `tl-en-ru`; `self-review`;
+  `russian-prose-rules`, `russian-grammar-control`, `russian-humanizer`, `terminology-dictionary`,
+  `forms-of-address`. **Full grammar-control**, not sample; `FIXED` / `FALSE POSITIVE` / `PROVISIONAL`;
+  corrections incl `\"A little longer,\"`, `она уже точно вернула своё сердце`,
+  `Siesta-san's cooking`, `to rest`, `We have no choice but to believe`, `Siesta and Rivel`.
+  Typography `…`, `‥‥‥‥`, no `...`, no U+FFFD, UTF-8. 
+- **Non-ported scene 302:** `[LAYER...]`, `[TRANS...]`, `[BGM...]` beyond listed, `[EVENT_CG hide]`,
+  `[BG stage hide]`, `[SPRITE]` pointwise, `WAIT/MSGON/MSGOFF/SAVEPOINT/RESET er/SKIP/...`,
+  `title_08b`; no `MOVIE`, `COFFEE`, `item`, `battle*`, §4 calls in scene 302; no `menu`. 
+  `[COFFEE]` is scene 307, later `$ pause(1.0)`. `[COFFEE]` **not scene 302**.
+- **Voice:** +**92** `ch28_<spk>_<NNN>` (`ch28_s`, `ch28_si`, `ch28_l`, `ch28_riv`, `ch28_tex`;
+  per-speaker `001`, no dot); source `[voice N]`→id→`.ogg`; `voice_id_map.csv` +92 `notes=ch28_1`,
+  `wav_file` blank, no existing edits; source `.STV`→wav 92/92; 
+  `audio_converter convert --only ch28_ --apply --jobs 4` converted=92 errors=0;
+  +92 ogg; `audio_converter check` RESULT OK names=ogg=10191 pending=0 no_audio=0 unmapped=0,
+  warnings=2 baseline; no matching by text; no transcriptions table found; no media removed.
+- **Проверки:** baseline check_project `errors=0 warnings=45 info=5`, labels=524 overlayK=171,
+  strings=12929 voices=10098. Final `chapter_pipeline --chapter
+  RENPY_GAME/game/chapters/28/script-ch28_1.rpy --run` **rc=0**, mechanical 10/17 errors=0,
+  agent phases pending; `check_project` **RESULT OK errors=0 warnings=45 info=5**, no ch28 warnings,
+  baseline warnings preserved, strings=13034 voices=10190 labels=526 overlayK=172;
+  chapter-filtered check OK; `rendered scene` syntax + typography + placeholders + assets + voice +
+  omission + check_project + audio + SDK compile; `renpy_gui_smoke compile` **rc=0 parse_errors=0**.
+- **Rendered scene `jump ch28_2`:** **present**; rendered `label ch28_2` **temporary in-part1
+  E7 reservation** returns; **part 2 NOT ported**; must replace/remove with real `script-ch28_2`,
+  not duplicate; no invented scene content. `rendered scene` actual first label `label ch28`;
+  chapter title overlay called; scene transitions inside scene 302 `→ next scene 303` mapped.
+- **Report:** `WORKFLOW/reports/ch28/1.md`; **translation_plan** chapter 28 part1 ✅ rest `[ ]`.
+  **PROVISIONAL** list + `???`: split P5=141 / no perfect k=5; rendered scene order vs runtime
+  `【移動】` convergence; temporary ch28_2 reservation; symbolic BG/sprite/title mappings;
+  `ルーブル`; `zero_tundele`; title `Siesta and Rivel`; `Rivel` `Texte`; no `RECONCILE` in scene 302.
+  No silent deletion; no JA edit; **no git commit**; `task_board.json` not modified.
