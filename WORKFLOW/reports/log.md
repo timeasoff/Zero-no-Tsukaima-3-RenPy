@@ -4163,3 +4163,13 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
   `【移動】` convergence; temporary ch28_2 reservation; symbolic BG/sprite/title mappings;
   `ルーブル`; `zero_tundele`; title `Siesta and Rivel`; `Rivel` `Texte`; no `RECONCILE` in scene 302.
   No silent deletion; no JA edit; **no git commit**; `task_board.json` not modified.
+
+
+## 2026-12-13 — часть 28_2 (scene 0303), порт завершён
+
+- Канон: `chapter_28_scenes0302-0311`, сцена 0303: 140 talk() = 114 голосов + 4 неозвученные реплики + 22 мысли. JA взят дословно из events_full; правок JA нет.
+- `script-ch28_2.rpy`: 114 voice `ch28.2_*`, 118 реплик ({#ch28_2_NNN}), 22 мысли ({#ch28_2_tNNN}), `sprite_choice` с 4 целями (市場→0308_ch28_4, 裏通り→0309_ch28_5, 街道→0310_ch28_5, 街→0311_ch28_5), `jump ch28_3`. Временный `label ch28_2` в `script-ch28_1.rpy` удалён (правка содержимого, не удаление файла).
+- PROVISIONAL: спрайт-теги (`sprite_tag_map.csv` пуст), BGM `bgmb03`/`bgm17`, title `K=173`, хаб-тексты, counted/convergence-семантика, границы резки (P5=141 >140, минимальное отклонение, идеального k=5 нет). USER DECISION open: SE/mid-scene stop не портируются. Новых `???` нет.
+- E11 duplicate old `Market` (ch27_2 ↔ ch28_2) — ERROR → FIXED: EN-строки хаба уникализированы (`The market`, `The back alley`, `The highroad`, `The town square`); JA/RU new остались каноническими.
+- Проверки: `chapter_pipeline --chapter 28_2 --run` rc=0, ошибок 0 (10/17 фаз, агентные pending); `check_project` ERROR 0 / WARNING 45 baseline / INFO 5; `renpy_gui_smoke compile` rc=0, parse_errors=0; `audio_converter convert --only ch28.2_ --wav-dir .tmp/wav_source --apply --jobs 4` → 114 ogg, RESULT OK; `audio_converter check` → 10433=10433, RESULT OK; `.tmp/coverage_ch28_2.py` → COVERAGE OK 114/114.
+- Отчёт: `WORKFLOW/reports/ch28/2.md`; статус в `translation_plan.md`: 28_2 ✅. Субагенты были недоступны (rate limit модели), часть выполнена ведущим агентом по тем же правилам; result-маркер S2 ведется ведущим.

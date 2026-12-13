@@ -329,7 +329,3 @@ label ch28:
     $ fade_fx("flblack", hide=True)
 
     jump ch28_2
-
-# TEMPORARY E7 reservation only; part 2 is NOT ported. Replace with script-ch28_2.rpy `label ch28_2`.
-label ch28_2:
-    return  # PROVISIONAL placeholder; no scene content invented

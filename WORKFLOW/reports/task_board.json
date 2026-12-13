@@ -3314,13 +3314,17 @@
           "target": "28_2",
           "scope": "part",
           "title": "Порт части 28_2 (scene 0303, 114 голосов; sprite_choice; PROVISIONAL-стаб удалить)",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-11 20:15:09",
-          "started": null,
-          "finished": null,
-          "session": null,
+          "started": "2026-12-12 11:44:17",
+          "finished": "2026-12-13 05:36:45",
+          "session": "ses_d9a3f294affe52c5r8L44H1rEq",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch28/2.md",
+            "RENPY_GAME/game/chapters/28/script-ch28_2.rpy",
+            "WORKFLOW/reports/tasks/T20261211-180044-452d/S2.result.md"
+          ],
           "manual": ""
         },
         {
