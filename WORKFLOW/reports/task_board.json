@@ -3334,13 +3334,17 @@
           "target": "28_3",
           "scope": "part",
           "title": "Порт части 28_3 (scenes 0304+0305, 110 голосов)",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-11 20:15:19",
-          "started": null,
-          "finished": null,
+          "started": "2026-12-13 05:37:12",
+          "finished": "2026-12-14 03:33:45",
           "session": null,
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch28/3.md",
+            "RENPY_GAME/game/chapters/28/script-ch28_3.rpy",
+            "WORKFLOW/reports/tasks/T20261211-180044-452d/S3.result.md"
+          ],
           "manual": ""
         },
         {
@@ -3350,11 +3354,11 @@
           "target": "28_4",
           "scope": "part",
           "title": "Порт части 28_4 (scenes 0306+0307+0308, 130 голосов; COFFEE→pause; menu; hub-цели из 28_2)",
-          "status": "pending",
+          "status": "running",
           "created": "2026-12-11 20:15:20",
-          "started": null,
+          "started": "2026-12-14 03:34:42",
           "finished": null,
-          "session": null,
+          "session": "ses_d8e06f83bffehK0D2VQqPob6VK",
           "note": "",
           "evidence": [],
           "manual": ""
