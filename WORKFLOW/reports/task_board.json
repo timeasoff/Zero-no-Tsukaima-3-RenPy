@@ -3354,13 +3354,17 @@
           "target": "28_4",
           "scope": "part",
           "title": "Порт части 28_4 (scenes 0306+0307+0308, 130 голосов; COFFEE→pause; menu; hub-цели из 28_2)",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-11 20:15:20",
           "started": "2026-12-14 03:34:42",
-          "finished": null,
+          "finished": "2026-12-14 03:50:22",
           "session": "ses_d8e06f83bffehK0D2VQqPob6VK",
           "note": "",
-          "evidence": [],
+          "evidence": [
+            "WORKFLOW/reports/ch28/4.md",
+            "RENPY_GAME/game/chapters/28/script-ch28_4.rpy",
+            "WORKFLOW/reports/tasks/T20261211-180044-452d/S4.result.md"
+          ],
           "manual": ""
         },
         {

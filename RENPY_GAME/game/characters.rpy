@@ -138,3 +138,7 @@ define os = Character(_("Osmond"),     color="#b8a8c8")
 # Chapter 20: PROVISIONAL romanizations (no dictionary entry): リーヴル, テクスト (penguin familiar)
 define riv = Character(_("Rivel"),     color="#8fb0c0")
 define tex = Character(_("Texte"),     color="#b0a090")
+# Chapter 28: new speaking role (market shopkeeper, JA おじさん); code/name PROVISIONAL.
+define om = Character(_("Shopkeeper"), color="#a08060")
+# Chapter 28: new speaking role (PROVISIONAL code/color; JA おじさん, market shopkeeper)
+define om = Character(_("Shopkeeper"), color="#a09070")
