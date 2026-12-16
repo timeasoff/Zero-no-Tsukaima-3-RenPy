@@ -3407,6 +3407,101 @@
           "manual": "Финальная проверка главы 28: chapter_pipeline --chapter 28 --run, план/журнал, коммит"
         }
       ]
+    },
+    {
+      "id": "T20261217-021115-bade",
+      "created": "2026-12-17 02:11:15",
+      "request": "Портировать главу 29: сцены 0312-0321, 345 голосов, EN/RU + голоса + отчёты",
+      "target": "29",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "29",
+          "scope": "chapter",
+          "title": "first-launch 29",
+          "status": "done",
+          "created": "2026-12-17 02:11:31",
+          "started": null,
+          "finished": "2026-12-17 02:11:44",
+          "session": null,
+          "note": "chapter 29 recon done: 10 scenes 0312-0321, 345 voices; split 129/119/97",
+          "evidence": [
+            ".tmp/ch29_split.out"
+          ],
+          "manual": "first-launch: JA recon and split into 3 parts (129/119/97 voices)"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "29_1",
+          "scope": "part",
+          "title": "port-part 29_1",
+          "status": "done",
+          "created": "2026-12-17 02:11:37",
+          "started": "2026-12-17 02:11:44",
+          "finished": "2026-12-17 02:18:44",
+          "session": null,
+          "note": "ch29_1 ported: 128 voices, 13 thoughts, 1 menu, hub sprite_choice; pipeline rc=0, compile rc=0, 128/128 ogg",
+          "evidence": [
+            "WORKFLOW/reports/ch29/1.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
+          "manual": "Port part 29_1: scenes 0312-0315, 129 voices, EN/JA/RU"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "29_2",
+          "scope": "part",
+          "title": "port-part 29_2",
+          "status": "running",
+          "created": "2026-12-17 02:11:37",
+          "started": "2026-12-17 02:18:45",
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 29_2: scenes 0316-0318, 119 voices, EN/JA/RU"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "29_3",
+          "scope": "part",
+          "title": "port-part 29_3",
+          "status": "pending",
+          "created": "2026-12-17 02:11:37",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 29_3: scenes 0319-0321, 97 voices, EN/JA/RU"
+        },
+        {
+          "id": "S5",
+          "kind": "manual",
+          "prompt": "",
+          "target": "29",
+          "scope": "chapter",
+          "title": "final 29",
+          "status": "pending",
+          "created": "2026-12-17 02:11:37",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Finalize chapter 29: chapter_pipeline, compile, reports"
+        }
+      ]
     }
   ]
 }
