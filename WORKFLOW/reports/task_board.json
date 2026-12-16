@@ -3374,13 +3374,17 @@
           "target": "28_5",
           "scope": "part",
           "title": "Порт части 28_5 (scenes 0309+0310+0311, 141 голос; 3 menu; P5=141 PROVISIONAL; финал → return)",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-11 20:15:20",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-17 01:44:59",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch28_5 ported from JA canon: 141 voices, 16 thoughts, 3 menus; pipeline rc=0, SDK compile rc=0, 141/141 ogg",
+          "evidence": [
+            "WORKFLOW/reports/ch28/5.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
           "manual": ""
         },
         {
@@ -3390,13 +3394,16 @@
           "target": "28",
           "scope": "part",
           "title": "Финальная проверка главы 28: chapter_pipeline --chapter 28 --run, план/журнал, коммит",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-11 20:15:20",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-17 01:45:05",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "chapter 28 finalized: 587/587 voices, chapter_pipeline --chapter 28 rc=0, plan/log/report updated",
+          "evidence": [
+            "WORKFLOW/reports/ch28/5.md",
+            "WORKFLOW/reports/translation_plan.md"
+          ],
           "manual": "Финальная проверка главы 28: chapter_pipeline --chapter 28 --run, план/журнал, коммит"
         }
       ]

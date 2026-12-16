@@ -1,11 +1,11 @@
 # Проверка типографики (en)
 
-Дата: 2026-12-11 19:44
+Дата: 2026-12-17 01:44
 
-Область: RENPY_GAME/game/chapters/28/script-ch28_1.rpy (1 файлов)
+Область: 28 (5 файлов)
 
 ## STATS
 
-- en_strings_checked: 104
+- en_strings_checked: 828
 
 OK — проблем не найдено.

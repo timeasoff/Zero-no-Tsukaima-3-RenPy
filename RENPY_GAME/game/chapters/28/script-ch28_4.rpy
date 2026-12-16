@@ -466,7 +466,3 @@ label sel_join_308_ch28_4:
 
     return  # sprite_choice target returns to the hub
 
-
-# PROVISIONAL E7 stub - removed when part 28_5 is ported.
-label ch28_5:
-    return

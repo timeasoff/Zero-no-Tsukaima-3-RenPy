@@ -1,16 +1,16 @@
 # Проверка типографики (ru)
 
-Дата: 2026-12-11 19:44
+Дата: 2026-12-17 01:44
 
-Область: RENPY_GAME/game/chapters/28/script-ch28_1.rpy (1 файлов)
+Область: 28 (5 файлов)
 
 ## INFO
 
-- RU: проверено 104 строк new, вне главы RENPY_GAME/game/chapters/28/script-ch28_1.rpy: 12796
+- RU: проверено 812 строк new, вне главы 28: 12828
 
 ## STATS
 
-- ru_strings_checked: 104
-- ru_strings_out_of_scope: 12796
+- ru_strings_checked: 812
+- ru_strings_out_of_scope: 12828
 
 OK — проблем не найдено.
