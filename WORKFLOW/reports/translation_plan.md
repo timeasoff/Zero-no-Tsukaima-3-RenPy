@@ -487,3 +487,14 @@ Git-коммит/удаления по запрету задания не вып
 - [x] `script-ch29_3.rpy` `ch29_3` ✅ EN/JA/RU · **97/97** голосов (scenes **0319 + 0320 + 0321**; 33+27+37; s42 tf8 h24 tex8 l15; 97 реплик +23 мыслей +3 menu (9 вариантов); `label ch29_3` → `return` (конец главы); хабы 29_1 закрыты `scene0319/0320/0321_ch29_3` → return; CG ev03c/ev03b/ev00b → `dissolve_fx`; 6 титров K=193..198; E7-стаб в 29_2 удалён; 97 `ch29.3_*` в манифесте +97 ogg; JA-канон сверен 97/97 +23/23; `tl` dialogs 194 + thoughts 23 + choices 9 + overlays 6 на язык; `chapter_pipeline --run` rc=0 (часть и вся глава), `check_project` ERROR 0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch29/3.md` с итоговой сводкой; PROVISIONAL/USER DECISION в `log.md`.)
 
 **Глава 29 progress:** 29_1 + 29_2 + 29_3 = **344/344 голосов** — глава 29 завершена.
+
+## Глава 30 — `chapter_30_scenes0322-0331` (scenes 0322..0331, 10 сцен, 441 голос по `events_full`)
+
+**Резка (PROVISIONAL):** 4 части 120 / 124 / 97 / 100; сильные границы — концы сцен 0323, 0326, 0328; в сцене 0325 есть `【移動】` (хаб в 30_2).
+
+- [x] `script-ch30_1.rpy` `ch30_1` ✅ EN/JA/RU · **120/120** голосов (scenes **0322 + 0323**; 66+54; k15 s45 il5 t10 si6 df3 riv36; 120 реплик +33 мыслей +1 menu (3 варианта); `label ch30_1` → `jump ch30_2` + PROVISIONAL-стаб; 2 титра K=199..200; VIBRATE → `shake_fx(strength=1)`; 120 `ch30_*` в манифесте +120 ogg; JA-канон сверен 120/120 +33/33; `tl` dialogs 120 + thoughts 33 + choices 3 + overlays 2 на язык; `chapter_pipeline --run` rc=0, `check_project` ERROR 0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch30/1.md`; PROVISIONAL/USER DECISION в `log.md`.)
+- [ ] `script-ch30_2.rpy` `ch30_2` `[ ]` **124** (scenes **0324 + 0325 + 0326**; 35+46+43; menu/хаб 0325).
+- [ ] `script-ch30_3.rpy` `ch30_3` `[ ]` **97** (scenes **0327 + 0328**; 70+27; menu).
+- [ ] `script-ch30_4.rpy` `ch30_4` `[ ]` **100** (scenes **0329 + 0330 + 0331**; 45+35+20; 3 menu; финал главы).
+
+**Глава 30 progress:** 30_1 = 120/441 голосов; осталось 321 (30_2 + 30_3 + 30_4).

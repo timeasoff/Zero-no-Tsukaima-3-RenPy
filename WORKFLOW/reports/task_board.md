@@ -446,3 +446,18 @@
 | S4 | [x] done | `manual` | `29_3` | port-part 29_3 |
 | S5 | [x] done | `manual` | `29` | final 29 |
 
+## T20261217-023634-92b7 — [open] (закрыто 2 из 6)
+
+* Запрос: Портировать главу 30: сцены 0322-0331, ~441 голос, EN/RU + голоса + отчёты
+* Цель: `30`
+* Создана: 2026-12-17 02:36:34
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `manual` | `30` | first-launch 30 |
+| S2 | [x] done | `manual` | `30_1` | port-part 30_1 |
+| S3 | [~] running | `manual` | `30_2` | port-part 30_2 |
+| S4 | [ ] pending | `manual` | `30_3` | port-part 30_3 |
+| S5 | [ ] pending | `manual` | `30_4` | port-part 30_4 |
+| S6 | [ ] pending | `manual` | `30` | final 30 |
+

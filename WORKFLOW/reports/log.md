@@ -4225,3 +4225,11 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - `script-ch29_3.rpy`: `label ch29_3` → 3 сцены с menu → `return`; хабы 29_1 (`scene0319/0320/0321_ch29_3`) с отдельными `*sel_join` → return; CG ev03c/ev03b/ev00b → `dissolve_fx`; 6 титров K=193..198. **ERROR → FIXED:** E1 duplicate `ch29_3` — стаб удалён из `script-ch29_2.rpy`. PROVISIONAL — sprite-теги, BG/BGM/CG, K, хабы; SE/LAYER — USER DECISION open.
 - Проверки: `chapter_pipeline --chapter 29_3 --run` **rc=0**, ERROR 0; `chapter_pipeline --chapter 29 --run` **rc=0**; `renpy_gui_smoke compile` в devcontainer rc=0 parse_errors=0; `audio_converter convert --only ch29.3_ --wav-dir .tmp/wav_source --apply --jobs 4` → 97/97; `audio_converter check` → names=11030 ogg=11030 pending=0, RESULT OK.
 - Итог главы 29: 128+119+97 = **344/344** голосов по `events_full` (chapter-текст 345 — расхождение на 1 зафиксировано 2026-12-17), 344 ogg, все TL-пары, 3 отчёта, `chapter_pipeline` rc=0, compile rc=0. Отчёт: `WORKFLOW/reports/ch29/3.md`; статус в `translation_plan.md`: глава 29 ✅. Полные аудиты — вне порт-гейта.
+
+## 2026-12-17 — глава 30: разведка и часть 30_1 (scenes 0322–0323)
+
+- Резка: `events_full` даёт 441 голос на scenes 0322–0331; части 30_1=120 (0322+0323), 30_2=124 (0324+0325+0326), 30_3=97 (0327+0328), 30_4=100 (0329+0330+0331).
+- Канон: 120 talk (k15 s45 il5 t10 si6 df3 riv36) +33 мыслей +3 варианта меню; сверка JA-пар: 120/120 и 33/33 `match True`; JA не редактировался. Дубли `‥‥‥‥。` получили отдельные теги — пары в tl не дублируются (E11=0).
+- `script-ch30_1.rpy`: `label ch30_1` → scene 0322 (меню なんで時間がかかるんだよ？/どれぐらい時間がかかるんだよ？/何をたくらんでるんだ？ → 3 ветки) → scene 0323 → `jump ch30_2` + PROVISIONAL-стаб; 2 титра K=199..200; VIBRATE → `shake_fx(strength=1)`. PROVISIONAL — sprite-теги, BG/BGM, K, стаб, `ルーブル`; SE/LAYER — USER DECISION open.
+- Проверки: `chapter_pipeline --chapter 30_1 --run` **rc=0**, ERROR 0, 9/17 механических фаз; `renpy_gui_smoke compile` в devcontainer rc=0 parse_errors=0; `audio_converter convert --only ch30_ --wav-dir .tmp/wav_source --apply --jobs 4` → 120/120; `audio_converter check` → names=11150 ogg=11150 pending=0, RESULT OK.
+- Отчёт: `WORKFLOW/reports/ch30/1.md`; статус в `translation_plan.md`: 30_1 ✅ (120/441, осталось 321). Полные аудиты — вне порт-гейта.

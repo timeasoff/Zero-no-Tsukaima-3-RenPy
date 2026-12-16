@@ -3511,6 +3511,118 @@
         }
       ],
       "closed": "2026-12-17 02:28:12"
+    },
+    {
+      "id": "T20261217-023634-92b7",
+      "created": "2026-12-17 02:36:34",
+      "request": "Портировать главу 30: сцены 0322-0331, ~441 голос, EN/RU + голоса + отчёты",
+      "target": "30",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "30",
+          "scope": "chapter",
+          "title": "first-launch 30",
+          "status": "done",
+          "created": "2026-12-17 02:36:41",
+          "started": null,
+          "finished": "2026-12-17 02:36:41",
+          "session": null,
+          "note": "chapter 30 recon: 10 scenes 0322-0331, 441 voices; split 120/124/97/100",
+          "evidence": [
+            ".tmp/ch30_split.out",
+            ".tmp/ch30_count.out"
+          ],
+          "manual": "first-launch: recon + split into 4 parts (120/124/97/100)"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "30_1",
+          "scope": "part",
+          "title": "port-part 30_1",
+          "status": "done",
+          "created": "2026-12-17 02:36:41",
+          "started": "2026-12-17 02:36:41",
+          "finished": "2026-12-17 02:41:02",
+          "session": null,
+          "note": "ch30_1 ported: 120 voices, 33 thoughts, 1 menu, VIBRATE; pipeline rc=0, compile rc=0, 120/120 ogg",
+          "evidence": [
+            "WORKFLOW/reports/ch30/1.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
+          "manual": "Port part 30_1: scenes 0322-0323, 120 voices"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "30_2",
+          "scope": "part",
+          "title": "port-part 30_2",
+          "status": "running",
+          "created": "2026-12-17 02:36:41",
+          "started": "2026-12-17 02:41:02",
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 30_2: scenes 0324-0326, 124 voices"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "30_3",
+          "scope": "part",
+          "title": "port-part 30_3",
+          "status": "pending",
+          "created": "2026-12-17 02:36:41",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 30_3: scenes 0327-0328, 97 voices"
+        },
+        {
+          "id": "S5",
+          "kind": "manual",
+          "prompt": "",
+          "target": "30_4",
+          "scope": "part",
+          "title": "port-part 30_4",
+          "status": "pending",
+          "created": "2026-12-17 02:36:41",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 30_4: scenes 0329-0331, 100 voices"
+        },
+        {
+          "id": "S6",
+          "kind": "manual",
+          "prompt": "",
+          "target": "30",
+          "scope": "chapter",
+          "title": "final 30",
+          "status": "pending",
+          "created": "2026-12-17 02:36:41",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Finalize chapter 30: chapter_pipeline, compile, reports"
+        }
+      ]
     }
   ]
 }
