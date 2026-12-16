@@ -421,11 +421,6 @@ label sel_join_318_main_ch29_2:
     jump ch29_3
 
 
-# PROVISIONAL E7 stub - removed when part 29_3 is ported.
-label ch29_3:
-    return
-
-
 # Hub target from scene 0315 sprite_choice; must end with return.
 label scene0318_ch29_2:
 

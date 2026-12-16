@@ -4218,3 +4218,10 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **ERROR → FIXED:** E1 duplicate label `ch29_2` (стаб в 29_1 и реальная метка в 29_2) — стаб из `script-ch29_1.rpy` удалён. PROVISIONAL — `d`, sprite-теги, BG/BGM, K, стаб `ch29_3`, цели `scene0319/0320/0321_ch29_3`; SE/LAYER — USER DECISION open.
 - Проверки: `chapter_pipeline --chapter 29_2 --run` **rc=0**, ERROR 0; `renpy_gui_smoke compile` в devcontainer rc=0 parse_errors=0; `audio_converter convert --only ch29.2_ --wav-dir .tmp/wav_source --apply --jobs 4` → 119/119; `audio_converter check` → names=10933 ogg=10933 pending=0, RESULT OK.
 - Отчёт: `WORKFLOW/reports/ch29/2.md`; статус в `translation_plan.md`: 29_2 ✅ (247/344 голосов, осталась 29_3 = 97). Полные аудиты — вне порт-гейта.
+
+## 2026-12-17 — часть 29_3 (scenes 0319–0321), порт завершён; глава 29 закрыта
+
+- Канон: 97 talk (s42 tf8 h24 tex8 l15) +23 мысли +9 `【選択肢】`; сверка JA-пар с `events_full`: 97/97 и 23/23 `match True`; JA не редактировался.
+- `script-ch29_3.rpy`: `label ch29_3` → 3 сцены с menu → `return`; хабы 29_1 (`scene0319/0320/0321_ch29_3`) с отдельными `*sel_join` → return; CG ev03c/ev03b/ev00b → `dissolve_fx`; 6 титров K=193..198. **ERROR → FIXED:** E1 duplicate `ch29_3` — стаб удалён из `script-ch29_2.rpy`. PROVISIONAL — sprite-теги, BG/BGM/CG, K, хабы; SE/LAYER — USER DECISION open.
+- Проверки: `chapter_pipeline --chapter 29_3 --run` **rc=0**, ERROR 0; `chapter_pipeline --chapter 29 --run` **rc=0**; `renpy_gui_smoke compile` в devcontainer rc=0 parse_errors=0; `audio_converter convert --only ch29.3_ --wav-dir .tmp/wav_source --apply --jobs 4` → 97/97; `audio_converter check` → names=11030 ogg=11030 pending=0, RESULT OK.
+- Итог главы 29: 128+119+97 = **344/344** голосов по `events_full` (chapter-текст 345 — расхождение на 1 зафиксировано 2026-12-17), 344 ogg, все TL-пары, 3 отчёта, `chapter_pipeline` rc=0, compile rc=0. Отчёт: `WORKFLOW/reports/ch29/3.md`; статус в `translation_plan.md`: глава 29 ✅. Полные аудиты — вне порт-гейта.

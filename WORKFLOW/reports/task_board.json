@@ -3413,7 +3413,7 @@
       "created": "2026-12-17 02:11:15",
       "request": "Портировать главу 29: сцены 0312-0321, 345 голосов, EN/RU + голоса + отчёты",
       "target": "29",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3480,13 +3480,17 @@
           "target": "29_3",
           "scope": "part",
           "title": "port-part 29_3",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-17 02:11:37",
           "started": "2026-12-17 02:23:39",
-          "finished": null,
+          "finished": "2026-12-17 02:28:12",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch29_3 ported: 97 voices, 23 thoughts, 3 menus, 3 hubs; chapter 29 complete 344/344; pipeline rc=0, compile rc=0",
+          "evidence": [
+            "WORKFLOW/reports/ch29/3.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
           "manual": "Port part 29_3: scenes 0319-0321, 97 voices, EN/JA/RU"
         },
         {
@@ -3496,16 +3500,17 @@
           "target": "29",
           "scope": "chapter",
           "title": "final 29",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-17 02:11:37",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-17 02:28:12",
           "session": null,
-          "note": "",
+          "note": "chapter 29 finalized: 344/344 voices, chapter_pipeline --chapter 29 rc=0, plan/log/reports updated",
           "evidence": [],
           "manual": "Finalize chapter 29: chapter_pipeline, compile, reports"
         }
-      ]
+      ],
+      "closed": "2026-12-17 02:28:12"
     }
   ]
 }

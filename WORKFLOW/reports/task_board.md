@@ -431,17 +431,18 @@
 | S5 | [x] done | `port-part` | `28_5` | Порт части 28_5 (scenes 0309+0310+0311, 141 голос; 3 menu; P5=141 PROVISIONAL; финал → return) |
 | S6 | [x] done | `manual` | `28` | Финальная проверка главы 28: chapter_pipeline --chapter 28 --run, план/журнал, коммит |
 
-## T20261217-021115-bade — [open] (закрыто 3 из 5)
+## T20261217-021115-bade — [closed] (закрыто 5 из 5)
 
 * Запрос: Портировать главу 29: сцены 0312-0321, 345 голосов, EN/RU + голоса + отчёты
 * Цель: `29`
 * Создана: 2026-12-17 02:11:15
+* Закрыта: 2026-12-17 02:28:12
 
 | # | статус | режим | цель | заголовок |
 |---|---|---|---|---|
 | S1 | [x] done | `manual` | `29` | first-launch 29 |
 | S2 | [x] done | `manual` | `29_1` | port-part 29_1 |
 | S3 | [x] done | `manual` | `29_2` | port-part 29_2 |
-| S4 | [~] running | `manual` | `29_3` | port-part 29_3 |
-| S5 | [ ] pending | `manual` | `29` | final 29 |
+| S4 | [x] done | `manual` | `29_3` | port-part 29_3 |
+| S5 | [x] done | `manual` | `29` | final 29 |
 
