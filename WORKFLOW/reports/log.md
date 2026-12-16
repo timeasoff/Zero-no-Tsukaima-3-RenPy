@@ -4209,3 +4209,12 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - **ERROR → FIXED:** E7 `jump ch29_2` без метки — добавлен PROVISIONAL-стаб (снять при порте 29_2); **ERROR → FIXED:** E4/E5 непереведённые тексты `sprite_choice` — добавлены 4 пары в `choices` без тегов (по прецеденту 28_2). PROVISIONAL — sprite-теги, символические BG/BGM/CG, K, стаб, `ルーブル`; SE/LAYER — USER DECISION open.
 - Проверки: `chapter_pipeline --chapter 29_1 --run` **rc=0**, ERROR 0, 10/17 механических фаз; `renpy_gui_smoke compile` в devcontainer rc=0 parse_errors=0; `audio_converter convert --only ch29_ --wav-dir .tmp/wav_source --apply --jobs 4` → 128/128; `audio_converter check` → names=10814 ogg=10814 pending=0, RESULT OK.
 - Отчёт: `WORKFLOW/reports/ch29/1.md`; статус в `translation_plan.md`: 29_1 ✅ (128/344 голосов, осталось 216). Полные аудиты — вне порт-гейта.
+
+## 2026-12-17 — часть 29_2 (scenes 0316–0318), порт завершён
+
+- Канон: 119 talk (h31 s34 d38 df3 si13) +13 мыслей +6 `【選択肢】`; сверка JA-пар с `events_full`: 119/119 и 13/13 `match True`; JA не редактировался. Scene 0317 пустая (проход).
+- **Новый говорящий:** `ダンプリメ` → `d`, `define d = Character(_("Dampleme"), color="#b0a070")`; код/имя/цвет **PROVISIONAL**, словарной записи нет. `デルフリンガー` (`df`) уже зарегистрирован.
+- `script-ch29_2.rpy`: `label ch29_2` → scene 0316 (меню 信じる/信じない/考えるまでもない → 3 ветки) → пустая 0317 → scene 0318 (меню そんなことはしていない/してないぞ、まだ！/そんな手もあったか → 3 ветки) → `jump ch29_3` + PROVISIONAL-стаб; хаб 29_1 закрыт `scene0318_ch29_2` → return; 3 титра K=190..192.
+- **ERROR → FIXED:** E1 duplicate label `ch29_2` (стаб в 29_1 и реальная метка в 29_2) — стаб из `script-ch29_1.rpy` удалён. PROVISIONAL — `d`, sprite-теги, BG/BGM, K, стаб `ch29_3`, цели `scene0319/0320/0321_ch29_3`; SE/LAYER — USER DECISION open.
+- Проверки: `chapter_pipeline --chapter 29_2 --run` **rc=0**, ERROR 0; `renpy_gui_smoke compile` в devcontainer rc=0 parse_errors=0; `audio_converter convert --only ch29.2_ --wav-dir .tmp/wav_source --apply --jobs 4` → 119/119; `audio_converter check` → names=10933 ogg=10933 pending=0, RESULT OK.
+- Отчёт: `WORKFLOW/reports/ch29/2.md`; статус в `translation_plan.md`: 29_2 ✅ (247/344 голосов, осталась 29_3 = 97). Полные аудиты — вне порт-гейта.

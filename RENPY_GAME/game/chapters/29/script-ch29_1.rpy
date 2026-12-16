@@ -433,8 +433,3 @@ label sel_join_315_ch29_1:
 
     # printed chapter order continues in part 29_2.
     jump ch29_2
-
-
-# PROVISIONAL E7 stub - removed when part 29_2 is ported.
-label ch29_2:
-    return

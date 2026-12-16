@@ -10,7 +10,7 @@
 
 ## WARNING (45)
 
-- W5 89 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 90 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:32: Abstract art, I guess. Not that nothing can be seen as a shape... line
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:8: And then, Tabitha and Louise keep up their contest of wits, but that's
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:40: Art's art. Deep.
@@ -32,7 +32,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:16: That's what it means to have no safe footing. No helping it, guess I'l
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:10: What about around here?
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:22: What kind of diamond is it...
-- W5 89 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W5 90 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:32: Abstract art, I guess. Not that nothing can be seen as a shape... line
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:8: And then, Tabitha and Louise keep up their contest of wits, but that's
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:40: Art's art. Deep.
@@ -58,9 +58,9 @@
 
 ## INFO (5)
 
-- speakers defined: 26
-- overlay K: max=189 used=189 next_free=190
-- voices: refs=10954 ogg=10816 missing=0
+- speakers defined: 27
+- overlay K: max=192 used=192 next_free=193
+- voices: refs=11116 ogg=10935 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=544 rpy=128 strings(strict=13752) tl_old=japanese:13792,russian:13792
+- labels=549 rpy=129 strings(strict=13936) tl_old=japanese:13976,russian:13976
 
