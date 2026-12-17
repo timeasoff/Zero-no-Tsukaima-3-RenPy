@@ -380,8 +380,3 @@ label sel_join_345_ch32_1:
     stop music fadeout 2.0
     $ fade_fx("flblack", hide=True)
     jump ch32_2
-
-
-# PROVISIONAL E7 stub - removed when part 32_2 is ported.
-label ch32_2:
-    return

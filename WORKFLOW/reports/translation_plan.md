@@ -514,7 +514,7 @@ Git-коммит/удаления по запрету задания не вып
 **Резка (PROVISIONAL):** 3 части 115 / 105 / 130; сильные границы — концы сцен 0345 (хаб `【移動】`), 0348; `chapter_32_st08f.txt` — сырой дамп, не канон.
 
 - [x] `script-ch32_1.rpy` `ch32_1` ✅ EN/JA/RU · **115/115** голосов (scenes **0342 + 0343 + 0344 + 0345**; 13+52+21+29; s50 e31 c29 si5; 115 реплик +31 мысль +1 menu (3 варианта) +4 хаба; `label ch32_1` → `jump ch32_2` + PROVISIONAL-стаб; 4 титра K=219..222; CG `ev04*`; 115 `ch32_*` в манифесте +115 ogg; JA-канон сверен 115/115 +31/31; `tl` dialogs 115 + thoughts 31 + choices 7 + overlays 4 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch32/1.md`; PROVISIONAL/USER DECISION в `log.md`.)
-- [ ] `script-ch32_2.rpy` `ch32_2` `[ ]` **105** (scenes **0346 + 0347 + 0348**; 16+55+34; menu 0347).
+- [x] `script-ch32_2.rpy` `ch32_2` ✅ EN/JA/RU · **105/105** голосов (scenes **0346 + 0347 + 0348**; 16+55+34; c49 s39 e11 si6; 105 реплик +27 мыслей +1 menu (3 варианта); `label ch32_2` → `jump ch32_3` + PROVISIONAL-стаб; 3 титра K=223..225; CG `ev81`/`ev82*`/`BGA30C`; VIBRATE ×2; 105 `ch32.2_*` в манифесте +105 ogg; JA-канон сверен 105/105 +27/27; `tl` dialogs 105 + thoughts 27 + choices 3 + overlays 3 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch32/2.md`; удалён стаб `ch32_2` из 32_1; PROVISIONAL/USER DECISION в `log.md`.)
 - [ ] `script-ch32_3.rpy` `ch32_3` `[ ]` **130** (scenes **0349 + 0350 + 0351 + 0352**; 29+29+43+29; 4 menu; финал главы).
 
-**Глава 32 progress:** 32_1 = 115/350 голосов; осталось 235 (32_2 + 32_3).
+**Глава 32 progress:** 32_1 + 32_2 = 220/350 голосов; осталось 130 (32_3).

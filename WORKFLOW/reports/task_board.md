@@ -477,7 +477,7 @@
 | S5 | [x] done | `manual` | `31` | final 31 |
 | S6 | [ ] pending | `manual` | `31` | x |
 
-## T20261217-184021-8470 — [open] (закрыто 2 из 5)
+## T20261217-184021-8470 — [open] (закрыто 3 из 5)
 
 * Запрос: Портировать главу 32: сцены 0342-0352, 350 голосов по events_full, EN/RU + голоса + отчёты
 * Цель: `32`
@@ -487,7 +487,7 @@
 |---|---|---|---|---|
 | S1 | [x] done | `manual` | `32` | first-launch 32 |
 | S2 | [x] done | `manual` | `32_1` | port-part 32_1 |
-| S3 | [~] running | `manual` | `32_2` | port-part 32_2 |
-| S4 | [ ] pending | `manual` | `32_3` | port-part 32_3 |
+| S3 | [x] done | `manual` | `32_2` | port-part 32_2 |
+| S4 | [~] running | `manual` | `32_3` | port-part 32_3 |
 | S5 | [ ] pending | `manual` | `32` | final 32 |
 

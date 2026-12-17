@@ -3824,13 +3824,17 @@
           "target": "32_2",
           "scope": "part",
           "title": "port-part 32_2",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-17 18:40:29",
           "started": "2026-12-17 18:47:58",
-          "finished": null,
+          "finished": "2026-12-17 18:52:36",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch32_2 ported: 105 voices, 27 thoughts, 1 menu, 3 titles, CG ev81/ev82/BGA30C, VIBRATE x2; pipeline rc=0, compile rc=0, 105/105 ogg",
+          "evidence": [
+            "WORKFLOW/reports/ch32/2.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
           "manual": "Port part 32_2: scenes 0346-0348, 105 voices"
         },
         {
@@ -3840,9 +3844,9 @@
           "target": "32_3",
           "scope": "part",
           "title": "port-part 32_3",
-          "status": "pending",
+          "status": "running",
           "created": "2026-12-17 18:40:29",
-          "started": null,
+          "started": "2026-12-17 18:52:36",
           "finished": null,
           "session": null,
           "note": "",
