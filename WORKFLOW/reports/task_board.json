@@ -3585,13 +3585,17 @@
           "target": "30_3",
           "scope": "part",
           "title": "port-part 30_3",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-17 02:36:41",
           "started": "2026-12-17 04:37:26",
-          "finished": null,
+          "finished": "2026-12-17 04:42:32",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch30_3 ported: 97 voices, 30 thoughts, 1 menu, 2 titles, CG events; pipeline rc=0, compile rc=0, 97/97 ogg",
+          "evidence": [
+            "WORKFLOW/reports/ch30/3.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
           "manual": "Port part 30_3: scenes 0327-0328, 97 voices"
         },
         {
@@ -3601,9 +3605,9 @@
           "target": "30_4",
           "scope": "part",
           "title": "port-part 30_4",
-          "status": "pending",
+          "status": "running",
           "created": "2026-12-17 02:36:41",
-          "started": null,
+          "started": "2026-12-17 04:42:32",
           "finished": null,
           "session": null,
           "note": "",
