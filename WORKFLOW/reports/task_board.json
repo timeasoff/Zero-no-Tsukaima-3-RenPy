@@ -3752,6 +3752,118 @@
           "note": "chapter 31 finalized: 388/388 voices, plan/log/reports updated, all pipeline/compile/audio checks OK",
           "evidence": [],
           "manual": "Finalize chapter 31: chapter_pipeline, compile, reports"
+        },
+        {
+          "id": "S6",
+          "kind": "manual",
+          "prompt": "",
+          "target": "31",
+          "scope": "part",
+          "title": "x",
+          "status": "pending",
+          "created": "2026-12-17 18:40:21",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "x"
+        }
+      ]
+    },
+    {
+      "id": "T20261217-184021-8470",
+      "created": "2026-12-17 18:40:21",
+      "request": "Портировать главу 32: сцены 0342-0352, 350 голосов по events_full, EN/RU + голоса + отчёты",
+      "target": "32",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "32",
+          "scope": "chapter",
+          "title": "first-launch 32",
+          "status": "done",
+          "created": "2026-12-17 18:40:29",
+          "started": null,
+          "finished": "2026-12-17 18:40:30",
+          "session": null,
+          "note": "chapter 32 recon: 11 scenes 0342-0352, 350 voices; split 115/105/130",
+          "evidence": [
+            ".tmp/ch32_split.out",
+            ".tmp/ch32_compare.out"
+          ],
+          "manual": "first-launch: recon + split into 3 parts (115/105/130)"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "32_1",
+          "scope": "part",
+          "title": "port-part 32_1",
+          "status": "done",
+          "created": "2026-12-17 18:40:29",
+          "started": "2026-12-17 18:40:30",
+          "finished": "2026-12-17 18:47:58",
+          "session": null,
+          "note": "ch32_1 ported: 115 voices, 31 thoughts, 1 menu + 4-hub, 4 titles, CG ev04; pipeline rc=0, compile rc=0, 115/115 ogg",
+          "evidence": [
+            "WORKFLOW/reports/ch32/1.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
+          "manual": "Port part 32_1: scenes 0342-0345, 115 voices"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "32_2",
+          "scope": "part",
+          "title": "port-part 32_2",
+          "status": "running",
+          "created": "2026-12-17 18:40:29",
+          "started": "2026-12-17 18:47:58",
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 32_2: scenes 0346-0348, 105 voices"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "32_3",
+          "scope": "part",
+          "title": "port-part 32_3",
+          "status": "pending",
+          "created": "2026-12-17 18:40:29",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 32_3: scenes 0349-0352, 130 voices"
+        },
+        {
+          "id": "S5",
+          "kind": "manual",
+          "prompt": "",
+          "target": "32",
+          "scope": "chapter",
+          "title": "final 32",
+          "status": "pending",
+          "created": "2026-12-17 18:40:29",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Finalize chapter 32: chapter_pipeline, compile, reports"
         }
       ]
     }

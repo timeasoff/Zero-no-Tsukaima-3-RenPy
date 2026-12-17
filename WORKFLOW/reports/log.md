@@ -4259,3 +4259,10 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - Исправление: удалён PROVISIONAL-стаб `label ch31_3` из `script-ch31_2.rpy` (E1 дубль label).
 - Проверки 31_3: `chapter_pipeline --chapter 31_3 --run` **rc=0** (ERROR 0), SDK compile rc=0, `audio_converter convert --only ch31.3_` → 140/140, check → names=11859 ogg=11859 pending=0, RESULT OK. Отчёт: `WORKFLOW/reports/ch31/3.md` (включает итог главы).
 - **Итог главы 31:** 129+119+140 = **388/388** голосов по `events_full` (chapter-текст 389 — расхождение на 1 зафиксировано); 388 ogg; JA-пары сверены по всем частям (`match True`), JA не правился; пустая сцена 0337 → `pass`; все TL-пары записаны; `chapter_pipeline` rc=0 для всех 3 частей; SDK compile rc=0. Статус в `translation_plan.md`: глава 31 ✅. Полные аудиты A/B/C и russian-аудиты — за порт-гейтом, открыто.
+
+## 2026-12-17 — глава 32: разведка и часть 32_1 (scenes 0342–0345)
+
+- Источник: `chapter_32_scenes0342-0352.txt` (11 сцен, 350 голосов по `events_full`); `chapter_32_st08f.txt` — сырой дамп (0 talk), не канон.
+- Резка: 32_1=115 (0342+0343+0344+0345), 32_2=105 (0346+0347+0348), 32_3=130 (0349+0350+0351+0352).
+- Часть 32_1: 115 talk (s50 e31 c29 si5) +31 мысль +1 меню (3 варианта) +4 хаба (`【移動】` 0345 → `scene0349..0352_ch32_3` через `sprite_choice`, подписи с суффиксом `(ch32)` во избежание E11); 4 титра K=219..222; CG `ev04*`; JA-канон сверен 115/115 +31/31 `match True`; JA не редактировался.
+- Проверки: `chapter_pipeline --chapter 32_1 --run` **rc=0** (ERROR 0), SDK compile rc=0, `audio_converter convert --only ch32_` → 115/115, check → names=11974 ogg=11974 pending=0, RESULT OK. Отчёт: `WORKFLOW/reports/ch32/1.md`; 32_1 ✅ (115/350, осталось 235). Полные аудиты — вне порт-гейта.

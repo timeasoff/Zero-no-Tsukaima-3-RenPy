@@ -508,3 +508,13 @@ Git-коммит/удаления по запрету задания не вып
 - [x] `script-ch31_3.rpy` `ch31_3` ✅ EN/JA/RU · **140/140** голосов (scenes **0339 + 0340 + 0341**; 31+47+62; s44 tf29 h28 k15 t14 il10; 140 реплик +40 мыслей +3 menu (9 вариантов); финал главы → `return`; 3 титра K=216..218; CG `ev76*`; VIBRATE ×3 → `shake_fx(strength=1)`; 140 `ch31.3_*` в манифесте +140 ogg; JA-канон сверен 140/140 +40/40; `tl` dialogs 140 + thoughts 40 + choices 9 + overlays 3 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch31/3.md` + итог главы; удалён стаб `ch31_3` из 31_2; PROVISIONAL/USER DECISION в `log.md`.)
 
 **Глава 31 progress:** 31_1 + 31_2 + 31_3 = **388/388 голосов — глава 31 завершена ✅**.
+
+## Глава 32 — `chapter_32_scenes0342-0352` (scenes 0342..0352, 11 сцен, 350 голосов по `events_full`)
+
+**Резка (PROVISIONAL):** 3 части 115 / 105 / 130; сильные границы — концы сцен 0345 (хаб `【移動】`), 0348; `chapter_32_st08f.txt` — сырой дамп, не канон.
+
+- [x] `script-ch32_1.rpy` `ch32_1` ✅ EN/JA/RU · **115/115** голосов (scenes **0342 + 0343 + 0344 + 0345**; 13+52+21+29; s50 e31 c29 si5; 115 реплик +31 мысль +1 menu (3 варианта) +4 хаба; `label ch32_1` → `jump ch32_2` + PROVISIONAL-стаб; 4 титра K=219..222; CG `ev04*`; 115 `ch32_*` в манифесте +115 ogg; JA-канон сверен 115/115 +31/31; `tl` dialogs 115 + thoughts 31 + choices 7 + overlays 4 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch32/1.md`; PROVISIONAL/USER DECISION в `log.md`.)
+- [ ] `script-ch32_2.rpy` `ch32_2` `[ ]` **105** (scenes **0346 + 0347 + 0348**; 16+55+34; menu 0347).
+- [ ] `script-ch32_3.rpy` `ch32_3` `[ ]` **130** (scenes **0349 + 0350 + 0351 + 0352**; 29+29+43+29; 4 menu; финал главы).
+
+**Глава 32 progress:** 32_1 = 115/350 голосов; осталось 235 (32_2 + 32_3).
