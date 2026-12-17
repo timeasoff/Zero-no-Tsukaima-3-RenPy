@@ -3724,13 +3724,17 @@
           "target": "31_3",
           "scope": "part",
           "title": "port-part 31_3",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-17 18:21:50",
           "started": "2026-12-17 18:33:13",
-          "finished": null,
+          "finished": "2026-12-17 18:38:47",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch31_3 ported: 140 voices, 3 menus, 3 titles, CG ev76*, VIBRATE x3, chapter finale; 388/388 chapter 31 complete; pipeline rc=0, compile rc=0",
+          "evidence": [
+            "WORKFLOW/reports/ch31/3.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
           "manual": "Port part 31_3: scenes 0339-0341, 140 voices"
         },
         {
@@ -3740,12 +3744,12 @@
           "target": "31",
           "scope": "chapter",
           "title": "final 31",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-17 18:21:50",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-17 18:38:47",
           "session": null,
-          "note": "",
+          "note": "chapter 31 finalized: 388/388 voices, plan/log/reports updated, all pipeline/compile/audio checks OK",
           "evidence": [],
           "manual": "Finalize chapter 31: chapter_pipeline, compile, reports"
         }
