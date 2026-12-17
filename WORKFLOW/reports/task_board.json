@@ -3704,13 +3704,17 @@
           "target": "31_2",
           "scope": "part",
           "title": "port-part 31_2",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-17 18:21:50",
           "started": "2026-12-17 18:27:47",
-          "finished": null,
+          "finished": "2026-12-17 18:33:13",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch31_2 ported: 119 voices, empty scene 0337 as pass, 2 menus, 2 titles, CG, VIBRATE x3; pipeline rc=0, compile rc=0, 119/119 ogg",
+          "evidence": [
+            "WORKFLOW/reports/ch31/2.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
           "manual": "Port part 31_2: scenes 0336-0338, 119 voices"
         },
         {
@@ -3720,9 +3724,9 @@
           "target": "31_3",
           "scope": "part",
           "title": "port-part 31_3",
-          "status": "pending",
+          "status": "running",
           "created": "2026-12-17 18:21:50",
-          "started": null,
+          "started": "2026-12-17 18:33:13",
           "finished": null,
           "session": null,
           "note": "",

@@ -504,7 +504,7 @@ Git-коммит/удаления по запрету задания не вып
 **Резка (PROVISIONAL):** 3 части 129 / 119 / 140; сильные границы — концы сцен 0335 (хаб `【移動】`), 0338; `chapter_31_st08e.txt` — сырой дамп, не канон.
 
 - [x] `script-ch31_1.rpy` `ch31_1` ✅ EN/JA/RU · **129/129** голосов (scenes **0332 + 0333 + 0334 + 0335**; 2+58+20+49; s59 tf32 si21 df12 l5; 129 реплик +21 мысль +1 menu (3 варианта) +4 хаба; `label ch31_1` → `jump ch31_2` + PROVISIONAL-стаб; 4 титра K=210..213; CG `ev00B`/`ev00a`; 129 `ch31_*` в манифесте +129 ogg; JA-канон сверен 129/129 +21/21; `tl` dialogs 129 + thoughts 21 + choices 7 + overlays 4 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch31/1.md`; PROVISIONAL/USER DECISION в `log.md`.)
-- [ ] `script-ch31_2.rpy` `ch31_2` `[ ]` **119** (scenes **0336 + 0337 + 0338**; 77+0+42; menu 0336/0338; сцена 0337 пустая).
+- [x] `script-ch31_2.rpy` `ch31_2` ✅ EN/JA/RU · **119/119** голосов (scenes **0336 + 0337 + 0338**; 77+0+42; s52 tf42 si17 l8; 119 реплик +21 мысль +2 menu (6 вариантов); пустая сцена 0337 → `pass`; `label ch31_2` → `jump ch31_3` + PROVISIONAL-стаб; 2 титра K=214..215; CG `ERROR`/`EV75A`/`ev75`/`ev75a`; VIBRATE ×3 → `shake_fx(strength=2)`; 119 `ch31.2_*` в манифесте +119 ogg; JA-канон сверен 119/119 +21/21; `tl` dialogs 119 + thoughts 21 + choices 6 + overlays 2 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch31/2.md`; удалён стаб `ch31_2` из 31_1; PROVISIONAL/USER DECISION в `log.md`.)
 - [ ] `script-ch31_3.rpy` `ch31_3` `[ ]` **140** (scenes **0339 + 0340 + 0341**; 31+47+62; 3 menu; финал главы).
 
-**Глава 31 progress:** 31_1 = 129/388 голосов; осталось 259 (31_2 + 31_3).
+**Глава 31 progress:** 31_1 + 31_2 = 248/388 голосов; осталось 140 (31_3).

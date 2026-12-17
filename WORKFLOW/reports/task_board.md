@@ -462,7 +462,7 @@
 | S6 | [x] done | `manual` | `30` | final 30 |
 | S7 | [ ] pending | `manual` | `30` | x |
 
-## T20261217-182142-f163 — [open] (закрыто 2 из 5)
+## T20261217-182142-f163 — [open] (закрыто 3 из 5)
 
 * Запрос: Портировать главу 31: сцены 0332-0341, 388 голосов по events_full, EN/RU + голоса + отчёты
 * Цель: `31`
@@ -472,7 +472,7 @@
 |---|---|---|---|---|
 | S1 | [x] done | `manual` | `31` | first-launch 31 |
 | S2 | [x] done | `manual` | `31_1` | port-part 31_1 |
-| S3 | [~] running | `manual` | `31_2` | port-part 31_2 |
-| S4 | [ ] pending | `manual` | `31_3` | port-part 31_3 |
+| S3 | [x] done | `manual` | `31_2` | port-part 31_2 |
+| S4 | [~] running | `manual` | `31_3` | port-part 31_3 |
 | S5 | [ ] pending | `manual` | `31` | final 31 |
 
