@@ -334,8 +334,3 @@ label sel_join_328_ch30_3:
     stop music fadeout 2.0
     $ fade_fx("flblack", hide=True)
     jump ch30_4
-
-
-# PROVISIONAL E7 stub - removed when part 30_4 is ported.
-label ch30_4:
-    return

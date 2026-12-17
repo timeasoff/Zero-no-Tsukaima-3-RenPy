@@ -3605,13 +3605,17 @@
           "target": "30_4",
           "scope": "part",
           "title": "port-part 30_4",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-17 02:36:41",
           "started": "2026-12-17 04:42:32",
-          "finished": null,
+          "finished": "2026-12-17 18:19:25",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch30_4 ported: 100 voices, new speaker ch (child), 3 menus, chapter finale; 441/441 chapter 30 complete; pipeline rc=0, compile rc=0",
+          "evidence": [
+            "WORKFLOW/reports/ch30/4.md",
+            "WORKFLOW/reports/check_project.md",
+            "WORKFLOW/reports/voice_check.md"
+          ],
           "manual": "Port part 30_4: scenes 0329-0331, 100 voices"
         },
         {
@@ -3621,12 +3625,12 @@
           "target": "30",
           "scope": "chapter",
           "title": "final 30",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-17 02:36:41",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-17 18:19:25",
           "session": null,
-          "note": "",
+          "note": "chapter 30 finalized: 441/441 voices, plan/log/reports updated, all pipeline/compile/audio checks OK",
           "evidence": [],
           "manual": "Finalize chapter 30: chapter_pipeline, compile, reports"
         }
