@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (45)
+## WARNING (51)
 
 - W5 91 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:32: Abstract art, I guess. Not that nothing can be seen as a shape... line
@@ -23,6 +23,9 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:34: Honestly, I don't really get it.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:12: Huh... from outside... But you call it an intruder because it comes fr
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:28: I'd love to say something like that, but if I slip up once I'm a smoot
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choices_ch31_1.rpy:21: Inside the castle (ch31)
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choices_ch31_1.rpy:15: Library, 1st floor (ch31)
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choices_ch31_1.rpy:18: Library, 2nd floor (ch31)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:42: No, it's you who's inflaming many people's hearts... Cattleya-san...
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:24: Not really, nothing's wrong... For a moment it sounded like someone el
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughts_ch13_3.rpy:44: Or I'd like to say something smooth like that, but I'm not really that
@@ -45,6 +48,9 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:34: Honestly, I don't really get it.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:12: Huh... from outside... But you call it an intruder because it comes fr
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:28: I'd love to say something like that, but if I slip up once I'm a smoot
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choices_ch31_1.rpy:21: Inside the castle (ch31)
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choices_ch31_1.rpy:15: Library, 1st floor (ch31)
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choices_ch31_1.rpy:18: Library, 2nd floor (ch31)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:42: No, it's you who's inflaming many people's hearts... Cattleya-san...
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:24: Not really, nothing's wrong... For a moment it sounded like someone el
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughts_ch13_3.rpy:44: Or I'd like to say something smooth like that, but I'm not really that
@@ -59,8 +65,8 @@
 ## INFO (5)
 
 - speakers defined: 28
-- overlay K: max=209 used=208 next_free=210
-- voices: refs=11751 ogg=11473 missing=0
+- overlay K: max=213 used=212 next_free=214
+- voices: refs=11880 ogg=11602 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=568 rpy=134 strings(strict=14782) tl_old=japanese:14822,russian:14822
+- labels=571 rpy=135 strings(strict=14940) tl_old=japanese:14983,russian:14983
 

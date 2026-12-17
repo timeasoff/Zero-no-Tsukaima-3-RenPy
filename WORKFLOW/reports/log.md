@@ -4244,3 +4244,11 @@ RESULT-маркер: `WORKFLOW/reports/tasks/T20261204-182057-8e3e/S1.result.md`
 - Исправление: удалён PROVISIONAL-стаб `label ch30_4` из `script-ch30_3.rpy` (E1 дубль label).
 - Проверки 30_4: `chapter_pipeline --chapter 30_4 --run` **rc=0** (ERROR 0), SDK compile rc=0, `audio_converter convert --only ch30.4_` → 100/100, check → names=11471 ogg=11471 pending=0, RESULT OK. Отчёт: `WORKFLOW/reports/ch30/4.md` (включает итог главы).
 - **Итог главы 30:** 120+124+97+100 = **441/441** голосов по `events_full`; 441 ogg; JA-пары сверены по всем частям (`match True`), JA не правился; все TL-пары записаны; `chapter_pipeline` rc=0 для всех 4 частей; SDK compile rc=0. Статус в `translation_plan.md`: глава 30 ✅. Полные аудиты A/B/C и russian-аудиты — за порт-гейтом, открыто.
+
+## 2026-12-17 — глава 31: разведка и часть 31_1 (scenes 0332–0335)
+
+- Источник: `chapter_31_scenes0332-0341.txt` (10 сцен, 388 голосов по `events_full`); `chapter_31_st08e.txt` — сырой дамп с 0 `DIALOGUE talk()`, не канон. Chapter-текст даёт 389 `[voice]` — расхождение на 1 зафиксировано.
+- Резка: 31_1=129 (0332+0333+0334+0335), 31_2=119 (0336+0337+0338; 0337 пустая), 31_3=140 (0339+0340+0341).
+- Часть 31_1: 129 talk (s59 tf32 si21 df12 l5) +21 мысль +1 меню (3 варианта) +4 хаба (`【移動】` 0335 → `scene0338_ch31_2`/`scene0339..0341_ch31_3` через `sprite_choice`); 4 титра K=210..213; CG `ev00B`/`ev00a`; JA-канон сверен 129/129 +21/21 `match True`; JA не редактировался.
+- Исправление: hub-подписи `Library 1st floor/Library 2nd floor/Inside the castle` получили суффикс `(ch31)` в tl (E11 дубль old с `choices_ch27_2.rpy`/`choices_ch29_1.rpy`).
+- Проверки: `chapter_pipeline --chapter 31_1 --run` **rc=0** (ERROR 0), SDK compile rc=0, `audio_converter convert --only ch31_` → 129/129, check → names=11600 ogg=11600 pending=0, RESULT OK. Отчёт: `WORKFLOW/reports/ch31/1.md`; 31_1 ✅ (129/388, осталось 259). Полные аудиты — вне порт-гейта.

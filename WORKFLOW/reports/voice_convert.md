@@ -1,7 +1,7 @@
 # Голоса: конвертация
 
-Запуск: `2026-12-17 04:45`
-Команда: `python TOOLS/media/audio_converter.py convert --only ch30.4_ --apply`
+Запуск: `2026-12-17 18:25`
+Команда: `python TOOLS/media/audio_converter.py convert --only ch31_ --apply`
 Куда: `RENPY_GAME/game/audio/voices`
 
 Источник проверки: `строки voice в RENPY_GAME/game/chapters` (scope=script)
@@ -9,65 +9,65 @@
 
 | показатель | значений |
 |---|---:|
-| проверено имён | 100 |
+| проверено имён | 129 |
 | уже есть .ogg | 0 |
-| к конвертации | 100 |
-| сконвертировано сейчас | 100 |
+| к конвертации | 129 |
+| сконвертировано сейчас | 129 |
 | ошибок конвертации | 0 |
 | **нет аудио (нет wav)** | **0** |
 | **нет в манифесте** | **0** |
-| wav в wav_source | 1809 |
+| wav в wav_source | 1938 |
 
 ## Сконвертировано
 
-- `ch30.4_ch_001.ogg`
-- `ch30.4_ch_002.ogg`
-- `ch30.4_ch_003.ogg`
-- `ch30.4_ch_004.ogg`
-- `ch30.4_ch_005.ogg`
-- `ch30.4_ch_006.ogg`
-- `ch30.4_ch_007.ogg`
-- `ch30.4_ch_008.ogg`
-- `ch30.4_ch_009.ogg`
-- `ch30.4_ch_010.ogg`
-- `ch30.4_s_001.ogg`
-- `ch30.4_s_002.ogg`
-- `ch30.4_s_003.ogg`
-- `ch30.4_s_004.ogg`
-- `ch30.4_s_005.ogg`
-- `ch30.4_s_006.ogg`
-- `ch30.4_s_007.ogg`
-- `ch30.4_s_008.ogg`
-- `ch30.4_s_009.ogg`
-- `ch30.4_s_010.ogg`
-- `ch30.4_s_011.ogg`
-- `ch30.4_s_012.ogg`
-- `ch30.4_s_013.ogg`
-- `ch30.4_s_014.ogg`
-- `ch30.4_s_015.ogg`
-- `ch30.4_s_016.ogg`
-- `ch30.4_s_017.ogg`
-- `ch30.4_s_018.ogg`
-- `ch30.4_s_019.ogg`
-- `ch30.4_s_020.ogg`
-- `ch30.4_s_021.ogg`
-- `ch30.4_s_022.ogg`
-- `ch30.4_s_023.ogg`
-- `ch30.4_s_024.ogg`
-- `ch30.4_s_025.ogg`
-- `ch30.4_s_026.ogg`
-- `ch30.4_s_027.ogg`
-- `ch30.4_s_028.ogg`
-- `ch30.4_s_029.ogg`
-- `ch30.4_s_030.ogg`
-- `ch30.4_s_031.ogg`
-- `ch30.4_s_032.ogg`
-- `ch30.4_s_033.ogg`
-- `ch30.4_s_034.ogg`
-- `ch30.4_s_035.ogg`
-- `ch30.4_s_036.ogg`
-- `ch30.4_s_037.ogg`
-- `ch30.4_s_038.ogg`
-- `ch30.4_s_039.ogg`
-- `ch30.4_s_040.ogg`
-- … и ещё 50 (итого 100)
+- `ch31_df_001.ogg`
+- `ch31_df_002.ogg`
+- `ch31_df_003.ogg`
+- `ch31_df_004.ogg`
+- `ch31_df_005.ogg`
+- `ch31_df_006.ogg`
+- `ch31_df_007.ogg`
+- `ch31_df_008.ogg`
+- `ch31_df_009.ogg`
+- `ch31_df_010.ogg`
+- `ch31_df_011.ogg`
+- `ch31_df_012.ogg`
+- `ch31_l_001.ogg`
+- `ch31_l_002.ogg`
+- `ch31_l_003.ogg`
+- `ch31_l_004.ogg`
+- `ch31_l_005.ogg`
+- `ch31_s_001.ogg`
+- `ch31_s_002.ogg`
+- `ch31_s_003.ogg`
+- `ch31_s_004.ogg`
+- `ch31_s_005.ogg`
+- `ch31_s_006.ogg`
+- `ch31_s_007.ogg`
+- `ch31_s_008.ogg`
+- `ch31_s_009.ogg`
+- `ch31_s_010.ogg`
+- `ch31_s_011.ogg`
+- `ch31_s_012.ogg`
+- `ch31_s_013.ogg`
+- `ch31_s_014.ogg`
+- `ch31_s_015.ogg`
+- `ch31_s_016.ogg`
+- `ch31_s_017.ogg`
+- `ch31_s_018.ogg`
+- `ch31_s_019.ogg`
+- `ch31_s_020.ogg`
+- `ch31_s_021.ogg`
+- `ch31_s_022.ogg`
+- `ch31_s_023.ogg`
+- `ch31_s_024.ogg`
+- `ch31_s_025.ogg`
+- `ch31_s_026.ogg`
+- `ch31_s_027.ogg`
+- `ch31_s_028.ogg`
+- `ch31_s_029.ogg`
+- `ch31_s_030.ogg`
+- `ch31_s_031.ogg`
+- `ch31_s_032.ogg`
+- `ch31_s_033.ogg`
+- … и ещё 79 (итого 129)
