@@ -1,6 +1,6 @@
 # TL pair integrity
 
-total=10549
+total=11525
 
 TAG_DIFF japanese choices.rpy:32
 TAG_DIFF japanese choices.rpy:81
