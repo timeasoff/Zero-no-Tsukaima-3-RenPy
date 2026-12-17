@@ -493,8 +493,8 @@ Git-коммит/удаления по запрету задания не вып
 **Резка (PROVISIONAL):** 4 части 120 / 124 / 97 / 100; сильные границы — концы сцен 0323, 0326, 0328; в сцене 0325 есть `【移動】` (хаб в 30_2).
 
 - [x] `script-ch30_1.rpy` `ch30_1` ✅ EN/JA/RU · **120/120** голосов (scenes **0322 + 0323**; 66+54; k15 s45 il5 t10 si6 df3 riv36; 120 реплик +33 мыслей +1 menu (3 варианта); `label ch30_1` → `jump ch30_2` + PROVISIONAL-стаб; 2 титра K=199..200; VIBRATE → `shake_fx(strength=1)`; 120 `ch30_*` в манифесте +120 ogg; JA-канон сверен 120/120 +33/33; `tl` dialogs 120 + thoughts 33 + choices 3 + overlays 2 на язык; `chapter_pipeline --run` rc=0, `check_project` ERROR 0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch30/1.md`; PROVISIONAL/USER DECISION в `log.md`.)
-- [ ] `script-ch30_2.rpy` `ch30_2` `[ ]` **124** (scenes **0324 + 0325 + 0326**; 35+46+43; menu/хаб 0325).
+- [x] `script-ch30_2.rpy` `ch30_2` ✅ EN/JA/RU · **124/124** голосов (scenes **0324 + 0325 + 0326**; 35+46+43; k11 s60 t46 si3 il4; 124 реплик +42 мыслей +1 menu (3 варианта) +4 хаба; `label ch30_2` → `jump ch30_3` + PROVISIONAL-стаб; 3 титра K=201..203; 124 `ch30.2_*` в манифесте +124 ogg; JA-канон сверен 124/124 +42/42; `tl` dialogs 124 + thoughts 42 + choices 7 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch30/2.md`; удалён стаб `ch30_2` из 30_1; PROVISIONAL/USER DECISION в `log.md`.)
 - [ ] `script-ch30_3.rpy` `ch30_3` `[ ]` **97** (scenes **0327 + 0328**; 70+27; menu).
 - [ ] `script-ch30_4.rpy` `ch30_4` `[ ]` **100** (scenes **0329 + 0330 + 0331**; 45+35+20; 3 menu; финал главы).
 
-**Глава 30 progress:** 30_1 = 120/441 голосов; осталось 321 (30_2 + 30_3 + 30_4).
+**Глава 30 progress:** 30_1 + 30_2 = 244/441 голосов; осталось 197 (30_3 + 30_4).
