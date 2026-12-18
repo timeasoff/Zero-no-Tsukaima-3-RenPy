@@ -12,7 +12,8 @@ Checks
   E4  translatable string in RENPY_GAME/game/chapters/ without an entry in tl/japanese
   E5  translatable string in RENPY_GAME/game/chapters/ without an entry in tl/russian
   E6  empty `new ""` in tl
-  E7  `jump` / `call` to a label that does not exist
+  E7  `jump` / `call` / choice `target` (sprite_choice, portrait_choice)
+      to a label that does not exist
   E8  tl file declares a different language than its folder
   E11 duplicate `old` inside one tl language (Ren'Py 8.5 StringTranslator.add
       raises "A translation for ... already exists at file:line" on startup;
@@ -83,6 +84,8 @@ OVERLAY_K_RE = re.compile(r"_call_overlay_screen_(\d+)")
 VOICE_RE = re.compile(r'^\s*voice\s+(' + STR + r")\s*$")
 JUMP_RE = re.compile(r"^\s*jump\s+([A-Za-z_][A-Za-z0-9_]*)\s*$")
 CALL_RE = re.compile(r"^\s*call\s+([A-Za-z_][A-Za-z0-9_]*)\s*(?:\(|$)")
+# choice dicts: portrait_choice/sprite_choice {"target": "<label>"} -> renpy.call(target)
+TARGET_RE = re.compile(r'"target"\s*:\s*"([A-Za-z_][A-Za-z0-9_]*)"')
 TL_LANG_RE = re.compile(r"^\s*translate\s+([a-z_]+)\s+strings\s*:")
 TL_OLD_RE = re.compile(r"^\s*old\s+(" + STR + r")\s*$")
 TL_NEW_RE = re.compile(r"^\s*new\s+(" + STR + r")\s*$")
@@ -298,7 +301,9 @@ def main():
     max_k = max(seen_k) if seen_k else 0
     info.append("overlay K: max=%d used=%d next_free=%d" % (max_k, len(ks), max_k + 1))
 
-    # E7 jump/call targets
+    # E7 jump/call targets (also sprite_choice/portrait_choice "target" values:
+    # those are resolved via renpy.call(target) at runtime, so a missing label
+    # is a crash when the player picks that option — static checks must catch it)
     known = set(labels)
     for path in rpy_scripts:
         for i, line in enumerate(read_lines(path), 1):
@@ -311,6 +316,12 @@ def main():
             if m and m.group(1) != "screen" and m.group(1) not in known:
                 errors.append("E7 call '%s' at %s:%d has no label"
                               % (m.group(1), rel(path), i))
+            for tm in TARGET_RE.finditer(line):
+                if line.lstrip().startswith("#"):
+                    continue  # examples in comments are not real targets
+                if tm.group(1) not in known:
+                    errors.append("E7 choice target '%s' at %s:%d has no label"
+                                  % (tm.group(1), rel(path), i))
 
     # candidates
     candidates, per_file = [], {}
