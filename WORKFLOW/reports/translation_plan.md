@@ -515,6 +515,16 @@ Git-коммит/удаления по запрету задания не вып
 
 - [x] `script-ch32_1.rpy` `ch32_1` ✅ EN/JA/RU · **115/115** голосов (scenes **0342 + 0343 + 0344 + 0345**; 13+52+21+29; s50 e31 c29 si5; 115 реплик +31 мысль +1 menu (3 варианта) +4 хаба; `label ch32_1` → `jump ch32_2` + PROVISIONAL-стаб; 4 титра K=219..222; CG `ev04*`; 115 `ch32_*` в манифесте +115 ogg; JA-канон сверен 115/115 +31/31; `tl` dialogs 115 + thoughts 31 + choices 7 + overlays 4 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch32/1.md`; PROVISIONAL/USER DECISION в `log.md`.)
 - [x] `script-ch32_2.rpy` `ch32_2` ✅ EN/JA/RU · **105/105** голосов (scenes **0346 + 0347 + 0348**; 16+55+34; c49 s39 e11 si6; 105 реплик +27 мыслей +1 menu (3 варианта); `label ch32_2` → `jump ch32_3` + PROVISIONAL-стаб; 3 титра K=223..225; CG `ev81`/`ev82*`/`BGA30C`; VIBRATE ×2; 105 `ch32.2_*` в манифесте +105 ogg; JA-канон сверен 105/105 +27/27; `tl` dialogs 105 + thoughts 27 + choices 3 + overlays 3 на язык; `chapter_pipeline --run` rc=0, SDK compile rc=0, `audio_converter check` OK; отчёт `ch32/2.md`; удалён стаб `ch32_2` из 32_1; PROVISIONAL/USER DECISION в `log.md`.)
-- [ ] `script-ch32_3.rpy` `ch32_3` `[ ]` **130** (scenes **0349 + 0350 + 0351 + 0352**; 29+29+43+29; 4 menu; финал главы).
+- [ ] `script-ch32_3.rpy` `ch32_3` `[~]` **130** (scenes **0349 + 0350 + 0351 + 0352**; 29+29+43+29; 4 menu; финал главы). Файлы записаны (script + tl×8), проверка в работе; ⚠️ hub-цели `scene0349..0352_ch32_3` из 32_1 пока не созданы (E7) — фикс по паттерну side-container после верификации; титры K=226..229.
 
-**Глава 32 progress:** 32_1 + 32_2 = 220/350 голосов; осталось 130 (32_3).
+**Глава 32 progress:** 32_1 + 32_2 = 220/350 голосов; 32_3 (130) — файлы записаны, верификация/коммит ожидаются.
+
+### Глава 33 (источник chapter_33, scenes 0353–0363, st08g; 279 голосов)
+
+**Резка (решение оркестратора):** P1 = 0353–0358 → **111 голосов** (пустая 0355 = `pass`; hub в конце 0357, конвергенция 0358, COFFEE выброшен); P2 = 0359–0362 → **168 голосов** (side-container M00–M03; превышение окна +28 ПРИНЯТО по прецеденту ch28_5). Сцена 0363 (tndlcheck, системный route-hub) исключена — прецедент ch26_2. Титры: K=**230..238** (ch32 занят до 229 включительно). Handoff: `.tmp/ch33_handoff.md`.
+
+- [ ] `script-ch33_1.rpy` `ch33_1` `[ ]` **111** (scenes 0353+0354+0355+0356+0357+0358; 2 menu ×3; hub sprite_choice → scene0359..0362_ch33_2).
+- [ ] `script-ch33_2.rpy` `ch33_2` `[ ]` **168** (scenes 0359+0360+0361+0362; 4 menu ×3; side-container: 4 метки sceneNNNN_ch33_2 с `return`).
+
+### Глобальный фикс hub-целей (ch20/30/31) — в работе
+E7 расширен (коммит a9b33f4): проверяет targets `sprite_choice`/`portrait_choice` (раньше — только jump/call). Найдено 14 висящих целей: ch20_3 (scene0251/0252_ch20_5), ch30_2 (scene0328..0331), ch31_1 (scene0338..0341), ch32_1 (scene0349..0352). Фикс по эталону ch15_3/ch28_4-5 (side-container + метки с `return`): ch20/30/31 — субагент в работе; ch32 — после верификации 32_3.
