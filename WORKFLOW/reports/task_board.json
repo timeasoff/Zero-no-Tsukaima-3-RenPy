@@ -3289,7 +3289,7 @@
       "created": "2026-12-11 18:00:44",
       "request": "Портировать главу 28: scenes 0302-0311, 587 голосов, EN/RU + голоса + отчёты",
       "target": "28",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3406,7 +3406,8 @@
           ],
           "manual": "Финальная проверка главы 28: chapter_pipeline --chapter 28 --run, план/журнал, коммит"
         }
-      ]
+      ],
+      "closed": "2026-12-18 07:25:05"
     },
     {
       "id": "T20261217-021115-bade",
@@ -3517,7 +3518,7 @@
       "created": "2026-12-17 02:36:34",
       "request": "Портировать главу 30: сцены 0322-0331, ~441 голос, EN/RU + голоса + отчёты",
       "target": "30",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3641,23 +3642,26 @@
           "target": "30",
           "scope": "part",
           "title": "x",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-17 18:21:42",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-18 10:24:55",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "hub fix ch30_3/ch30_4: side-container pattern, verified via git diff; check_project errors=0, compile rc=0",
+          "evidence": [
+            "WORKFLOW/reports/check_project.md"
+          ],
           "manual": "x"
         }
-      ]
+      ],
+      "closed": "2026-12-18 10:24:59"
     },
     {
       "id": "T20261217-182142-f163",
       "created": "2026-12-17 18:21:42",
       "request": "Портировать главу 31: сцены 0332-0341, 388 голосов по events_full, EN/RU + голоса + отчёты",
       "target": "31",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3760,23 +3764,26 @@
           "target": "31",
           "scope": "part",
           "title": "x",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-17 18:40:21",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-18 10:24:55",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "hub fix ch31_2/ch31_3: side-container pattern, verified via git diff; check_project errors=0, compile rc=0",
+          "evidence": [
+            "WORKFLOW/reports/check_project.md"
+          ],
           "manual": "x"
         }
-      ]
+      ],
+      "closed": "2026-12-18 10:24:59"
     },
     {
       "id": "T20261217-184021-8470",
       "created": "2026-12-17 18:40:21",
       "request": "Портировать главу 32: сцены 0342-0352, 350 голосов по events_full, EN/RU + голоса + отчёты",
       "target": "32",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -3844,13 +3851,16 @@
           "target": "32_3",
           "scope": "part",
           "title": "port-part 32_3",
-          "status": "running",
+          "status": "done",
           "created": "2026-12-17 18:40:29",
           "started": "2026-12-17 18:52:36",
-          "finished": null,
+          "finished": "2026-12-18 10:24:55",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "ch32_3 ported via takeover after subagent crash: 130/130 voices, side-container, JA canon match True, quotes escaped; pipeline rc=0 compile rc=0 audio OK",
+          "evidence": [
+            "WORKFLOW/reports/ch32/3.md",
+            "WORKFLOW/reports/check_project.md"
+          ],
           "manual": "Port part 32_3: scenes 0349-0352, 130 voices"
         },
         {
@@ -3860,16 +3870,20 @@
           "target": "32",
           "scope": "chapter",
           "title": "final 32",
-          "status": "pending",
+          "status": "done",
           "created": "2026-12-17 18:40:29",
           "started": null,
-          "finished": null,
+          "finished": "2026-12-18 10:24:55",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "chapter 32 final: 350/350 voices, plan+log updated, report ch32/3.md written",
+          "evidence": [
+            "WORKFLOW/reports/translation_plan.md",
+            "WORKFLOW/reports/log.md"
+          ],
           "manual": "Finalize chapter 32: chapter_pipeline, compile, reports"
         }
-      ]
+      ],
+      "closed": "2026-12-18 10:24:59"
     }
   ]
 }

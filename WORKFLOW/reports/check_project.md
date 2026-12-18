@@ -4,22 +4,9 @@
 
 Строго (ERROR) проверяются строки в `RENPY_GAME/game/chapters/`; остальной игре — предупреждения; `game/remark/` исключён (у него свои файлы на каждый язык).
 
-## ERROR (14)
+## ERROR (0)
 
-- E7 choice target 'scene0251_ch20_5' at RENPY_GAME/game/chapters/20/script-ch20_3.rpy:558 has no label
-- E7 choice target 'scene0252_ch20_5' at RENPY_GAME/game/chapters/20/script-ch20_3.rpy:559 has no label
-- E7 choice target 'scene0328_ch30_3' at RENPY_GAME/game/chapters/30/script-ch30_2.rpy:298 has no label
-- E7 choice target 'scene0329_ch30_4' at RENPY_GAME/game/chapters/30/script-ch30_2.rpy:299 has no label
-- E7 choice target 'scene0330_ch30_4' at RENPY_GAME/game/chapters/30/script-ch30_2.rpy:300 has no label
-- E7 choice target 'scene0331_ch30_4' at RENPY_GAME/game/chapters/30/script-ch30_2.rpy:301 has no label
-- E7 choice target 'scene0338_ch31_2' at RENPY_GAME/game/chapters/31/script-ch31_1.rpy:426 has no label
-- E7 choice target 'scene0339_ch31_3' at RENPY_GAME/game/chapters/31/script-ch31_1.rpy:427 has no label
-- E7 choice target 'scene0340_ch31_3' at RENPY_GAME/game/chapters/31/script-ch31_1.rpy:428 has no label
-- E7 choice target 'scene0341_ch31_3' at RENPY_GAME/game/chapters/31/script-ch31_1.rpy:429 has no label
-- E7 choice target 'scene0349_ch32_3' at RENPY_GAME/game/chapters/32/script-ch32_1.rpy:372 has no label
-- E7 choice target 'scene0350_ch32_3' at RENPY_GAME/game/chapters/32/script-ch32_1.rpy:373 has no label
-- E7 choice target 'scene0351_ch32_3' at RENPY_GAME/game/chapters/32/script-ch32_1.rpy:374 has no label
-- E7 choice target 'scene0352_ch32_3' at RENPY_GAME/game/chapters/32/script-ch32_1.rpy:375 has no label
+- нет
 
 ## WARNING (51)
 
@@ -81,5 +68,5 @@
 - overlay K: max=229 used=228 next_free=230
 - voices: refs=12489 ogg=12211 missing=0
 - image map: ids=2596 named=0 open=2596 | placeholders=0 in 0 file(s)
-- labels=586 rpy=140 strings(strict=15776) tl_old=japanese:15819,russian:15819
+- labels=600 rpy=140 strings(strict=15777) tl_old=japanese:15820,russian:15820
 

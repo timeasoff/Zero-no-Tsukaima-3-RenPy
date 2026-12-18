@@ -334,9 +334,11 @@ label sel_join_347_ch32_2:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", hide=True)
-    jump ch32_3
 
+    # scene 0348 ends with COFFEE (coffee-break card -> st09f_00.ks, outside the
+    # main flow): coffee not implemented -> pause(1.0), PROVISIONAL.
+    # Main flow ends here; side scenes 0349-0352 are sprite_choice targets in
+    # script-ch32_3.rpy (hub in ch32_1, scene 0345).
+    $ pause(1.0)
+    return  # E7: end of chapter 32
 
-# PROVISIONAL E7 stub - removed when part 32_3 is ported.
-label ch32_3:
-    return
