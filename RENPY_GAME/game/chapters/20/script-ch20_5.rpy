@@ -2,9 +2,10 @@
 # Chapter 20, part 5 — script-ch20_5.rpy (FINAL part of chapter 20)
 # Source JA (canon): SOURCE/decoded_resourses/text/chapters/chapter_20_scenes0229-0252.txt
 # events_full:       SOURCE/decoded_resourses/text/events_full/chapter_20_scenes0229-0252.txt
-# Part 5 = scenes 0251 + 0252 = 0 + 32 = 32 voices (exact JA canon).
-# label ch20_5; ends chapter 20 (no jump target; chapter end = FadeToBlack, PROVISIONAL `return`
-#   until the next chapter's entry is defined).
+# Part 5 = side-scene container: scenes 0251 + 0252 (M06/M07) = 0 + 32 = 32 voices
+#   (exact JA canon). Both are sprite_choice targets of hub 0243 (ch20_3; moveinit
+#   storage=ST01_M06/ST01_M07); each side scene ends with `return` (source: bare
+#   MAPDEST move()). The main flow ends in part 4 (scene 0244: tndlcheck + COFFEE).
 # Title repeats NOT ported. `[MOVIE]` NOT ported (no video file).
 # Sympathy exact per events_full (clamps NOT separate, RECONCILE):
 #   0252 *sel1_1 (dodge right) — no sympathy; *sel1_2 (step back) — sie+10+tndl-80;
@@ -13,6 +14,15 @@
 # ============================================================
 
 label ch20_5:
+
+    # All content of this part is sprite_choice side scenes (scenes 0251+0252,
+    # reached from the hub in ch20_3 scene 0243); the main flow ends in part 4
+    # (scene 0244: tndlcheck + COFFEE -> chapter end).
+    return
+
+
+# Hub target from scene 0243 sprite_choice; must end with return.
+label scene0251_ch20_5:
 
     # ============================ SCENE 0251 ============================
     $ fade_fx("flblack", hide=True)
@@ -49,6 +59,12 @@ label ch20_5:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
+
+    return  # sprite_choice target returns to the hub
+
+
+# Hub target from scene 0243 sprite_choice; must end with return.
+label scene0252_ch20_5:
 
     # ============================ SCENE 0252 ============================
     $ fade_fx("flblack", hide=True)
@@ -189,3 +205,5 @@ label ch20_5:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
+
+    return  # sprite_choice target returns to the hub

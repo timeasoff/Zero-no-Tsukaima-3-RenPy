@@ -263,6 +263,13 @@ label sel_join_336_ch31_2:
     # scene 0337: empty archive stub (0 talk, 0 thoughts).
     pass
 
+    # Main flow ends here: scene 0336 finishes with coffee() -> next chapter
+    # file; scene 0338 below is a sprite_choice side scene (hub in ch31_1).
+    return  # E7: end of chapter 31
+
+
+# Hub target from scene 0335 sprite_choice; must end with return.
+label scene0338_ch31_2:
 
     call overlay_screen("title", "A Serious Consultation{#ch31_2_title2}") from _call_overlay_screen_215
     $ fade_fx("控え室３ 昼", hide=True, new_music="bgm05")  # symbolic BG/BGM PROVISIONAL
@@ -440,4 +447,5 @@ label sel_join_338_ch31_2:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", hide=True)
-    jump ch31_3
+
+    return  # sprite_choice target returns to the hub

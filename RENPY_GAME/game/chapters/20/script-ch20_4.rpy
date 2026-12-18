@@ -2,10 +2,16 @@
 # Chapter 20, part 4 — script-ch20_4.rpy
 # Source JA (canon): SOURCE/decoded_resourses/text/chapters/chapter_20_scenes0229-0252.txt
 # events_full:       SOURCE/decoded_resourses/text/events_full/chapter_20_scenes0229-0252.txt
-# Part 4 = scenes 0244 + 0245 + 0246 + 0247 + 0248 + 0249 + 0250 = 25+22+21+21+24+1+1 = 115 voices.
-# label ch20_4; hub targets from 0233 (scene0245..0248_ch20_4) and from 0243
-#   (scene0249/0250_ch20_4) are defined here; scenes chain in source order (as ch15_3).
-# `jump ch20_5` (PROVISIONAL stub).
+# Part 4 = scene 0244 (main flow, 25 voices) + side scenes 0245-0250 (M00-M05,
+#   90 voices) = 115 voices total. Scene 0244 is the convergence target of hub
+#   0243 (ch20_3; moveinit storage=ST01_15) and ends with tndlcheck + COFFEE
+#   -> chapter end (same pattern as ch21 scene 0261). Scenes 0251/0252 (M06/M07)
+#   are in script-ch20_5.rpy.
+# label ch20_4; side-scene labels scene0245..0250_ch20_4 are sprite_choice targets
+#   from hub 0233 (ch20_1: M00-M03) and hub 0243 (ch20_3: M04/M05); each side scene
+#   ends with `return` (source: bare MAPDEST move() = return to hub). No linear
+#   chaining between side scenes (corrects the earlier misread "chain as ch15_3":
+#   ch15's chain applied only to scene 0189, which had a real next-file marker).
 # Title repeats NOT ported. `[COFFEE]` 0244 end -> `$ pause(1.0)` (coffee not implemented);
 #   the 『１章コーヒーブレイク』 card is not ported (PROVISIONAL).
 # Sympathy exact per events_full (clamps NOT separate, RECONCILE):
@@ -87,7 +93,10 @@ label ch20_4:
     th "At that moment, I should have noticed. That a great incident had begun right then……{#ch20_4_t002}"
     # [LAYER laytitle image=title_next] title card NOT ported (image-based, no text source; PROVISIONAL).
     $ pause(1.0)  # [COFFEE] + 『１章コーヒーブレイク』 card: coffee not implemented -> pause; PROVISIONAL
-    jump scene0245_ch20_4
+    # Main flow ends here: scene 0244 (convergence target of hub 0243, storage=ST01_15)
+    # finishes with tndlcheck + COFFEE (coffee-break file st02_00.ks, not ported).
+    # Scenes 0245-0250 below are sprite_choice side scenes only (hubs in ch20_1/ch20_3).
+    return  # E7: end of chapter 20
 
     # ============================ SCENE 0245 ============================
     label scene0245_ch20_4:
@@ -181,7 +190,7 @@ label ch20_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
-    jump scene0246_ch20_4
+    return  # sprite_choice target returns to the hub (scene 0245, M00)
 
     # ============================ SCENE 0246 ============================
     label scene0246_ch20_4:
@@ -278,7 +287,7 @@ label ch20_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
-    jump scene0247_ch20_4
+    return  # sprite_choice target returns to the hub (scene 0246, M01)
 
     # ============================ SCENE 0247 ============================
     label scene0247_ch20_4:
@@ -364,7 +373,7 @@ label ch20_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
-    jump scene0248_ch20_4
+    return  # sprite_choice target returns to the hub (scene 0247, M02)
 
     # ============================ SCENE 0248 ============================
     label scene0248_ch20_4:
@@ -473,7 +482,7 @@ label ch20_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
-    jump scene0249_ch20_4
+    return  # sprite_choice target returns to the hub (scene 0248, M03)
 
     # ============================ SCENE 0249 ============================
     label scene0249_ch20_4:
@@ -514,7 +523,7 @@ label ch20_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
-    jump scene0250_ch20_4
+    return  # sprite_choice target returns to the hub (scene 0249, M04)
 
     # ============================ SCENE 0250 ============================
     label scene0250_ch20_4:
@@ -561,4 +570,4 @@ label ch20_4:
     stop music fadeout 2.0
     $ fade_fx("flblack")
     $ show_sprites(None)
-    jump ch20_5
+    return  # sprite_choice target returns to the hub (scene 0250, M05; scenes 0251/0252 in script-ch20_5.rpy)

@@ -236,6 +236,15 @@ label ch30_3:
     th "I should be worrying about Louise, but I'm worried about Tabitha too…{#ch30_3_t012}"
     th "Three more days, huh…{#ch30_3_t013}"
 
+    # Main flow ends here: scene 0327 finishes with the coffee break
+    # (coffee() -> interlude file); scene 0328 below is a sprite_choice
+    # side scene (hub in ch30_2).
+    return  # E7: end of chapter 30
+
+
+# Hub target from scene 0325 sprite_choice; must end with return.
+label scene0328_ch30_3:
+
     call overlay_screen("title", "To Be Continued...{#ch30_3_title2}") from _call_overlay_screen_206
     $ dissolve_fx("ev71d", type="cg")  # PROVISIONAL symbolic CG
     th "I came to the cafeteria because I was a little hungry, but…{#ch30_3_t014}"
@@ -333,4 +342,5 @@ label sel_join_328_ch30_3:
     stop sound
     stop music fadeout 2.0
     $ fade_fx("flblack", hide=True)
-    jump ch30_4
+
+    return  # sprite_choice target returns to the hub

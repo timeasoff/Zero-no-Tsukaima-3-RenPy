@@ -7,6 +7,14 @@
 
 label ch31_3:
 
+    # All content of this part is sprite_choice side scenes (scenes 0339-0341,
+    # reached from the hub in ch31_1); the main flow ends in part 2.
+    return
+
+
+# Hub target from scene 0335 sprite_choice; must end with return.
+label scene0339_ch31_3:
+
     call overlay_screen("title", "A Serious Consultation{#ch31_3_title1}") from _call_overlay_screen_216
     $ fade_fx("空 昼", hide=True, new_music="bgm06")  # symbolic BG/BGM PROVISIONAL
     th "When it comes to chests… There's only one person!{#ch31_3_t001}"
@@ -128,6 +136,12 @@ label sel_join_339_ch31_3:
     tf "I'm relieved that Kirche said it's real.{#ch31_3_n031}"
     $ show_sprites("s_出_呆れ_center_poseB")
     th "Since Tiffa's happy, it's fine, but… did Kirche just want to touch it?{#ch31_3_t014}"
+
+    return  # sprite_choice target returns to the hub
+
+
+# Hub target from scene 0335 sprite_choice; must end with return.
+label scene0340_ch31_3:
 
     call overlay_screen("title", "A Serious Consultation{#ch31_3_title2}") from _call_overlay_screen_217
     $ fade_fx("空 昼", hide=True, new_music="bgm07")  # symbolic BG/BGM PROVISIONAL
@@ -310,6 +324,12 @@ label sel_join_340_ch31_3:
     t "And no talking for a week.{#ch31_3_n077}"
     voice "ch31.3_il_010"
     il "Too cruel! Kyui kyui!{#ch31_3_n078}"
+
+    return  # sprite_choice target returns to the hub
+
+
+# Hub target from scene 0335 sprite_choice; must end with return.
+label scene0341_ch31_3:
 
     call overlay_screen("title", "A Serious Consultation{#ch31_3_title3}") from _call_overlay_screen_218
     $ fade_fx("空 昼", hide=True, new_music="bgm08")  # symbolic BG/BGM PROVISIONAL

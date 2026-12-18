@@ -7,6 +7,14 @@
 
 label ch30_4:
 
+    # All content of this part is sprite_choice side scenes (scenes 0329-0331,
+    # reached from the hub in ch30_2); the main flow ends in part 3.
+    return
+
+
+# Hub target from scene 0325 sprite_choice; must end with return.
+label scene0329_ch30_4:
+
     call overlay_screen("title", "To Be Continued...{#ch30_4_title1}") from _call_overlay_screen_207
     $ fade_fx("繁華街 昼", hide=True, new_music="bgm07")  # symbolic BG/BGM PROVISIONAL
     $ show_sprites("t_基本服_平常_poseB_left")
@@ -168,6 +176,12 @@ label sel_join_329_ch30_4:
     voice "ch30.4_t_022"
     t "Mm.{#ch30_4_n045}"
 
+    return  # sprite_choice target returns to the hub
+
+
+# Hub target from scene 0325 sprite_choice; must end with return.
+label scene0330_ch30_4:
+
     call overlay_screen("title", "To Be Continued...{#ch30_4_title2}") from _call_overlay_screen_208
     $ fade_fx("街 昼", hide=True, new_music="bgm07")  # symbolic BG/BGM PROVISIONAL
     $ show_sprites("t_基本服_平常_poseA_left")
@@ -303,6 +317,12 @@ label sel_join_330_ch30_4:
     $ show_sprites("s_poseA")
     voice "ch30.4_s_039"
     s "Yes, yes.{#ch30_4_n080}"
+
+    return  # sprite_choice target returns to the hub
+
+
+# Hub target from scene 0325 sprite_choice; must end with return.
+label scene0331_ch30_4:
 
     call overlay_screen("title", "To Be Continued...{#ch30_4_title3}") from _call_overlay_screen_209
     $ fade_fx("街道 昼", hide=True, new_music="bgm07")  # symbolic BG/BGM PROVISIONAL
