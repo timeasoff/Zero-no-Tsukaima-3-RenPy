@@ -3884,6 +3884,81 @@
         }
       ],
       "closed": "2026-12-18 10:24:59"
+    },
+    {
+      "id": "T20261218-102735-3df3",
+      "created": "2026-12-18 10:27:35",
+      "request": "Портировать главу 33: сцены 0353-0363, 279 голосов по events_full (P1=0353-0358/111 голосов, P2=0359-0362/168 side-container; сцена 0363 исключена), EN/RU + голоса + отчёты",
+      "target": "33",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "33",
+          "scope": "part",
+          "title": "first-launch 33",
+          "status": "done",
+          "created": "2026-12-18 10:27:35",
+          "started": null,
+          "finished": "2026-12-18 10:27:39",
+          "session": null,
+          "note": "recon+split done: .tmp/ch33_handoff.md (P1=0353-0358/111, P2=0359-0362/168 side-container, 0363 excluded, K=230..238)",
+          "evidence": [
+            ".tmp/ch33_handoff.md"
+          ],
+          "manual": "recon + split: готовый план в .tmp/ch33_handoff.md (P1/P2, K=230..238)"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "33",
+          "scope": "part",
+          "title": "port-part 33_1",
+          "status": "running",
+          "created": "2026-12-18 10:27:35",
+          "started": "2026-12-18 10:27:39",
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 33_1: scenes 0353-0358, 111 voices"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "33",
+          "scope": "part",
+          "title": "port-part 33_2",
+          "status": "pending",
+          "created": "2026-12-18 10:27:35",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Port part 33_2: scenes 0359-0362, 168 voices, side-container"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "33",
+          "scope": "part",
+          "title": "final 33",
+          "status": "pending",
+          "created": "2026-12-18 10:27:35",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "chapter final: отчёт, план, журнал, коммиты"
+        }
+      ]
     }
   ]
 }
