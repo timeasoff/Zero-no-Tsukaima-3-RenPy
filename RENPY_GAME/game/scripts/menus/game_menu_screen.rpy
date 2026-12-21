@@ -72,6 +72,7 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
 
                     transclude
 
+    add menu_border_strip pos (448, 0) xysize (42, 1080)
     use navigation
 
     textbutton _("Return"):
@@ -90,7 +91,7 @@ style game_menu_navigation_frame is empty
 style game_menu_content_frame is empty
 style game_menu_viewport is gui_viewport
 style game_menu_side is gui_side
-style game_menu_scrollbar is gui_vscrollbar
+style game_menu_vscrollbar is vscrollbar
 
 style game_menu_label is gui_label
 style game_menu_label_text is gui_label_text
@@ -100,12 +101,12 @@ style return_button_text is navigation_button_text
 
 style game_menu_outer_frame:
     bottom_padding 45
-    top_padding 180
+    top_padding 155
 
-    background "gui/overlay/game_menu.png"
+    background menu_paper
 
 style game_menu_navigation_frame:
-    xsize 420
+    xsize 480
     yfill True
 
 style game_menu_content_frame:
@@ -114,7 +115,7 @@ style game_menu_content_frame:
     top_margin 15
 
 style game_menu_viewport:
-    xsize 1380
+    xsize 1320
 
 style game_menu_vscrollbar:
     unscrollable gui.unscrollable
@@ -123,18 +124,26 @@ style game_menu_side:
     spacing 15
 
 style game_menu_label:
-    xpos 75
-    ysize 180
+    xpos 540
+    ysize 150
 
 style game_menu_label_text:
-    size 75
-    color gui.accent_color
+    size 59
+    color "#523727"
     yalign 0.5
 
 style return_button:
     xpos gui.navigation_xpos
     yalign 1.0
-    yoffset -45
+    yoffset -38
+    xysize (350, 78)
+    background nav_button_idle
+    hover_background nav_button_hover
+
+style return_button_text:
+    align (0.5, 0.5)
+    color "#493321"
+    hover_color "#493321"
 
 
 

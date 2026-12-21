@@ -33,14 +33,15 @@ screen preferences():
                     textbutton _("Transitions") action InvertSelected(Preference("transitions", "toggle"))
 
                 vbox:
+                    style_prefix "radio"
                     label _("Language")
                     textbutton "English" action [
                         Language(None),
                     ]
-                    textbutton "Russian" action [
+                    textbutton "Русский" action [
                         Language("russian"),
                     ]
-                    textbutton "Japanese" action [
+                    textbutton "日本語" action [
                         Language("japanese"),
                     ]
 
@@ -48,7 +49,7 @@ screen preferences():
                 ## Additional vboxes of type "radio_pref" or "check_pref" can be
                 ## added here, to add additional creator-defined preferences.
 
-            null height (4 * gui.pref_spacing)
+            null height gui.pref_spacing
 
             hbox:
                 style_prefix "slider"
@@ -63,6 +64,10 @@ screen preferences():
                     label _("Auto-Forward Time")
 
                     bar value Preference("auto-forward time")
+
+                    if config.has_music or config.has_sound or config.has_voice:
+                        null height 30
+                        textbutton _("Mute All") action Preference("all mute", "toggle") style "mute_all_button" xsize 390
 
                 vbox:
 
@@ -92,12 +97,7 @@ screen preferences():
                             if config.sample_voice:
                                 textbutton _("Test") action Play("voice", config.sample_voice)
 
-                    if config.has_music or config.has_sound or config.has_voice:
-                        null height gui.pref_spacing
 
-                        textbutton _("Mute All"):
-                            action Preference("all mute", "toggle")
-                            style "mute_all_button"
 
 style pref_label is gui_label
 style pref_label_text is gui_label_text
@@ -105,14 +105,14 @@ style pref_vbox is vbox
 
 style radio_label is pref_label
 style radio_label_text is pref_label_text
-style radio_button is gui_button
-style radio_button_text is gui_button_text
+style radio_button is pref_toggle_button
+style radio_button_text is pref_toggle_button_text
 style radio_vbox is pref_vbox
 
 style check_label is pref_label
 style check_label_text is pref_label_text
-style check_button is gui_button
-style check_button_text is gui_button_text
+style check_button is pref_toggle_button
+style check_button_text is pref_toggle_button_text
 style check_vbox is pref_vbox
 
 style slider_label is pref_label
@@ -126,37 +126,46 @@ style mute_all_button is check_button
 style mute_all_button_text is check_button_text
 
 style pref_label:
-    top_margin gui.pref_spacing
-    bottom_margin 3
+    top_margin 12
+    bottom_margin 6
 
 style pref_label_text:
     yalign 1.0
+    color "#523727"
 
 style pref_vbox:
     xsize 338
 
+style pref_toggle_button is gui_button:
+    background nav_button_idle
+    hover_background nav_button_hover
+    selected_background nav_button_selected
+    selected_hover_background nav_button_selected_hover
+    xysize (315, 76)
+    padding (24, 6)
+
+style pref_toggle_button_text is gui_button_text:
+    size 32
+    color "#493321"
+    hover_color "#493321"
+    selected_color "#ffffff"
+    selected_hover_color "#ffffff"
+
 style radio_vbox:
-    spacing gui.pref_button_spacing
-
-style radio_button:
-    properties gui.button_properties("radio_button")
-    foreground "gui/button/radio_[prefix_]foreground.png"
-
-style radio_button_text:
-    properties gui.text_properties("radio_button")
+    spacing 12
 
 style check_vbox:
-    spacing gui.pref_button_spacing
-
-style check_button:
-    properties gui.button_properties("check_button")
-    foreground "gui/button/check_[prefix_]foreground.png"
-
-style check_button_text:
-    properties gui.text_properties("check_button")
+    spacing 12
 
 style slider_slider:
     xsize 525
+    ysize 32
+    base_bar None
+    left_bar Solid("#b08359")
+    right_bar Solid("#e8d5be")
+    thumb Solid("#806a3d", xysize=(22, 32))
+    hover_thumb Solid("#624d2f", xysize=(22, 32))
+    thumb_offset 11
 
 style slider_button:
     properties gui.button_properties("slider_button")
@@ -167,6 +176,6 @@ style slider_button_text:
     properties gui.text_properties("slider_button")
 
 style slider_vbox:
-    xsize 675
+    xsize 640
 
 
