@@ -18,8 +18,15 @@ screen say(who, what):
             use touch_dialogue_icon("auto", _("Auto"), Preference("auto-forward", "toggle"), (1772, 164))
             use touch_dialogue_icon("hide", _("Hide Interface"), HideInterface(), (1772, 300))
 
-            textbutton _("Back") action Rollback() style "touch_button" pos (1772, 436) xysize (120, 100) padding (2, 2) text_size 26
-            textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True) style "touch_button" pos (1772, 550) xysize (120, 100) padding (2, 2) text_size 23
+            use touch_dialogue_icon("back", _("Back"), Rollback(), (1772, 436))
+
+            button:
+                style "touch_dialogue_icon_button"
+                pos (1772, 572)
+                alt _("Skip")
+                action Skip()
+                alternate Skip(fast=True, confirm=True)
+                add "gui/phone/button/dialogue_skip.png" align (0.5, 0.5)
 
         window:
             id "window"
